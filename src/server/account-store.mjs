@@ -9,6 +9,8 @@ import { initializeAccountSchema } from "./account-schema.mjs";
 import { createStudentDirectory } from "./student-directory.mjs";
 import { createQuestionFeedbackStore } from "./question-feedback-store.mjs";
 import { createBrowserPolicyStore, sqliteBrowserDatabase } from './browser-policy-store.mjs';
+import { TEACHER_REFERRAL_SCHEMA } from './teacher-referral-schema.mjs';
+import { createTeacherReferralStore } from './teacher-referral-store.mjs';
 
 export { normalizeEmail, normalizePhone, normalizeUsername } from "../domain/account.js";
 
@@ -58,6 +60,7 @@ export function createAccountStore({ databasePath } = {}) {
   try {
     assertSupportedDatabaseVersion(database);
     initializeAccountSchema(database);
+    database.exec(TEACHER_REFERRAL_SCHEMA);
     questionFeedback = createQuestionFeedbackStore(database);
     progress = createDatabaseProgressStore(database, { questionFeedback });
   } catch (error) {
@@ -228,6 +231,7 @@ export function createAccountStore({ databasePath } = {}) {
     browserPolicy:createBrowserPolicyStore(sqliteBrowserDatabase(database)),
     questionFeedback,
     students:createStudentDirectory(database),
+    teacherReferrals:createTeacherReferralStore(sqliteBrowserDatabase(database)),
     getDataResetId:() => database.prepare("SELECT value FROM app_metadata WHERE key='data_reset_id'").get()?.value || null,
     createAccount,
     ensureDeveloperAccount,

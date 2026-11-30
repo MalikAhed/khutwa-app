@@ -17,7 +17,7 @@ import { createLearnerStorage, defaultErrorReporter, GUEST_TRIAL_STORAGE_KEY, TE
 /** @typedef {{status:'created'|'signed-in', accountType:AccountType}|AccountFailure} AccountResult */
 /** @typedef {{status:'available', field:string}|AccountFailure} AvailabilityResult */
 /** @typedef {VisitorSelection & {accountType:'free'|'subscribed',displayName?:string,subscriptionSubjects?:string[]|null}} StudentPreview */
-/** @typedef {{storage?:Storage|null, progressStore?:ReturnType<typeof import('./subject-progress-store.js').createSubjectProgressStore>|null, onError?:(error:Error)=>void, apiBase?:string|null, fetchImpl?:typeof fetch, offlineStorage?:Storage|null, offlineAccess?:ReturnType<typeof createOfflineAccess>, studentPreview?:StudentPreview|null, fullPalestineAvailable?:boolean}} SessionOptions */
+/** @typedef {{storage?:Storage|null, progressStore?:ReturnType<typeof import('./subject-progress-store.js').createSubjectProgressStore>|null, onError?:(error:Error)=>void, apiBase?:string|null, fetchImpl?:typeof fetch, offlineStorage?:Storage|null, offlineAccess?:ReturnType<typeof createOfflineAccess>, studentPreview?:StudentPreview|null, fullPalestineAvailable?:boolean, referralAttribution?:ReturnType<typeof import('./referral-attribution.js').createReferralAttribution>|null}} SessionOptions */
 /** @typedef {import('./auth-client.js').RequestOptions} RequestOptions */
 
 /** @param {unknown} body @returns {AccountFailure} */
@@ -63,6 +63,7 @@ export function createLearnerSession({
   offlineAccess = createOfflineAccess({ storage:offlineStorage }),
   studentPreview = null,
   fullPalestineAvailable = true,
+  referralAttribution = null,
 } = {}) {
   /** @type {VisitorSelection|null} */
   let visitorSelection = null;
@@ -115,6 +116,15 @@ export function createLearnerSession({
       save(VISITOR_SELECTION_STORAGE_KEY, JSON.stringify(visitorSelection));
     }
     saveActiveAccount();
+    if (account && !offline && !account.isOwner && account.accountType !== "banned" && referralAttribution) {
+      const accountId = Number(account.id);
+      if (Number.isSafeInteger(accountId) && accountId > 0) {
+        const previousCode = referralAttribution.getCode(accountId);
+        void referralAttribution.synchronize(accountId).then(() => {
+          if (activeAccount?.progressOwner === `account:${account.id}` && previousCode !== referralAttribution.getCode(accountId)) notify();
+        });
+      }
+    }
     if (previous !== JSON.stringify([activeAccount, visitorSelection])) notify();
   };
   /** @param {import('./auth-client.js').HttpResult} result @param {{optional?:boolean}} [options] @returns {{valid:true, account:ApiAccount|null}|{valid:false, account:null}} */
@@ -171,6 +181,14 @@ export function createLearnerSession({
     isOwner:() => Boolean(accountApi && activeAccount?.isOwner),
     getLearnerProgressOwner:() => activeAccount?.progressOwner || (activeAccount ? `legacy:${activeAccount.displayName}` : "guest"),
     getLearnerDisplayName:() => activeAccount?.displayName || "",
+    /** @param {string} expectedOwner */
+    getSubscriptionContact:(expectedOwner) => {
+      const owner = activeAccount?.progressOwner;
+      if (!accountApi || activeAccount?.isOwner || owner !== expectedOwner || !owner.startsWith("account:")) return null;
+      const accountId = Number(owner.slice("account:".length));
+      if (!Number.isSafeInteger(accountId) || accountId <= 0) return null;
+      return { accountId, referralCode:referralAttribution?.getCode(accountId) || null };
+    },
     getLearnerHomeSnapshot:() => {
       if (!activeAccount) return null;
       const learning = progressStore ? progressStore.getHomeLearning(activeAccount.progressOwner,

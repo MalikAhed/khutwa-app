@@ -12,6 +12,19 @@ const profile = account => account && Object.fromEntries(
   ['id', 'username', 'displayName', 'accountType', 'curriculum', 'path', 'isOwner', 'subscriptionSubjects', 'subscriptionExpiresAt']
     .filter(key => Object.hasOwn(account, key)).map(key => [key, account[key]]));
 
+const dashboardUnavailable = `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin dashboard unavailable</title>
+<style>
+body { margin: 0; background: #f5f7f9; color: #263442; font: 16px/1.5 system-ui, sans-serif; }
+main { box-sizing: border-box; max-width: 32rem; margin: 12vh auto 0; padding: 0 24px; }
+h1 { font-size: 1.75rem; line-height: 1.2; }
+a { display: inline-flex; align-items: center; min-height: 44px; color: #1769c2; font-weight: 650; }
+</style></head>
+<body><main><h1>Admin dashboard unavailable</h1>
+<p>The account server could not be reached. Try connecting again in a moment.</p>
+<a href="/students">Try again</a></main></body></html>`;
+
 // Development only: the website remains local; account requests use the existing
 // Cloudflare backend. No passwords, session tokens or student lists are cached.
 export async function createCloudflareDevelopmentBackend({ cachePath,
@@ -62,15 +75,27 @@ export async function createCloudflareDevelopmentBackend({ cachePath,
     if (request.headers['x-progress-owner']) headers.set('X-Progress-Owner', request.headers['x-progress-owner']);
     const body = ['GET', 'HEAD'].includes(request.method) ? undefined : JSON.stringify(await readJsonBody(request));
     if (body) headers.set('Content-Type', 'application/json');
+    const dashboard = local.pathname === '/students' && request.method === 'GET';
+    const ownerRead = dashboard || request.method === 'GET' && local.pathname.startsWith('/api/owner/');
     let upstream, bytes;
-    try {
-      upstream = await fetchImpl(target, { method:request.method, headers, body,
-        redirect:'manual', signal:AbortSignal.timeout(timeoutMs) });
-      bytes = Buffer.from(await upstream.arrayBuffer());
-    } catch { upstream = null; /* Continue with the last verified identity, never a fake login. */ }
-    if (!upstream || upstream.status >= 500) {
+    for (let attempt = 0; attempt < (ownerRead ? 2 : 1); attempt++) {
+      try {
+        const result = await fetchImpl(target, { method:request.method, headers, body,
+          redirect:'manual', signal:AbortSignal.timeout(timeoutMs) });
+        if (result.status >= 500) {
+          await result.body?.cancel();
+          continue;
+        }
+        bytes = Buffer.from(await result.arrayBuffer());
+        upstream = result;
+        break;
+      } catch { /* Use the offline response if the attempts fail. */ }
+    }
+    if (!upstream) {
       const cached = key && profiles[key];
-      if (local.pathname === '/api/app-state' && request.method === 'GET') {
+      if (dashboard) {
+        response.writeHead(503, { 'Content-Type':'text/html; charset=utf-8', 'Cache-Control':'no-store' }).end(dashboardUnavailable);
+      } else if (local.pathname === '/api/app-state' && request.method === 'GET') {
         sendJson(response, 200, { resetId:null, offline:true });
       } else if (local.pathname === '/api/auth/session' && request.method === 'GET') {
         const account = cached && Date.now() - cached.verifiedAt < MAX_OFFLINE_AGE
@@ -85,7 +110,7 @@ export async function createCloudflareDevelopmentBackend({ cachePath,
 
     // The upstream still authorizes the owner page; only its HTML is local.
     // This keeps local UI edits visible without changing live auth or records.
-    if (local.pathname === '/students' && request.method === 'GET' && upstream.status === 200) {
+    if (dashboard && upstream.status === 200) {
       bytes = Buffer.from(renderStudentDashboard());
     }
     const cookies = upstream.headers.getSetCookie().map(cookie => cookie

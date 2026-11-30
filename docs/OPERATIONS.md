@@ -98,6 +98,14 @@ Implementation would require a Meta app/business setup, a registered business nu
 
 To inspect the packaged frontend, run `npm run package:cloudflare` then `npm run preview:cloudflare` at port 4174. Ordinary local edits do not need packaging.
 
+## Teacher referrals
+
+In **Teachers** on `/students`, add a teacher and set their commission percentage. Share the generated URL with students. The first accepted active link attaches to the signed-in student account. Disabling a link blocks new referrals and keeps existing attributions and receipts. Search the teacher directory by name, referral link, or student account ID.
+
+Khutwa arranges payment through WhatsApp. The subscription message includes the student account ID and confirmed teacher code when available. After confirming a payment, record a sale against the attributed student using the actual amount received in ILS and a unique payment reference. Each sale keeps the commission rate in effect when it was recorded, with the amount rounded to the nearest agora. Use the **Students** subscription controls to grant access. After transferring the outstanding commission, use **Record payout** with the transfer reference. The reviewed balance must still match when the payout is saved.
+
+The isolated Node server initializes the additive referral tables automatically. For a future Cloudflare release, recover and review the current Worker and follow the D1 and Durable Object snapshot and isolated restore requirements above. Run `node scripts/prepare-teacher-referral-worker.mjs <reviewed-current-worker.mjs> tmp/teacher-referrals-worker` to prepare `entry.mjs` and `teacher-referrals.sql`. Apply the migration to the existing `ACCOUNTS` database in staging, bundle the entry with the current Worker settings, and verify attribution, sale, payout, and existing account/progress routes there. Both the backend and Pages changes require explicit publication. Use `node --test tests/teacher-referrals.test.mjs` for the ledger and `node tests/browser/browser-teacher-referrals.mjs` for the full journey with disposable accounts.
+
 ## Approval → push; deploy → publish
 
 1. Review the scoped diff and run relevant local checks. Stage explicit approved paths and commit. **Approved/push** authorizes `git push origin main`; it does not publish.

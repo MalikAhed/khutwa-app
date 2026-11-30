@@ -25,6 +25,7 @@
 .dashboard-super-offer span::after { content:""; position:absolute; inset:-6px auto -6px -50px; width:32px; background:linear-gradient(90deg,transparent,#ffffffb3,transparent); transform:skewX(-18deg); animation:super-offer-shimmer 4.8s ease-in-out infinite; pointer-events:none; }
 .dashboard-super-offer:hover { border-color:var(--system-blue); }
 .dashboard-super-offer:focus-visible { outline:3px solid var(--system-focus); outline-offset:4px; }
+.dashboard-referral-offer { flex:none; white-space:nowrap; }
 .dashboard-stat bdi,.dashboard-materials-heading bdi { direction:ltr; unicode-bidi:isolate; }
 .dashboard-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr)); grid-auto-rows:1fr; gap:var(--space-3); padding:var(--space-1) 0 var(--space-4); border-bottom:1px solid #e2e8f0; }
 .dashboard-stat { position:relative; min-width:0; display:grid; grid-template-columns:64px minmax(0,1fr); grid-template-rows:1fr 68px; align-items:center; gap:12px; padding:16px; overflow:hidden; border-radius:20px; color:#fff; }

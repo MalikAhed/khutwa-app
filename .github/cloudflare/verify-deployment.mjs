@@ -29,7 +29,7 @@ assert.deepEqual(Buffer.from(await appleIcon.arrayBuffer()), await readFile(path
 const catalog = await fetch(new URL('/content-manifest.json', base)).then(response => response.json());
 assert.deepEqual(catalog, JSON.parse(await readFile(path.join(root, 'content-manifest.json'), 'utf8')),
   'the deployed lesson catalog must match the tested build');
-for (const file of ['src/app/background-loading.js', 'src/styles/learner-dashboard.css', 'src/ui/student-dashboard.js', 'src/styles/student-dashboard.css', 'src/services/server-data-reset.js']) {
+for (const file of ['src/app/background-loading.js', 'src/styles/learner-dashboard.css', 'src/ui/student-dashboard.js', 'src/ui/student-dashboard-teachers.js', 'src/services/referral-attribution.js', 'src/styles/student-dashboard.css', 'src/services/server-data-reset.js']) {
   const response = await fetch(new URL(`/${file}?v=${release.version}`, base));
   assert.equal(response.status, 200, file);
   assert.deepEqual(Buffer.from(await response.arrayBuffer()), await readFile(path.join(root, file)),
@@ -43,9 +43,9 @@ const dashboard = await fetchFunction(new URL('/students', base), { redirect:'ma
 assert.equal(dashboard.status, 302, 'the Students page reaches the protected backend route');
 assert.equal(new URL(dashboard.headers.get('location'), base).href, new URL('/?flow=sign-in', base).href,
   'anonymous dashboard visitors must sign in on the same site');
-for (const route of ['/api/owner/students?filter=all&offset=0','/api/owner/students/1']) {
+for (const route of ['/api/owner/students?filter=all&offset=0','/api/owner/students/1','/api/owner/teachers','/api/referrals/claim']) {
   const response=await fetchFunction(new URL(route,base));
-  assert.equal(response.status,401,'student records remain protected by the existing account backend');
+  assert.equal(response.status,401,`the account backend must protect ${route}`);
   assert.match(response.headers.get('content-type'),/application\/json/);
 }
 

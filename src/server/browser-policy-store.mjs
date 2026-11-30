@@ -17,6 +17,7 @@ CREATE TABLE IF NOT EXISTS browser_heart_attempts (
 export function sqliteBrowserDatabase(database) {
   return { prepare(sql) { return { bind(...args) { return {
     first:async () => database.prepare(sql).get(...args),
+    all:async () => ({ results:database.prepare(sql).all(...args) }),
     run:async () => database.prepare(sql).run(...args),
   }; } }; } };
 }

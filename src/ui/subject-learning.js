@@ -505,6 +505,7 @@ export function createSubjectLearningController({
         operation.add(rendered.destroy);
         if (resourceStore) {
           heartDepletion = mountHeartDepletion({ resourceStore, ownerId, learnerName:productService.getLearnerDisplayName(), selection:productService.getVisitorSelection(), studyKey:{subjectId:nextSubjectId,lessonId:nextLessonId}, signal:operation.signal, returnFocus:elements.lessonContent, onReturnHome,
+            getSubscriptionContact:productService.getSubscriptionContact,
             autoShowEmpty:!hasFreeLessonPractice({ subjectId:nextSubjectId, lessonId:nextLessonId }) && !hasFreeLessonPractice(recordKey),
             onReturnToSubject:() => returnToRoadmap() });
           operation.add(heartDepletion.destroy);

@@ -1,0 +1,199 @@
+const PAGE_SIZE = 30;
+const MAX_SALE_MINOR = 100_000_000;
+const CODE = /^[a-f0-9]{32}$/;
+const REQUEST_ID = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/;
+
+export const referralError = (status, message, code) => Object.assign(new Error(message), { status, code });
+
+function requiredText(value, max, label) {
+  if (typeof value !== 'string' || !value.trim() || value.trim().length > max || /[\u0000-\u001f\u007f]/.test(value)) {
+    throw referralError(422, `Enter ${label} using 1 to ${max} characters.`);
+  }
+  return value.trim();
+}
+
+function integer(value, min, max, message) {
+  if (typeof value === 'string' && /^\d+$/.test(value)) value = Number(value);
+  if (!Number.isSafeInteger(value) || value < min || value > max) throw referralError(422, message);
+  return value;
+}
+
+export const referralId = value => integer(value, 1, Number.MAX_SAFE_INTEGER, 'Invalid ID.');
+const offsetOf = value => integer(value ?? '0', 0, Number.MAX_SAFE_INTEGER - PAGE_SIZE, 'Invalid page offset.');
+
+function searchOf(value = '') {
+  if (value.length > 100) throw referralError(422, 'Search can be up to 100 characters.');
+  return value.trim();
+}
+
+const teacherFields = `t.id,t.name,t.code,t.rate_bps AS rateBps,t.active,t.version,t.created_at AS createdAt,
+  (SELECT COUNT(*) FROM teacher_referrals r WHERE r.teacher_id=t.id) AS studentCount,
+  (SELECT COUNT(*) FROM teacher_referral_sales s WHERE s.teacher_id=t.id) AS saleCount,
+  COALESCE((SELECT SUM(s.amount_minor) FROM teacher_referral_sales s WHERE s.teacher_id=t.id),0) AS grossMinor,
+  COALESCE((SELECT SUM(s.commission_minor) FROM teacher_referral_sales s WHERE s.teacher_id=t.id
+    AND s.id > COALESCE((SELECT MAX(p.through_sale_id) FROM teacher_referral_payouts p WHERE p.teacher_id=t.id),0)),0) AS owedMinor,
+  COALESCE((SELECT SUM(p.amount_minor) FROM teacher_referral_payouts p WHERE p.teacher_id=t.id),0) AS paidMinor,
+  COALESCE((SELECT MAX(s.id) FROM teacher_referral_sales s WHERE s.teacher_id=t.id AND s.commission_minor > 0
+    AND s.id > COALESCE((SELECT MAX(p.through_sale_id) FROM teacher_referral_payouts p WHERE p.teacher_id=t.id),0)),0) AS payoutThroughSaleId`;
+
+const saleFields = `s.id,s.student_id AS studentId,a.username,s.plan,s.amount_minor AS amountMinor,s.rate_bps AS rateBps,
+  s.commission_minor AS commissionMinor,s.payment_reference AS paymentReference,s.recorded_at AS recordedAt,
+  (SELECT p.id FROM teacher_referral_payouts p WHERE p.teacher_id=s.teacher_id AND s.commission_minor > 0
+     AND s.id > p.after_sale_id AND s.id <= p.through_sale_id) AS payoutId`;
+
+const payoutFields = 'id,amount_minor AS amountMinor,recorded_at AS recordedAt,reference,through_sale_id AS throughSaleId';
+
+function teacherRecord(row) {
+  return row ? { ...row, active:Boolean(row.active) } : null;
+}
+
+function page(rows, offset) {
+  return { items:rows.slice(0, PAGE_SIZE), nextOffset:rows.length > PAGE_SIZE ? offset + PAGE_SIZE : null };
+}
+
+export function createTeacherReferralStore(database, { now = () => new Date().toISOString() } = {}) {
+  const query = (sql, ...args) => database.prepare(sql).bind(...args);
+  const all = async (sql, ...args) => (await query(sql, ...args).all()).results;
+  const findTeacher = async id => teacherRecord(await query(`SELECT ${teacherFields} FROM referral_teachers t WHERE t.id=?`, id).first());
+  async function teacherOrThrow(id) {
+    const teacher = await findTeacher(id);
+    if (!teacher) throw referralError(404, 'Teacher not found.');
+    return teacher;
+  }
+
+  async function attribution(studentId) {
+    const row = await query(`SELECT t.code FROM teacher_referrals r
+      JOIN referral_teachers t ON t.id=r.teacher_id WHERE r.student_id=?`, studentId).first();
+    return row ? { status:'attributed', code:row.code } : { status:'unattributed' };
+  }
+
+  return {
+    attribution,
+    async claim(studentId, code) {
+      if (typeof code !== 'string' || !CODE.test(code)) throw referralError(422, 'Invalid referral link.');
+      // Claim and link status are evaluated together. The account ID is the
+      // primary key, so concurrent visits cannot change a successful claim.
+      await query(`INSERT INTO teacher_referrals (student_id, teacher_id, attributed_at)
+        SELECT a.id, t.id, ? FROM referral_teachers t JOIN accounts a ON a.id=?
+        WHERE t.code=? AND t.active=1 AND a.staff_role IS NULL AND a.account_type!='banned'
+        ON CONFLICT(student_id) DO NOTHING`, now(), studentId, code).run();
+      const result = await attribution(studentId);
+      if (result.status === 'unattributed') throw referralError(404, 'This referral link is inactive.', 'inactive');
+      return result;
+    },
+    async list(params) {
+      const offset = offsetOf(params.get('offset'));
+      const search = searchOf(params.get('search') ?? '');
+      let code = search;
+      if (search.includes('?')) {
+        try { code = new URL(search, 'https://referral.example').searchParams.get('ref') || ''; }
+        catch { code = ''; }
+      }
+      const studentId = /^\d+$/.test(search) && Number.isSafeInteger(Number(search)) ? Number(search) : null;
+      const [rows, totals] = await Promise.all([
+        all(`SELECT ${teacherFields} FROM referral_teachers t WHERE instr(lower(t.name),lower(?))>0 OR ?='' OR t.code=?
+          OR EXISTS (SELECT 1 FROM teacher_referrals r WHERE r.student_id=? AND r.teacher_id=t.id)
+          ORDER BY t.id DESC LIMIT ? OFFSET ?`, search, search, code, studentId, PAGE_SIZE + 1, offset),
+        query(`SELECT (SELECT COUNT(*) FROM referral_teachers) AS teacherCount,
+          (SELECT COUNT(*) FROM teacher_referrals) AS studentCount,
+          (SELECT COUNT(*) FROM teacher_referral_sales) AS saleCount,
+          COALESCE((SELECT SUM(amount_minor) FROM teacher_referral_sales),0) AS grossMinor,
+          COALESCE((SELECT SUM(commission_minor) FROM teacher_referral_sales),0)
+            - COALESCE((SELECT SUM(amount_minor) FROM teacher_referral_payouts),0) AS owedMinor,
+          COALESCE((SELECT SUM(amount_minor) FROM teacher_referral_payouts),0) AS paidMinor`).first(),
+      ]);
+      const { items, nextOffset } = page(rows, offset);
+      return { teachers:items.map(teacherRecord), nextOffset, totals };
+    },
+    async create({ name, rateBps, requestId }) {
+      name = requiredText(name, 100, 'a teacher name');
+      rateBps = integer(rateBps, 0, 10000, 'Commission must be between 0% and 100%.');
+      if (typeof requestId !== 'string' || !REQUEST_ID.test(requestId)) throw referralError(422, 'Invalid teacher request ID.');
+      const code = crypto.randomUUID().replaceAll('-', '');
+      await query(`INSERT INTO referral_teachers (code, request_id, name, rate_bps, created_at)
+        VALUES (?,?,?,?,?) ON CONFLICT(request_id) DO NOTHING`, code, requestId, name, rateBps, now()).run();
+      const row = await query('SELECT id FROM referral_teachers WHERE request_id=?', requestId).first();
+      return { teacher:await teacherOrThrow(row.id) };
+    },
+    async update(id, { name, rateBps, active, version }) {
+      name = requiredText(name, 100, 'a teacher name');
+      rateBps = integer(rateBps, 0, 10000, 'Commission must be between 0% and 100%.');
+      version = referralId(version);
+      if (typeof active !== 'boolean') throw referralError(422, 'Choose whether the link is active.');
+      // RETURNING identifies our write even if the same values were changed
+      // by another request before our follow-up read.
+      const changed = await query(`UPDATE referral_teachers SET name=?,rate_bps=?,active=?,version=version+1
+        WHERE id=? AND version=? RETURNING id`, name, rateBps, Number(active), id, version).first();
+      const teacher = await teacherOrThrow(id);
+      if (!changed && (teacher.version !== version + 1 || teacher.name !== name || teacher.rateBps !== rateBps || teacher.active !== active)) {
+        throw referralError(409, 'This teacher changed during editing. Refresh and try again.');
+      }
+      return { teacher };
+    },
+    async detail(id, params) {
+      const studentOffset = offsetOf(params.get('studentOffset'));
+      const saleOffset = offsetOf(params.get('saleOffset'));
+      const payoutOffset = offsetOf(params.get('payoutOffset'));
+      const search = searchOf(params.get('studentSearch') ?? '');
+      const teacher = await teacherOrThrow(id);
+      const [studentRows, saleRows, payoutRows] = await Promise.all([
+        all(`SELECT r.student_id AS id,a.username,r.attributed_at AS attributedAt
+          FROM teacher_referrals r LEFT JOIN accounts a ON a.id=r.student_id WHERE r.teacher_id=?
+          AND (?='' OR instr(lower(a.username),lower(?))>0 OR CAST(r.student_id AS TEXT)=?)
+          ORDER BY r.student_id DESC LIMIT ? OFFSET ?`, id, search, search, search, PAGE_SIZE + 1, studentOffset),
+        all(`SELECT ${saleFields} FROM teacher_referral_sales s LEFT JOIN accounts a ON a.id=s.student_id
+          WHERE s.teacher_id=? ORDER BY s.id DESC LIMIT ? OFFSET ?`, id, PAGE_SIZE + 1, saleOffset),
+        all(`SELECT ${payoutFields} FROM teacher_referral_payouts WHERE teacher_id=? ORDER BY id DESC LIMIT ? OFFSET ?`,
+          id, PAGE_SIZE + 1, payoutOffset),
+      ]);
+      const { items:students, nextOffset:nextStudentOffset } = page(studentRows, studentOffset);
+      const { items:sales, nextOffset:nextSaleOffset } = page(saleRows, saleOffset);
+      const { items:payouts, nextOffset:nextPayoutOffset } = page(payoutRows, payoutOffset);
+      return { teacher, students, nextStudentOffset, sales, nextSaleOffset, payouts, nextPayoutOffset,
+        payoutThroughSaleId:teacher.payoutThroughSaleId };
+    },
+    async recordSale(id, ownerId, { studentId, plan, amountMinor, paymentReference }) {
+      studentId = referralId(studentId);
+      amountMinor = integer(amountMinor, 1, MAX_SALE_MINOR, 'Enter a valid payment amount in ILS.');
+      plan = requiredText(plan, 120, 'a subscription description');
+      paymentReference = requiredText(paymentReference, 120, 'a payment reference');
+      // Snapshot the commission and round to the nearest agora in the same
+      // write. A reused payment reference can never create a second sale.
+      await query(`INSERT INTO teacher_referral_sales
+        (student_id,teacher_id,plan,amount_minor,rate_bps,commission_minor,payment_reference,recorded_at,recorded_by)
+        SELECT r.student_id,t.id,?,?,t.rate_bps,CAST((?*t.rate_bps+5000)/10000 AS INTEGER),?,?,?
+        FROM teacher_referrals r JOIN referral_teachers t ON t.id=r.teacher_id JOIN accounts a ON a.id=r.student_id
+        WHERE t.id=? AND r.student_id=? ON CONFLICT(payment_reference) DO NOTHING`,
+        plan, amountMinor, amountMinor, paymentReference, now(), ownerId, id, studentId).run();
+      const sale = await query(`SELECT ${saleFields},s.teacher_id AS teacherId FROM teacher_referral_sales s
+        LEFT JOIN accounts a ON a.id=s.student_id WHERE s.payment_reference=?`, paymentReference).first();
+      if (!sale) throw referralError(404, 'Select a student attributed to this teacher.');
+      if (sale.teacherId !== id || sale.studentId !== studentId || sale.plan !== plan || sale.amountMinor !== amountMinor) {
+        throw referralError(409, 'This payment reference is already linked to another sale.');
+      }
+      return { sale };
+    },
+    async recordPayout(id, ownerId, { throughSaleId, amountMinor, reference }) {
+      throughSaleId = referralId(throughSaleId);
+      amountMinor = integer(amountMinor, 1, Number.MAX_SAFE_INTEGER, 'Enter a valid payout amount.');
+      reference = requiredText(reference, 120, 'a payout reference');
+      // A payout settles one immutable range of commission-bearing sales. The
+      // aggregate and insert are atomic and reject a stale payout review.
+      await query(`WITH previous AS (
+          SELECT COALESCE(MAX(through_sale_id),0) AS last_id FROM teacher_referral_payouts WHERE teacher_id=?
+        ), balance AS (
+          SELECT COALESCE(MAX(s.id),0) AS through_id,COALESCE(SUM(s.commission_minor),0) AS amount
+          FROM teacher_referral_sales s,previous p WHERE s.teacher_id=? AND s.id>p.last_id AND s.commission_minor>0
+        ) INSERT INTO teacher_referral_payouts
+          (teacher_id,after_sale_id,through_sale_id,amount_minor,reference,recorded_at,recorded_by)
+          SELECT ?,p.last_id,b.through_id,b.amount,?,?,? FROM previous p,balance b
+          WHERE b.through_id=? AND b.amount=? ON CONFLICT(teacher_id,reference) DO NOTHING`,
+        id, id, id, reference, now(), ownerId, throughSaleId, amountMinor).run();
+      const payout = await query(`SELECT ${payoutFields} FROM teacher_referral_payouts WHERE teacher_id=? AND reference=?`, id, reference).first();
+      if (!payout || payout.throughSaleId !== throughSaleId || payout.amountMinor !== amountMinor) {
+        throw referralError(409, 'The balance changed or this payout reference is already in use. Refresh and review the balance.');
+      }
+      return { payout };
+    },
+  };
+}

@@ -1,13 +1,16 @@
 import { getCourseSubjects } from '../data/course.js';
 import { escapeHtml } from '../lib/dom.js';
 
-export function superContactUrl(plan, subjects = [], learnerName = '') {
+export function superContactUrl(plan, subjects = [], learnerName = '', contact = null) {
   const message = subjects.length
     ? `مرحبا، كيف بقدر أشترك بخطوة سوبر؟\nالمواد المختارة: ${subjects.map(subject => subject.name).join('، ')}.\nعدد المواد: ${subjects.length}.\nالمجموع: ${subjects.length * plan.priceIls} شيكل بالسنة (${plan.priceIls} شيكل لكل مادة).`
     : `مرحبا، كيف بقدر أشترك بخطوة سوبر؟\nبدي اشتراك ${plan.label} بـ${plan.priceIls} شيكل بالسنة.`;
   const name = String(learnerName || '').trim();
-  const contactMessage = name ? `${message}\nاسم الطالب: ${name}` : message;
-  return `https://wa.me/972598419620?text=${encodeURIComponent(contactMessage)}`;
+  const lines = [message];
+  if (name) lines.push(`اسم الطالب: ${name}`);
+  if (contact?.accountId) lines.push(`معرّف الحساب: ${contact.accountId}`);
+  if (contact?.referralCode) lines.push(`رمز إحالة المعلّم: ${contact.referralCode}`);
+  return `https://wa.me/972598419620?text=${encodeURIComponent(lines.join('\n'))}`;
 }
 
 export function superSubjectPickerMarkup(priceIls, selection = undefined) {
@@ -27,7 +30,7 @@ export function superSubjectPickerMarkup(priceIls, selection = undefined) {
   </section>`;
 }
 
-export function mountSuperSubjectPicker({ dialog, plan, signal, learnerName = '', selection = undefined }) {
+export function mountSuperSubjectPicker({ dialog, plan, signal, learnerName = '', selection = undefined, getSubscriptionContact = () => null }) {
   const picker = dialog.querySelector('[data-super-picker]');
   const layout = dialog.querySelector('.heart-depletion__layout');
   const continueLink = picker.querySelector('[data-super-picker-continue]');
@@ -39,7 +42,7 @@ export function mountSuperSubjectPicker({ dialog, plan, signal, learnerName = ''
     picker.querySelector('[data-super-total]').textContent = subjects.length * plan.priceIls;
     continueLink.setAttribute('aria-disabled', String(!subjects.length));
     continueLink.tabIndex = subjects.length ? 0 : -1;
-    if (subjects.length) continueLink.href = superContactUrl(plan, subjects, learnerName);
+    if (subjects.length) continueLink.href = superContactUrl(plan, subjects, learnerName, getSubscriptionContact());
     else continueLink.removeAttribute('href');
   };
   const back = () => {
@@ -53,6 +56,7 @@ export function mountSuperSubjectPicker({ dialog, plan, signal, learnerName = ''
   picker.addEventListener('change', update, { signal });
   picker.querySelector('[data-super-picker-back]').addEventListener('click', back, { signal });
   continueLink.addEventListener('click', event => {
+    update();
     if (continueLink.getAttribute('aria-disabled') === 'true') event.preventDefault();
   }, { signal });
   return {

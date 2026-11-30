@@ -64,14 +64,15 @@ try {
   await page.waitForSelector('.student');
   assert.equal(await page.locator('.student').count(), 50);
   assert.equal(await page.locator('body').getAttribute('dir'), null);
-  assert.equal(await page.locator('html').getAttribute('dir'), 'rtl');
+  assert.equal(await page.locator('html').getAttribute('dir'), 'ltr');
+  assert.equal(await page.locator('html').getAttribute('lang'), 'en');
   assert.equal(await page.locator('body').innerText().then(text => /undefined|NaN|old production HTML/.test(text)), false);
   assert.equal(await page.locator('.heading-art,.sidebar-art').count(), 0);
-  assert.equal(await page.locator('body').innerText().then(text => /طلابك، خطوة بخطوة|مساحة الإدارة|إدارة الحسابات|تابع حسابات طلابك/.test(text)), false);
+  assert.deepEqual(await page.getByRole('navigation',{name:'Administration'}).getByRole('button').allTextContents(), ['Students','Teachers','Question reports']);
   assert.equal(await page.locator('#next,#previous,.pagination').count(), 0, 'no student pages');
   offline = true;
   await page.locator('#load-more').scrollIntoViewIfNeeded();
-  await page.waitForFunction(() => document.querySelector('#load-status').textContent.includes('تعذّر تحميل المزيد'));
+  await page.waitForFunction(() => document.querySelector('#load-status').textContent.includes('Could not load more students'));
   assert.equal(await page.locator('.student').count(), 50, 'an interrupted scroll keeps loaded students');
   offline = false;
   await page.locator('#load-more').click();
@@ -102,7 +103,7 @@ try {
   for (const width of [320, 768, 1024, 1440]) {
     await page.setViewportSize({width, height:960});
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `dashboard fits ${width}px`);
-    assert.ok(await page.locator('[data-student-id="1"]').evaluate(element => element.getBoundingClientRect().width >= 44), 'student action remains usable');
+    assert.ok(await page.locator('[data-student-id="1"]:not([data-student-tab])').evaluate(element => element.getBoundingClientRect().width >= 44), 'student action remains usable');
   }
   await page.locator('#search').blur();
   await page.screenshot({path:`/tmp/khutwa-admin-desktop-${engine}.png`, fullPage:false});
@@ -112,9 +113,9 @@ try {
   await page.screenshot({path:`/tmp/khutwa-admin-mobile-${engine}.png`, fullPage:false});
   await page.locator('#load-more').scrollIntoViewIfNeeded();
   await page.waitForFunction(() => document.querySelectorAll('.student').length === 53);
-  assert.ok(await page.locator('[data-student-id="53"]').isVisible(), 'mobile scrolling reaches every student');
+  assert.ok(await page.locator('[data-student-id="53"]:not([data-student-tab])').isVisible(), 'mobile scrolling reaches every student');
   await page.evaluate(() => scrollTo(0, 0));
-  await page.locator('[data-student-id="1"]').click();
+  await page.locator('[data-student-id="1"]:not([data-student-tab])').click();
   await page.waitForSelector('#detail-content .part',{state:'attached'});
   assert.ok(await page.locator('#student-detail').evaluate(element => element.contains(document.activeElement)), 'dialog receives focus');
   assert.ok(await page.locator('#student-detail').evaluate(element => element.scrollWidth <= element.clientWidth), 'mobile dialog fits');
@@ -122,9 +123,15 @@ try {
   await page.screenshot({path:`/tmp/khutwa-admin-detail-mobile-${engine}.png`});
   await page.keyboard.press('Escape');
   await page.waitForFunction(() => !document.querySelector('#student-detail').open);
-  assert.ok(await page.locator('[data-student-id="1"]').evaluate(element => element === document.activeElement), 'focus returns to student action');
+  assert.ok(await page.locator('[data-student-id="1"]:not([data-student-tab])').evaluate(element => element === document.activeElement), 'focus returns to student action');
   await page.setViewportSize({width:1440, height:960});
-  await page.locator('[data-student-id="1"]').click();
+  const learning = page.locator('[data-student-id="1"][data-student-tab="progress"]');
+  await learning.click();
+  await page.waitForSelector('#panel-progress:visible .part');
+  await page.keyboard.press('Escape');
+  await page.waitForFunction(() => !document.querySelector('#student-detail').open);
+  assert.ok(await learning.evaluate(element => element === document.activeElement),'close returns focus to the learning action');
+  await page.locator('[data-student-id="1"]:not([data-student-tab])').click();
   await page.locator('[data-detail-tab=subscription]').click();
   await page.waitForSelector('#subscription-form');
   conflict = true;
@@ -138,7 +145,7 @@ try {
   const futureDate = new Date(Date.now() + 90 * 86400000).toISOString().slice(0, 10);
   await page.locator('#subscription-expiry').fill(futureDate);
   await page.locator('#subscription-form button').click();
-  await page.waitForFunction(() => document.querySelector('#action-status')?.textContent === 'تم حفظ التغيير.');
+  await page.waitForFunction(() => document.querySelector('#action-status')?.textContent === 'Changes saved.');
   assert.equal(mutations.at(-1).action, 'grant');
   assert.equal(mutations.at(-1).version, 1);
   assert.equal(mutations.at(-1).duration, 'custom');
@@ -151,18 +158,18 @@ try {
     assert.equal(mutations.length, count, 'cancel does not write');
     await page.locator(`[data-account-action="${action}"]`).click();
     await page.locator('[data-confirm-action]').click();
-    await page.waitForFunction(() => document.querySelector('#action-status')?.textContent === 'تم حفظ التغيير.');
+    await page.waitForFunction(() => document.querySelector('#action-status')?.textContent === 'Changes saved.');
     assert.equal(mutations.at(-1).action, action);
   }
   await page.locator('[name=subscriptionScope][value=selected]').check();
   const beforeScope = mutations.length;
   await page.locator('#subscription-form button').click();
   assert.equal(mutations.length,beforeScope,'empty subject selection cannot save');
-  await page.locator('[name=subscriptionSubjects][value=adabi-history]').check();
-  await page.locator('[name=subscriptionSubjects][value=adabi-information-technology]').check();
+  await page.locator('[name=subscriptionSubjects][value=outside-gaza-literary-history]').check();
+  await page.locator('[name=subscriptionSubjects][value=outside-gaza-literary-information-technology]').check();
   await page.locator('#subscription-form button').click();
-  await page.waitForFunction(() => document.querySelector('#action-status')?.textContent === 'تم حفظ التغيير.');
-  assert.deepEqual(mutations.at(-1).subscriptionSubjects,['adabi-history','adabi-information-technology']);
+  await page.waitForFunction(() => document.querySelector('#action-status')?.textContent === 'Changes saved.');
+  assert.deepEqual(mutations.at(-1).subscriptionSubjects,['outside-gaza-literary-history','outside-gaza-literary-information-technology']);
   assert.equal(await page.locator('[name=subscriptionSubjects]:checked').count(),2,'saved subjects survive a detail refresh');
   await page.screenshot({path:`/tmp/khutwa-admin-subscriptions-${engine}.png`});
   await page.setViewportSize({width:390,height:844});
@@ -179,7 +186,7 @@ try {
   await page.locator('[data-account-action=delete]').click();
   await page.locator('[data-confirm-action=delete]').click();
   await page.waitForFunction(() => !document.querySelector('#student-detail').open);
-  await page.waitForFunction(() => !document.querySelector('[data-student-id="1"]'));
+  await page.waitForFunction(() => !document.querySelector('[data-student-id="1"]:not([data-student-tab])'));
   assert.equal(mutations.at(-1).action, 'delete');
   offline = true;
   await page.locator('#refresh').click();

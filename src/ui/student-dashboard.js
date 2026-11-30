@@ -1,22 +1,33 @@
 import { escapeHtml as esc } from "../lib/dom.js";
-import { icon, number, date, studentRow, studentDetail } from './student-dashboard-view.js';
+import { icon, number, studentRow, studentDetail } from './student-dashboard-view.js';
 import { mountStudentReports } from './student-dashboard-reports.js';
+import { createTeacherWorkspace } from './student-dashboard-teachers.js';
+
+const adminLiquidGlass = false;
 
 document.querySelectorAll('[data-icon]').forEach(element => { element.innerHTML = icon(element.dataset.icon); });
 
 const list = document.querySelector('#students'), status = document.querySelector('#status');
 const loadMore = document.querySelector('#load-more'), loadStatus = document.querySelector('#load-status');
 const dialog = document.querySelector('#student-detail'), detail = document.querySelector('#detail-content');
-const overview = document.querySelector('#student-overview');
-const filters = { all:'جميع الطلاب', subscribed:'الطلاب المشتركون', free:'الحسابات المجانية', suspended:'الحسابات الموقوفة' };
+const filters = [...document.querySelectorAll('[data-filter]')];
+const sections = {
+  students: {panel:document.querySelector('#student-workspace'), title:'Students', description:'Find students, review progress, and manage access.'},
+  teachers: {panel:document.querySelector('#teachers-panel'), title:'Teachers', description:'Manage referral links, commissions, and payouts.'},
+  reports: {panel:document.querySelector('#reports-panel'), title:'Question reports', description:'Review questions flagged by students.'},
+};
+const pageButtons = [...document.querySelectorAll('[data-dashboard-page]')];
+const preview = document.querySelector('#student-preview');
+const openPreview = document.querySelector('#open-preview');
+const listFooter = document.querySelector('#student-list-footer');
+let totalsRequest, detailTrigger;
 let nextOffset = 0, search = '', filter = 'all', listRequest, detailRequest, activeStudent, saving = false;
 let loadedStudents = [], loading = false, hasMore = false, detailStudentId;
 let dashboardPage = 'students';
-let overviewRequest;
 const scrollObserver = new IntersectionObserver(entries => {
   if (dashboardPage === 'students' && entries.some(entry => entry.isIntersecting) && hasMore && !loading) void loadStudents({append:true});
 }, {rootMargin:'0px 0px 400px 0px'});
-async function request(url, {signal, body} = {}) {
+async function request(url, {signal, body, method = body === undefined ? 'GET' : 'POST'} = {}) {
   // Older iPhones do not support AbortSignal.any/timeout. Keep cancellation and
   // the full response-body deadline without depending on either static helper.
   const controller = new AbortController();
@@ -25,25 +36,43 @@ async function request(url, {signal, body} = {}) {
   if (signal?.aborted) cancel();
   const timeout = setTimeout(cancel,20000);
   try {
-    const response = await fetch(url, {signal:controller.signal, cache:'no-store',
-      ...(body ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)} : {})});
+    const response = await fetch(url, {method, signal:controller.signal, cache:'no-store',
+      ...(body === undefined ? {} : {headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)})});
     let data;
-    try { data = await response.json(); } catch { throw new Error('تعذّر قراءة البيانات. حاول التحديث مجددًا.'); }
-    if (!response.ok) throw Object.assign(new Error(data.error || 'تعذّر تحميل البيانات. حاول التحديث.'), {status:response.status});
+    try { data = await response.json(); } catch { throw Object.assign(new Error('The response could not be read. Try refreshing.'), {status:response.status}); }
+    if (!response.ok) {
+      const message = typeof data?.error === 'string' && !/[\u0600-\u06ff]/u.test(data.error) ? data.error : {
+        400:'Check the information and try again.',
+        401:'Your session has ended. Sign in to continue.',
+        403:'Only the app owner can access this workspace.',
+        404:'The requested record is unavailable.',
+        409:'This record changed. Refresh it and try again.',
+        429:'Please wait a moment and try again.',
+      }[response.status];
+      throw Object.assign(new Error(message || 'The request failed. Try again.'), {status:response.status});
+    }
     return data;
   } finally {clearTimeout(timeout);signal?.removeEventListener('abort',cancel);}
 }
 
 const reports = mountStudentReports({request});
-function showTotal(type, total) {
-  if (Number.isSafeInteger(total) && total >= 0) overview.querySelector(`[data-student-total="${type}"]`).textContent = number(total);
+const teachers = createTeacherWorkspace(sections.teachers.panel, {request});
+if (adminLiquidGlass) {
+  document.body.dataset.adminGlass = '';
+  void import('./admin-liquid-glass.js').then(({mountAdminLiquidGlass}) => mountAdminLiquidGlass());
 }
 
-async function loadOverview() {
-  overviewRequest?.abort();
+function showTotal(type, total) {
+  if (Number.isSafeInteger(total) && total >= 0) {
+    document.querySelector(`[data-student-total="${type}"]`).textContent = number(total);
+  }
+}
+
+async function refreshTotals() {
+  totalsRequest?.abort();
   const controller = new AbortController();
-  overviewRequest = controller;
-  const types = Object.keys(filters).filter(type => search || type !== filter);
+  totalsRequest = controller;
+  const types = filters.map(button => button.dataset.filter).filter(type => search || type !== filter);
   await Promise.allSettled(types.map(async type => {
     const data = await request(`/api/owner/students?${new URLSearchParams({filter:type,offset:'0'})}`, {signal:controller.signal});
     if (!controller.signal.aborted) showTotal(type,data.total);
@@ -51,31 +80,37 @@ async function loadOverview() {
 }
 
 function selectDashboardPage(page) {
+  if (dashboardPage === page) return;
   dashboardPage = page;
-  const isReports = page === 'reports';
-  overview.hidden = isReports;
-  document.querySelector('.student-preview').hidden = isReports;
-  document.querySelector('#students-panel').hidden = isReports;
-  document.querySelector('#reports-panel').hidden = !isReports;
-  document.querySelector('#student-search').hidden = isReports;
-  document.querySelector('#reports-header').hidden = !isReports;
-  document.querySelector('[data-dashboard-page="reports"]').setAttribute('aria-pressed',String(isReports));
-  document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed',String(!isReports && button.dataset.filter === filter)));
-  document.querySelector('#page-title').textContent = isReports ? 'بلاغات الأسئلة' : filters[filter];
-  document.querySelector('#page-description').textContent = isReports ? 'ملاحظات الطلاب على الأسئلة، مع السؤال وإجابته للمراجعة.' : 'تابع نشاط الطلاب واشتراكاتهم وتقدّمهم.';
-  if (isReports) {scrollObserver.disconnect();reports.open();}
-  else {reports.cancel();if (hasMore) scrollObserver.observe(loadMore);}
+  Object.entries(sections).forEach(([name, section]) => { section.panel.hidden = name !== page; });
+  pageButtons.forEach(button => {
+    if (button.dataset.dashboardPage === page) button.setAttribute('aria-current','page');
+    else button.removeAttribute('aria-current');
+  });
+  document.querySelector('#page-title').textContent = sections[page].title;
+  document.querySelector('#page-description').textContent = sections[page].description;
+  openPreview.hidden = page !== 'students';
+  if (page === 'reports') reports.open(); else reports.cancel();
+  if (page === 'teachers') teachers.show(); else teachers.hide();
+  if (page === 'students' && hasMore) scrollObserver.observe(loadMore);
+  else scrollObserver.disconnect();
+  window.scrollTo(0, 0);
+}
+
+function pageFromUrl() {
+  const page = new URLSearchParams(location.search).get('tab');
+  return pageButtons.some(button => !button.hidden && button.dataset.dashboardPage === page) ? page : 'students';
 }
 
 function renderStudents(students, append = false) {
   if (append && !students.length) return;
   if (!students.length) {
-    list.innerHTML = `<div class="empty-state">${icon('users')}<h3>${search ? 'لا توجد نتائج لهذا البحث' : 'لا يوجد طلاب في هذه القائمة'}</h3><p>${search ? 'جرّب اسمًا آخر أو رقم هاتف الطالب.' : 'ستظهر الحسابات المطابقة هنا بعد التسجيل أو تحديث حالتها.'}</p></div>`;
+    list.innerHTML = `<div class="empty-state">${icon('users')}<h3>${search ? 'No matching students' : 'No students in this view'}</h3><p>${search ? 'Try a different name or phone number.' : 'Students appear here when their account matches the selected status.'}</p></div>`;
     return;
   }
   const rows = students.map(studentRow).join('');
   if (append) list.querySelector('[role="list"]').insertAdjacentHTML('beforeend',rows);
-  else list.innerHTML = `<div class="list-head" aria-hidden="true"><span>الطالب</span><span>المنهاج والمسار</span><span>الاشتراك</span><span>نشاط التعلّم</span><span>الإجراءات</span></div><div role="list" aria-label="حسابات الطلاب">${rows}</div>`;
+  else list.innerHTML = `<div class="list-head" aria-hidden="true"><span>Student</span><span>Curriculum</span><span>Subscription</span><span>Learning activity</span><span>Actions</span></div><div role="list" aria-label="Student accounts">${rows}</div>`;
 }
 
 async function loadStudents({append = false} = {}) {
@@ -85,8 +120,8 @@ async function loadStudents({append = false} = {}) {
   loading = true;
   scrollObserver.disconnect();
   loadMore.disabled = true;
-  loadStatus.textContent = append ? 'جارٍ تحميل المزيد من الطلاب…' : '';
-  if (!append) { status.textContent = 'جارٍ تحميل الطلاب…'; list.setAttribute('aria-busy', 'true'); }
+  loadStatus.textContent = append ? 'Loading more students…' : '';
+  if (!append) { status.textContent = 'Loading students…'; list.setAttribute('aria-busy', 'true'); }
   try {
     const students = append ? loadedStudents.slice() : [];
     const seen = new Set(students.map(student => student.id));
@@ -106,24 +141,25 @@ async function loadStudents({append = false} = {}) {
     loadedStudents = students; nextOffset = cursor; hasMore = more;
     document.querySelector('#student-count').textContent = number(data.total);
     if (!search) showTotal(filter,data.total);
-    status.textContent = data.total ? `${number(data.total)} طالب · آخر تحديث ${new Date().toLocaleTimeString('ar', {hour:'2-digit', minute:'2-digit'})}` : search ? 'لا يوجد طلاب مطابقون للبحث.' : 'لا يوجد طلاب في هذه القائمة.';
-    document.querySelector('#loaded-count').textContent = data.total ? `عرض ${number(students.length)} من ${number(data.total)} طالب` : '';
+    listFooter.hidden = !data.total;
+    status.textContent = data.total ? '' : search ? 'No students match your search.' : 'No students match the selected status.';
+    document.querySelector('#loaded-count').textContent = data.total ? `Showing ${number(students.length)} of ${number(data.total)}` : '';
     loadStatus.textContent = '';
     loadMore.hidden = !hasMore;
-    loadMore.textContent = 'تحميل المزيد';
-    if (hasMore) scrollObserver.observe(loadMore);
+    loadMore.textContent = 'Load more';
+    if (hasMore && dashboardPage === 'students') scrollObserver.observe(loadMore);
   } catch (error) {
     if (!controller.signal.aborted) {
       if (append) {
-        loadStatus.textContent = 'تعذّر تحميل المزيد. الطلاب المعروضون باقون؛ حاول مجددًا.';
-        loadMore.textContent = 'إعادة المحاولة';
+        loadStatus.textContent = 'Could not load more students. Try again.';
+        loadMore.textContent = 'Retry';
         return;
       }
       document.querySelector('#student-count').textContent = '—';
       document.querySelector('#loaded-count').textContent = '';
-      loadMore.hidden = true; hasMore = false;
+      loadMore.hidden = true; listFooter.hidden = true; hasMore = false;
       status.textContent = error.message;
-      list.innerHTML = `<div class="empty-state">${icon('shield')}<h3>تعذّر تحميل قائمة الطلاب</h3><p>${error.status === 401 ? 'انتهت الجلسة. سجّل الدخول بحساب المالك للمتابعة.' : error.status === 403 ? 'هذه المساحة متاحة لمالك التطبيق فقط.' : 'تحقّق من الاتصال، ثم اضغط تحديث القائمة.'}</p>${error.status === 401 ? '<a class="button button-soft" href="/?flow=sign-in">تسجيل الدخول</a>' : ''}</div>`;
+      list.innerHTML = `<div class="empty-state">${icon('shield')}<h3>Could not load the student directory</h3><p>${error.status === 401 ? 'Sign in with the owner account to continue.' : error.status === 403 ? 'Only the app owner can access this workspace.' : 'Check your connection and refresh the directory.'}</p>${error.status === 401 ? '<a class="button button-soft" href="/?flow=sign-in">Sign in</a>' : ''}</div>`;
     }
   } finally {
     if (listRequest === controller) { list.removeAttribute('aria-busy'); loading = false; loadMore.disabled = false; }
@@ -148,13 +184,13 @@ function updateScope() {
   const selected = detail.querySelector('[name="subscriptionScope"]:checked')?.value === 'selected';
   detail.querySelector('.subject-picker').hidden = !selected;
   const count = detail.querySelectorAll('[name="subscriptionSubjects"]:checked').length;
-  detail.querySelector('[data-scope-summary]').textContent = selected ? `${number(count)} مواد مختارة` : 'سوبر متاح في جميع المواد.';
+  detail.querySelector('[data-scope-summary]').textContent = selected ? `${number(count)} subjects selected` : 'Super covers all subjects.';
 }
 
 async function showStudent(id, tab = 'overview') {
   detailRequest?.abort();
   const controller = new AbortController(); detailRequest = controller; activeStudent = null; detailStudentId = id;
-  detail.innerHTML = '<h2 id="detail-title">تفاصيل الطالب</h2><p role="status">جارٍ التحميل…</p>';
+  detail.innerHTML = '<h2 id="detail-title">Student profile</h2><p role="status">Loading profile…</p>';
   if (!dialog.open) dialog.showModal();
   try {
     const student = await request(`/api/owner/students/${encodeURIComponent(id)}`, {signal:controller.signal});
@@ -163,7 +199,7 @@ async function showStudent(id, tab = 'overview') {
     renderDetail(student,tab);
     if (!dialog.contains(document.activeElement)) document.querySelector('#close-detail').focus({preventScroll:true});
   } catch (error) {
-    if (!controller.signal.aborted) detail.innerHTML = `<h2 id="detail-title">تفاصيل الطالب</h2><p role="alert">${esc(error.message)}</p><button type="button" class="button button-outline" data-retry-id="${esc(id)}">إعادة المحاولة</button>`;
+    if (!controller.signal.aborted) detail.innerHTML = `<h2 id="detail-title">Student profile</h2><p role="alert">${esc(error.message)}</p><button type="button" class="button button-outline" data-retry-id="${esc(id)}">Retry</button>`;
   }
 }
 
@@ -174,37 +210,37 @@ async function changeAccount(change) {
   const actionStatus = detail.querySelector('#action-status');
   saving = true; controls.disabled = true;
   document.querySelector('#close-detail').disabled = true;
-  actionStatus.textContent = 'جارٍ حفظ التغيير…';
+  actionStatus.textContent = 'Saving changes…';
   try {
     const result = await request(`/api/owner/students/${encodeURIComponent(student.id)}`, {body:{...change, version:student.version}});
     if (change.action === 'delete') {
       dialog.close();
       await loadStudents();
-      status.textContent = result.cleanupPending ? 'حُذف الحساب. تنظيف بيانات التقدّم قيد المعالجة.' : 'حُذف حساب الطالب.';
+      status.textContent = result.cleanupPending ? 'Account deleted. Progress data removal is pending.' : 'Student account deleted.';
     } else {
       await showStudent(student.id,'subscription');
       const message = detail.querySelector('#action-status');
-      if (message) message.textContent = 'تم حفظ التغيير.';
+      if (message) message.textContent = 'Changes saved.';
       void loadStudents();
     }
-    void loadOverview();
+    void refreshTotals();
   } catch (error) {
     actionStatus.textContent = error.message;
     // A timeout can happen after the server accepted a write. Require a fresh
     // version before another action rather than replaying an uncertain change.
     detail.querySelector('[data-reload-student]').hidden = false;
     if (!error.status || error.status === 409 || error.status >= 500) {
-      actionStatus.textContent += ' حدّث بيانات الطالب للتحقّق من حالته قبل أي تغيير آخر.';
+      actionStatus.textContent += ' Refresh the profile before making another change.';
     } else controls.disabled = false;
   } finally { saving = false; document.querySelector('#close-detail').disabled = false; }
 }
 
 function confirmAction(action) {
-  const labels = {revoke:['إلغاء اشتراك الطالب؟', 'سيصبح الحساب مجانيًا. يبقى تقدّمه محفوظًا.', 'تأكيد إلغاء الاشتراك'], suspend:['إيقاف وصول الطالب؟', 'لن يتمكن من الدخول حتى استعادة الوصول. يبقى تقدّمه محفوظًا.', 'تأكيد إيقاف الوصول'], restore:['استعادة وصول الطالب؟', 'سيتمكن الطالب من الدخول إلى حسابه مجددًا.', 'استعادة الوصول'], delete:['حذف الحساب نهائيًا؟', `سيُحذف حساب ${activeStudent.username} وتقدّمه نهائيًا. لا يمكن التراجع عن هذا الإجراء.`, 'تأكيد الحذف النهائي']};
+  const labels = {revoke:['End this subscription?', 'The student will move to the free plan and keep their progress.', 'End subscription'], suspend:['Suspend access?', 'The student’s progress stays saved while access is suspended.', 'Suspend access'], restore:['Restore access?', 'The student will be able to sign in again.', 'Restore access'], delete:['Permanently delete this account?', `This permanently deletes ${activeStudent.username}’s account and learning progress.`, 'Delete account']};
   const [title, copy, label] = labels[action];
   const panel = detail.querySelector('#account-confirmation');
   panel.hidden = false;
-  panel.innerHTML = `<h4 id="confirmation-title">${icon(action === 'delete' ? 'alert' : 'shield')}${title}</h4><p>${esc(copy)}</p><div class="account-actions"><button type="button" class="button ${action === 'delete' ? 'button-danger' : 'button-primary'}" data-confirm-action="${action}">${label}</button><button type="button" class="button button-outline" data-cancel-action>تراجع</button></div>`;
+  panel.innerHTML = `<h4 id="confirmation-title">${icon(action === 'delete' ? 'alert' : 'shield')}${title}</h4><p>${esc(copy)}</p><div class="account-actions"><button type="button" class="button ${action === 'delete' ? 'button-danger' : 'button-primary'}" data-confirm-action="${action}">${label}</button><button type="button" class="button button-outline" data-cancel-action>Cancel</button></div>`;
   panel.querySelector('[data-cancel-action]').focus();
   panel.scrollIntoView({block:'nearest'});
 }
@@ -215,21 +251,33 @@ document.querySelector('#student-search').addEventListener('submit', event => {
 document.querySelector('#search').addEventListener('search', event => {
   if (!event.target.value) { search = ''; loadedStudents = []; void loadStudents(); }
 });
-document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {
-  if (button.closest('#student-overview')) {
-    search = '';
-    document.querySelector('#search').value = '';
-  }
-  filter = button.dataset.filter; loadedStudents = [];
-  selectDashboardPage('students');
+filters.forEach(button => button.addEventListener('click', () => {
+  filter = button.dataset.filter;
+  loadedStudents = [];
+  filters.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
   void loadStudents();
 }));
-document.querySelector('[data-dashboard-page="reports"]').addEventListener('click',() => selectDashboardPage('reports'));
-document.querySelector('#refresh').addEventListener('click', () => { void loadStudents(); void loadOverview(); });
+pageButtons.forEach(button => button.addEventListener('click', () => {
+  const page = button.dataset.dashboardPage;
+  if (page === dashboardPage) return;
+  const url = new URL(location.href);
+  if (page === 'students') url.searchParams.delete('tab');
+  else url.searchParams.set('tab',page);
+  history.pushState(null,'',url);
+  selectDashboardPage(page);
+}));
+window.addEventListener('popstate', () => selectDashboardPage(pageFromUrl()));
+selectDashboardPage(pageFromUrl());
+openPreview.addEventListener('click', () => preview.showModal());
+document.querySelector('#close-preview').addEventListener('click', () => preview.close());
+document.querySelector('#refresh').addEventListener('click', () => { void loadStudents(); void refreshTotals(); });
 loadMore.addEventListener('click', () => void loadStudents({append:true}));
 list.addEventListener('click', event => {
   const button = event.target.closest('[data-student-id]');
-  if (button) void showStudent(button.dataset.studentId,button.dataset.studentTab);
+  if (button) {
+    detailTrigger = button;
+    void showStudent(button.dataset.studentId,button.dataset.studentTab);
+  }
 });
 detail.addEventListener('change', event => {
   if (event.target.name === 'subscriptionScope' || event.target.name === 'subscriptionSubjects') updateScope();
@@ -261,7 +309,7 @@ detail.addEventListener('submit', event => {
     const selected = values.get('subscriptionScope') === 'selected';
     const subscriptionSubjects = selected ? values.getAll('subscriptionSubjects') : null;
     if (selected && !subscriptionSubjects.length) {
-      detail.querySelector('#action-status').textContent = 'اختر مادة واحدة على الأقل.';
+      detail.querySelector('#action-status').textContent = 'Select at least one subject.';
       detail.querySelector('[name="subscriptionSubjects"]').focus();return;
     }
     const change = {action:'grant',duration,subscriptionSubjects};
@@ -276,17 +324,20 @@ detail.addEventListener('keydown', event => {
   event.preventDefault();
   const tabs = [...detail.querySelectorAll('[data-detail-tab]')];
   const index = tabs.indexOf(tab);
-  const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length-1 : (index + (event.key === 'ArrowLeft' ? 1 : -1) + tabs.length) % tabs.length;
+  const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length-1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
   selectDetailTab(tabs[next].dataset.detailTab,true);
 });
 document.querySelector('#close-detail').addEventListener('click', () => dialog.close());
 dialog.addEventListener('cancel', event => { if (saving) event.preventDefault(); });
 dialog.addEventListener('close', () => {
+  if (dialog.open) return;
   detailRequest?.abort(); activeStudent = null; detail.replaceChildren();
-  document.querySelector(`[data-student-id="${CSS.escape(detailStudentId || '')}"]`)?.focus({preventScroll:true});
+  const trigger = detailTrigger?.isConnected ? detailTrigger
+    : list.querySelector(`[data-student-id="${CSS.escape(detailStudentId || '')}"]`);
+  (trigger || document.querySelector('#refresh')).focus({preventScroll:true});
 });
-window.addEventListener('pagehide', () => { listRequest?.abort(); detailRequest?.abort(); reports.cancel();scrollObserver.disconnect(); });
+window.addEventListener('pagehide', () => { listRequest?.abort(); detailRequest?.abort(); totalsRequest?.abort(); reports.cancel(); teachers.hide(); scrollObserver.disconnect(); });
 window.addEventListener('pageshow', event => { if (event.persisted) location.reload(); });
-document.addEventListener('visibilitychange', () => { if (!document.hidden && !saving) {if (dashboardPage === 'reports') reports.load();else void loadStudents();} });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && !saving) {if (dashboardPage === 'reports') void reports.load(); else if (dashboardPage === 'students') void loadStudents();} });
 void loadStudents();
-void loadOverview();
+void refreshTotals();

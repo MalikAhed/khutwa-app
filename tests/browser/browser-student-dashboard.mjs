@@ -69,7 +69,7 @@ try {
       await waitFor("!document.querySelector('#student-detail').open");
     }
     await evaluate("document.querySelector('#search').value='nothing';document.querySelector('#student-search').requestSubmit()");
-    await waitFor("document.querySelector('#status').textContent.includes('لا يوجد طلاب مطابقون')");
+    await waitFor("document.querySelector('#status').textContent.includes('No students match your search')");
     assert.equal(await evaluate("document.querySelectorAll('.student').length"),0);
     await evaluate("document.querySelector('#search').value='';document.querySelector('#student-search').requestSubmit()");
     await waitFor("document.querySelectorAll('.student').length===1");
@@ -99,7 +99,7 @@ try {
     await send("Page.navigate",{url:base+"students"});
     await waitFor("document.querySelector('.student-preview form')");
     // Use the actual dashboard form once, then exercise the same routes directly.
-    await evaluate("document.querySelector('.student-preview').open=true;document.querySelector('.student-preview form').requestSubmit()");
+    await evaluate("document.querySelector('#open-preview').click();document.querySelector('.student-preview form').requestSubmit()");
     for (const [index,[track,plan,subject]] of cases.entries()) {
       if (index) await send("Page.navigate",{url:previewUrl(track,plan)});
       await send("Emulation.setDeviceMetricsOverride",{width:index%2 ? 390 : 1440,height:900,deviceScaleFactor:1,mobile:Boolean(index%2)});

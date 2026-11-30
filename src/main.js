@@ -12,6 +12,7 @@ import { mountComingSoonToast } from "./ui/coming-soon.js";
 import { createRouteUrl, isUnlockedPage, readRoute } from "./app/route.js";
 import { prefersReducedMotion } from "./lib/dom.js";
 import { createLearnerSession } from "./services/learner-session.js";
+import { createReferralAttribution } from "./services/referral-attribution.js";
 import { getBrowserLearnerStorage } from "./services/learner-storage.js";
 import { renderCourseMap, updateRatedSubjectCards } from "./ui/course-map.js";
 import { createAuthHeader } from "./ui/auth-header.js";
@@ -35,6 +36,7 @@ const ROCKY_TOUR_ENABLED = true;
 const appConfig = readAppConfig(document);
 const initialUrl = new URL(window.location.href);
 const previewRequested = initialUrl.searchParams.has("student-preview");
+const referralRequested = initialUrl.searchParams.has("ref");
 const studentPreview = previewRequested ? await verifyStudentPreview(initialUrl.searchParams, appConfig.apiBase) : null;
 if (previewRequested) {
   if (!studentPreview && initialUrl.searchParams.get("student-preview") === "student") {
@@ -46,13 +48,21 @@ if (previewRequested) {
     initialUrl.searchParams.delete("preview-plan");
     initialUrl.searchParams.delete("student-id");
   }
-  window.history.replaceState(window.history.state, "", initialUrl);
 }
 const remoteAccounts = appConfig.accountMode === "http" && !studentPreview;
 const fullPalestineAvailable = appConfig.fullPalestineAvailable || Boolean(studentPreview && !studentPreview.targetId);
 const subjectAvailable = subjectId => fullPalestineAvailable || !subjectId?.startsWith("outside-gaza-");
 const previewStorage = studentPreview ? createStudentPreviewStorage(studentPreview) : null;
 const offlineStorage = studentPreview ? null : { getItem:key => window.localStorage.getItem(key), setItem:(key,value) => window.localStorage.setItem(key,value) };
+const referralAttribution = remoteAccounts ? createReferralAttribution({
+  baseUrl:appConfig.apiBase.replace(/\/auth$/, "/referrals"),
+  storage:{ ...offlineStorage, removeItem:key => window.localStorage.removeItem(key) },
+}) : null;
+if (referralRequested) {
+  referralAttribution?.capture(initialUrl.searchParams.get("ref"));
+  initialUrl.searchParams.delete("ref");
+}
+if (previewRequested || referralRequested) window.history.replaceState(window.history.state, "", initialUrl);
 const offlineAccess = createOfflineAccess({ storage:offlineStorage });
 if (remoteAccounts) {
   try { await applyServerDataReset({ allowOffline:offlineAccess.inspect().allowed }); }
@@ -98,6 +108,7 @@ const productService = createLearnerSession({
   apiBase: remoteAccounts ? appConfig.apiBase : null,
   studentPreview,
   fullPalestineAvailable,
+  referralAttribution,
 });
 const restoredSession = await productService.restoreSession();
 // A verified lease can resume offline. Otherwise show reconnect recovery;
@@ -169,9 +180,10 @@ mountLearnerDashboard({
   service: productService,
   progressStore,
   resourceStore,
-  onSuperTrial:() => {
+  onSuperOffer:() => {
     const operation = viewLifecycle.begin();
     const offer = mountHeartDepletion({ resourceStore, ownerId:productService.getLearnerProgressOwner(), learnerName:productService.getLearnerDisplayName(), selection:productService.getVisitorSelection(),
+      getSubscriptionContact:productService.getSubscriptionContact,
       signal:operation.signal, autoShowEmpty:false, returnFocus:elements.navigationItems[0] });
     operation.add(offer.destroy);
     offer.showOffer();

@@ -14,9 +14,16 @@ test('real account proxy preserves admin access, isolates old local cookies and 
   const cachePath = path.join(directory, 'profiles.json');
   const calls = [];
   let offline = false, expired = false, dashboardStatus = 200;
+  let nextFailure;
   const fetchImpl = async (url, options) => {
     calls.push({ url:String(url), options });
     if (offline) throw new TypeError('Network unavailable');
+    if (nextFailure?.path === url.pathname) {
+      const {status} = nextFailure;
+      nextFailure = null;
+      if (status) return new Response('Temporary outage', {status});
+      throw new TypeError('Connection lost');
+    }
     if (url.pathname === '/students') return new Response('upstream dashboard', { status:dashboardStatus, headers:{'Content-Type':'text/html', ...(dashboardStatus === 302 ? {Location:'/?flow=sign-in'} : {})} });
     if (url.pathname === '/api/auth/sign-in') return Response.json({ account }, {
       headers:{'Set-Cookie':'tawjihi_session=verified-token; Path=/; HttpOnly; Secure; SameSite=Strict'} });
@@ -47,10 +54,19 @@ test('real account proxy preserves admin access, isolates old local cookies and 
   assert.doesNotMatch(dashboard, /upstream dashboard/);
   assert.equal(calls.at(-1).url, 'https://khutwaa.pages.dev/students');
   assert.equal(calls.at(-1).options.headers.get('cookie'), 'tawjihi_session=verified-token');
+  const beforeRetry = calls.length;
+  nextFailure = {path:'/students', status:503};
+  assert.match(await (await request('/students')).text(), /id="student-search"/);
+  assert.equal(calls.length, beforeRetry + 2, 'the owner page retries a transient upstream outage once');
+  nextFailure = {path:'/api/owner/students'};
+  assert.equal((await request('/api/owner/students')).status, 200);
+  assert.equal(calls.length, beforeRetry + 4, 'a read-only owner API call retries a connection failure once');
   dashboardStatus = 403;
+  const beforeDenied = calls.length;
   const denied = await request('/students');
   assert.equal(denied.status, 403);
   assert.equal(await denied.text(), 'upstream dashboard', 'local HTML never replaces a failed owner access check');
+  assert.equal(calls.length, beforeDenied + 1, 'authorization failures are final');
   dashboardStatus = 302;
   const signInRedirect = await request('/students', {redirect:'manual'});
   assert.equal(signInRedirect.status, 302);
@@ -72,9 +88,16 @@ test('real account proxy preserves admin access, isolates old local cookies and 
   const restored = await (await request('/api/auth/session')).json();
   assert.equal(restored.account.id, account.id, 'the verified identity survives a development server restart');
   assert.equal(restored.account.isOwner, false, 'admin actions require the online backend');
-  assert.equal((await request('/students')).status, 503);
+  const unavailable = await request('/students');
+  assert.equal(unavailable.status, 503);
+  assert.match(unavailable.headers.get('content-type'), /^text\/html/);
+  const recoveryPage = await unavailable.text();
+  assert.match(recoveryPage, /href="\/students">Try again/);
+  assert.doesNotMatch(recoveryPage, /id="student-search"/);
+  const beforeWrites = calls.length;
   assert.equal((await request('/api/progress', { method:'POST',body:'{}' })).status, 503, 'offline saves remain in the browser outbox');
   assert.equal((await request('/api/auth/sign-in', { method:'POST',body:'{}' })).status, 503, 'new passwords cannot be authenticated offline');
+  assert.equal(calls.length, beforeWrites + 2, 'each write is forwarded once');
   assert.equal((await (await request('/api/app-state')).json()).resetId, null);
   assert.equal((await (await request('/api/auth/session', { headers:{ Cookie:'khutwa_cloudflare_session=unknown' } })).json()).account, null);
 

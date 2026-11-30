@@ -6,9 +6,11 @@ import { createQuestionFeedbackApi } from "./question-feedback-api.mjs";
 import { createLiveReload, LIVE_RELOAD_MARKUP } from "./live-reload.mjs";
 import { applySecurityHeaders } from "./security-headers.mjs";
 import { createStaticFileHandler } from "./static-files.mjs";
-import { readJsonBody, sendJson } from "./http.mjs";
+import { hasJsonContentType, readJsonBody, sendJson } from "./http.mjs";
 import { createRequestPolicy } from "./runtime-config.mjs";
 import { createStudentDashboardHandler, STUDENT_DASHBOARD_PATH } from "./student-dashboard.mjs";
+import { handleTeacherReferralApi, isTeacherReferralPath } from './teacher-referral-api.mjs';
+import { referralError } from './teacher-referral-store.mjs';
 
 export async function createAppServer({root,config,contentManifest=null,remoteBackend=null,logger=record=>console.log(JSON.stringify(record))}) {
   const accountStore=createAccountStore({databasePath:config.databasePath});
@@ -50,6 +52,17 @@ export async function createAppServer({root,config,contentManifest=null,remoteBa
         return;
       }
       if(pathname.startsWith('/api/auth/')) {await handleAuth(request,response,pathname);return;}
+      if(isTeacherReferralPath(pathname)) {
+        const result = await handleTeacherReferralApi({
+          url:new URL(request.url, 'http://localhost'), method:request.method, crossSite:policy.rejectOrigin(request),
+          store:accountStore.teacherReferrals, getAccount:() => accountStore.getAccountForSession(getSessionToken(request)),
+          readBody:() => {
+            if (!hasJsonContentType(request)) throw referralError(415, 'Send JSON for this request.');
+            return readJsonBody(request);
+          },
+        });
+        sendJson(response,result.status,result.body,result.headers);return;
+      }
       if(pathname===STUDENT_DASHBOARD_PATH||pathname.startsWith('/api/owner/')) {await handleStudents(request,response,pathname);return;}
       if(pathname==='/api/progress') {await handleProgress(request,response);return;}
       if(pathname==='/api/question-feedback') {await handleQuestionFeedback(request,response);return;}

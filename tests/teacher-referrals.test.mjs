@@ -1,0 +1,110 @@
+import assert from 'node:assert/strict';
+import { mkdtemp, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { DatabaseSync } from 'node:sqlite';
+import test from 'node:test';
+import { provisionOwner } from '../scripts/owner-account.mjs';
+import { createAppServer } from '../src/server/app-server.mjs';
+import { readRuntimeConfig } from '../src/server/runtime-config.mjs';
+
+test('teacher attribution, sale receipts and payouts survive retries, conflicts, and restart', async t => {
+  const directory = await mkdtemp(path.join(tmpdir(), 'khutwa-teacher-referrals-'));
+  const databasePath = path.join(directory, 'accounts.sqlite');
+  const root = path.resolve('.');
+  const config = readRuntimeConfig({ PORT:'0', LISTEN_HOST:'127.0.0.1', LIVE_RELOAD:'0', ACCOUNTS_DATABASE_PATH:databasePath }, { root });
+  let app = await createAppServer({ root, config, logger:() => {} });
+  t.after(async () => { await app.close(); await rm(directory, { recursive:true, force:true }); });
+  let base = `http://127.0.0.1:${await app.listen()}`;
+  await provisionOwner({ databasePath, username:'referral-owner', password:'Owner1234' });
+  const owner = await app.accountStore.authenticate('referral-owner', 'Owner1234');
+  const addStudent = async username => (await app.accountStore.createAccount({ username, password:'Student123',
+    curriculum:'gaza', path:'scientific' })).account;
+  const student = await addStudent('referral-student');
+  const secondStudent = await addStudent('second-student');
+  const session = account => `tawjihi_session=${app.accountStore.createSession(account.id).token}`;
+  const ownerCookie = session(owner), studentCookie = session(student), secondCookie = session(secondStudent);
+  const teachers = '/api/owner/teachers', claims = '/api/referrals/claim';
+  async function request(cookie, route, { method = 'GET', data, origin, status = 200 } = {}) {
+    const response = await fetch(base + route, { method, headers:{ ...(cookie ? { Cookie:cookie } : {}),
+      ...(origin ? { Origin:origin } : {}), ...(data ? { 'Content-Type':'application/json' } : {}) },
+      ...(data ? { body:JSON.stringify(data) } : {}) });
+    const result = await response.json();
+    assert.equal(response.status, status, JSON.stringify(result));
+    assert.equal(response.headers.get('cache-control'), 'no-store');
+    return result;
+  }
+  const get = (route, status) => request(ownerCookie, route, { status });
+  const post = (route, data, status) => request(ownerCookie, route, { method:'POST', data, status });
+
+  await request(null, teachers, { status:401 });
+  await request(studentCookie, teachers, { status:403 });
+  await request(ownerCookie, claims, { status:403 });
+  const firstForm = { name:'Ms. Casey', rateBps:1250, requestId:crypto.randomUUID() };
+  await request(ownerCookie, teachers, { method:'POST', data:firstForm, origin:'https://other.test', status:403 });
+  const [{ teacher }, { teacher:duplicate }] = await Promise.all([post(teachers, firstForm), post(teachers, firstForm)]);
+  assert.equal(teacher.id, duplicate.id);
+  assert.match(teacher.code, /^[a-f0-9]{32}$/);
+  const { teacher:other } = await post(teachers, { name:'Mr. Gray', rateBps:2500, requestId:crypto.randomUUID() });
+  assert.notEqual(teacher.code, other.code);
+  const teacherRoute = `${teachers}/${teacher.id}`;
+  const expectAttribution = { status:'attributed', code:teacher.code };
+  const claim = (cookie, accountId, code, status) => request(cookie, claims, { method:'POST', data:{ accountId, code }, status });
+  assert.deepEqual(await request(studentCookie, claims), { status:'unattributed' });
+  await request(studentCookie, `${claims}?accountId=${secondStudent.id}`, { status:409 });
+  await claim(studentCookie, secondStudent.id, teacher.code, 409);
+  assert.deepEqual(await claim(studentCookie, student.id, teacher.code), expectAttribution);
+  assert.deepEqual(await claim(studentCookie, student.id, other.code), expectAttribution);
+  const update = (data, status) => request(ownerCookie, teacherRoute, { method:'PATCH', data, status });
+
+  const receipt = { studentId:student.id, plan:'All subjects', amountMinor:10004, paymentReference:'payment-001' };
+  await post(`${teacherRoute}/sales`, { ...receipt, studentId:secondStudent.id }, 404);
+  const [{ sale }, { sale:retry }] = await Promise.all([post(`${teacherRoute}/sales`, receipt), post(`${teacherRoute}/sales`, receipt)]);
+  assert.equal(sale.id, retry.id);
+  assert.equal(sale.rateBps, 1250);
+  assert.equal(sale.commissionMinor, 1251);
+  await post(`${teacherRoute}/sales`, { ...receipt, amountMinor:10005 }, 409);
+
+  const deactivated = { name:teacher.name, rateBps:2000, active:false, version:teacher.version };
+  await update(deactivated);
+  await update({ ...deactivated, rateBps:1 }, 409);
+  assert.equal((await claim(secondCookie, secondStudent.id, teacher.code, 404)).status, 'inactive');
+  assert.deepEqual(await claim(studentCookie, student.id, teacher.code), expectAttribution);
+  const originalBalance = await get(teacherRoute);
+  const { sale:later } = await post(`${teacherRoute}/sales`, { ...receipt, plan:'One subject', amountMinor:1500, paymentReference:'payment-002' });
+  assert.equal(later.commissionMinor, 300);
+  const stalePayout = { throughSaleId:originalBalance.payoutThroughSaleId, amountMinor:1251, reference:'receipt-stale' };
+  await post(`${teacherRoute}/payouts`, stalePayout, 409);
+  const validPayout = { throughSaleId:later.id, amountMinor:1551, reference:'receipt-001' };
+  const payoutResults = await Promise.all([
+    post(`${teacherRoute}/payouts`, validPayout), post(`${teacherRoute}/payouts`, validPayout),
+    post(`${teacherRoute}/payouts`, { ...validPayout, reference:'different-receipt' }, 409),
+  ]);
+  assert.deepEqual(payoutResults[0], payoutResults[1]);
+
+  await app.close();
+  app = await createAppServer({ root, config, logger:() => {} });
+  base = `http://127.0.0.1:${await app.listen()}`;
+  assert.deepEqual(await request(studentCookie, claims), expectAttribution);
+  const detail = await get(`${teacherRoute}?studentSearch=${student.id}`);
+  assert.equal(detail.teacher.studentCount, 1);
+  assert.equal(detail.teacher.owedMinor, 0);
+  assert.equal(detail.teacher.paidMinor, 1551);
+  assert.equal(detail.payouts.length, 1);
+  assert.equal(detail.students[0].username, 'referral-student');
+  assert.ok(detail.sales.every(entry => entry.payoutId === detail.payouts[0].id));
+  const { teachers:found, totals } = await get(`${teachers}?search=gray`);
+  assert.deepEqual(found.map(entry => entry.id), [other.id]);
+  for (const search of [student.id, teacher.code, `https://khutwaa.pages.dev/?ref=${teacher.code}`]) {
+    assert.deepEqual((await get(`${teachers}?search=${encodeURIComponent(search)}`)).teachers.map(entry => entry.id), [teacher.id]);
+  }
+  assert.deepEqual(totals, { teacherCount:2, studentCount:1, saleCount:2, grossMinor:11504, owedMinor:0, paidMinor:1551 });
+
+  const db = new DatabaseSync(databasePath);
+  try { db.prepare('DELETE FROM accounts WHERE id=?').run(Number(student.id)); }
+  finally { db.close(); }
+  const afterDeletion = await get(teacherRoute);
+  assert.equal(afterDeletion.students[0].username, null);
+  assert.equal(afterDeletion.teacher.paidMinor, 1551);
+  assert.equal(afterDeletion.sales.length, 2);
+});
