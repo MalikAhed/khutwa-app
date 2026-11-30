@@ -112,9 +112,11 @@ export function createStudentDashboardHandler(accountStore) {
     }
     const id=pathname.match(/^\/api\/owner\/students\/([1-9]\d*)$/)?.[1];
     const student=id?await accountStore.students.get(id):null;
-    sendJson(response,student?200:404,student ? { ...student,
+    if (!student) { sendJson(response,404,{error:"لم يتم العثور على الطالب."}); return; }
+    const subscriptionBilling = await accountStore.studentSubscriptions.info(Number(id));
+    sendJson(response,200,{...student,subscriptionBilling,
       ratings:accountStore.questionFeedback.ratings(student.id),
       hiddenQuestions:accountStore.questionFeedback.hidden(student.id),
-    } : {error:"لم يتم العثور على الطالب."});
+    });
   };
 }

@@ -123,14 +123,11 @@ export function registerMarkup() {
         </div>
         ${onboardingActions()}
       </section>
-      <section class="onboarding-step onboarding-step--compact" data-onboarding-step="4" hidden>
+      <section class="onboarding-step onboarding-step--compact onboarding-step--password" data-onboarding-step="4" hidden>
         <div class="onboarding-step-content">
         <div data-rocky-password>${rocky("standing-still", "روكي يغطي عينيه ويختلس نظرة مرحة", { defer:true })}</div>
         <h1 tabindex="-1">اختر كلمة مرور</h1>
-        <div class="onboarding-step-fields">
-        ${field("password", "", 'aria-label="كلمة المرور" type="password" autocomplete="new-password" maxlength="128" required', true)}
-        <p class="auth-hint">يرتبط حسابك بمتصفح كمبيوتر واحد ومتصفح هاتف واحد، حتى بعد تسجيل الخروج. احتفظ ببيانات الموقع واستخدم المتصفح نفسه.</p>
-        </div>
+        <div class="onboarding-step-fields">${field("password", "", 'aria-label="كلمة المرور" type="password" autocomplete="new-password" maxlength="128" required', true)}</div>
         </div>
         ${onboardingActions({ submit:true })}
       </section>

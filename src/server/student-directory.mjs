@@ -1,5 +1,6 @@
 import { partKey, recalculateQuestionRewards, summarizeParts } from "../domain/subject-progress.js";
 import { getLevelProgress } from "../domain/progression.js";
+import { readSubscriptionSubjects } from "../domain/subscription-access.js";
 
 // Only the authenticated owner API calls these queries. Never select credentials
 // or session tokens; all progress comes from the same SQLite rows learners save.
@@ -26,11 +27,15 @@ export function createStudentDirectory(database) {
       return {students,total,offset,limit:50};
     },
     get(id) {
-      const account = database.prepare(`SELECT ${accountFields} FROM accounts WHERE id=? AND staff_role IS NULL`).get(id);
+      const account = database.prepare(`SELECT ${accountFields}, admin_version AS version, access_disabled AS accessDisabled,
+        subscription_expires_at AS subscriptionExpiresAt, subscription_subjects AS subjectScope
+        FROM accounts WHERE id=? AND staff_role IS NULL`).get(id);
       if (!account) return null;
       const records = parts.all(id);
       const rewards = recalculateQuestionRewards(new Map(records.map(row => [partKey(row), JSON.parse(row.record)])));
-      return {...account,...summary(records),parts:records.map(({record,...key})=>({...key,...rewards.get(partKey(key))}))};
+      const {subjectScope,...student} = account;
+      return {...student,subscriptionType:student.accountType,subscriptionSubjects:readSubscriptionSubjects(subjectScope),
+        ...summary(records),parts:records.map(({record,...key})=>({...key,...rewards.get(partKey(key))}))};
     },
   };
 }

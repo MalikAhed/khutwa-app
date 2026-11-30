@@ -512,6 +512,11 @@ input[type="radio"], input[type="checkbox"] { flex: none; width: 17px; height: 1
 .subscription-fields { display: flex; flex-wrap: wrap; gap: 12px; }
 .subscription-fields > label { display: flex; flex: 1; flex-direction: column; gap: 5px; min-width: 165px; font-size: 12px; font-weight: 620; }
 .subscription-fields :is(input,select) { min-width: 0; width: 100%; }
+.subscription-billing { display:grid; gap:10px; padding:12px; border:1px solid var(--line); border-radius:14px; }
+.subscription-referral { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; }
+.subscription-referral > div { min-width:0; overflow-wrap:anywhere; }
+.subscription-referral p { margin:3px 0 0; color:var(--muted); }
+.subscription-billing .field-help { margin:0; overflow-wrap:anywhere; }
 .field-help { margin: 10px 0 14px; }
 .access-controls, .danger-zone { margin-top: 20px; padding-top: 15px; border-top: 1px solid var(--line); }
 .account-actions { display: flex; flex-wrap: wrap; gap: 8px; }

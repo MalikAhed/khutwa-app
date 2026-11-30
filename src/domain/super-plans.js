@@ -1,10 +1,9 @@
 import { COURSE_SUBJECTS } from '../data/course.js';
 import { QUESTION_NAVIGATION_LIMIT_ENABLED } from './learner-resources.js';
 import { QUESTION_JUMPS_REQUIRE_SUPER } from './free-practice.js';
+import { SUPER_SUBJECT_PRICE_ILS as subjectPriceIls, SUPER_BUNDLE_PRICE_ILS as bundlePriceIls } from './super-prices.js';
 
 const subjectCount = 9;
-const subjectPriceIls = 15;
-const bundlePriceIls = 100;
 const separatePriceIls = subjectCount * subjectPriceIls;
 
 export const SUPER_PLANS = Object.freeze([

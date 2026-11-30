@@ -99,6 +99,47 @@ try {
     assert.ok(await admin.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     assert.ok(await details.evaluate(dialog => dialog.scrollWidth <= dialog.clientWidth));
   }
+  await details.getByRole('button', {name:'Close'}).click();
+  await admin.locator('[data-dashboard-page="students"]').click();
+  await admin.locator(`[data-student-id="${student.id}"]:not([data-student-tab])`).click();
+  await admin.getByRole('tab',{name:'Subscription'}).click();
+  const studentProfile = admin.locator('#student-detail');
+  const form = studentProfile.locator('#subscription-form');
+  const payment = form.locator('[name="payment"]');
+  await form.getByText('Ms. Casey').waitFor();
+  assert.equal(await payment.inputValue(),'paid');
+  assert.equal(await form.getByLabel('Amount received (ILS)').inputValue(),'100.00');
+  for (const width of [1440,390]) {
+    await admin.setViewportSize({width,height:900});
+    assert.ok(await studentProfile.evaluate(element => element.scrollWidth <= element.clientWidth));
+  }
+  await form.getByLabel('Selected subjects').check();
+  const choices = form.locator('[name="subscriptionSubjects"]');
+  await choices.first().check();
+  assert.equal(await form.getByLabel('Amount received (ILS)').inputValue(),'15.00');
+  await payment.selectOption('free');
+  assert.equal(await form.getByLabel('Amount received (ILS)').isVisible(),false);
+  await form.getByRole('button',{name:'Activate subscription'}).click();
+  await studentProfile.getByText('Complimentary access granted.').waitFor();
+  assert.equal(await payment.inputValue(),'access-only');
+  await form.getByLabel('Duration').selectOption('year');
+  assert.equal(await payment.inputValue(),'paid');
+  await form.getByLabel('Amount received (ILS)').fill('12.40');
+  await form.getByRole('button',{name:'Save subscription'}).click();
+  await studentProfile.getByText(/Teacher commission.*1\.55 added/).waitFor();
+  await payment.selectOption('free');
+  await form.getByRole('button',{name:'Remove teacher'}).click();
+  await studentProfile.locator('[data-confirm-action="remove-referral"]').click();
+  await form.getByText('No teacher linked.').waitFor();
+  assert.equal(await payment.inputValue(),'free','removing the teacher preserves the unsaved choice');
+  await studentProfile.getByRole('button',{name:'Close student profile'}).click();
+  await admin.locator('[data-dashboard-page="teachers"]').click();
+  await directorySearch.fill('Casey');
+  await directorySearch.press('Enter');
+  await admin.getByRole('button',{name:'View Ms. Casey'}).click();
+  await details.getByRole('button',{name:/Sales/}).click();
+  assert.match(await details.getByRole('table',{name:'Subscription sales'}).innerText(),/12\.40.*1\.55/s);
+  assert.match(await details.innerText(),/Commission owed\s+₪?\s*1\.55/);
   console.log('Teacher referral browser flow passed with separate student and owner sessions.');
 } finally {
   await browser?.close();

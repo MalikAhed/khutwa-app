@@ -26,8 +26,9 @@ function searchOf(value = '') {
   return value.trim();
 }
 
+const activeReferral = 'NOT EXISTS (SELECT 1 FROM teacher_referral_removals removed WHERE removed.student_id=r.student_id)';
 const teacherFields = `t.id,t.name,t.code,t.rate_bps AS rateBps,t.active,t.version,t.created_at AS createdAt,
-  (SELECT COUNT(*) FROM teacher_referrals r WHERE r.teacher_id=t.id) AS studentCount,
+  (SELECT COUNT(*) FROM teacher_referrals r WHERE r.teacher_id=t.id AND ${activeReferral}) AS studentCount,
   (SELECT COUNT(*) FROM teacher_referral_sales s WHERE s.teacher_id=t.id) AS saleCount,
   COALESCE((SELECT SUM(s.amount_minor) FROM teacher_referral_sales s WHERE s.teacher_id=t.id),0) AS grossMinor,
   COALESCE((SELECT SUM(s.commission_minor) FROM teacher_referral_sales s WHERE s.teacher_id=t.id
@@ -63,7 +64,7 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
 
   async function attribution(studentId) {
     const row = await query(`SELECT t.code FROM teacher_referrals r
-      JOIN referral_teachers t ON t.id=r.teacher_id WHERE r.student_id=?`, studentId).first();
+      JOIN referral_teachers t ON t.id=r.teacher_id WHERE r.student_id=? AND ${activeReferral}`, studentId).first();
     return row ? { status:'attributed', code:row.code } : { status:'unattributed' };
   }
 
@@ -92,10 +93,10 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
       const studentId = /^\d+$/.test(search) && Number.isSafeInteger(Number(search)) ? Number(search) : null;
       const [rows, totals] = await Promise.all([
         all(`SELECT ${teacherFields} FROM referral_teachers t WHERE instr(lower(t.name),lower(?))>0 OR ?='' OR t.code=?
-          OR EXISTS (SELECT 1 FROM teacher_referrals r WHERE r.student_id=? AND r.teacher_id=t.id)
+          OR EXISTS (SELECT 1 FROM teacher_referrals r WHERE r.student_id=? AND r.teacher_id=t.id AND ${activeReferral})
           ORDER BY t.id DESC LIMIT ? OFFSET ?`, search, search, code, studentId, PAGE_SIZE + 1, offset),
         query(`SELECT (SELECT COUNT(*) FROM referral_teachers) AS teacherCount,
-          (SELECT COUNT(*) FROM teacher_referrals) AS studentCount,
+          (SELECT COUNT(*) FROM teacher_referrals r WHERE ${activeReferral}) AS studentCount,
           (SELECT COUNT(*) FROM teacher_referral_sales) AS saleCount,
           COALESCE((SELECT SUM(amount_minor) FROM teacher_referral_sales),0) AS grossMinor,
           COALESCE((SELECT SUM(commission_minor) FROM teacher_referral_sales),0)
@@ -138,7 +139,7 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
       const teacher = await teacherOrThrow(id);
       const [studentRows, saleRows, payoutRows] = await Promise.all([
         all(`SELECT r.student_id AS id,a.username,r.attributed_at AS attributedAt
-          FROM teacher_referrals r LEFT JOIN accounts a ON a.id=r.student_id WHERE r.teacher_id=?
+          FROM teacher_referrals r LEFT JOIN accounts a ON a.id=r.student_id WHERE r.teacher_id=? AND ${activeReferral}
           AND (?='' OR instr(lower(a.username),lower(?))>0 OR CAST(r.student_id AS TEXT)=?)
           ORDER BY r.student_id DESC LIMIT ? OFFSET ?`, id, search, search, search, PAGE_SIZE + 1, studentOffset),
         all(`SELECT ${saleFields} FROM teacher_referral_sales s LEFT JOIN accounts a ON a.id=s.student_id
@@ -157,13 +158,14 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
       amountMinor = integer(amountMinor, 1, MAX_SALE_MINOR, 'Enter a valid payment amount in ILS.');
       plan = requiredText(plan, 120, 'a subscription description');
       paymentReference = requiredText(paymentReference, 120, 'a payment reference');
+      if (paymentReference.startsWith('grant:')) throw referralError(422, 'This reference format is reserved for subscription grants.');
       // Snapshot the commission and round to the nearest agora in the same
       // write. A reused payment reference can never create a second sale.
       await query(`INSERT INTO teacher_referral_sales
         (student_id,teacher_id,plan,amount_minor,rate_bps,commission_minor,payment_reference,recorded_at,recorded_by)
         SELECT r.student_id,t.id,?,?,t.rate_bps,CAST((?*t.rate_bps+5000)/10000 AS INTEGER),?,?,?
         FROM teacher_referrals r JOIN referral_teachers t ON t.id=r.teacher_id JOIN accounts a ON a.id=r.student_id
-        WHERE t.id=? AND r.student_id=? ON CONFLICT(payment_reference) DO NOTHING`,
+        WHERE t.id=? AND r.student_id=? AND ${activeReferral} ON CONFLICT(payment_reference) DO NOTHING`,
         plan, amountMinor, amountMinor, paymentReference, now(), ownerId, id, studentId).run();
       const sale = await query(`SELECT ${saleFields},s.teacher_id AS teacherId FROM teacher_referral_sales s
         LEFT JOIN accounts a ON a.id=s.student_id WHERE s.payment_reference=?`, paymentReference).first();

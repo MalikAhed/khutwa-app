@@ -15,11 +15,31 @@ CREATE TABLE IF NOT EXISTS browser_heart_attempts (
 
 // The same statements run against local SQLite and the existing shared D1.
 export function sqliteBrowserDatabase(database) {
-  return { prepare(sql) { return { bind(...args) { return {
-    first:async () => database.prepare(sql).get(...args),
-    all:async () => ({ results:database.prepare(sql).all(...args) }),
-    run:async () => database.prepare(sql).run(...args),
-  }; } }; } };
+  const execute = Symbol('execute');
+  return {
+    prepare(sql) {
+      return {bind(...args) {
+        const all = () => ({results:database.prepare(sql).all(...args)});
+        return {
+          [execute]:all,
+          first:async () => database.prepare(sql).get(...args),
+          all:async () => all(),
+          run:async () => database.prepare(sql).run(...args),
+        };
+      }};
+    },
+    async batch(statements) {
+      database.exec('BEGIN IMMEDIATE');
+      try {
+        const results = statements.map(statement => statement[execute]());
+        database.exec('COMMIT');
+        return results;
+      } catch (error) {
+        database.exec('ROLLBACK');
+        throw error;
+      }
+    },
+  };
 }
 
 export function createBrowserPolicyStore(database, { now = Date.now } = {}) {

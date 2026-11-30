@@ -16,7 +16,7 @@ const students = Array.from({length:53}, (_, index) => ({id:String(index + 1), u
   accountType:index === 1 ? 'subscribed' : 'free', subscriptionType:index === 1 ? 'subscribed' : 'free',
   accessDisabled:index === 2, subscriptionExpiresAt:index === 1 ? '2027-10-28T00:00:00Z' : null, version:0, createdAt:'2026-10-25T12:00:00Z'}));
 const mutations = [];
-let offline = false, conflict = false;
+let offline = false, conflict = false, oldWorker = true;
 const fetchImpl = async (url, options) => {
   assert.equal(options.headers.get('cookie'), 'tawjihi_session=fixture-owner');
   if (offline) throw new TypeError('Test outage');
@@ -27,10 +27,12 @@ const fetchImpl = async (url, options) => {
       && (filter === 'suspended' ? student.accessDisabled : filter === 'free' ? !student.accessDisabled && student.accountType === 'free' : filter === 'subscribed' ? !student.accessDisabled && student.accountType === 'subscribed' : true));
     return Response.json({students:filtered.slice(offset, offset + 50), total:filtered.length, limit:50, offset});
   }
-  const id = url.pathname.split('/').at(-1), student = students.find(item => item.id === id);
+  const [,id,billingRoute] = url.pathname.match(/^\/api\/owner\/students\/(\d+)(\/subscription)?$/) || [];
+  const student = students.find(item => item.id === id);
   if (!student) return Response.json({error:'لم يتم العثور على الطالب.'}, {status:404});
   if (options.method === 'POST') {
     const change = JSON.parse(options.body);
+    assert.equal(Boolean(billingRoute),change.action === 'grant');
     if (conflict) { student.version++; conflict = false; }
     if (change.version !== student.version) return Response.json({error:'تغيّرت بيانات الطالب. حدّثها قبل الحفظ.'}, {status:409});
     mutations.push(change);
@@ -42,7 +44,8 @@ const fetchImpl = async (url, options) => {
     if (change.action === 'delete') { assert.equal(change.confirmUsername, student.username); students.splice(students.indexOf(student), 1); }
     return Response.json({status:change.action === 'delete' ? 'deleted' : 'saved'});
   }
-  return Response.json({...student, totalXp:120, level:2, streak:3, questionsSolved:4, completedParts:1, mustReviewCount:1, lastActivity:'2026-10-28',
+  return Response.json({...student, ...(!oldWorker ? {subscriptionBilling:{teacher:null,lastGrant:null}} : {}),
+    totalXp:120, level:2, streak:3, questionsSolved:4, completedParts:1, mustReviewCount:1, lastActivity:'2026-10-28',
     parts:[{subjectId:'ict', lessonId:'database-management', partId:'access-basics', completed:false, rewardXp:120,
       completedStepIds:['sample-question'], activityDates:['2026-10-28'], review:[{stepId:'sample-question', solved:true, misses:1, active:true}]}]});
 };
@@ -134,6 +137,11 @@ try {
   await page.locator('[data-student-id="1"]:not([data-student-tab])').click();
   await page.locator('[data-detail-tab=subscription]').click();
   await page.waitForSelector('#subscription-form');
+  assert.equal(await page.locator('#subscription-form button').isDisabled(),true,'new Pages blocks grants until billing is available');
+  assert.equal(mutations.length,0);
+  oldWorker = false;
+  await page.locator('[data-reload-student]').click();
+  await page.locator('#subscription-form [name=payment]').waitFor();
   conflict = true;
   await page.locator('#subscription-form button').click();
   await page.waitForSelector('[data-reload-student]:visible');

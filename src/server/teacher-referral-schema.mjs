@@ -30,6 +30,7 @@ CREATE TABLE IF NOT EXISTS teacher_referral_sales (
   recorded_by INTEGER NOT NULL
 );
 CREATE INDEX IF NOT EXISTS teacher_referral_sales_teacher_idx ON teacher_referral_sales(teacher_id, id);
+CREATE INDEX IF NOT EXISTS teacher_referral_sales_student_idx ON teacher_referral_sales(student_id, id);
 CREATE TABLE IF NOT EXISTS teacher_referral_payouts (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   teacher_id INTEGER NOT NULL REFERENCES referral_teachers(id),
@@ -41,4 +42,25 @@ CREATE TABLE IF NOT EXISTS teacher_referral_payouts (
   recorded_by INTEGER NOT NULL,
   UNIQUE (teacher_id, reference),
   UNIQUE (teacher_id, through_sale_id)
+);
+CREATE TABLE IF NOT EXISTS teacher_referral_removals (
+  student_id INTEGER PRIMARY KEY REFERENCES teacher_referrals(student_id),
+  teacher_id INTEGER NOT NULL REFERENCES referral_teachers(id),
+  removed_at TEXT NOT NULL,
+  removed_by INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS student_subscription_grants (
+  request_id TEXT PRIMARY KEY,
+  student_id INTEGER NOT NULL,
+  student_version INTEGER NOT NULL,
+  actor_id INTEGER NOT NULL,
+  fingerprint TEXT NOT NULL,
+  teacher_id INTEGER REFERENCES referral_teachers(id),
+  payment TEXT NOT NULL CHECK (payment IN ('paid','free','access-only')),
+  amount_minor INTEGER NOT NULL CHECK (amount_minor BETWEEN 0 AND 100000000),
+  plan TEXT NOT NULL,
+  subjects TEXT,
+  expires_at TEXT,
+  recorded_at TEXT NOT NULL,
+  UNIQUE(student_id, student_version)
 );`;

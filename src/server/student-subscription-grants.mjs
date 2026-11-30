@@ -1,0 +1,179 @@
+import { createHash } from 'node:crypto';
+import { COURSE_SUBJECTS } from '../data/course.js';
+import { superPriceIls } from '../domain/super-prices.js';
+import { referralError, referralId } from './teacher-referral-store.mjs';
+
+const uuid = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/;
+const subjectIds = new Set(COURSE_SUBJECTS.map(subject => subject.id));
+const durations = new Set(['keep','year','month','week','permanent','custom']);
+const maximumAmountMinor = 100_000_000;
+const digest = value => createHash('sha256').update(value).digest('hex');
+const validOwner = `EXISTS (SELECT 1 FROM accounts owner JOIN sessions s ON s.account_id=owner.id
+  WHERE owner.id=? AND owner.staff_role='owner' AND owner.access_disabled=0
+    AND owner.account_type!='banned' AND s.token_hash=? AND s.expires_at>?)`;
+
+export function initializeLocalStudentSubscriptionSchema(database) {
+  const fields = new Set(database.prepare('PRAGMA table_info(accounts)').all().map(column => column.name));
+  for (const [name, definition] of Object.entries({
+    admin_version:'INTEGER NOT NULL DEFAULT 0', access_disabled:'INTEGER NOT NULL DEFAULT 0',
+    subscription_expires_at:'TEXT', subscription_subjects:'TEXT',
+  })) {
+    if (!fields.has(name)) database.exec(`ALTER TABLE accounts ADD COLUMN ${name} ${definition}`);
+  }
+  database.exec(`CREATE TABLE IF NOT EXISTS admin_audit (
+    id INTEGER PRIMARY KEY AUTOINCREMENT, actor_id INTEGER NOT NULL, student_id INTEGER NOT NULL,
+    action TEXT NOT NULL, details TEXT NOT NULL, created_at TEXT NOT NULL
+  )`);
+}
+
+function normalizeGrant(body) {
+  const {requestId, version, duration, expiresAt, payment, amountMinor:customPrice} = body;
+  if (typeof requestId !== 'string' || !uuid.test(requestId) || !Number.isSafeInteger(version) || version < 0
+    || !durations.has(duration) || !['paid','free','access-only'].includes(payment)) {
+    throw referralError(422, 'Check the subscription duration and payment details.');
+  }
+  const requested = body.subscriptionSubjects;
+  if (requested !== null && (!Array.isArray(requested) || !requested.length || requested.length > subjectIds.size
+    || requested.some(id => !subjectIds.has(id)))) {
+    throw referralError(422, 'Select at least one valid subject.');
+  }
+  const subjects = requested === null ? null : [...new Set(requested)].sort();
+  const amountMinor = payment === 'paid' ? customPrice ?? superPriceIls(subjects) * 100 : 0;
+  if (!Number.isSafeInteger(amountMinor) || amountMinor < (payment === 'paid' ? 1 : 0) || amountMinor > maximumAmountMinor
+    || payment !== 'paid' && customPrice != null && customPrice !== 0) {
+    throw referralError(422, 'Enter a valid payment amount in ILS.');
+  }
+  const teacherId = body.teacherId === null ? null : referralId(body.teacherId);
+  const teacherRateBps = payment === 'paid' && teacherId !== null ? body.teacherRateBps : null;
+  if (payment === 'paid' && teacherId !== null
+    && (!Number.isSafeInteger(teacherRateBps) || teacherRateBps < 0 || teacherRateBps > 10000)) {
+    throw referralError(422, 'Refresh the student profile to review the teacher commission.');
+  }
+  const date = duration === 'custom' ? new Date(typeof expiresAt === 'string' ? expiresAt : '') : null;
+  if (date && !Number.isFinite(date.getTime())) throw referralError(422, 'Choose an expiry date.');
+  return {requestId,version,duration,expiresAt:date?.toISOString() ?? null,subjects,payment,amountMinor,teacherId,teacherRateBps};
+}
+
+function endDate(grant, now) {
+  if (grant.duration === 'permanent' || grant.duration === 'keep') return null;
+  if (grant.duration === 'custom') {
+    if (grant.expiresAt <= now) throw referralError(422, 'Choose an expiry date in the future.');
+    return grant.expiresAt;
+  }
+  const end = new Date(now);
+  if (grant.duration === 'week') end.setUTCDate(end.getUTCDate() + 7);
+  else {
+    const day = end.getUTCDate();
+    end.setUTCDate(1);
+    end.setUTCMonth(end.getUTCMonth() + (grant.duration === 'year' ? 12 : 1));
+    const lastDay = new Date(Date.UTC(end.getUTCFullYear(),end.getUTCMonth() + 1,0)).getUTCDate();
+    end.setUTCDate(Math.min(day,lastDay));
+  }
+  return end.toISOString();
+}
+
+export function createStudentSubscriptionStore(database, { now = () => new Date().toISOString(), mirrorScope = false } = {}) {
+  const query = (sql, ...args) => database.prepare(sql).bind(...args);
+  const auth = (ownerId, token, time) => [ownerId,digest(String(token || '')),time];
+
+  async function info(id) {
+    const row = await query(`SELECT a.id,t.id AS teacherId,t.name,t.rate_bps AS rateBps
+      FROM accounts a LEFT JOIN teacher_referrals r ON r.student_id=a.id
+      LEFT JOIN teacher_referral_removals removed ON removed.student_id=a.id
+      LEFT JOIN referral_teachers t ON t.id=r.teacher_id AND removed.student_id IS NULL
+      WHERE a.id=? AND a.staff_role IS NULL`, id).first();
+    if (!row) throw referralError(404, 'Student not found.');
+    const [lastGrant,lastManualPayment] = await Promise.all([
+      query(`SELECT payment,amount_minor AS amountMinor,recorded_at AS recordedAt
+        FROM student_subscription_grants WHERE student_id=? ORDER BY student_version DESC LIMIT 1`, id).first(),
+      query(`SELECT amount_minor AS amountMinor,recorded_at AS recordedAt,payment_reference AS reference
+        FROM teacher_referral_sales WHERE student_id=? AND payment_reference NOT GLOB 'grant:*' ORDER BY id DESC LIMIT 1`,id).first(),
+    ]);
+    return {teacher:row.teacherId == null ? null : {id:row.teacherId,name:row.name,rateBps:row.rateBps},
+      lastGrant:lastGrant || null,lastManualPayment:lastManualPayment || null};
+  }
+
+  async function removeReferral(id, ownerId, token, body) {
+    const teacherId = referralId(body.teacherId);
+    const time = now();
+    const removed = await query(`INSERT INTO teacher_referral_removals (student_id,teacher_id,removed_at,removed_by)
+      SELECT r.student_id,r.teacher_id,?,? FROM teacher_referrals r
+      JOIN accounts a ON a.id=r.student_id AND a.staff_role IS NULL
+      WHERE r.student_id=? AND r.teacher_id=? AND ${validOwner}
+      ON CONFLICT(student_id) DO NOTHING RETURNING teacher_id`, time,ownerId,id,teacherId,...auth(ownerId,token,time)).first();
+    if (!removed) {
+      const prior = await query('SELECT teacher_id FROM teacher_referral_removals WHERE student_id=?',id).first();
+      if (prior?.teacher_id !== teacherId) throw referralError(409, 'The referral changed. Refresh the student profile.');
+    }
+    return info(id);
+  }
+
+  async function grant(id, ownerId, token, body) {
+    const data = normalizeGrant(body);
+    const fingerprint = digest(JSON.stringify(data));
+    const {requestId,version,duration,subjects,payment,amountMinor,teacherId,teacherRateBps} = data;
+    const plan = subjects === null ? 'All subjects' : `${subjects.length} selected ${subjects.length === 1 ? 'subject' : 'subjects'}`;
+    const scope = subjects === null ? null : JSON.stringify(subjects);
+    const reference = `grant:${requestId}`;
+    const findReceipt = () => query(`SELECT g.student_id AS studentId,g.actor_id AS actorId,g.fingerprint,
+      g.payment,g.amount_minor AS amountMinor,g.teacher_id AS teacherId,
+      COALESCE(s.commission_minor,0) AS commissionMinor,s.id AS saleId
+      FROM student_subscription_grants g LEFT JOIN teacher_referral_sales s ON s.payment_reference=?
+      WHERE g.request_id=?`,reference,requestId).first();
+    const receipt = async () => {
+      const row = await findReceipt();
+      if (!row) return null;
+      if (row.studentId !== id || row.actorId !== ownerId || row.fingerprint !== fingerprint) {
+        throw referralError(409, 'This grant request is already linked to another change.');
+      }
+      return {status:'saved', payment:row.payment, amountMinor:row.amountMinor, teacherId:row.teacherId,
+        commissionMinor:row.commissionMinor, saleId:row.saleId};
+    };
+    const previous = await receipt();
+    if (previous) return previous;
+    const time = now();
+    const expiry = endDate(data,time);
+    const keep = Number(duration === 'keep');
+    await database.batch([
+      query(`INSERT INTO student_subscription_grants
+        (request_id,student_id,student_version,actor_id,fingerprint,teacher_id,payment,amount_minor,plan,subjects,expires_at,recorded_at)
+        SELECT ?,a.id,a.admin_version,?,?,?,?,?,?,?,CASE WHEN ?=1 THEN a.subscription_expires_at ELSE ? END,?
+        FROM accounts a LEFT JOIN teacher_referrals r ON r.student_id=a.id
+        LEFT JOIN teacher_referral_removals removed ON removed.student_id=a.id
+        WHERE a.id=? AND a.admin_version=? AND a.staff_role IS NULL
+          AND (?=0 OR a.account_type='subscribed')
+          AND (CASE WHEN removed.student_id IS NULL THEN r.teacher_id END) IS ?
+          AND (? IS NULL OR ?=(SELECT t.rate_bps FROM referral_teachers t WHERE t.id=r.teacher_id))
+          AND ${validOwner}
+        ON CONFLICT(request_id) DO NOTHING`,
+        requestId,ownerId,fingerprint,teacherId,payment,amountMinor,plan,scope,keep,expiry,time,
+        id,version,keep,teacherId,teacherRateBps,teacherRateBps,...auth(ownerId,token,time)),
+      query(`UPDATE accounts SET account_type='subscribed',
+          subscription_expires_at=(SELECT expires_at FROM student_subscription_grants WHERE request_id=?),
+          subscription_subjects=?,admin_version=admin_version+1
+        WHERE id=? AND admin_version=? AND EXISTS (SELECT 1 FROM student_subscription_grants
+          WHERE request_id=? AND student_id=? AND student_version=? AND actor_id=? AND fingerprint=?)
+        AND ${validOwner} RETURNING id`,requestId,scope,id,version,requestId,id,version,ownerId,fingerprint,...auth(ownerId,token,time)),
+      // The isolated server keeps the per-student progress tables in the same
+      // database. The deployed Worker mirrors the scope on its next DO request.
+      ...(mirrorScope ? [query(`INSERT INTO account_subscription_scopes(account_id,subjects)
+        SELECT student_id,subjects FROM student_subscription_grants WHERE request_id=? AND changes()=1
+        ON CONFLICT(account_id) DO UPDATE SET subjects=excluded.subjects`,requestId)] : []),
+      query(`INSERT INTO admin_audit(actor_id,student_id,action,details,created_at)
+        SELECT actor_id,student_id,'grant',json_object('expiresAt',expires_at,'subscriptionSubjects',json(subjects),
+          'payment',payment,'amountMinor',amount_minor,'teacherId',teacher_id,'requestId',request_id),recorded_at
+        FROM student_subscription_grants WHERE request_id=? AND changes()=1`,requestId),
+      query(`INSERT INTO teacher_referral_sales
+        (student_id,teacher_id,plan,amount_minor,rate_bps,commission_minor,payment_reference,recorded_at,recorded_by)
+        SELECT g.student_id,g.teacher_id,g.plan,g.amount_minor,t.rate_bps,
+          CAST((g.amount_minor*t.rate_bps+5000)/10000 AS INTEGER),?,g.recorded_at,g.actor_id
+        FROM student_subscription_grants g JOIN referral_teachers t ON t.id=g.teacher_id
+        WHERE g.request_id=? AND g.payment='paid' AND changes()=1`,reference,requestId),
+    ]);
+    const saved = await receipt();
+    if (saved) return saved;
+    await info(id);
+    throw referralError(409, 'The student, referral, commission rate, or owner session changed. Refresh the student profile.');
+  }
+  return {info,removeReferral,grant};
+}

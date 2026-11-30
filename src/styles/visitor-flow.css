@@ -57,6 +57,7 @@ body.product-flow-active>main.page { display:none; }
 .auth-page--sign-in { display:flex; flex-direction:column; margin:0 auto; padding-block:max(var(--space-3),env(safe-area-inset-top,0px)) var(--action-bottom-space); }
 .auth-page--sign-in.has-aligned-onboarding-actions>.auth-card { position:absolute; inset-inline:0; top:var(--auth-card-top); }
 .auth-card .visitor-field-feedback:has(.visitor-field-error[hidden]),
+.onboarding-step--password .visitor-field-feedback:has(.visitor-field-error[hidden]),
 .auth-form-status:has([data-auth-error][hidden]) { display:none; }
 .auth-form { width:100%; min-width:0; display:grid; gap:var(--space-3); text-align:start; }
 .auth-field { width:100%; min-width:0; display:grid; gap:var(--space-1); color:var(--system-ink); font-size:14px; font-weight:800; }

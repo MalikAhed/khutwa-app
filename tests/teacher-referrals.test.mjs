@@ -71,7 +71,7 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
   assert.equal((await claim(secondCookie, secondStudent.id, teacher.code, 404)).status, 'inactive');
   assert.deepEqual(await claim(studentCookie, student.id, teacher.code), expectAttribution);
   const originalBalance = await get(teacherRoute);
-  const { sale:later } = await post(`${teacherRoute}/sales`, { ...receipt, plan:'One subject', amountMinor:1500, paymentReference:'payment-002' });
+  const { sale:later } = await post(`${teacherRoute}/sales`, { ...receipt, plan:'One subject', amountMinor:1500, paymentReference:'Grant:manual-second' });
   assert.equal(later.commissionMinor, 300);
   const stalePayout = { throughSaleId:originalBalance.payoutThroughSaleId, amountMinor:1251, reference:'receipt-stale' };
   await post(`${teacherRoute}/payouts`, stalePayout, 409);
@@ -100,11 +100,60 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
   }
   assert.deepEqual(totals, { teacherCount:2, studentCount:1, saleCount:2, grossMinor:11504, owedMinor:0, paidMinor:1551 });
 
+  const profile = `/api/owner/students/${student.id}`;
+  const subscription = `${profile}/subscription`;
+  const initial = await get(profile);
+  assert.deepEqual(initial.subscriptionBilling.teacher, {id:teacher.id,name:teacher.name,rateBps:2000});
+  assert.equal(initial.subscriptionBilling.lastManualPayment.reference,'Grant:manual-second');
+  const grant = {action:'grant',version:initial.version,duration:'year',subscriptionSubjects:null,teacherId:teacher.id,teacherRateBps:2000};
+  const complimentary = {...grant,payment:'free',requestId:crypto.randomUUID()};
+  await request(studentCookie,subscription,{method:'POST',data:complimentary,status:403});
+  await request(ownerCookie,subscription,{method:'POST',data:complimentary,origin:'https://other.test',status:403});
+  const free = await post(subscription,complimentary);
+  assert.equal(free.amountMinor,0);
+  assert.equal(free.saleId,null);
+  assert.equal((await get(teacherRoute)).teacher.owedMinor,0);
+  assert.equal((await get(profile)).subscriptionType,'subscribed');
+  const discount = {...grant,version:initial.version + 1,payment:'paid',amountMinor:5505,requestId:crypto.randomUUID()};
+  const stale = {...discount,teacherId:other.id,requestId:crypto.randomUUID()};
+  await post(subscription,stale,409);
+  await post(subscription,{...discount,teacherRateBps:1250,requestId:crypto.randomUUID()},409);
+  assert.equal((await get(profile)).version,discount.version);
+  const [paid,replayed] = await Promise.all([post(subscription,discount),post(subscription,discount)]);
+  assert.deepEqual(paid,replayed);
+  assert.equal(paid.commissionMinor,1101);
+  assert.equal((await get(teacherRoute)).teacher.owedMinor,1101);
+  await post(subscription,{...discount,amountMinor:6000},409);
+  await post(subscription,{...discount,requestId:crypto.randomUUID()},409);
+  const current = await get(profile);
+  assert.equal(current.subscriptionBilling.lastGrant.amountMinor,5505);
+  const edit = await post(subscription,{...grant,version:current.version,duration:'keep',payment:'access-only',
+    subscriptionSubjects:['ict'],requestId:crypto.randomUUID()});
+  assert.equal(edit.saleId,null);
+  assert.equal((await get(profile)).subscriptionExpiresAt,current.subscriptionExpiresAt);
+  assert.deepEqual((await request(studentCookie,'/api/auth/session')).account.subscriptionSubjects,['ict']);
+  assert.equal(app.accountStore.progress.readResources(Number(student.id),{subjectId:'ict'}).unlimited,true);
+  assert.equal(app.accountStore.progress.readResources(Number(student.id),{subjectId:'physics'}).unlimited,false);
+  const detach = {action:'remove-referral',teacherId:teacher.id};
+  assert.equal((await post(subscription,detach)).teacher,null);
+  assert.equal((await post(subscription,detach)).teacher,null);
+  await claim(studentCookie,student.id,other.code,404);
+  await post(`${teacherRoute}/sales`,{...receipt,paymentReference:'post-removal'},404);
+  const detached = await get(teacherRoute);
+  assert.equal(detached.teacher.studentCount,0);
+  assert.equal(detached.teacher.owedMinor,1101);
+  assert.equal(detached.teacher.paidMinor,1551);
+  const noReferral = await post(subscription,{...grant,version:current.version + 1,teacherId:null,
+    payment:'paid',requestId:crypto.randomUUID()});
+  assert.equal(noReferral.amountMinor,10000);
+  assert.equal(noReferral.saleId,null);
+
   const db = new DatabaseSync(databasePath);
   try { db.prepare('DELETE FROM accounts WHERE id=?').run(Number(student.id)); }
   finally { db.close(); }
   const afterDeletion = await get(teacherRoute);
-  assert.equal(afterDeletion.students[0].username, null);
+  assert.equal(afterDeletion.students.length, 0);
+  assert.equal(afterDeletion.sales[0].username, null);
   assert.equal(afterDeletion.teacher.paidMinor, 1551);
-  assert.equal(afterDeletion.sales.length, 2);
+  assert.equal(afterDeletion.sales.length, 3);
 });

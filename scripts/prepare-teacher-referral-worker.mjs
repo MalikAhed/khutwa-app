@@ -8,7 +8,7 @@ export async function prepareTeacherReferralWorker({ baseline, directory }) {
   if (!source.includes('/api/auth/session') || !source.includes('Authentication') || !source.includes('StudentProgress')) {
     throw new Error('Expected the reviewed current Worker module with its existing account and progress integrations.');
   }
-  if (source.includes('/api/referrals/claim')) throw new Error('Review the existing referral integration before preparing this Worker.');
+  if (source.includes('student_subscription_grants')) throw new Error('The recovered Worker already includes subscription billing. Review the current integration before wrapping it again.');
   let helper = path.relative(directory, path.resolve(import.meta.dirname, '../src/server/cloudflare-teacher-referrals.mjs')).split(path.sep).join('/');
   if (!helper.startsWith('.')) helper = './' + helper;
   await mkdir(directory, { recursive:true });

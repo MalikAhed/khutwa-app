@@ -1,5 +1,6 @@
 import { escapeHtml as esc } from "../lib/dom.js";
-import { icon, number, studentRow, studentDetail } from './student-dashboard-view.js';
+import { formatIls, icon, number, studentRow, studentDetail } from './student-dashboard-view.js';
+import { superPriceIls } from '../domain/super-prices.js';
 import { mountStudentReports } from './student-dashboard-reports.js';
 import { createTeacherWorkspace } from './student-dashboard-teachers.js';
 
@@ -177,7 +178,38 @@ function selectDetailTab(name, focus = false) {
 
 function renderDetail(student, tab = 'overview') {
   detail.innerHTML = studentDetail(student);
+  updateBilling();
   selectDetailTab(tab);
+}
+
+function paymentAmount(input) {
+  return /^(?:\d+(?:\.\d{1,2})?|\.\d{1,2})$/.test(input.value) && Number(input.value) > 0
+    ? Math.round(Number(input.value) * 100) : null;
+}
+
+function updateBilling({price = false, duration = false} = {}) {
+  const billing = activeStudent?.subscriptionBilling;
+  const mode = detail.querySelector('[data-payment-mode]');
+  if (!billing || !mode) return;
+  const amount = detail.querySelector('[name="amountIls"]');
+  if (duration && !mode.dataset.edited) {
+    mode.value = detail.querySelector('#subscription-duration').value === 'keep' ? 'access-only' : 'paid';
+  }
+  if (price && !amount.dataset.edited) {
+    const selected = detail.querySelector('[name="subscriptionScope"]:checked')?.value === 'selected';
+    const subjects = selected ? [...detail.querySelectorAll('[name="subscriptionSubjects"]:checked')] : null;
+    amount.value = superPriceIls(subjects).toFixed(2);
+  }
+  const paid = mode.value === 'paid';
+  amount.closest('label').hidden = amount.disabled = !paid;
+  amount.required = paid;
+  const billedAmount = paymentAmount(amount);
+  const teacher = billing.teacher;
+  const summary = detail.querySelector('[data-payment-summary]');
+  summary.textContent = !paid ? 'No new payment or teacher commission will be recorded.'
+    : !teacher ? 'This payment has no teacher commission.'
+    : billedAmount == null ? 'Enter the amount received to preview the commission.'
+    : `${formatIls(Math.round(billedAmount * teacher.rateBps / 10000))} will be added to the teacher’s balance.`;
 }
 
 function updateScope() {
@@ -185,6 +217,7 @@ function updateScope() {
   detail.querySelector('.subject-picker').hidden = !selected;
   const count = detail.querySelectorAll('[name="subscriptionSubjects"]:checked').length;
   detail.querySelector('[data-scope-summary]').textContent = selected ? `${number(count)} subjects selected` : 'Super covers all subjects.';
+  updateBilling({price:true});
 }
 
 async function showStudent(id, tab = 'overview') {
@@ -212,15 +245,28 @@ async function changeAccount(change) {
   document.querySelector('#close-detail').disabled = true;
   actionStatus.textContent = 'Saving changes…';
   try {
-    const result = await request(`/api/owner/students/${encodeURIComponent(student.id)}`, {body:{...change, version:student.version}});
+    const billingAction = change.action === 'remove-referral' || change.action === 'grant';
+    const result = await request(`/api/owner/students/${encodeURIComponent(student.id)}${billingAction ? '/subscription' : ''}`,
+      {body:{...change, version:student.version}});
     if (change.action === 'delete') {
       dialog.close();
       await loadStudents();
       status.textContent = result.cleanupPending ? 'Account deleted. Progress data removal is pending.' : 'Student account deleted.';
+    } else if (change.action === 'remove-referral') {
+      student.subscriptionBilling = result;
+      detail.querySelector('[data-referral-value]').textContent = 'No teacher linked.';
+      detail.querySelector('[data-account-action="remove-referral"]').remove();
+      detail.querySelector('#account-confirmation').hidden = true;
+      controls.disabled = false;
+      updateBilling();
+      detail.querySelector('[data-payment-mode]').focus();
+      actionStatus.textContent = 'Teacher removed. Previous sales and payouts remain in the ledger.';
     } else {
       await showStudent(student.id,'subscription');
       const message = detail.querySelector('#action-status');
-      if (message) message.textContent = 'Changes saved.';
+      if (message) message.textContent = billingAction && result.payment === 'paid'
+        ? `Payment of ${formatIls(result.amountMinor)} recorded.${result.commissionMinor > 0 ? ` Teacher commission ${formatIls(result.commissionMinor)} added.` : ''}`
+        : billingAction && result.payment === 'free' ? 'Complimentary access granted.' : 'Changes saved.';
       void loadStudents();
     }
     void refreshTotals();
@@ -236,7 +282,9 @@ async function changeAccount(change) {
 }
 
 function confirmAction(action) {
+  if (action === 'remove-referral' && !activeStudent?.subscriptionBilling?.teacher) return;
   const labels = {revoke:['End this subscription?', 'The student will move to the free plan and keep their progress.', 'End subscription'], suspend:['Suspend access?', 'The student’s progress stays saved while access is suspended.', 'Suspend access'], restore:['Restore access?', 'The student will be able to sign in again.', 'Restore access'], delete:['Permanently delete this account?', `This permanently deletes ${activeStudent.username}’s account and learning progress.`, 'Delete account']};
+  labels['remove-referral'] = ['Remove this teacher referral?', 'Future grants for this student will carry no teacher commission. Previous sales and payouts stay in the ledger.', 'Remove teacher'];
   const [title, copy, label] = labels[action];
   const panel = detail.querySelector('#account-confirmation');
   panel.hidden = false;
@@ -281,11 +329,18 @@ list.addEventListener('click', event => {
 });
 detail.addEventListener('change', event => {
   if (event.target.name === 'subscriptionScope' || event.target.name === 'subscriptionSubjects') updateScope();
+  if (event.target.name === 'payment') { event.target.dataset.edited = 'true'; updateBilling(); }
   if (event.target.id !== 'subscription-duration') return;
   const expiry = detail.querySelector('#subscription-expiry');
   const custom = event.target.value === 'custom';
   detail.querySelector('[data-expiry-field]').hidden = !custom;
   expiry.required = custom;
+  updateBilling({duration:true});
+});
+detail.addEventListener('input', event => {
+  if (event.target.name !== 'amountIls') return;
+  event.target.dataset.edited = event.target.value ? 'true' : '';
+  updateBilling();
 });
 detail.addEventListener('click', event => {
   const button = event.target.closest('button');
@@ -294,7 +349,13 @@ detail.addEventListener('click', event => {
   else if (button.dataset.retryId) void showStudent(button.dataset.retryId);
   else if (button.hasAttribute('data-reload-student') && activeStudent) void showStudent(activeStudent.id,'subscription');
   else if (button.dataset.accountAction) confirmAction(button.dataset.accountAction);
-  else if (button.dataset.confirmAction) void changeAccount({action:button.dataset.confirmAction, ...(button.dataset.confirmAction === 'delete' ? {confirmUsername:activeStudent.username} : {})});
+  else if (button.dataset.confirmAction) {
+    const action = button.dataset.confirmAction;
+    const change = {action};
+    if (action === 'delete') change.confirmUsername = activeStudent.username;
+    if (action === 'remove-referral') change.teacherId = activeStudent.subscriptionBilling.teacher.id;
+    void changeAccount(change);
+  }
   else if (button.hasAttribute('data-cancel-action')) {
     detail.querySelector('#account-confirmation').hidden = true;
     detail.querySelector('[data-account-action]')?.focus();
@@ -305,6 +366,7 @@ detail.addEventListener('submit', event => {
   if (saving || !activeStudent) return;
   const values = new FormData(event.target);
   if (event.target.id === 'subscription-form') {
+    if (!activeStudent.subscriptionBilling) return;
     const duration = values.get('duration');
     const selected = values.get('subscriptionScope') === 'selected';
     const subscriptionSubjects = selected ? values.getAll('subscriptionSubjects') : null;
@@ -314,6 +376,18 @@ detail.addEventListener('submit', event => {
     }
     const change = {action:'grant',duration,subscriptionSubjects};
     if (duration === 'custom') change.expiresAt = new Date(`${values.get('expiresAt')}T23:59:59`).toISOString();
+    const form = event.target;
+    const payment = values.get('payment');
+    const amount = form.elements.namedItem('amountIls');
+    const amountMinor = payment === 'paid' ? paymentAmount(amount) : 0;
+    if (amountMinor == null) {
+      detail.querySelector('#action-status').textContent = 'Enter the amount received using up to two decimal places.';
+      amount.focus(); return;
+    }
+    form.dataset.grantRequestId ||= crypto.randomUUID();
+    const teacher = activeStudent.subscriptionBilling.teacher;
+    Object.assign(change,{payment,amountMinor,requestId:form.dataset.grantRequestId,
+      teacherId:teacher?.id ?? null, teacherRateBps:teacher?.rateBps ?? null});
     void changeAccount(change);
   }
 });

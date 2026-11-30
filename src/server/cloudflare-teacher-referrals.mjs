@@ -1,5 +1,7 @@
-import { handleTeacherReferralApi, isTeacherReferralPath } from './teacher-referral-api.mjs';
+import { handleTeacherReferralApi,isTeacherReferralPath,STUDENT_DETAIL_ROUTE } from './teacher-referral-api.mjs';
 import { createTeacherReferralStore, referralError } from './teacher-referral-store.mjs';
+import { createStudentSubscriptionStore } from './student-subscription-grants.mjs';
+import { getSessionToken } from './auth-api.mjs';
 
 function rejectOrigin(request, url) {
   const origin = request.headers.get('Origin');
@@ -37,11 +39,24 @@ export function withTeacherReferrals(original) {
     ...original,
     async fetch(request, env, ctx) {
       const url = new URL(request.url);
-      if (!isTeacherReferralPath(url.pathname)) return original.fetch(request, env, ctx);
+      const profile = request.method === 'GET' && url.pathname.match(STUDENT_DETAIL_ROUTE);
+      if (!profile && !isTeacherReferralPath(url.pathname)) return original.fetch(request, env, ctx);
       const headers = { 'Cache-Control':'no-store', 'X-Content-Type-Options':'nosniff' };
       try {
+        const subscriptions = createStudentSubscriptionStore(env.ACCOUNTS);
+        if (profile) {
+          const response = await original.fetch(request,env,ctx);
+          if (!response.ok) return response;
+          const student = await response.json();
+          const subscriptionBilling = await subscriptions.info(Number(profile[1]));
+          const profileHeaders = new Headers(response.headers);
+          profileHeaders.delete('Content-Length');
+          profileHeaders.delete('Content-Encoding');
+          return Response.json({...student,subscriptionBilling},{headers:profileHeaders});
+        }
         const result = await handleTeacherReferralApi({ url, method:request.method, crossSite:rejectOrigin(request, url),
-          store:createTeacherReferralStore(env.ACCOUNTS), readBody:() => readBody(request),
+          store:createTeacherReferralStore(env.ACCOUNTS), subscriptions, readBody:() => readBody(request),
+          sessionToken:getSessionToken({headers:{cookie:request.headers.get('Cookie') || ''}}),
           async getAccount() {
             const sessionHeaders = new Headers(request.headers);
             sessionHeaders.delete('Content-Length');

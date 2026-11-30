@@ -11,6 +11,8 @@ import { createQuestionFeedbackStore } from "./question-feedback-store.mjs";
 import { createBrowserPolicyStore, sqliteBrowserDatabase } from './browser-policy-store.mjs';
 import { TEACHER_REFERRAL_SCHEMA } from './teacher-referral-schema.mjs';
 import { createTeacherReferralStore } from './teacher-referral-store.mjs';
+import { createStudentSubscriptionStore,initializeLocalStudentSubscriptionSchema } from './student-subscription-grants.mjs';
+import { readSubscriptionSubjects } from '../domain/subscription-access.js';
 
 export { normalizeEmail, normalizePhone, normalizeUsername } from "../domain/account.js";
 
@@ -21,7 +23,9 @@ const DUMMY_PASSWORD_HASH = scryptSync("invalid-password-sentinel", DUMMY_PASSWO
 
 function publicAccount(row) {
   // A suspended identity must not become a free account with a valid session.
-  if (!row || row.account_type === "banned") return null;
+  if (!row || row.account_type === "banned" || row.access_disabled) return null;
+  const subscribed = row.account_type === "subscribed"
+    && (!row.subscription_expires_at || Date.parse(row.subscription_expires_at) > Date.now());
   return {
     id:String(row.id),
     username:row.username,
@@ -30,7 +34,9 @@ function publicAccount(row) {
     curriculum:row.curriculum,
     path:row.path,
     displayName:row.username,
-    accountType:row.account_type === "subscribed" ? "subscribed" : "free",
+    accountType:subscribed ? "subscribed" : "free",
+    ...(row.account_type === "subscribed" ? {subscriptionExpiresAt:row.subscription_expires_at || null,
+      subscriptionSubjects:readSubscriptionSubjects(row.subscription_subjects)} : {}),
     createdAt:row.created_at,
     isOwner:row.staff_role === "owner",
   };
@@ -61,6 +67,7 @@ export function createAccountStore({ databasePath } = {}) {
     assertSupportedDatabaseVersion(database);
     initializeAccountSchema(database);
     database.exec(TEACHER_REFERRAL_SCHEMA);
+    initializeLocalStudentSubscriptionSchema(database);
     questionFeedback = createQuestionFeedbackStore(database);
     progress = createDatabaseProgressStore(database, { questionFeedback });
   } catch (error) {
@@ -232,6 +239,7 @@ export function createAccountStore({ databasePath } = {}) {
     questionFeedback,
     students:createStudentDirectory(database),
     teacherReferrals:createTeacherReferralStore(sqliteBrowserDatabase(database)),
+    studentSubscriptions:createStudentSubscriptionStore(sqliteBrowserDatabase(database),{mirrorScope:true}),
     getDataResetId:() => database.prepare("SELECT value FROM app_metadata WHERE key='data_reset_id'").get()?.value || null,
     createAccount,
     ensureDeveloperAccount,

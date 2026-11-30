@@ -1,6 +1,7 @@
 import { escapeHtml as esc } from '../lib/dom.js';
 import { COURSE_SUBJECTS, getCourseSubjects } from '../data/course.js';
 import { getSubjectRoadmapLesson } from '../data/subject-roadmaps.js';
+import { superPriceIls } from '../domain/super-prices.js';
 
 const paths = {
   brand:'<path d="M4 18h5v-5h5V8h6"/><circle cx="20" cy="8" r="2"/>',
@@ -90,6 +91,28 @@ export function studentRow(student) {
   </article>`;
 }
 
+const ils = new Intl.NumberFormat('en-IL', {
+  style:'currency',currency:'ILS',minimumFractionDigits:2,
+});
+export const formatIls = amountMinor => ils.format(amountMinor / 100);
+
+function billingControls(billing, subjects, keepExpiry) {
+  if (!billing) return '';
+  const {teacher,lastGrant,lastManualPayment} = billing;
+  return `<section class="subscription-billing" aria-label="Payment and referral">
+    <div class="subscription-referral"><div><strong>Referred by</strong>
+      <p data-referral-value>${teacher ? `<bdi>${esc(teacher.name)}</bdi> · ${teacher.rateBps / 100}% commission` : 'No teacher linked'}.</p></div>
+      ${teacher ? '<button class="button button-outline" type="button" data-account-action="remove-referral">Remove teacher</button>' : ''}</div>
+    <div class="subscription-fields">
+      <label>Payment<select name="payment" data-payment-mode><option value="paid">Paid</option><option value="free">Free / complimentary</option><option value="access-only" ${keepExpiry ? 'selected' : ''}>Access only · no new payment</option></select></label>
+      <label data-payment-amount ${keepExpiry ? 'hidden' : ''}>Amount received (ILS)<input name="amountIls" type="number" inputmode="decimal" min="0.01" max="1000000" step="0.01" value="${superPriceIls(subjects).toFixed(2)}" ${keepExpiry ? 'disabled' : 'required'}></label>
+    </div>
+    <p class="field-help" data-payment-summary role="status"></p>
+    ${lastManualPayment ? `<p class="field-help">Manual payment recorded on ${date(lastManualPayment.recordedAt)} · ${formatIls(lastManualPayment.amountMinor)} · Ref. <bdi>${esc(lastManualPayment.reference)}</bdi>. Choose Access only if you’re granting access for this payment.</p>` : ''}
+    ${lastGrant ? `<p class="field-help">Last grant ${date(lastGrant.recordedAt)} · ${lastGrant.payment === 'paid' ? `Paid ${formatIls(lastGrant.amountMinor)}` : lastGrant.payment === 'free' ? 'Complimentary' : 'Access only'}.</p>` : ''}
+  </section>`;
+}
+
 function accountControls(student) {
   if (!Number.isSafeInteger(student.version)) return '<p class="notice">Subscription management is available through the connected account service.</p>';
   const hasSubscription = subscribed(student) || student.subscriptionType === 'subscribed';
@@ -98,7 +121,7 @@ function accountControls(student) {
   // Retain existing grants outside this path when saving an older account.
   const choices = [...pathSubjects, ...COURSE_SUBJECTS.filter(subject => selected?.includes(subject.id) && !pathSubjects.includes(subject))];
   return `<section class="account-management"><div class="section-heading">${icon('card')}<div><h3>Subscription settings</h3><p>Choose the subjects and subscription duration.</p></div></div>
-    <p id="action-status" role="status" aria-live="polite"></p><button type="button" class="button button-outline" data-reload-student hidden>${icon('refresh')}Refresh student profile</button>
+    <p id="action-status" role="status" aria-live="polite"></p><button type="button" class="button button-outline" data-reload-student ${student.subscriptionBilling ? 'hidden' : ''}>${icon('refresh')}Refresh student profile</button>
     <fieldset id="account-controls"><legend class="visually-hidden">Subscription and account access</legend>
       <form id="subscription-form"><fieldset class="scope-options"><legend>Included subjects</legend>
         <label><input type="radio" name="subscriptionScope" value="all" ${selected == null ? 'checked' : ''}>${icon('book')}<span>All subjects<small>Full access</small></span></label>
@@ -108,7 +131,9 @@ function accountControls(student) {
         <div class="subscription-fields"><label for="subscription-duration">Duration<select id="subscription-duration" name="duration"><option value="keep" ${hasSubscription ? '' : 'hidden'} ${subscribed(student) ? 'selected' : ''}>Keep current expiry</option><option value="year" ${subscribed(student) ? '' : 'selected'}>One year from today</option><option value="month">One month from today</option><option value="week">One week from today</option><option value="permanent">No expiry</option><option value="custom">Set an expiry date</option></select></label>
         <label data-expiry-field hidden>Expiry date<input type="date" id="subscription-expiry" name="expiresAt" min="${new Date(Date.now() + 86400000).toISOString().slice(0,10)}"></label></div>
         <p class="field-help">${student.subscriptionExpiresAt ? `Current expiry ${date(student.subscriptionExpiresAt)}.` : hasSubscription ? 'The current subscription has no expiry.' : 'The subscription starts when you save.'} Choose a new duration to replace the current expiry.</p>
-        <button class="button button-primary" type="submit">${icon('check')}<span>${hasSubscription ? 'Save subscription' : 'Activate subscription'}</span></button>
+        ${student.subscriptionBilling ? billingControls(student.subscriptionBilling,selected,subscribed(student))
+          : '<p class="field-help">Subscription billing is unavailable. Refresh this profile before granting access.</p>'}
+        <button class="button button-primary" type="submit" ${student.subscriptionBilling ? '' : 'disabled'}>${icon('check')}<span>${hasSubscription ? 'Save subscription' : 'Activate subscription'}</span></button>
       </form>
       <section class="access-controls"><div class="section-heading">${icon('shield')}<div><h3>Account access</h3><p>Suspended students retain their progress and subscription.</p></div></div><div class="account-actions">${hasSubscription ? `<button type="button" class="button button-outline" data-account-action="revoke">${icon('card')}End subscription</button>` : ''}<button type="button" class="button button-outline" data-account-action="${suspended(student) ? 'restore' : 'suspend'}">${icon(suspended(student) ? 'check' : 'pause')}${suspended(student) ? 'Restore access' : 'Suspend access'}</button></div></section>
       <details class="danger-zone"><summary>${icon('trash')}Delete account</summary><p>Permanently deletes the account and learning progress.</p><button type="button" class="button button-danger" data-account-action="delete">${icon('trash')}Delete student account</button></details>

@@ -55,7 +55,8 @@ export async function createAppServer({root,config,contentManifest=null,remoteBa
       if(isTeacherReferralPath(pathname)) {
         const result = await handleTeacherReferralApi({
           url:new URL(request.url, 'http://localhost'), method:request.method, crossSite:policy.rejectOrigin(request),
-          store:accountStore.teacherReferrals, getAccount:() => accountStore.getAccountForSession(getSessionToken(request)),
+          store:accountStore.teacherReferrals, subscriptions:accountStore.studentSubscriptions, sessionToken:getSessionToken(request),
+          getAccount:() => accountStore.getAccountForSession(getSessionToken(request)),
           readBody:() => {
             if (!hasJsonContentType(request)) throw referralError(415, 'Send JSON for this request.');
             return readJsonBody(request);
