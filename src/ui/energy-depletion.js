@@ -5,6 +5,8 @@ import { CORRECT_ANSWER_GEM_REWARD, MAX_ENERGY, QUESTION_NAVIGATION_LIMIT_ENABLE
 import { EXPLANATION_GEM_COST } from "../domain/question-explanations.js";
 import { QUESTION_JUMPS_REQUIRE_SUPER } from '../domain/free-practice.js';
 
+import { checkoutMarkup, mountPaymentCheckout } from './super-payment-checkout.js';
+
 const subjectPlan = SUPER_PLANS.find(plan => plan.id === 'one-subject');
 const infinityMark = '<svg class="super-benefit__infinity" viewBox="0 0 36 22" fill="none" aria-hidden="true"><path d="M18 11c-4-5-6-7-9-7a7 7 0 0 0 0 14c3 0 5-2 9-7s6-7 9-7a7 7 0 0 1 0 14c-3 0-5-2-9-7Z" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
@@ -104,15 +106,16 @@ export function mountEnergyDepletion({ resourceStore, ownerId, learnerName = '',
         <ul class="super-invitation__benefits">${SUPER_BENEFITS.map(benefit => `<li><span class="super-benefit__icon super-benefit__icon--${benefit.id}" aria-hidden="true"><img src="${benefit.icon}" width="48" height="48" alt="">${benefit.id === 'questions' ? infinityMark : ''}</span><span class="super-benefit__copy" aria-hidden="true"><strong>${benefit.title}</strong></span><span class="super-invitation__sr-only">${benefit.label}</span></li>`).join('')}</ul>
         <p class="super-invitation__reward">يتطلّب سوبر الاتصال مرة كل ٧ أيام لمزامنة التقدّم واستقبال التحديثات والمزايا الجديدة.</p>
         <fieldset class="super-invitation__plans"><legend class="super-invitation__sr-only">اختر خطتك السنوية</legend>${SUPER_PLANS.map((plan,index) => `<label class="super-plan ${plan.recommended ? 'super-plan--recommended' : ''}"><input type="radio" name="super-plan" value="${plan.id}" ${index === 0 ? 'checked' : ''}>${plan.recommended ? '<span class="super-plan__recommendation"><img src="assets/icons/dashboard-levels.svg" alt="" width="14" height="14">موصى بها</span>' : ''}<span class="super-plan__main"><span class="super-plan__label">${plan.label}</span><span class="super-plan__pricing"><span class="super-plan__price"><bdi dir="ltr"><span class="super-plan__amount">${plan.priceIls}${plan.recommended ? `<del class="super-plan__original-price" aria-hidden="true">${plan.separatePriceIls}<span class="super-plan__original-currency"> ₪</span></del>` : ''}</span> ₪ <small>/ ${plan.period}</small></bdi>${plan.recommended ? `<span class="super-invitation__sr-only">وفّر ${plan.savingsPercent}% مقابل شراء ٩ مواد منفصلة بسعر ${plan.separatePriceIls} شيكل سنويًا، مقابل ${plan.priceIls} شيكل للخطة الشاملة. النسبة مقربة.</span>` : ''}</span></span></span></label>`).join('')}</fieldset>
-        <a class="system-action system-action--gold energy-depletion__activate" data-super-subscribe href="${superContactUrl(SUPER_PLANS[0], [], learnerName, readSubscriptionContact())}" target="_blank" rel="noopener noreferrer"><span class="energy-depletion__activate-label">متابعة الاشتراك</span></a>
+        <a class="system-action system-action--gold energy-depletion__activate" data-super-subscribe ${readSubscriptionContact() ? 'role="button" tabindex="0"' : `href="${superContactUrl(SUPER_PLANS[0], [], learnerName)}"`} target="_blank" rel="noopener noreferrer"><span class="energy-depletion__activate-label">متابعة الاشتراك</span></a>
         <button class="system-action system-action--gold energy-depletion__activate" data-super-choose-subjects type="button" hidden><span class="energy-depletion__activate-label">متابعة الاشتراك</span></button>
         <p class="super-invitation__reward" data-gem-reward-progress></p>
         <section data-energy-trial hidden></section>
         <button class="system-action energy-depletion__resume" data-energy-resume type="button">العودة إلى سؤالي</button>
       </section>
-    </div>${superSubjectPickerMarkup(subjectPlan.priceIls, selection)}`;
-    const picker = mountSuperSubjectPicker({ dialog:active, plan:subjectPlan, signal:controller.signal, learnerName, selection, getSubscriptionContact:readSubscriptionContact });
-    active.addEventListener('cancel',event => {event.preventDefault();if (active.dataset.step === 'subjects') picker.back();else dismiss();},{signal:controller.signal});
+    </div>${superSubjectPickerMarkup(subjectPlan.priceIls, selection)}${checkoutMarkup}`;
+    const checkout = mountPaymentCheckout(active,readSubscriptionContact);
+    const picker = mountSuperSubjectPicker({ dialog:active, plan:subjectPlan, signal:controller.signal, learnerName, selection, checkout, getSubscriptionContact:readSubscriptionContact });
+    active.addEventListener('cancel',event => {event.preventDefault();if (active.dataset.step === 'checkout') checkout.back();else if (active.dataset.step === 'subjects') picker.back();else dismiss();},{signal:controller.signal});
     active.querySelector('[data-energy-close]').addEventListener('click',dismiss,{signal:controller.signal});
     active.querySelector('[data-energy-resume]').addEventListener('click',() => {
       const reason = active.dataset.mode;
@@ -120,7 +123,11 @@ export function mountEnergyDepletion({ resourceStore, ownerId, learnerName = '',
       if (reason !== 'gems') (reason === 'energy' ? onReturnHome : onReturnToSubject || onReturnHome)?.();
     },{signal:controller.signal});
     const subscribeLink = active.querySelector('[data-super-subscribe]');
-    subscribeLink.addEventListener('click', () => {
+    subscribeLink.addEventListener('keydown', event => {
+      if (!subscribeLink.hasAttribute('href') && ['Enter',' '].includes(event.key)) {event.preventDefault();subscribeLink.click();}
+    });
+    subscribeLink.addEventListener('click', event => {
+      if (readSubscriptionContact()) {event.preventDefault();checkout.open(SUPER_PLANS[0],[],subscribeLink);return;}
       subscribeLink.href = superContactUrl(SUPER_PLANS[0], [], learnerName, readSubscriptionContact());
     }, {signal:controller.signal});
     const updatePlanAction = () => {

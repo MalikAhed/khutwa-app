@@ -1,4 +1,5 @@
 // @ts-check
+import { currentPeriodSubjects } from '../domain/subscription-periods.js';
 import { hasFreeLessonPractice } from '../domain/free-practice.js';
 import { createOfflineAccess } from "./offline-access.js";
 import { getCourseSubjects } from "../data/course.js";
@@ -10,13 +11,13 @@ import { createLearnerStorage, defaultErrorReporter, GUEST_TRIAL_STORAGE_KEY, TE
 
 /** @typedef {'free'|'subscribed'|'banned'} AccountType */
 /** @typedef {{curriculum:string, path:string}} VisitorSelection */
-/** @typedef {VisitorSelection & {id:string, username:string, accountType:AccountType, displayName?:string, isOwner?:boolean, subscriptionSubjects?:string[]|null}} ApiAccount */
-/** @typedef {{progressOwner:string, type:AccountType, displayName:string, homeScenarioId:string, isOwner?:boolean, subscriptionSubjects?:string[]|null}} LearnerAccount */
+/** @typedef {VisitorSelection & {id:string, username:string, accountType:AccountType, displayName?:string, isOwner?:boolean, subscriptionPeriods?:Record<string,string|null>, subscriptionSubjects?:string[]|null}} ApiAccount */
+/** @typedef {{progressOwner:string, type:AccountType, displayName:string, homeScenarioId:string, isOwner?:boolean, subscriptionPeriods?:Record<string,string|null>, subscriptionSubjects?:string[]|null}} LearnerAccount */
 /** @typedef {VisitorSelection & {username:string, password:string, phone:string}} Registration */
 /** @typedef {{status:'invalid'|'unavailable'|'aborted'|'forbidden'|'rate-limited'|'duplicate'|'device-limit'|'browser-account-limit', error?:string, field?:string, fieldErrors?:Record<string,string>}} AccountFailure */
 /** @typedef {{status:'created'|'signed-in', accountType:AccountType}|AccountFailure} AccountResult */
 /** @typedef {{status:'available', field:string}|AccountFailure} AvailabilityResult */
-/** @typedef {VisitorSelection & {accountType:'free'|'subscribed',displayName?:string,subscriptionSubjects?:string[]|null}} StudentPreview */
+/** @typedef {VisitorSelection & {accountType:'free'|'subscribed',displayName?:string,subscriptionPeriods?:Record<string,string|null>, subscriptionSubjects?:string[]|null}} StudentPreview */
 /** @typedef {{storage?:Storage|null, progressStore?:ReturnType<typeof import('./subject-progress-store.js').createSubjectProgressStore>|null, onError?:(error:Error)=>void, apiBase?:string|null, fetchImpl?:typeof fetch, offlineStorage?:Storage|null, offlineAccess?:ReturnType<typeof createOfflineAccess>, studentPreview?:StudentPreview|null, fullPalestineAvailable?:boolean, referralAttribution?:ReturnType<typeof import('./referral-attribution.js').createReferralAttribution>|null}} SessionOptions */
 /** @typedef {import('./auth-client.js').RequestOptions} RequestOptions */
 
@@ -118,6 +119,7 @@ export function createLearnerSession({
       progressOwner:`account:${account.id}`,
       type:availableAccountType(account.accountType),
       subscriptionSubjects:readSubscriptionSubjects(account.subscriptionSubjects),
+      subscriptionPeriods:account.subscriptionPeriods,
       isOwner:account.isOwner === true,
       displayName:account.displayName || account.username,
       homeScenarioId:account.accountType === "subscribed" ? "student-paid" : "student-free-new",
@@ -160,17 +162,22 @@ export function createLearnerSession({
       : { status:"available", field };
   };
 
+  const currentScope = now => activeAccount?.subscriptionPeriods
+    ? currentPeriodSubjects(activeAccount.subscriptionPeriods,now) : activeAccount?.subscriptionSubjects;
+  const effectiveNow = () => accountApi ? offlineAccess.inspect().now : Date.now();
+  const paid = scope => activeAccount?.type === 'subscribed' && (!Array.isArray(scope) || scope.length > 0);
   return Object.freeze({
     kind:accountApi ? "http" : "fixture",
     /** @param {{subjectId?:string|null,lessonId?:string|null}|undefined} [key] */
     getAccessState:(key = undefined) => {
       if (!accountApi || !activeAccount) return { allowed:true };
       const grant = offlineAccess.inspect();
+      const scope = currentScope(grant.now);
       return { ...grant, allowed:grant.allowed && `account:${grant.account?.id}` === activeAccount.progressOwner
-        && (!offline || !offlineIdentityMismatch && activeAccount.type === "subscribed"
-          && (!key?.subjectId || !key?.lessonId || subscriptionCovers(activeAccount.subscriptionSubjects,key) || hasFreeLessonPractice(key))) };
+        && (!offline || !offlineIdentityMismatch && paid(scope)
+          && (!key?.subjectId || !key?.lessonId || subscriptionCovers(scope,key) || hasFreeLessonPractice(key))) };
     },
-    getEffectiveNow:() => accountApi ? offlineAccess.inspect().now : Date.now(),
+    getEffectiveNow:effectiveNow,
     isOffline:() => offline,
     getVisitorSelection:() => {
       const selection = studySelection();
@@ -183,9 +190,12 @@ export function createLearnerSession({
       save(VISITOR_SELECTION_STORAGE_KEY, JSON.stringify(visitorSelection));
       return { ...visitorSelection };
     },
-    getAccountType:() => activeAccount?.type || "guest",
+    getAccountType:() => activeAccount?.type === "subscribed" && !paid(currentScope(effectiveNow())) ? "free" : activeAccount?.type || "guest",
     /** @param {{subjectId?:string|null,lessonId?:string|null}|string|undefined} [key] */
-    hasSuperAccess:(key = undefined) => activeAccount?.type === 'subscribed' && subscriptionCovers(activeAccount.subscriptionSubjects,key),
+    hasSuperAccess:(key = undefined) => {
+      const scope = currentScope(effectiveNow());
+      return paid(scope) && subscriptionCovers(scope,key);
+    },
     isOwner:() => Boolean(accountApi && !offline && activeAccount?.isOwner),
     getLearnerProgressOwner:() => activeAccount?.progressOwner || (activeAccount ? `legacy:${activeAccount.displayName}` : "guest"),
     getLearnerDisplayName:() => activeAccount?.displayName || "",

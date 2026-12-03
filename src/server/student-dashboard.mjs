@@ -14,6 +14,7 @@ export function renderStudentDashboard({version="", reportsAvailable=true}={}) {
   <a class="brand" href="/students" aria-label="Khutwa Admin home"><span class="brand-mark" data-icon="brand"></span><span class="brand-label"><strong>Khutwa</strong><small>Admin workspace</small></span></a>
   <nav class="navigation" aria-label="Administration">
     <button type="button" class="nav-item" aria-label="Students" data-dashboard-page="students" aria-current="page" aria-controls="student-workspace"><span data-icon="users"></span><span class="nav-label">Students</span></button>
+    <button type="button" class="nav-item" aria-label="Payments" data-dashboard-page="payments" aria-controls="payments-panel"><span data-icon="card"></span><span class="nav-label">Payments</span></button>
     <button type="button" class="nav-item" aria-label="Teachers" data-dashboard-page="teachers" aria-controls="teachers-panel"><span data-icon="teacher"></span><span class="nav-label">Teachers</span></button>
     <button type="button" class="nav-item" aria-label="Question reports" data-dashboard-page="reports" aria-controls="reports-panel"${reportsAvailable ? "" : " hidden"}><span data-icon="flag"></span><span class="nav-label"><span class="nav-label-prefix">Question </span>reports</span></button>
   </nav>
@@ -49,6 +50,7 @@ export function renderStudentDashboard({version="", reportsAvailable=true}={}) {
       <div id="student-list-footer" class="table-footer" hidden><p id="loaded-count"></p><p id="load-status" role="status"></p><button id="load-more" type="button" class="button button-outline" hidden>Load more</button></div>
     </section>
   </div>
+  <section id="payments-panel" class="teacher-workspace" aria-labelledby="page-title" hidden></section>
   <section id="teachers-panel" class="teacher-workspace" data-teacher-workspace aria-labelledby="page-title" hidden></section>
   <section id="reports-panel" class="student-panel" aria-labelledby="report-list-title" hidden>
     <div class="panel-toolbar"><div class="panel-title"><h2 id="report-list-title">Report inbox</h2><span class="panel-count"><span id="report-count">—</span> total</span></div><button id="refresh-reports" type="button" class="button button-outline"><span data-icon="refresh"></span>Refresh</button></div>

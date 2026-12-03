@@ -31,7 +31,7 @@ export function superSubjectPickerMarkup(priceIls, selection = undefined) {
   </section>`;
 }
 
-export function mountSuperSubjectPicker({ dialog, plan, signal, learnerName = '', selection = undefined, getSubscriptionContact = () => null }) {
+export function mountSuperSubjectPicker({ dialog, plan, signal, checkout, learnerName = '', selection = undefined, getSubscriptionContact = () => null }) {
   const picker = dialog.querySelector('[data-super-picker]');
   const layout = dialog.querySelector('.energy-depletion__layout');
   const continueLink = picker.querySelector('[data-super-picker-continue]');
@@ -43,7 +43,7 @@ export function mountSuperSubjectPicker({ dialog, plan, signal, learnerName = ''
     picker.querySelector('[data-super-total]').textContent = subjects.length * plan.priceIls;
     continueLink.setAttribute('aria-disabled', String(!subjects.length));
     continueLink.tabIndex = subjects.length ? 0 : -1;
-    if (subjects.length) continueLink.href = superContactUrl(plan, subjects, learnerName, getSubscriptionContact());
+    if (subjects.length && !getSubscriptionContact()) continueLink.href = superContactUrl(plan, subjects, learnerName, getSubscriptionContact());
     else continueLink.removeAttribute('href');
   };
   const back = () => {
@@ -56,9 +56,20 @@ export function mountSuperSubjectPicker({ dialog, plan, signal, learnerName = ''
   };
   picker.addEventListener('change', update, { signal });
   picker.querySelector('[data-super-picker-back]').addEventListener('click', back, { signal });
+  if (getSubscriptionContact()) {
+    continueLink.setAttribute('role','button');
+    continueLink.addEventListener('keydown',event => {
+      if (['Enter',' '].includes(event.key)) {event.preventDefault();continueLink.click();}
+    },{signal});
+  }
   continueLink.addEventListener('click', event => {
     update();
-    if (continueLink.getAttribute('aria-disabled') === 'true') event.preventDefault();
+    if (continueLink.getAttribute('aria-disabled') === 'true') {event.preventDefault();return;}
+    if (getSubscriptionContact()) {
+      event.preventDefault();
+      const ids = new Set([...picker.querySelectorAll('input:checked')].map(input => input.value));
+      checkout.open(plan,getCourseSubjects(selection).filter(subject => ids.has(subject.id)),continueLink);
+    }
   }, { signal });
   return {
     open() {

@@ -36,10 +36,11 @@ export function createOfflineAccess({ storage, wallNow = Date.now, monotonicNow 
     inspect,
     verify(account, serverTime) {
       if (!Number.isFinite(serverTime)) return false;
-      const expires = [account.accessExpiresAt, account.subscriptionExpiresAt].filter(Boolean)
+      const end = account.subscriptionPeriods ? account.subscriptionFinalExpiresAt : account.subscriptionExpiresAt;
+      const expires = [account.accessExpiresAt, account.accountType === 'subscribed' ? end : null].filter(Boolean)
         .map(value => typeof value === 'number' ? value : Date.parse(value)).filter(Number.isFinite);
       // Persist only the minimal profile; never passwords, cookies or tokens.
-      const profile = Object.fromEntries(['id','username','displayName','accountType','curriculum','path','subscriptionSubjects']
+      const profile = Object.fromEntries(['id','username','displayName','accountType','curriculum','path','subscriptionSubjects','subscriptionPeriods']
         .filter(key => Object.hasOwn(account,key)).map(key => [key,account[key]]));
       anchor = null;
       return save({ version:1, account:profile, verifiedAt:serverTime,

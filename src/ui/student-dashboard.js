@@ -4,6 +4,8 @@ import { superPriceIls } from '../domain/super-prices.js';
 import { mountStudentReports } from './student-dashboard-reports.js';
 import { createTeacherWorkspace } from './student-dashboard-teachers.js';
 
+import { mountPayments } from './student-dashboard-payments.js';
+
 const adminLiquidGlass = false;
 
 document.querySelectorAll('[data-icon]').forEach(element => { element.innerHTML = icon(element.dataset.icon); });
@@ -14,6 +16,7 @@ const dialog = document.querySelector('#student-detail'), detail = document.quer
 const filters = [...document.querySelectorAll('[data-filter]')];
 const sections = {
   students: {panel:document.querySelector('#student-workspace'), title:'Students', description:'Find students, review progress, and manage access.'},
+  payments: {panel:document.querySelector('#payments-panel'), title:'Payments', description:'Review subscription requests, confirm transfers, and grant access.'},
   teachers: {panel:document.querySelector('#teachers-panel'), title:'Teachers', description:'Manage referral links, commissions, and payouts.'},
   reports: {panel:document.querySelector('#reports-panel'), title:'Question reports', description:'Review questions flagged by students.'},
 };
@@ -63,6 +66,7 @@ async function request(url, {signal, body, method = body === undefined ? 'GET' :
 }
 
 const reports = mountStudentReports({request});
+const payments = mountPayments(sections.payments.panel,{request});
 const teachers = createTeacherWorkspace(sections.teachers.panel, {request});
 if (adminLiquidGlass) {
   document.body.dataset.adminGlass = '';
@@ -98,6 +102,7 @@ function selectDashboardPage(page) {
   document.querySelector('#page-description').textContent = sections[page].description;
   openPreview.hidden = page !== 'students';
   if (page === 'reports') reports.open(); else reports.cancel();
+  if (page === 'payments') payments.show(); else payments.hide();
   if (page === 'teachers') teachers.show(); else teachers.hide();
   if (page === 'students' && hasMore) scrollObserver.observe(loadMore);
   else scrollObserver.disconnect();

@@ -1,3 +1,4 @@
+import { publicPeriodFields } from '../domain/subscription-periods.js';
 import { partKey, recalculateQuestionRewards, summarizeParts } from "../domain/subject-progress.js";
 import { getLevelProgress } from "../domain/progression.js";
 import { readSubscriptionSubjects } from "../domain/subscription-access.js";
@@ -34,7 +35,7 @@ export function createStudentDirectory(database) {
       const records = parts.all(id);
       const rewards = recalculateQuestionRewards(new Map(records.map(row => [partKey(row), JSON.parse(row.record)])));
       const {subjectScope,...student} = account;
-      return {...student,subscriptionType:student.accountType,subscriptionSubjects:readSubscriptionSubjects(subjectScope),
+      return {...student,subscriptionType:student.accountType,...publicPeriodFields(subjectScope,readSubscriptionSubjects(subjectScope)),
         ...summary(records),parts:records.map(({record,...key})=>({...key,...rewards.get(partKey(key))}))};
     },
   };

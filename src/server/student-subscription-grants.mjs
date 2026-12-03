@@ -1,4 +1,6 @@
 import { createHash } from 'node:crypto';
+import { readSubscriptionPeriods } from '../domain/subscription-periods.js';
+import { readSubscriptionSubjects } from '../domain/subscription-access.js';
 import { COURSE_SUBJECTS } from '../data/course.js';
 import { superPriceIls } from '../domain/super-prices.js';
 import { referralError, referralId } from './teacher-referral-store.mjs';
@@ -72,6 +74,38 @@ function endDate(grant, now) {
   return end.toISOString();
 }
 
+export function grantScope(account, grant, time, requestedScope) {
+  const {duration,payment,subjects} = grant;
+  const requestedEnd = endDate(grant,time);
+  if (!account || payment === 'access-only' && duration !== 'keep') {
+    return {expiry:requestedEnd,mergedScope:requestedScope};
+  }
+  const previousSubjects = readSubscriptionSubjects(account.subscription_subjects);
+  const previous = account.account_type === 'subscribed'
+    ? readSubscriptionPeriods(account.subscription_subjects) || Object.fromEntries(
+      (previousSubjects ?? ['*']).map(subject => [subject,account.subscription_expires_at])) : {};
+  const periods = payment === 'access-only' ? {} : {...previous};
+  const purchased = subjects ?? [...Object.keys(previous).filter(subject => subject !== '*'),'*'];
+  for (const subject of purchased) {
+    const applicable = [previous[subject],previous['*']].filter(value => value !== undefined);
+    if (duration === 'keep') {
+      periods[subject] = applicable.includes(null) ? null : applicable.sort().at(-1) ?? account.subscription_expires_at;
+    } else if (applicable.includes(null) || duration === 'permanent') {
+      periods[subject] = null;
+    } else {
+      const base = [time,...applicable].sort().at(-1);
+      periods[subject] = duration === 'custom' ? [requestedEnd,base].sort().at(-1) : endDate(grant,base);
+    }
+  }
+  const ends = Object.values(periods);
+  const expiry = ends.includes(null) ? null : ends.sort().at(-1);
+  // Keep existing single-expiry records readable by earlier Worker versions.
+  const mergedScope = ends.every(end => end === expiry)
+    ? Object.hasOwn(periods,'*') ? null : JSON.stringify(Object.keys(periods).sort())
+    : JSON.stringify({version:1,periods});
+  return {expiry,mergedScope};
+}
+
 export function createStudentSubscriptionStore(database, { now = () => new Date().toISOString(), mirrorScope = false } = {}) {
   const query = (sql, ...args) => database.prepare(sql).bind(...args);
   const auth = (ownerId, token, time) => [ownerId,digest(String(token || '')),time];
@@ -108,7 +142,7 @@ export function createStudentSubscriptionStore(database, { now = () => new Date(
     return info(id);
   }
 
-  async function grant(id, ownerId, token, body) {
+  async function grant(id, ownerId, token, body, settlement = null) {
     const data = normalizeGrant(body);
     const fingerprint = digest(JSON.stringify(data));
     const {requestId,version,duration,subjects,payment,amountMinor,teacherId,teacherRateBps} = data;
@@ -132,33 +166,34 @@ export function createStudentSubscriptionStore(database, { now = () => new Date(
     const previous = await receipt();
     if (previous) return previous;
     const time = now();
-    const expiry = endDate(data,time);
+    const account = await query('SELECT account_type,subscription_expires_at,subscription_subjects FROM accounts WHERE id=? AND admin_version=?',id,version).first();
+    const {expiry,mergedScope} = grantScope(account,data,time,scope);
     const keep = Number(duration === 'keep');
     await database.batch([
       query(`INSERT INTO student_subscription_grants
         (request_id,student_id,student_version,actor_id,fingerprint,teacher_id,payment,amount_minor,plan,subjects,expires_at,recorded_at)
-        SELECT ?,a.id,a.admin_version,?,?,?,?,?,?,?,CASE WHEN ?=1 THEN a.subscription_expires_at ELSE ? END,?
+        SELECT ?,a.id,a.admin_version,?,?,?,?,?,?,?,?,?
         FROM accounts a LEFT JOIN teacher_referrals r ON r.student_id=a.id
         LEFT JOIN teacher_referral_removals removed ON removed.student_id=a.id
         WHERE a.id=? AND a.admin_version=? AND a.staff_role IS NULL
           AND (?=0 OR a.account_type='subscribed')
           AND (CASE WHEN removed.student_id IS NULL THEN r.teacher_id END) IS ?
           AND (? IS NULL OR ?=(SELECT t.rate_bps FROM referral_teachers t WHERE t.id=r.teacher_id))
-          AND ${validOwner}
+          AND ${validOwner} AND (${settlement?.guard.sql || '1'})
         ON CONFLICT(request_id) DO NOTHING`,
-        requestId,ownerId,fingerprint,teacherId,payment,amountMinor,plan,scope,keep,expiry,time,
-        id,version,keep,teacherId,teacherRateBps,teacherRateBps,...auth(ownerId,token,time)),
+        requestId,ownerId,fingerprint,teacherId,payment,amountMinor,plan,scope,expiry,time,
+        id,version,keep,teacherId,teacherRateBps,teacherRateBps,...auth(ownerId,token,time),...(settlement?.guard.args || [])),
       query(`UPDATE accounts SET account_type='subscribed',
           subscription_expires_at=(SELECT expires_at FROM student_subscription_grants WHERE request_id=?),
           subscription_subjects=?,admin_version=admin_version+1
         WHERE id=? AND admin_version=? AND EXISTS (SELECT 1 FROM student_subscription_grants
           WHERE request_id=? AND student_id=? AND student_version=? AND actor_id=? AND fingerprint=?)
-        AND ${validOwner} RETURNING id`,requestId,scope,id,version,requestId,id,version,ownerId,fingerprint,...auth(ownerId,token,time)),
+        AND ${validOwner} RETURNING id`,requestId,mergedScope,id,version,requestId,id,version,ownerId,fingerprint,...auth(ownerId,token,time)),
       // The isolated server keeps the per-student progress tables in the same
       // database. The deployed Worker mirrors the scope on its next DO request.
       ...(mirrorScope ? [query(`INSERT INTO account_subscription_scopes(account_id,subjects)
-        SELECT student_id,subjects FROM student_subscription_grants WHERE request_id=? AND changes()=1
-        ON CONFLICT(account_id) DO UPDATE SET subjects=excluded.subjects`,requestId)] : []),
+        SELECT student_id,? FROM student_subscription_grants WHERE request_id=? AND changes()=1
+        ON CONFLICT(account_id) DO UPDATE SET subjects=excluded.subjects`,mergedScope,requestId)] : []),
       query(`INSERT INTO admin_audit(actor_id,student_id,action,details,created_at)
         SELECT actor_id,student_id,'grant',json_object('expiresAt',expires_at,'subscriptionSubjects',json(subjects),
           'payment',payment,'amountMinor',amount_minor,'teacherId',teacher_id,'requestId',request_id),recorded_at
@@ -169,6 +204,7 @@ export function createStudentSubscriptionStore(database, { now = () => new Date(
           CAST((g.amount_minor*t.rate_bps+5000)/10000 AS INTEGER),?,g.recorded_at,g.actor_id
         FROM student_subscription_grants g JOIN referral_teachers t ON t.id=g.teacher_id
         WHERE g.request_id=? AND g.payment='paid' AND changes()=1`,reference,requestId),
+      ...(settlement?.statements || []),
     ]);
     const saved = await receipt();
     if (saved) return saved;

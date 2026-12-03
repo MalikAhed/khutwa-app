@@ -1,3 +1,4 @@
+import { publicPeriodFields } from '../domain/subscription-periods.js';
 import { assertSupportedDatabaseVersion, createDatabaseProgressStore } from "./progress-store.mjs";
 import { createHash, randomBytes, scrypt as scryptCallback, scryptSync, timingSafeEqual } from "node:crypto";
 import { mkdirSync } from "node:fs";
@@ -9,6 +10,7 @@ import { initializeAccountSchema } from "./account-schema.mjs";
 import { createStudentDirectory } from "./student-directory.mjs";
 import { createQuestionFeedbackStore } from "./question-feedback-store.mjs";
 import { createBrowserPolicyStore, sqliteBrowserDatabase } from './browser-policy-store.mjs';
+import { PAYMENT_SCHEMA,createPaymentRequestStore } from './payment-requests.mjs';
 import { TEACHER_REFERRAL_SCHEMA } from './teacher-referral-schema.mjs';
 import { createTeacherReferralStore, isReferralCode, RECORD_REFERRAL_REGISTRATION } from './teacher-referral-store.mjs';
 import { createStudentSubscriptionStore,initializeLocalStudentSubscriptionSchema } from './student-subscription-grants.mjs';
@@ -36,7 +38,7 @@ function publicAccount(row) {
     displayName:row.username,
     accountType:subscribed ? "subscribed" : "free",
     ...(row.account_type === "subscribed" ? {subscriptionExpiresAt:row.subscription_expires_at || null,
-      subscriptionSubjects:readSubscriptionSubjects(row.subscription_subjects)} : {}),
+      ...publicPeriodFields(row.subscription_subjects,readSubscriptionSubjects(row.subscription_subjects))} : {}),
     createdAt:row.created_at,
     isOwner:row.staff_role === "owner",
   };
@@ -67,6 +69,7 @@ export function createAccountStore({ databasePath } = {}) {
     assertSupportedDatabaseVersion(database);
     initializeAccountSchema(database);
     database.exec(TEACHER_REFERRAL_SCHEMA);
+    database.exec(PAYMENT_SCHEMA);
     initializeLocalStudentSubscriptionSchema(database);
     questionFeedback = createQuestionFeedbackStore(database);
     progress = createDatabaseProgressStore(database, { questionFeedback });
@@ -236,13 +239,16 @@ export function createAccountStore({ databasePath } = {}) {
     return publicAccount(findSession.get(tokenDigest(token), new Date().toISOString()));
   }
 
+  const billingDatabase = sqliteBrowserDatabase(database);
+  const studentSubscriptions = createStudentSubscriptionStore(billingDatabase,{mirrorScope:true});
   return Object.freeze({
     progress,
     browserPolicy:createBrowserPolicyStore(sqliteBrowserDatabase(database)),
     questionFeedback,
     students:createStudentDirectory(database),
     teacherReferrals:createTeacherReferralStore(sqliteBrowserDatabase(database)),
-    studentSubscriptions:createStudentSubscriptionStore(sqliteBrowserDatabase(database),{mirrorScope:true}),
+    studentSubscriptions,
+    payments:createPaymentRequestStore(billingDatabase,studentSubscriptions),
     getDataResetId:() => database.prepare("SELECT value FROM app_metadata WHERE key='data_reset_id'").get()?.value || null,
     createAccount,
     ensureDeveloperAccount,

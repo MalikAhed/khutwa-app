@@ -1,3 +1,5 @@
+import { normalizePhone, validateAccountField } from '../domain/account.js';
+import { createStatementStore } from './teacher-statements.mjs';
 import { createHash } from 'node:crypto';
 
 const PAGE_SIZE = 30;
@@ -20,6 +22,14 @@ function requiredText(value, max, label) {
   return value.trim();
 }
 
+function teacherContact(value) {
+  if (value == null || (typeof value === 'string' && !value.trim())) return null;
+  if (typeof value !== 'string' || value.length > 64 || validateAccountField('phone', value)) {
+    throw referralError(422, 'Enter a valid WhatsApp number including the country code.');
+  }
+  return normalizePhone(value);
+}
+
 function integer(value, min, max, message) {
   if (typeof value === 'string' && /^\d+$/.test(value)) value = Number(value);
   if (!Number.isSafeInteger(value) || value < min || value > max) throw referralError(422, message);
@@ -38,10 +48,12 @@ const activeReferral = 'NOT EXISTS (SELECT 1 FROM teacher_referral_removals remo
 const signupReferral = `EXISTS (SELECT 1 FROM referral_registration_sources source
   WHERE source.student_id=r.student_id AND source.teacher_id=r.teacher_id)`;
 const teacherFields = `t.id,t.name,t.code,t.rate_bps AS rateBps,t.active,t.version,t.created_at AS createdAt,
+  (SELECT contact_number FROM teacher_contact_numbers WHERE teacher_id=t.id) AS contactNumber,
   (SELECT COUNT(*) FROM teacher_referrals r WHERE r.teacher_id=t.id AND ${activeReferral}) AS studentCount,
   (SELECT COUNT(*) FROM teacher_referrals r WHERE r.teacher_id=t.id AND ${activeReferral} AND ${signupReferral}) AS signupCount,
   (SELECT COUNT(*) FROM teacher_referral_sales s WHERE s.teacher_id=t.id) AS saleCount,
   COALESCE((SELECT SUM(s.amount_minor) FROM teacher_referral_sales s WHERE s.teacher_id=t.id),0) AS grossMinor,
+  COALESCE((SELECT SUM(s.commission_minor) FROM teacher_referral_sales s WHERE s.teacher_id=t.id),0) AS earnedMinor,
   COALESCE((SELECT SUM(s.commission_minor) FROM teacher_referral_sales s WHERE s.teacher_id=t.id
     AND s.id > COALESCE((SELECT MAX(p.through_sale_id) FROM teacher_referral_payouts p WHERE p.teacher_id=t.id),0)),0) AS owedMinor,
   COALESCE((SELECT SUM(p.amount_minor) FROM teacher_referral_payouts p WHERE p.teacher_id=t.id),0) AS paidMinor,
@@ -56,7 +68,7 @@ const saleFields = `s.id,s.student_id AS studentId,a.username,s.plan,s.amount_mi
 const payoutFields = 'id,amount_minor AS amountMinor,recorded_at AS recordedAt,reference,through_sale_id AS throughSaleId';
 
 function teacherRecord(row) {
-  return row ? { ...row, active:Boolean(row.active) } : null;
+  return row ? { ...row, platformMinor:row.grossMinor - row.earnedMinor, active:Boolean(row.active) } : null;
 }
 
 function page(rows, offset) {
@@ -84,6 +96,7 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
     AND a.access_disabled=0 AND s.token_hash=? AND s.expires_at>?`;
 
   return {
+    statements:createStatementStore(database,now),
     attribution,
     async invitation(code) {
       if (!isReferralCode(code)) throw unavailable();
@@ -136,34 +149,57 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
           (SELECT COUNT(*) FROM teacher_referrals r WHERE ${activeReferral} AND ${signupReferral}) AS signupCount,
           (SELECT COUNT(*) FROM teacher_referral_sales) AS saleCount,
           COALESCE((SELECT SUM(amount_minor) FROM teacher_referral_sales),0) AS grossMinor,
+          COALESCE((SELECT SUM(commission_minor) FROM teacher_referral_sales),0) AS earnedMinor,
           COALESCE((SELECT SUM(commission_minor) FROM teacher_referral_sales),0)
             - COALESCE((SELECT SUM(amount_minor) FROM teacher_referral_payouts),0) AS owedMinor,
           COALESCE((SELECT SUM(amount_minor) FROM teacher_referral_payouts),0) AS paidMinor`).first(),
       ]);
       const { items, nextOffset } = page(rows, offset);
-      return { teachers:items.map(teacherRecord), nextOffset, totals };
+      return { teachers:items.map(teacherRecord), nextOffset,
+        totals:{ ...totals, platformMinor:totals.grossMinor - totals.earnedMinor } };
     },
-    async create({ name, rateBps, requestId }) {
+    async create({ name, rateBps, requestId, contactNumber }) {
+      const phone = teacherContact(contactNumber);
       name = requiredText(name, 100, 'a teacher name');
       rateBps = integer(rateBps, 0, 10000, 'Commission must be between 0% and 100%.');
       if (typeof requestId !== 'string' || !REQUEST_ID.test(requestId)) throw referralError(422, 'Invalid teacher request ID.');
       const code = crypto.randomUUID().replaceAll('-', '');
-      await query(`INSERT INTO referral_teachers (code, request_id, name, rate_bps, created_at)
-        VALUES (?,?,?,?,?) ON CONFLICT(request_id) DO NOTHING`, code, requestId, name, rateBps, now()).run();
+      const insert = query(`INSERT INTO referral_teachers (code, request_id, name, rate_bps, created_at)
+        VALUES (?,?,?,?,?) ON CONFLICT(request_id) DO NOTHING`, code, requestId, name, rateBps, now());
+      if (phone) {
+        await database.batch([insert, query(`INSERT INTO teacher_contact_numbers (teacher_id,contact_number)
+          SELECT id,? FROM referral_teachers WHERE code=?`, phone, code)]);
+      } else await insert.run();
       const row = await query('SELECT id FROM referral_teachers WHERE request_id=?', requestId).first();
       return { teacher:await teacherOrThrow(row.id) };
     },
-    async update(id, { name, rateBps, active, version }) {
+    async update(id, { name, rateBps, active, version, contactNumber }) {
+      const phone = teacherContact(contactNumber);
       name = requiredText(name, 100, 'a teacher name');
       rateBps = integer(rateBps, 0, 10000, 'Commission must be between 0% and 100%.');
       version = referralId(version);
       if (typeof active !== 'boolean') throw referralError(422, 'Choose whether the link is active.');
       // RETURNING identifies our write even if the same values were changed
       // by another request before our follow-up read.
-      const changed = await query(`UPDATE referral_teachers SET name=?,rate_bps=?,active=?,version=version+1
-        WHERE id=? AND version=? RETURNING id`, name, rateBps, Number(active), id, version).first();
+      const update = query(`UPDATE referral_teachers SET name=?,rate_bps=?,active=?,version=version+1
+        WHERE id=? AND version=? RETURNING id`, name, rateBps, Number(active), id, version);
+      let changed;
+      if (contactNumber === undefined) {
+        changed = await update.first();
+      } else {
+        // Guard both mutations with the reviewed version in a single transaction.
+        const contact = phone
+          ? query(`INSERT INTO teacher_contact_numbers (teacher_id,contact_number)
+              SELECT id,? FROM referral_teachers WHERE id=? AND version=?
+              ON CONFLICT(teacher_id) DO UPDATE SET contact_number=excluded.contact_number`, phone,id,version)
+          : query(`DELETE FROM teacher_contact_numbers WHERE teacher_id IN
+              (SELECT id FROM referral_teachers WHERE id=? AND version=?)`, id,version);
+        const [, result] = await database.batch([contact, update]);
+        changed = result.results[0];
+      }
       const teacher = await teacherOrThrow(id);
-      if (!changed && (teacher.version !== version + 1 || teacher.name !== name || teacher.rateBps !== rateBps || teacher.active !== active)) {
+      if (!changed && (teacher.version !== version + 1 || teacher.name !== name || teacher.rateBps !== rateBps || teacher.active !== active
+        || (contactNumber !== undefined && phone !== teacher.contactNumber))) {
         throw referralError(409, 'This teacher changed during editing. Refresh and try again.');
       }
       return { teacher };
@@ -174,7 +210,7 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
       const payoutOffset = offsetOf(params.get('payoutOffset'));
       const search = searchOf(params.get('studentSearch') ?? '');
       const teacher = await teacherOrThrow(id);
-      const [studentRows, saleRows, payoutRows] = await Promise.all([
+      const [studentRows, saleRows, payoutRows, pendingStatement] = await Promise.all([
         all(`SELECT r.student_id AS id,a.username,r.attributed_at AS attributedAt
           FROM teacher_referrals r LEFT JOIN accounts a ON a.id=r.student_id WHERE r.teacher_id=? AND ${activeReferral}
           AND (?='' OR instr(lower(a.username),lower(?))>0 OR CAST(r.student_id AS TEXT)=?)
@@ -183,12 +219,14 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
           WHERE s.teacher_id=? ORDER BY s.id DESC LIMIT ? OFFSET ?`, id, PAGE_SIZE + 1, saleOffset),
         all(`SELECT ${payoutFields} FROM teacher_referral_payouts WHERE teacher_id=? ORDER BY id DESC LIMIT ? OFFSET ?`,
           id, PAGE_SIZE + 1, payoutOffset),
+        query(`SELECT MIN(m.month) AS month FROM teacher_monthly_statements m WHERE m.teacher_id=?
+          AND NOT EXISTS(SELECT 1 FROM teacher_referral_payouts p WHERE p.teacher_id=m.teacher_id AND p.through_sale_id=m.through_sale_id)`, id).first(),
       ]);
       const { items:students, nextOffset:nextStudentOffset } = page(studentRows, studentOffset);
       const { items:sales, nextOffset:nextSaleOffset } = page(saleRows, saleOffset);
       const { items:payouts, nextOffset:nextPayoutOffset } = page(payoutRows, payoutOffset);
       return { teacher, students, nextStudentOffset, sales, nextSaleOffset, payouts, nextPayoutOffset,
-        payoutThroughSaleId:teacher.payoutThroughSaleId };
+        pendingStatementMonth:pendingStatement.month, payoutThroughSaleId:teacher.payoutThroughSaleId };
     },
     async recordSale(id, ownerId, { studentId, plan, amountMinor, paymentReference }) {
       studentId = referralId(studentId);
@@ -212,23 +250,33 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
       }
       return { sale };
     },
-    async recordPayout(id, ownerId, { throughSaleId, amountMinor, reference }) {
+    async recordPayout(id, ownerId, { throughSaleId, amountMinor, reference, reviewedBalance = false, month = null }) {
       throughSaleId = referralId(throughSaleId);
       amountMinor = integer(amountMinor, 1, Number.MAX_SAFE_INTEGER, 'Enter a valid payout amount.');
       reference = requiredText(reference, 120, 'a payout reference');
-      // A payout settles one immutable range of commission-bearing sales. The
-      // aggregate and insert are atomic and reject a stale payout review.
+      if (typeof reviewedBalance !== 'boolean') throw referralError(422, 'Invalid payout balance scope.');
+      if (month !== null && (typeof month !== 'string' || !/^20\d\d-(0[1-9]|1[0-2])$/.test(month))) throw referralError(422,'Choose a valid statement month.');
+      // Older clients require the current full balance. Both scopes verify
+      // the range and amount atomically so competing payouts cannot reuse it.
       await query(`WITH previous AS (
           SELECT COALESCE(MAX(through_sale_id),0) AS last_id FROM teacher_referral_payouts WHERE teacher_id=?
         ), balance AS (
           SELECT COALESCE(MAX(s.id),0) AS through_id,COALESCE(SUM(s.commission_minor),0) AS amount
-          FROM teacher_referral_sales s,previous p WHERE s.teacher_id=? AND s.id>p.last_id AND s.commission_minor>0
+          FROM teacher_referral_sales s,previous p WHERE s.teacher_id=?
+            AND s.id>p.last_id AND (?=0 OR s.id<=?) AND s.commission_minor>0
         ) INSERT INTO teacher_referral_payouts
           (teacher_id,after_sale_id,through_sale_id,amount_minor,reference,recorded_at,recorded_by)
           SELECT ?,p.last_id,b.through_id,b.amount,?,?,? FROM previous p,balance b
-          WHERE b.through_id=? AND b.amount=? ON CONFLICT(teacher_id,reference) DO NOTHING`,
-        id, id, id, reference, now(), ownerId, throughSaleId, amountMinor).run();
-      const payout = await query(`SELECT ${payoutFields} FROM teacher_referral_payouts WHERE teacher_id=? AND reference=?`, id, reference).first();
+          WHERE b.through_id=? AND b.amount=? AND (
+            (? IS NULL AND NOT EXISTS (SELECT 1 FROM teacher_monthly_statements m WHERE m.teacher_id=?
+              AND m.through_sale_id>p.last_id AND m.after_sale_id<b.through_id))
+            OR EXISTS (SELECT 1 FROM teacher_monthly_statements m WHERE m.teacher_id=? AND m.month=?
+              AND m.after_sale_id=p.last_id AND m.through_sale_id=b.through_id AND m.amount_minor=b.amount)
+          ) ON CONFLICT(teacher_id,reference) DO NOTHING`,
+        id, id, Number(reviewedBalance), throughSaleId, id, reference, now(), ownerId, throughSaleId, amountMinor, month, id, id, month).run();
+      const payout = await query(`SELECT ${payoutFields} FROM teacher_referral_payouts WHERE teacher_id=? AND reference=?
+        AND (? IS NULL OR EXISTS (SELECT 1 FROM teacher_monthly_statements m WHERE m.teacher_id=teacher_referral_payouts.teacher_id
+          AND m.through_sale_id=teacher_referral_payouts.through_sale_id AND m.month=?))`, id, reference, month, month).first();
       if (!payout || payout.throughSaleId !== throughSaleId || payout.amountMinor !== amountMinor) {
         throw referralError(409, 'The balance changed or this payout reference is already in use. Refresh and review the balance.');
       }

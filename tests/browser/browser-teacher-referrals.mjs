@@ -28,12 +28,22 @@ try {
   await admin.goto(`${base}/students`);
   assert.equal(await admin.locator('html').getAttribute('lang'), 'en');
   await admin.locator('[data-dashboard-page="teachers"]').click();
+  const statementsPanel = admin.locator('[data-statements]');
+  await statementsPanel.getByRole('button',{name:'Review month'}).click();
+  await statementsPanel.getByText(/Preview.*0 teachers/s).waitFor();
+  await statementsPanel.getByRole('button',{name:'Prepare statements'}).click();
+  await statementsPanel.getByText(/Prepared.*0 teachers/s).waitFor();
+  for (const width of [390,1440]) {
+    await admin.setViewportSize({width,height:900});
+    assert.ok(await statementsPanel.evaluate(panel => panel.scrollWidth <= panel.clientWidth));
+  }
   for (const label of ['Linked students', 'New signups', 'Paid sales']) {
     await admin.locator('dt').filter({ hasText:label }).waitFor();
   }
   await admin.getByRole('button', { name:'Add teacher' }).click();
   const editor = admin.locator('[data-teacher-dialog="teacher-editor"]');
   await editor.getByLabel('Teacher name').fill('Ms. Casey');
+  await editor.getByLabel('WhatsApp number').fill('0599123456');
   await editor.getByLabel('Commission (%)').fill('12.5');
   await editor.getByRole('button', { name:'Create link' }).click();
   const details = admin.locator('[data-teacher-dialog="teacher-details"]');
@@ -43,6 +53,13 @@ try {
   const code = invite.searchParams.get('ref');
   assert.match(code, /^[a-f0-9]{32}$/);
   assert.equal(invite.origin, base);
+  assert.equal(invite.search, `?ref=${code}`);
+  const chatLink = details.getByRole('link', {name:'WhatsApp Ms. Casey'});
+  for (const width of [390,1440]) {
+    await admin.setViewportSize({width,height:900});
+    assert.equal(await chatLink.getAttribute('href'),'https://wa.me/970599123456');
+    await chatLink.click({trial:true});
+  }
 
   const { teacher:alternate } = await store.create({ name:'Ms. Taylor', rateBps:1250, requestId:crypto.randomUUID() });
   const { teacher:inactive } = await store.create({ name:'Ms. Morgan', rateBps:1250, requestId:crypto.randomUUID() });
@@ -140,19 +157,30 @@ try {
   assert.equal(totals.signupCount, 0);
   assert.equal(totals.saleCount, 0);
 
+  const inbox = await ownerBrowser.newPage();
+  await inbox.goto(base + '/students?tab=payments');
+  await inbox.getByText('No open payment requests.').waitFor();
   const offer = learner.locator('[data-super-referral-offer]');
   await offer.click();
   const assertHandoff = async selector => {
-    const popup = learnerBrowser.waitForEvent('page');
     await learner.locator(selector).click();
+    await learner.locator('[data-checkout-provider]').selectOption('bank');
+    const popup = learnerBrowser.waitForEvent('page');
+    const saved = learner.waitForResponse(response => response.url() === base + '/api/payment-requests' && response.request().method() === 'POST');
+    await learner.locator('[data-checkout-save]').click();
+    const response = await saved;
+    assert.ok(response.ok(), 'checkout saves the signed-in student’s request');
+    const record = await response.json();
     const chat = await popup;
     try {
       await chat.waitForURL('https://wa.me/**');
       const message = new URL(chat.url()).searchParams.get('text');
+      assert.ok(message.includes(record.orderCode ?? record.requestId));
       assert.ok(message.includes(`معرّف الحساب: ${student.id}`));
       assert.ok(message.includes(`رمز إحالة المعلّم: ${code}`));
     } finally { await chat.close(); }
     await learner.bringToFront();
+    return record;
   };
   await assertHandoff('[data-super-subscribe]');
   await learner.reload();
@@ -160,7 +188,10 @@ try {
   await learner.locator('input[value="one-subject"]').check();
   await learner.locator('[data-super-choose-subjects]').click();
   await learner.locator('[name="super-subject"]').first().check();
-  await assertHandoff('[data-super-picker-continue]');
+  const selectedOrder = await assertHandoff('[data-super-picker-continue]');
+  await inbox.bringToFront();
+  const orderRow = inbox.locator(`[data-request-id="${selectedOrder.requestId}"]`);
+  await orderRow.waitFor({timeout:35000});
   await openInvite(alternateInvite);
   await teacherVisible('Ms. Casey');
   assert.equal(await confirm.isVisible(), false);
@@ -230,11 +261,48 @@ try {
   await editor.getByRole('button', { name:'Record sale' }).click();
   await details.getByText('Sale recorded.').waitFor();
   assert.match(await details.getByRole('table', { name:'Subscription sales' }).innerText(), /12\.50/);
+  const displayedMoney = async (area, label) =>
+    area.locator('dt').filter({ hasText:new RegExp(`^${label}$`) }).evaluate(term => term.nextElementSibling.textContent);
+  for (const [label, amount] of [['Gross sales', '100.00'], ['Lifetime teacher earnings', '12.50'],
+    ['Lifetime platform share', '87.50'], ['Payable now', '12.50']]) {
+    assert.ok((await displayedMoney(details, label)).includes(amount));
+    assert.ok((await displayedMoney(admin.locator('[data-teacher-totals]'), label)).includes(amount));
+  }
   await details.getByRole('button', { name:'Record payout' }).click();
   await editor.getByLabel('Transfer reference').fill('confirmed-teacher-transfer');
+  for (const width of [1440, 390]) {
+    await admin.setViewportSize({ width, height:900 });
+    assert.ok(await editor.evaluate(dialog => dialog.scrollWidth <= dialog.clientWidth));
+  }
+  const payoutRoute = '**/api/owner/teachers/*/payouts';
+  let payoutRequests = 0;
+  await admin.route(payoutRoute, async route => {
+    payoutRequests++;
+    const body = route.request().postDataJSON();
+    assert.equal(body.amountMinor, 1250);
+    assert.equal(body.reference, 'confirmed-teacher-transfer');
+    assert.equal(body.reviewedBalance, true);
+    const response = await route.fetch();
+    assert.ok(response.ok());
+    if (payoutRequests === 1) await route.abort();
+    else await route.fulfill({response});
+  });
+  await editor.getByRole('button', { name:'Record payout' }).click();
+  assert.equal(payoutRequests, 0);
+  await editor.getByLabel('I have paid this amount to the teacher.').check();
+  await editor.getByRole('button', { name:'Record payout' }).click();
+  await editor.getByText(/Try again with the same transfer reference/).waitFor();
   await editor.getByRole('button', { name:'Record payout' }).click();
   await details.getByText('Payout recorded.').waitFor();
+  await admin.unroute(payoutRoute);
+  assert.equal(payoutRequests, 2);
   assert.match(await details.getByRole('table', { name:'Teacher payouts' }).innerText(), /confirmed-teacher-transfer/);
+  assert.equal(await details.getByRole('table', { name:'Teacher payouts' }).locator('tbody tr').count(), 1);
+  for (const [label, amount] of [['Lifetime teacher earnings', '12.50'], ['Lifetime platform share', '87.50'],
+    ['Commission paid', '12.50'], ['Payable now', '0.00']]) {
+    assert.ok((await displayedMoney(details, label)).includes(amount));
+  }
+  assert.equal(await details.getByRole('button', {name:'Record payout'}).isVisible(), false);
 
   for (const width of [1440, 390]) {
     await admin.setViewportSize({ width, height:900 });
@@ -257,7 +325,10 @@ try {
   }
   await form.getByLabel('Selected subjects').check();
   const choices = form.locator('[name="subscriptionSubjects"]');
-  await choices.first().check();
+  const existingSubject = await choices.evaluateAll((inputs, purchased) =>
+    inputs.map(input => input.value).find(subject => !purchased.includes(subject)), selectedOrder.subscriptionSubjects);
+  assert.ok(existingSubject);
+  await form.locator(`[name="subscriptionSubjects"][value="${existingSubject}"]`).check();
   assert.equal(await form.getByLabel('Amount received (ILS)').inputValue(),'15.00');
   await payment.selectOption('free');
   assert.equal(await form.getByLabel('Amount received (ILS)').isVisible(),false);
@@ -281,7 +352,7 @@ try {
   await admin.getByRole('button',{name:'View Ms. Casey'}).click();
   await details.getByRole('button',{name:/Paid sales/}).click();
   assert.match(await details.getByRole('table',{name:'Subscription sales'}).innerText(),/12\.40.*1\.55/s);
-  assert.match(await details.innerText(),/Commission owed\s+₪?\s*1\.55/);
+  assert.ok((await displayedMoney(details, 'Payable now')).includes('1.55'));
   await details.getByRole('button',{name:'Remove teacher'}).click();
   await editor.getByText(/Existing referrals, sales, commissions, and payouts are kept/).waitFor();
   assert.equal(await editor.getByRole('button',{name:'Cancel'}).evaluate(button => button === document.activeElement), true);
@@ -309,6 +380,29 @@ try {
   await details.getByRole('button',{name:'Close'}).click();
   await admin.getByRole('button',{name:'Active teachers',exact:true}).click();
   await admin.getByRole('button',{name:'View Ms. Casey'}).waitFor();
+
+  const previousAccess = await app.accountStore.authenticate(student.username,'Student123');
+  await orderRow.click();
+  const verify = inbox.locator('[data-payment-verify]');
+  await verify.getByLabel('Transaction reference').fill('verified-transfer-42');
+  await verify.getByRole('button', {name:'Approve payment and grant access'}).click();
+  const reply = inbox.locator('[data-payment-reply]');
+  await reply.waitFor();
+  assert.ok((await reply.inputValue()).includes(selectedOrder.orderCode ?? selectedOrder.requestId));
+  const replyLink = inbox.locator('[data-send-reply]');
+  assert.equal(await replyLink.isVisible(), false);
+  await inbox.locator('[data-reply-form] input[name=phone]').fill('+970599000123');
+  const draft = new URL(await replyLink.getAttribute('href'));
+  assert.equal(draft.origin, 'https://wa.me');
+  assert.equal(draft.pathname, '/970599000123');
+  assert.equal(draft.searchParams.get('text'), await reply.inputValue());
+  await inbox.getByRole('button', {name:'Receipt history'}).click();
+  await orderRow.click();
+  await inbox.locator('[data-payment-detail]').getByText('verified-transfer-42').waitFor();
+  assert.equal(await verify.count(), 0);
+  const purchasedAccess = await app.accountStore.authenticate(student.username,'Student123');
+  assert.deepEqual(purchasedAccess.subscriptionSubjects.slice().sort(),[existingSubject,...selectedOrder.subscriptionSubjects].sort());
+  assert.equal(purchasedAccess.subscriptionPeriods[existingSubject],previousAccess.subscriptionExpiresAt);
 
   console.log('Teacher referral browser flow passed with separate student and owner sessions.');
 } finally {

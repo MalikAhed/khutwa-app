@@ -1,4 +1,5 @@
-import { handleTeacherReferralApi,isTeacherReferralPath,STUDENT_DETAIL_ROUTE } from './teacher-referral-api.mjs';
+import {createPaymentRequestStore} from './payment-requests.mjs';
+import { handleTeacherReferralApi,isPaymentPath,isTeacherReferralPath,STUDENT_DETAIL_ROUTE } from './teacher-referral-api.mjs';
 import { createTeacherReferralStore, referralError } from './teacher-referral-store.mjs';
 import { createStudentSubscriptionStore } from './student-subscription-grants.mjs';
 import { getSessionToken } from './auth-api.mjs';
@@ -34,12 +35,13 @@ async function readBody(request) {
 
 // Reuse the current Worker for authentication and leave unrelated routes and
 // Durable Objects with their existing owners. The new tables live in ACCOUNTS.
-export function withTeacherReferrals(original) {
+export function withTeacherReferrals(original, {paymentsOnly=false} = {}) {
   return {
     ...original,
     async fetch(request, env, ctx) {
       const url = new URL(request.url);
       const profile = request.method === 'GET' && url.pathname.match(STUDENT_DETAIL_ROUTE);
+      if (paymentsOnly && !url.pathname.startsWith('/api/owner/teachers') && !isPaymentPath(url.pathname) && !/^\/api\/owner\/students\/[1-9]\d*\/subscription$/.test(url.pathname)) return original.fetch(request,env,ctx);
       if (!profile && !isTeacherReferralPath(url.pathname)) return original.fetch(request, env, ctx);
       const headers = { 'Cache-Control':'no-store', 'X-Content-Type-Options':'nosniff' };
       try {
@@ -55,7 +57,7 @@ export function withTeacherReferrals(original) {
           return Response.json({...student,subscriptionBilling},{headers:profileHeaders});
         }
         const result = await handleTeacherReferralApi({ url, method:request.method, crossSite:rejectOrigin(request, url),
-          store:createTeacherReferralStore(env.ACCOUNTS), subscriptions, readBody:() => readBody(request),
+          store:createTeacherReferralStore(env.ACCOUNTS), subscriptions, payments:createPaymentRequestStore(env.ACCOUNTS,subscriptions), readBody:() => readBody(request),
           sessionToken:getSessionToken({headers:{cookie:request.headers.get('Cookie') || ''}}),
           async getAccount() {
             const sessionHeaders = new Headers(request.headers);

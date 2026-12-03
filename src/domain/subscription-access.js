@@ -1,3 +1,4 @@
+import { currentPeriodSubjects, readSubscriptionPeriods } from './subscription-periods.js';
 import { COURSE_SUBJECTS } from '../data/course.js';
 import { getSubjectRoadmap } from '../data/subject-roadmaps.js';
 import { isOutsideGazaMath2Lesson, OUTSIDE_GAZA_MATH_1, OUTSIDE_GAZA_MATH_2, sharedMathSubject } from '../data/lessons/outside-gaza/math-roadmaps.js';
@@ -12,7 +13,9 @@ export function normalizeSubscriptionSubjects(value) {
   return [...new Set(value)];
 }
 
-export function readSubscriptionSubjects(value) {
+export function readSubscriptionSubjects(value, now = Date.now()) {
+  const periods = readSubscriptionPeriods(value);
+  if (periods) return currentPeriodSubjects(periods,now);
   try { return normalizeSubscriptionSubjects(typeof value === 'string' ? JSON.parse(value) : value); }
   catch { return []; } // Invalid stored scope never grants all-subject access.
 }

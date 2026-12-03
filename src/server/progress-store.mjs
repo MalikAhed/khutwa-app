@@ -130,7 +130,7 @@ export function createDatabaseProgressStore(database, { questionFeedback, now = 
       // progress object receives the subscription scope through its mirror.
       const scope = Object.hasOwn(account,'subscription_subjects')
         ? account.subscription_subjects : subscriptionScope.get(accountId)?.subjects;
-      subscribed = subscriptionCovers(readSubscriptionSubjects(scope),key);
+      subscribed = subscriptionCovers(readSubscriptionSubjects(scope,now()),key);
     }
     const reward = gemRewards.get(accountId);
     return resourceSnapshot({ ...saved, ...navigationBalance(accountId),

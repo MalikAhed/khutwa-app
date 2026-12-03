@@ -567,7 +567,7 @@ input[type="radio"], input[type="checkbox"] { flex: none; width: 17px; height: 1
   .brand-mark .icon { width: 20px; height: 20px; }
   .brand strong { font-size: 17px; }
   .brand small { font-size: 10px; }
-  .navigation { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+  .navigation { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; }
   .nav-item { width: auto; gap: 6px; padding: 4px 6px; font-size: 12px; }
   .nav-item .icon { width: 17px; height: 17px; }
   .home-link { margin: 0; }
@@ -654,3 +654,17 @@ input[type="radio"], input[type="checkbox"] { flex: none; width: 17px; height: 1
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
+
+#payments-panel { display: grid; gap: 18px; }
+#payments-panel[hidden], #payments-panel [hidden] { display: none; }
+#payments-panel form, #payments-panel label { display: grid; gap: 8px; }
+#payments-panel form { margin-block: 14px; }
+#payments-panel :is(input,textarea) { min-width: 0; padding: 9px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+#payments-panel textarea { width: 100%; min-height: 9em; }
+#payments-panel [data-reply-form] { margin-top: 16px; }
+#payments-panel [aria-pressed=true] { color: var(--blue); background: var(--blue-soft); }
+.payment-row { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; text-align: start; cursor: pointer; color: inherit; }
+.payment-row small { display: block; margin-top: 4px; color: var(--muted); }
+.payment-facts { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit,minmax(min(180px,100%),1fr)); }
+.payment-facts dt { color: var(--muted); }
+.payment-facts dd { margin: 4px 0 0; overflow-wrap: anywhere; }

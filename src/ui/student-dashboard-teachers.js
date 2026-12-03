@@ -1,3 +1,5 @@
+import { validateAccountField } from '../domain/account.js';
+import { mountTeacherStatements } from './student-dashboard-statements.js';
 import { escapeHtml as esc } from '../lib/dom.js';
 import { icon } from './student-dashboard-view.js';
 
@@ -8,7 +10,7 @@ const percent = new Intl.NumberFormat('en', {style:'percent', maximumFractionDig
 const dates = new Intl.DateTimeFormat('en', {dateStyle:'medium', timeZone:'Asia/Hebron'});
 const referralUnavailable = 'Add teacher is unavailable until the referral service is published on this server.';
 const endpointMissing = error => [404, 405, 501].includes(error.status);
-const money = amount => currency.format(amount / 100);
+const money = amount => Number.isSafeInteger(amount) ? currency.format(amount / 100) : '—';
 const rate = basisPoints => percent.format(basisPoints / 10000);
 const date = value => Number.isFinite(Date.parse(value)) ? dates.format(new Date(value)) : '—';
 const count = value => Number.isSafeInteger(value) ? numbers.format(value) : '—';
@@ -29,13 +31,25 @@ function facts(items, className) {
   return `<dl class="${className}">${items.map(([label,value,glyph]) => `<div>${glyph ? `<span class="teacher-fact-icon">${icon(glyph)}</span>` : ''}<dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl>`;
 }
 
+function earningsFacts(totals, className, additionalFacts = []) {
+  const earned = totals?.earnedMinor ?? (totals ? totals.paidMinor + totals.owedMinor : null);
+  return facts([
+    ['Gross sales', money(totals?.grossMinor)],
+    ['Lifetime teacher earnings', money(earned)],
+    ['Lifetime platform share', money(totals?.platformMinor ?? (totals ? totals.grossMinor - earned : null))],
+    ['Commission paid', money(totals?.paidMinor)],
+    ['Payable now', money(totals?.owedMinor)],
+    ...additionalFacts,
+  ], className);
+}
+
 function workspaceTotals(totals) {
-  return `${facts([
+  return `${earningsFacts(totals, 'teacher-facts teacher-workspace-facts')}
+    ${facts([
     ['Teachers', totals ? count(totals.teacherCount) : '—', 'teacher'],
     ['Linked students', count(totals?.studentCount), 'users'],
     ['New signups', count(totals?.signupCount), 'teacher'],
     ['Paid sales', count(totals?.saleCount), 'card'],
-    ['Commission owed', totals ? money(totals.owedMinor) : '—', 'card'],
   ], 'teacher-facts teacher-workspace-facts')}
     ${Number.isSafeInteger(totals?.signupCount)
       ? '<p class="teacher-hint teacher-signup-hint">New signups count accounts created with a referral link and still linked to that teacher. Tracking starts with the confirmation rollout.</p>'
@@ -61,12 +75,17 @@ function empty(title, message, glyph = 'users') {
   return `<div class="teacher-empty">${icon(glyph)}<h3>${title}</h3><p>${message}</p></div>`;
 }
 
+function contactLink(teacher) {
+  if (!/^\+[1-9]\d{6,14}$/.test(teacher.contactNumber)) return '';
+  return `<a class="button button-outline" href="https://wa.me/${teacher.contactNumber.slice(1)}" target="_blank" rel="noopener noreferrer">WhatsApp <bdi>${esc(teacher.name)}</bdi></a>`;
+}
+
 function teacherDirectory(teachers) {
-  return table(['Teacher', 'Status', 'Rate', 'Linked students', 'New signups', 'Paid sales', 'Owed', ''], teachers.map(teacher => [
+  return table(['Teacher', 'Status', 'Rate', 'Linked students', 'New signups', 'Paid sales', 'Payable now', ''], teachers.map(teacher => [
     person(teacher.name), statusBadge(teacher.active), rate(teacher.rateBps), count(teacher.studentCount),
     count(teacher.signupCount), count(teacher.saleCount),
     `<strong>${money(teacher.owedMinor)}</strong>`,
-    action('View', 'open', 'soft', `data-id="${esc(teacher.id)}" aria-label="View ${esc(teacher.name)}"`),
+    action('View', 'open', 'soft', `data-id="${esc(teacher.id)}" aria-label="View ${esc(teacher.name)}"`) + contactLink(teacher),
   ]), 'Teachers', 'teacher-directory');
 }
 
@@ -113,16 +132,16 @@ function dialogMarkup(id, label = '') {
 
 function detailHeader(data) {
   const {teacher} = data;
-  return `<div class="teacher-detail-actions">${statusBadge(teacher.active)}<span>${rate(teacher.rateBps)} commission</span><div>${action('Edit teacher', 'edit')}${teacher.active ? action('Remove teacher', 'remove', 'danger') : action('Reactivate teacher', 'reactivate')}</div></div>
+  return `<div class="teacher-detail-actions">${statusBadge(teacher.active)}<span>${rate(teacher.rateBps)} commission</span><div>${contactLink(teacher)}${action('Edit teacher', 'edit')}${teacher.active ? action('Remove teacher', 'remove', 'danger') : action('Reactivate teacher', 'reactivate')}</div></div>
     <div class="teacher-share">
       <label><span>Referral link</span><input data-referral-link readonly value="${esc(referralLink(teacher.code))}"></label>
       ${action('Copy link', 'copy')}
       ${teacher.active ? '' : '<p class="teacher-hint">This link is inactive. Existing students and commissions stay on this record.</p>'}
     </div>
-    ${facts([['New signups through this link',count(teacher.signupCount)],['Sales revenue',money(teacher.grossMinor)],['Commission owed',money(teacher.owedMinor)],['Commission paid',money(teacher.paidMinor)]], 'teacher-facts teacher-detail-facts')}
+    ${earningsFacts(teacher, 'teacher-facts teacher-detail-facts', [['New signups through this link', count(teacher.signupCount)]])}
     <div class="teacher-record-nav"><div class="teacher-segments" role="group" aria-label="Referral records">
         ${sections.map(item => `<button type="button" data-teacher-action="tab" data-section="${item.key}" aria-pressed="false">${item.label}${item.countKey ? ` <span>${count(teacher[item.countKey])}</span>` : ''}</button>`).join('')}
-      </div>${data.payoutThroughSaleId != null && teacher.owedMinor > 0 ? action('Record payout', 'payout', 'primary') : ''}</div>
+      </div>${data.pendingStatementMonth ? `<span>Record the ${esc(data.pendingStatementMonth)} transfer in Monthly teacher statements.</span>` : data.payoutThroughSaleId != null && teacher.owedMinor > 0 ? action('Record payout', 'payout', 'primary') : ''}</div>
     <div data-teacher-records></div><div class="teacher-footer">${action('Load more', 'more-records', 'outline', 'hidden')}</div>`;
 }
 
@@ -139,10 +158,12 @@ function formContents(mode, teacher, student) {
     <label>Amount received (ILS)<input type="number" inputmode="decimal" name="amount" min="0.01" max="1000000" step="0.01" placeholder="0.00" required></label>
     <label>Payment reference<input name="reference" maxlength="120" required><small>Use a unique receipt or transfer reference for this payment.</small></label>`;
 
-  if (mode === 'payout') return `<p class="teacher-hint">Record the <strong>${money(teacher.owedMinor)}</strong> you have already paid to <strong dir="auto">${esc(teacher.name)}</strong>. This settles their current outstanding balance.</p>
-    <label>Transfer reference<input name="reference" maxlength="120" required><small>Use a receipt or an internal reference for this payout.</small></label>`;
+  if (mode === 'payout') return `<p class="teacher-hint" id="teacher-payout-description">Record <strong>${money(teacher.owedMinor)}</strong> in commission for <strong dir="auto">${esc(teacher.name)}</strong>. Send the money separately before recording the transfer. This settles the commission included in this balance. New sales will be payable separately.</p>
+    <label>Transfer reference<input name="reference" maxlength="120" required><small>Use the receipt or a unique internal reference for this transfer.</small></label>
+    <label class="teacher-transfer-confirmation"><input type="checkbox" name="transferred" required><span>I have paid this amount to the teacher.</span></label>`;
 
   return `<label>Teacher name<input name="name" maxlength="100" value="${esc(teacher?.name)}" dir="auto" required></label>
+    <label>WhatsApp number (optional)<input type="tel" name="contactNumber" value="${esc(teacher?.contactNumber)}" maxlength="64" dir="ltr" placeholder="+970…" autocomplete="off"></label>
     <div class="teacher-rate-field">
       <label for="teacher-rate">Commission (%)</label>
       <div class="teacher-rate-input"><input id="teacher-rate" type="text" inputmode="decimal" name="rate" value="${teacher ? teacher.rateBps / 100 : ''}" placeholder="15 or 12.5" aria-describedby="teacher-rate-hint teacher-rate-error" required><span aria-hidden="true">%</span></div>
@@ -173,9 +194,10 @@ export function createTeacherWorkspace(root, {request}) {
       </div>
       <p id="teacher-directory-status" class="teacher-status" data-teacher-status role="status"></p><div data-teacher-list></div>
       <div class="teacher-footer">${action('Load more teachers', 'more', 'outline', 'hidden')}</div>
-    </section>${dialogMarkup('teacher-details', 'Teacher details')}${dialogMarkup('teacher-editor')}`;
+    </section><section class="teacher-panel" data-statements></section>${dialogMarkup('teacher-details', 'Teacher details')}${dialogMarkup('teacher-editor')}`;
 
   const find = selector => root.querySelector(selector);
+  mountTeacherStatements(find('[data-statements]'), request, () => void loadList());
   const list = find('[data-teacher-list]');
   const totals = find('[data-teacher-totals]');
   const listStatus = find('.teacher-panel [data-teacher-status]');
@@ -323,6 +345,7 @@ export function createTeacherWorkspace(root, {request}) {
     const submit = {create:'Create link', edit:'Save changes'};
     editor.querySelector('h2').textContent = labels[mode];
     if (statusChange) editor.setAttribute('aria-describedby', 'teacher-status-change-description');
+    else if (mode === 'payout') editor.setAttribute('aria-describedby', 'teacher-payout-description');
     else editor.removeAttribute('aria-describedby');
     editorStatus.textContent = '';
     editorBody.innerHTML = `<form class="teacher-edit-form" data-teacher-form="${mode}"><fieldset>
@@ -337,12 +360,17 @@ export function createTeacherWorkspace(root, {request}) {
     if (saving || !editing) return;
     const {mode, student, requestId, teacher, payoutThroughSaleId} = editing;
     const statusChange = mode === 'remove' || mode === 'reactivate';
-    if (Object.values(values).some(value => !value)) {
+    if (Object.entries(values).some(([key, value]) => key !== 'contactNumber' && !value)) {
       editorStatus.textContent = 'Complete all required fields.';
       return;
     }
     let rateBps;
     if (mode === 'create' || mode === 'edit') {
+      if (values.contactNumber && validateAccountField('phone', values.contactNumber)) {
+        editorStatus.textContent = 'Enter a valid WhatsApp number including the country code.';
+        form.elements.namedItem('contactNumber').focus();
+        return;
+      }
       const typedRate = values.rate.replace(/\s*%$/, '').replace(',', '.');
       const rate = Number(typedRate);
       if (!/^(?:\d+(?:\.\d{0,2})?|\.\d{1,2})$/.test(typedRate) || rate > 100) {
@@ -356,15 +384,15 @@ export function createTeacherWorkspace(root, {request}) {
       }
       rateBps = Math.round(rate * 100);
     }
-    const editBody = {name:values.name ?? teacher?.name, rateBps:rateBps ?? teacher?.rateBps,
+    const editBody = {contactNumber:values.contactNumber, name:values.name ?? teacher?.name, rateBps:rateBps ?? teacher?.rateBps,
       active:mode === 'reactivate' || (mode !== 'remove' && teacher?.active), version:teacher?.version};
     const config = {
-      create:{url:endpoint, body:{name:values.name, rateBps, requestId}, message:'Teacher added.'},
+      create:{url:endpoint, body:{name:values.name, rateBps, requestId, contactNumber:values.contactNumber}, message:'Teacher added.'},
       edit:{url:teacherPath(teacher?.id), method:'PATCH', body:editBody, message:'Teacher updated.'},
       remove:{url:teacherPath(teacher?.id), method:'PATCH', body:editBody, message:'Teacher removed from the active roster.'},
       reactivate:{url:teacherPath(teacher?.id), method:'PATCH', body:editBody, message:'Teacher returned to the active roster.'},
       sale:{url:`${teacherPath(teacher?.id)}/sales`, body:{studentId:student?.id, plan:values.plan, amountMinor:Math.round(Number(values.amount) * 100), paymentReference:values.reference}, message:'Sale recorded.'},
-      payout:{url:`${teacherPath(teacher?.id)}/payouts`, body:{throughSaleId:payoutThroughSaleId, amountMinor:teacher?.owedMinor, reference:values.reference}, message:'Payout recorded.'},
+      payout:{url:`${teacherPath(teacher?.id)}/payouts`, body:{throughSaleId:payoutThroughSaleId, amountMinor:teacher?.owedMinor, reference:values.reference, reviewedBalance:true}, message:'Payout recorded.'},
     }[mode];
     saving = true;
     const fieldset = form.querySelector('fieldset');
@@ -391,6 +419,10 @@ export function createTeacherWorkspace(root, {request}) {
         if (mode === 'sale') section = 'sales';
         if (mode === 'payout') section = 'payouts';
         if (await loadDetails()) detailStatus.textContent = config.message;
+        else if (mode === 'payout' && details.open) {
+          detailStatus.textContent = 'Payout recorded. Refresh the balance to see the updated records.';
+          detailBody.innerHTML = action('Refresh balance', 'retry');
+        }
       }
     } catch (error) {
       const conflict = {
@@ -399,12 +431,23 @@ export function createTeacherWorkspace(root, {request}) {
         remove:'The teacher was updated in another session. Close this form and reopen the teacher before removing them.',
         reactivate:'The teacher was updated in another session. Close this form and reopen the teacher before reactivating them.',
         sale:'This payment reference is already in use. Check the sales ledger or enter the correct reference.',
-        payout:'The balance or reference changed. Close this form and reopen the teacher to review the latest balance.',
+        payout:'The balance changed or this reference is already in use. Review the updated balance and payout history.',
       }[mode];
       const missing = mode === 'create' && endpointMissing(error);
       if (missing) addTeacher.disabled = true;
       editorStatus.textContent = missing ? referralUnavailable : explainError(error,
-        mode === 'create' ? 'The referral service did not confirm the link. Your details are still here. Try again.' : 'Could not confirm the save. Try again with the same details.', conflict);
+        mode === 'create' ? 'The referral service did not confirm the link. Your details are still here. Try again.'
+          : mode === 'payout' ? 'Could not confirm the payout record. Try again with the same transfer reference.'
+            : 'Could not confirm the save. Try again with the same details.', conflict);
+      if (mode === 'payout' && error.status === 409) {
+        form.querySelector('[type="submit"]').disabled = true;
+        form.querySelector('[data-teacher-action="close"]').textContent = 'Back to balance';
+        section = 'payouts';
+        if (!root.hidden) {
+          void loadList();
+          if (!await loadDetails() && details.open) detailBody.innerHTML = action('Refresh balance', 'retry');
+        }
+      }
     } finally {
       saving = false;
       fieldset.disabled = close.disabled = false;

@@ -40,13 +40,27 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
   await request(null, teachers, { status:401 });
   await request(studentCookie, teachers, { status:403 });
   await request(ownerCookie, claims, { status:403 });
-  const firstForm = { name:'Ms. Casey', rateBps:1250, requestId:crypto.randomUUID() };
+  const firstForm = { name:'Ms. Casey', contactNumber:'٠٥٩ ٩١٢ ٣٤٥٦', rateBps:1250, requestId:crypto.randomUUID() };
   await request(ownerCookie, teachers, { method:'POST', data:firstForm, origin:'https://other.test', status:403 });
+  await request(studentCookie, teachers, { method:'POST', data:firstForm, status:403 });
   const [{ teacher }, { teacher:duplicate }] = await Promise.all([post(teachers, firstForm), post(teachers, firstForm)]);
   assert.equal(teacher.id, duplicate.id);
   assert.match(teacher.code, /^[a-f0-9]{32}$/);
   const { teacher:other } = await post(teachers, { name:'Mr. Gray', rateBps:2500, requestId:crypto.randomUUID() });
   assert.notEqual(teacher.code, other.code);
+  assert.equal(teacher.contactNumber, '+970599123456');
+  assert.equal(other.contactNumber, null);
+  const contactRoute = `${teachers}/${other.id}`;
+  const changeContact = (data,status) => request(ownerCookie, contactRoute, { method:'PATCH',data,status });
+  await changeContact({...other,contactNumber:'javascript:123'},422);
+  const contactEdit = {...other,contactNumber:'+1 (415) 555-0123'};
+  await request(studentCookie,contactRoute,{method:'PATCH',data:contactEdit,status:403});
+  const updated = await changeContact(contactEdit);
+  assert.equal(updated.teacher.contactNumber,'+14155550123');
+  assert.equal(updated.teacher.code,other.code);
+  assert.deepEqual(await changeContact(contactEdit),updated);
+  await changeContact({...contactEdit,contactNumber:''},409);
+  assert.equal((await changeContact({...updated.teacher,contactNumber:''})).teacher.contactNumber,null);
   const invitation = code => `/api/referrals/invitation?code=${code}`;
   assert.deepEqual(await request(null, invitation(teacher.code)), { teacherName:teacher.name });
   assert.equal((await request(null, invitation('a'.repeat(32)), { status:404 })).status, 'unavailable');
@@ -79,7 +93,14 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
   await post(`${teacherRoute}/sales`, { ...receipt, amountMinor:10005 }, 409);
 
   const deactivated = { name:teacher.name, rateBps:2000, active:false, version:teacher.version };
-  await update(deactivated);
+  await request(null, teacherRoute, { method:'PATCH', data:deactivated, status:401 });
+  await request(studentCookie, teacherRoute, { method:'PATCH', data:deactivated, status:403 });
+  await request(ownerCookie, teacherRoute, { method:'PATCH', data:deactivated, origin:'https://other.test', status:403 });
+  const removal = await update(deactivated);
+  assert.equal(removal.teacher.active, false);
+  assert.equal(removal.teacher.contactNumber,teacher.contactNumber);
+  assert.deepEqual(await update(deactivated), removal);
+  assert.deepEqual(await post(teachers, firstForm), removal);
   await update({ ...deactivated, rateBps:1 }, 409);
   assert.equal((await request(null, invitation(teacher.code), { status:404 })).status, 'unavailable');
   assert.equal((await confirm(secondCookie, secondStudent.id, teacher.code, 404)).status, 'unavailable');
@@ -89,30 +110,44 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
   assert.equal(later.commissionMinor, 300);
   const stalePayout = { throughSaleId:originalBalance.payoutThroughSaleId, amountMinor:1251, reference:'receipt-stale' };
   await post(`${teacherRoute}/payouts`, stalePayout, 409);
-  const validPayout = { throughSaleId:later.id, amountMinor:1551, reference:'receipt-001' };
+  const reviewedPayout = { ...stalePayout, reviewedBalance:true, reference:'receipt-reviewed' };
+  await request(studentCookie, `${teacherRoute}/payouts`, { method:'POST', data:reviewedPayout, status:403 });
+  await request(ownerCookie, `${teacherRoute}/payouts`, { method:'POST', data:reviewedPayout, origin:'https://other.test', status:403 });
+  await post(`${teacherRoute}/payouts`, { ...reviewedPayout, amountMinor:1551 }, 409);
   const payoutResults = await Promise.all([
-    post(`${teacherRoute}/payouts`, validPayout), post(`${teacherRoute}/payouts`, validPayout),
-    post(`${teacherRoute}/payouts`, { ...validPayout, reference:'different-receipt' }, 409),
+    post(`${teacherRoute}/payouts`, reviewedPayout), post(`${teacherRoute}/payouts`, reviewedPayout),
+    post(`${teacherRoute}/payouts`, { ...reviewedPayout, reference:'different-receipt' }, 409),
   ]);
   assert.deepEqual(payoutResults[0], payoutResults[1]);
+  const remaining = await get(teacherRoute);
+  assert.equal(remaining.teacher.owedMinor, 300);
+  assert.equal(remaining.teacher.earnedMinor, 1551);
+  assert.equal(remaining.teacher.platformMinor, 9953);
+  assert.equal(remaining.sales.find(entry => entry.id === later.id).payoutId, null);
+  await post(`${teacherRoute}/payouts`, { throughSaleId:later.id, amountMinor:300, reference:'receipt-001' });
+  assert.deepEqual(await post(`${teacherRoute}/payouts`, reviewedPayout), payoutResults[0]);
 
   await app.close();
   app = await createAppServer({ root, config, logger:() => {} });
   base = `http://127.0.0.1:${await app.listen()}`;
   assert.deepEqual(await request(studentCookie, claims), expectAttribution);
   const detail = await get(`${teacherRoute}?studentSearch=${student.id}`);
+  assert.equal(detail.teacher.active, false);
   assert.equal(detail.teacher.studentCount, 1);
   assert.equal(detail.teacher.owedMinor, 0);
   assert.equal(detail.teacher.paidMinor, 1551);
-  assert.equal(detail.payouts.length, 1);
+  assert.equal(detail.teacher.earnedMinor, 1551);
+  assert.equal(detail.teacher.platformMinor, 9953);
+  assert.equal(detail.payouts.length, 2);
   assert.equal(detail.students[0].username, 'referral-student');
-  assert.ok(detail.sales.every(entry => entry.payoutId === detail.payouts[0].id));
+  assert.ok(detail.sales.every(entry => detail.payouts.some(payout => payout.id === entry.payoutId && payout.throughSaleId === entry.id)));
   const { teachers:found, totals } = await get(`${teachers}?search=gray`);
   assert.deepEqual(found.map(entry => entry.id), [other.id]);
   for (const search of [student.id, teacher.code, `https://khutwaa.pages.dev/?ref=${teacher.code}`]) {
     assert.deepEqual((await get(`${teachers}?search=${encodeURIComponent(search)}`)).teachers.map(entry => entry.id), [teacher.id]);
   }
-  assert.deepEqual(totals, { teacherCount:2, studentCount:1, signupCount:0, saleCount:2, grossMinor:11504, owedMinor:0, paidMinor:1551 });
+  assert.deepEqual(totals, { teacherCount:2, studentCount:1, signupCount:0, saleCount:2, grossMinor:11504,
+    owedMinor:0, paidMinor:1551, earnedMinor:1551, platformMinor:9953 });
 
   const profile = `/api/owner/students/${student.id}`;
   const subscription = `${profile}/subscription`;
@@ -174,14 +209,6 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
     confirm(invitedCookie, fromLink.id, other.code),
   ]);
   assert.deepEqual(race, Array(2).fill({ status:'attributed', code:other.code, teacherName:other.name }));
-  await update({ ...deactivated, active:true, version:teacher.version + 1 });
-  const concurrent = await Promise.all([
-    confirm(secondCookie, secondStudent.id, other.code),
-    confirm(secondCookie, secondStudent.id, teacher.code),
-  ]);
-  assert.deepEqual(concurrent[0], concurrent[1]);
-  assert.deepEqual(await request(secondCookie, claims), concurrent[0]);
-
   const db = new DatabaseSync(databasePath);
   try {
     const sources = db.prepare('SELECT student_id,teacher_id FROM referral_registration_sources ORDER BY student_id').all()
@@ -196,4 +223,21 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
   assert.equal(afterDeletion.sales[0].username, null);
   assert.equal(afterDeletion.teacher.paidMinor, 1551);
   assert.equal(afterDeletion.sales.length, 3);
+
+  const { teacher:restored } = await update({ name:afterDeletion.teacher.name, rateBps:afterDeletion.teacher.rateBps,
+    active:true, version:afterDeletion.teacher.version });
+  assert.equal(restored.id, teacher.id);
+  assert.equal(restored.code, teacher.code);
+  assert.equal(restored.active, true);
+  await update(deactivated, 409);
+  assert.deepEqual(await confirm(session(inactiveLink), inactiveLink.id, restored.code), expectAttribution);
+  const concurrent = await Promise.all([
+    confirm(secondCookie, secondStudent.id, other.code),
+    confirm(secondCookie, secondStudent.id, restored.code),
+  ]);
+  assert.deepEqual(concurrent[0], concurrent[1]);
+  assert.deepEqual(await request(secondCookie, claims), concurrent[0]);
+  const restoredDetail = await get(teacherRoute);
+  assert.deepEqual(restoredDetail.sales, afterDeletion.sales);
+  assert.deepEqual(restoredDetail.payouts, afterDeletion.payouts);
 });

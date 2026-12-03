@@ -11,6 +11,10 @@ CREATE TABLE IF NOT EXISTS referral_teachers (
   version INTEGER NOT NULL DEFAULT 1,
   created_at TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS teacher_contact_numbers (
+  teacher_id INTEGER PRIMARY KEY REFERENCES referral_teachers(id),
+  contact_number TEXT NOT NULL
+);
 CREATE TABLE IF NOT EXISTS referral_registration_sources (
   student_id INTEGER PRIMARY KEY,
   teacher_id INTEGER NOT NULL REFERENCES referral_teachers(id)
@@ -46,6 +50,16 @@ CREATE TABLE IF NOT EXISTS teacher_referral_payouts (
   recorded_by INTEGER NOT NULL,
   UNIQUE (teacher_id, reference),
   UNIQUE (teacher_id, through_sale_id)
+);
+CREATE TABLE IF NOT EXISTS teacher_statement_months (
+  month TEXT PRIMARY KEY, preparation_id TEXT NOT NULL UNIQUE, prepared_at TEXT NOT NULL, prepared_by INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS teacher_monthly_statements (
+  month TEXT NOT NULL REFERENCES teacher_statement_months(month),
+  teacher_id INTEGER NOT NULL REFERENCES referral_teachers(id), teacher_name TEXT NOT NULL,
+  after_sale_id INTEGER NOT NULL, through_sale_id INTEGER NOT NULL,
+  gross_minor INTEGER NOT NULL, amount_minor INTEGER NOT NULL, sale_count INTEGER NOT NULL,
+  PRIMARY KEY (month,teacher_id), UNIQUE (teacher_id,through_sale_id)
 );
 CREATE TABLE IF NOT EXISTS teacher_referral_removals (
   student_id INTEGER PRIMARY KEY REFERENCES teacher_referrals(student_id),

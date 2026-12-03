@@ -145,6 +145,8 @@
 }
 .teacher-share p { grid-column: 1 / -1; }
 .teacher-share label, .teacher-edit-form label { display: grid; gap: 5px; font-size: .83rem; font-weight: 650; }
+.teacher-edit-form .teacher-transfer-confirmation { grid-template-columns: auto 1fr; align-items: start; gap: 8px; }
+.teacher-transfer-confirmation input { margin: .14em 0 0; }
 .teacher-share label input { font-weight: 450; text-overflow: ellipsis; }
 .teacher-detail-facts { margin-block-end: 16px; }
 .teacher-detail-facts > div { padding: 13px; border-radius: 16px; box-shadow: none; }

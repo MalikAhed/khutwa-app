@@ -52,13 +52,19 @@
 .super-plan__original-currency { flex:none; }
 .super-plan__original-price::after { content:""; position:absolute; top:50%; left:6px; right:6px; height:1.5px; background:currentColor; translate:0 -50%; }
 .super-invitation[data-step] { animation:none; }
-.super-invitation[data-step="subjects"] { background:var(--system-white); }
-.super-invitation[data-step="subjects"] :is(.super-invitation__sky,.super-invitation__foreground) { display:none; }
+.super-invitation:is([data-step="subjects"],[data-step="checkout"]) { background:var(--system-white); }
+.super-invitation:is([data-step="subjects"],[data-step="checkout"]) :is(.super-invitation__sky,.super-invitation__foreground) { display:none; }
 .super-subject-picker { width:min(480px,100%); min-height:100%; margin-inline:auto; padding:max(24px,env(safe-area-inset-top)) 24px calc(160px + env(safe-area-inset-bottom)); color:var(--system-ink); }
 .super-subject-picker__header { display:grid; gap:12px; margin-bottom:24px; text-align:center; }
 .super-subject-picker__header .auth-back { justify-self:start; }
 .super-subject-picker__header h2 { margin:4px 0 0; font:var(--type-title); }
 .super-subject-picker__header p { color:var(--system-muted); font-size:15px; }
+[data-checkout] label { display:grid; gap:8px; font-weight:700; }
+[data-checkout] :is(select,input) { width:100%; min-height:48px; border:1px solid var(--system-border); border-radius:12px; padding-inline:12px; background:var(--system-white); color:inherit; font:inherit; }
+[data-checkout] label + label { margin-top:16px; }
+[data-checkout] #checkout-phone-help { color:var(--system-muted); font-size:14px; }
+[data-checkout] [role="status"] { margin-block:16px; }
+[data-checkout] .system-action { width:100%; }
 .super-subject-picker__grid { width:100%; min-width:0; padding:0; border:0; gap:16px; }
 .super-subject-picker__card { aspect-ratio:1; min-width:0; min-height:0; padding:16px 8px 12px; gap:5px; }
 .super-subject-picker__card>img { display:block; flex:1; min-height:0; width:72%; height:0; object-fit:contain; }
