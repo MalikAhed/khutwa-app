@@ -24,6 +24,7 @@ export async function prepareCloudflare(directory) {
   // Embed public layout only; no private student records enter the artifact.
   await writeFile(path.join(directory,'_worker.js'),worker.replace(entry,`export default createPagesWorker(${JSON.stringify(dashboard)});`));
   await cp(path.join(root, '.github/cloudflare/routes.json'), path.join(directory, '_routes.json'));
+  await cp(path.join(root, '.github/cloudflare/headers'), path.join(directory, '_headers'));
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

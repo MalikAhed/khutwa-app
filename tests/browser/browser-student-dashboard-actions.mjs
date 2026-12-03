@@ -203,6 +203,19 @@ try {
   offline = false;
   await page.locator('#refresh').click();
   await page.waitForFunction(() => document.querySelectorAll('.student').length >= 50);
+  await page.route(`${base}/?flow=sign-in`, route => route.fulfill({contentType:'text/html',body:'Sign in'}));
+  for (const status of [401, 403]) {
+    const denied = route => route.fulfill({status,contentType:'text/html',body:'Session denied'});
+    await page.route('**/api/owner/students?*', denied);
+    await page.locator('#refresh').click();
+    await page.waitForURL(`${base}/?flow=sign-in`);
+    assert.equal(await page.locator('.student').count(),0,'session denial closes the loaded directory');
+    await page.unroute('**/api/owner/students?*', denied);
+    if (status === 401) {
+      await page.goto(base+'/students');
+      await page.waitForSelector('.student');
+    }
+  }
   assert.deepEqual(errors, []);
   console.log('Local owner dashboard: search, filters, continuous scrolling, responsive layout, progress, guarded account actions, conflicts and recovery passed.');
 } finally {

@@ -72,13 +72,15 @@ test('Cloudflare reports wrapper preserves routing and independently checks owne
     }})}};
   const request = options => new Request('https://app.test/api/owner/question-reports',{headers:{Cookie:'tawjihi_session=owner-session'},...options});
   assert.equal((await (await wrapper.fetch(request(),env)).json()).reports.length,1);
+  assert.equal((await (await wrapper.fetch(request({headers:{Cookie:'tawjihi_session=owner%2Dsession'}}),env)).json()).reports.length,1);
+  assert.equal((await wrapper.fetch(request({headers:{}}),env)).status,401);
   assert.equal(wrapper.scheduled(), 'scheduled');
   assert.equal(await (await wrapper.fetch(new Request('https://app.test/api/progress'),env)).text(),'original route');
   active = student;assert.equal((await wrapper.fetch(request(),env)).status,403);
   active = null;assert.equal((await wrapper.fetch(request(),env)).status,401);
   active = owner;assert.equal((await wrapper.fetch(request({method:'POST'}),env)).status,405);
   assert.equal((await wrapper.fetch(request({headers:{'Sec-Fetch-Site':'cross-site'}}),env)).status,403);
-  assert.equal(queryCount,1,'unauthorized requests never inspect any progress object');
+  assert.equal(queryCount,2,'unauthorized requests never inspect any progress object');
   let reads = 0;
   const Base = class {constructor() {
     this.accounts = {getAccountForSession:async () => active};
@@ -88,6 +90,7 @@ test('Cloudflare reports wrapper preserves routing and independently checks owne
   }};
   const object = new (withQuestionReportInspection(Base))();
   await object.inspectQuestionReports(2,'token',0,51);assert.equal(reads,1);
+  await assert.rejects(object.inspectQuestionReports(2,'',0,51),/Forbidden/);
   await assert.rejects(object.inspectQuestionReports(3,'token',0,51),/Forbidden/);
   active = student;await assert.rejects(object.inspectQuestionReports(2,'token',0,51),/Forbidden/);
   active = owner;await assert.rejects(object.inspectQuestionReports(2,'token',0,1000),/Invalid/);

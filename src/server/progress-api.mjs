@@ -59,6 +59,10 @@ export function createProgressApi({accountStore,readJsonBody,originPolicy=isCros
       const latestLocalDate = new Date(Date.now() + 14 * 60 * 60 * 1000).toISOString().slice(0, 10);
       if(body.date!==undefined && (!['import','answer'].includes(body.type)||typeof body.date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(body.date)||Number.isNaN(Date.parse(body.date))||new Date(body.date).toISOString().slice(0,10)!==body.date||body.date>latestLocalDate)) throw Object.assign(new Error('Invalid activity date.'),{status:422});
       if(body.review!==undefined&&(body.type!=='import'||!Array.isArray(body.review)||body.review.length>acceptedStepIds.size)) throw Object.assign(new Error('Invalid imported review.'),{status:422});
+      if (accountStore.getAccountForSession(getSessionToken(request))?.id !== account.id) {
+        sendJson(response,401,{error:'Sign in to save progress.'});
+        return;
+      }
       accountStore.progress.update(account.id,body,stepIds);
       sendJson(response,200,{accountId:account.id,records:accountStore.progress.read(account.id),resources:accountStore.progress.readResources(account.id)});
     }catch(error){sendJson(response,error.code==='ETOOBIG'?413:error instanceof SyntaxError?400:error.status||500,{error:error.status?error.message:'Progress could not be saved.',...([402,429].includes(error.status)?{accountId:account.id,resources:accountStore.progress.readResources(account.id)}:{})});}

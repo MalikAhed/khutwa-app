@@ -13,7 +13,7 @@ test('real account proxy preserves admin access, isolates old local cookies and 
   const directory = await mkdtemp(path.join(tmpdir(), 'khutwa-cloudflare-proxy-'));
   const cachePath = path.join(directory, 'profiles.json');
   const calls = [];
-  let offline = false, expired = false, dashboardStatus = 200;
+  let offline = false, expired = false, dashboardStatus = 200, dashboardType = 'text/html';
   let nextFailure;
   const fetchImpl = async (url, options) => {
     calls.push({ url:String(url), options });
@@ -24,7 +24,7 @@ test('real account proxy preserves admin access, isolates old local cookies and 
       if (status) return new Response('Temporary outage', {status});
       throw new TypeError('Connection lost');
     }
-    if (url.pathname === '/students') return new Response('upstream dashboard', { status:dashboardStatus, headers:{'Content-Type':'text/html', ...(dashboardStatus === 302 ? {Location:'/?flow=sign-in'} : {})} });
+    if (url.pathname === '/students') return new Response('upstream dashboard', { status:dashboardStatus, headers:{'Content-Type':dashboardType, ...(dashboardStatus === 302 ? {Location:'/?flow=sign-in'} : {})} });
     if (url.pathname === '/api/auth/sign-in') return Response.json({ account }, {
       headers:{'Set-Cookie':'tawjihi_session=verified-token; Path=/; HttpOnly; Secure; SameSite=Strict'} });
     return Response.json({ account:expired ? null : account });
@@ -36,7 +36,8 @@ test('real account proxy preserves admin access, isolates old local cookies and 
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   const base = `http://127.0.0.1:${server.address().port}`;
   t.after(async () => { await new Promise(resolve => server.close(resolve)); await rm(directory, { recursive:true, force:true }); });
-  const request = (url, options = {}) => fetch(base + url, { ...options, headers:{ Cookie:cookie, ...options.headers } });
+  const request = (url, options = {}) => fetch(base + url, { ...options,
+    headers:{ Cookie:cookie, ...(options.body ? {'Content-Type':'application/json'} : {}), ...options.headers } });
   const requestHost = (url, host) => new Promise((resolve, reject) => {
     const outgoing = httpRequest(base + url, { headers:{ Host:host } }, incoming => {
       incoming.resume(); incoming.on('end', () => resolve({ status:incoming.statusCode, headers:incoming.headers }));
@@ -48,11 +49,22 @@ test('real account proxy preserves admin access, isolates old local cookies and 
   assert.equal((await signedIn.json()).account.isOwner, true);
   assert.match(signedIn.headers.get('set-cookie'), /^khutwa_cloudflare_session=verified-token;/);
   assert.doesNotMatch(signedIn.headers.get('set-cookie'), /; Secure/);
-  const dashboard = await (await request('/students')).text();
+  const dashboardResponse = await request('/students');
+  assert.equal(dashboardResponse.headers.get('Content-Security-Policy'), "frame-ancestors 'none'");
+  assert.equal(dashboardResponse.headers.get('X-Frame-Options'), 'DENY');
+  assert.equal(dashboardResponse.headers.get('X-Content-Type-Options'), 'nosniff');
+  assert.equal(dashboardResponse.headers.get('Referrer-Policy'), 'no-referrer');
+  const dashboard = await dashboardResponse.text();
   assert.match(dashboard, /id="student-search"/);
   assert.match(dashboard, /class="sidebar"/);
   assert.doesNotMatch(dashboard, /upstream dashboard/);
   assert.equal(calls.at(-1).url, 'https://khutwaa.pages.dev/students');
+
+  dashboardType = 'text/html+unexpected';
+  const invalidDashboard = await request('/students');
+  assert.equal(invalidDashboard.status, 503);
+  assert.doesNotMatch(await invalidDashboard.text(), /student-search|upstream dashboard/);
+  dashboardType = 'text/html';
   assert.equal(calls.at(-1).options.headers.get('cookie'), 'tawjihi_session=verified-token');
   const beforeRetry = calls.length;
   nextFailure = {path:'/students', status:503};
@@ -87,6 +99,7 @@ test('real account proxy preserves admin access, isolates old local cookies and 
   backend = await createCloudflareDevelopmentBackend({ cachePath, fetchImpl });
   const restored = await (await request('/api/auth/session')).json();
   assert.equal(restored.account.id, account.id, 'the verified identity survives a development server restart');
+  assert.equal((await request('/api/auth/sign-in', { method:'POST',headers:{ 'Content-Type':'text/plain' },body:'{}' })).status, 415);
   assert.equal(restored.account.isOwner, false, 'admin actions require the online backend');
   const unavailable = await request('/students');
   assert.equal(unavailable.status, 503);

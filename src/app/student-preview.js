@@ -30,6 +30,27 @@ export async function verifyStudentPreview(params, apiBase) {
   return { curriculum, path, accountType };
 }
 
+export function watchStudentPreviewSession(apiBase) {
+  const auth = createAuthClient({ baseUrl:apiBase });
+  let checking = false;
+  const verify = async () => {
+    if (checking || document.hidden || navigator.onLine === false) return;
+    checking = true;
+    try {
+      const { ok, status, body } = await auth.restoreSession();
+      const denied = status === 401 || status === 403 || (ok && body && !body.offline && Object.hasOwn(body, "account")
+        && (body.account?.isOwner !== true || body.account.accountType === "banned"));
+      if (denied) {
+        document.documentElement.style.display = "none";
+        window.location.replace("/students");
+      }
+    } finally { checking = false; }
+  };
+  document.addEventListener("visibilitychange", verify);
+  window.addEventListener("focus", verify);
+  window.addEventListener("pageshow", event => { if (event.persisted) void verify(); });
+}
+
 export function createStudentPreviewStorage(preview) {
   const values = new Map();
   if (Array.isArray(preview.parts)) {

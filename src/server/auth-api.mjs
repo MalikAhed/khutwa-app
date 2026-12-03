@@ -178,8 +178,8 @@ export function createAuthApi({ accountStore, readJsonBody, rateLimiter = create
         sendJson(response, 403, DEVICE_LIMIT);
         return;
       }
-      rateLimiter.reset(limiterKey);
       const session = await accountStore.createSession(account.id);
+      rateLimit.release();
       sendJson(response, 200, { status:"signed-in", account }, {
         "Set-Cookie":[sessionCookie(session.token, session.expiresAt, secureCookies || Boolean(request.socket.encrypted)),
           browserCookie(device.token, secureCookies || Boolean(request.socket.encrypted))],

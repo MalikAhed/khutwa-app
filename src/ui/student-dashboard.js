@@ -25,6 +25,7 @@ let totalsRequest, detailTrigger;
 let nextOffset = 0, search = '', filter = 'all', listRequest, detailRequest, activeStudent, saving = false;
 let loadedStudents = [], loading = false, hasMore = false, detailStudentId;
 let dashboardPage = 'students';
+let leavingDashboard = false;
 const scrollObserver = new IntersectionObserver(entries => {
   if (dashboardPage === 'students' && entries.some(entry => entry.isIntersecting) && hasMore && !loading) void loadStudents({append:true});
 }, {rootMargin:'0px 0px 400px 0px'});
@@ -39,6 +40,11 @@ async function request(url, {signal, body, method = body === undefined ? 'GET' :
   try {
     const response = await fetch(url, {method, signal:controller.signal, cache:'no-store',
       ...(body === undefined ? {} : {headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)})});
+    if (!controller.signal.aborted && !leavingDashboard && (response.status === 401 || (method === 'GET' && response.status === 403))) {
+      leavingDashboard = true;
+      document.documentElement.style.display = 'none';
+      location.replace('/?flow=sign-in');
+    }
     let data;
     try { data = await response.json(); } catch { throw Object.assign(new Error('The response could not be read. Try refreshing.'), {status:response.status}); }
     if (!response.ok) {

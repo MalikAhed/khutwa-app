@@ -62,6 +62,7 @@ test('a temporary failure retries for the same student and an existing attributi
   assert.equal(requests.length, 1);
 
   const reopened = createReferralAttribution({ baseUrl, storage, fetchImpl });
+  reopened.capture(otherCode);
   await reopened.synchronize(42);
   assert.deepEqual(requests.at(-1), [`${baseUrl}/claim?accountId=42`, undefined]);
   assert.equal(reopened.getCode(42), null);

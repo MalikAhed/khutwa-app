@@ -96,6 +96,11 @@ try {
     assert.equal(await evaluate(storageSnapshot),browserStorage);
     assert.deepEqual(await evaluate("performance.getEntriesByType('resource').filter(entry=>new URL(entry.name).pathname.startsWith('/api/')).map(entry=>new URL(entry.name).pathname)"),
       ["/api/auth/session",`/api/owner/students/${account.id}`],"student preview only reads its owner-authorized snapshot");
+    await send("Network.setCookie",{name:"tawjihi_session",value:app.accountStore.createSession(account.id).token,url:base,httpOnly:true,sameSite:"Strict"});
+    await evaluate("window.dispatchEvent(new Event('focus'))");
+    await waitFor("location.pathname === '/students' && document.readyState === 'complete'");
+    assert.equal(await evaluate("Boolean(document.querySelector('.student-preview-notice'))"),false,"revoked owner preview no longer displays the student's record");
+    await send("Network.setCookie",{name:"tawjihi_session",value:app.accountStore.createSession(owner.id).token,url:base,httpOnly:true,sameSite:"Strict"});
     await send("Page.navigate",{url:base+"students"});
     await waitFor("document.querySelector('.student-preview form')");
     // Use the actual dashboard form once, then exercise the same routes directly.

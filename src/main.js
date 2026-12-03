@@ -29,7 +29,7 @@ import { createQuestionFeedback } from "./services/question-feedback.js";
 import { getSubjectRoadmap } from "./data/subject-roadmaps.js";
 import { watchPreviewUpdates } from "./services/preview-updates.js";
 import { configureBackgroundLoading } from './app/background-loading.js';
-import { createStudentPreviewStorage, verifyStudentPreview } from "./app/student-preview.js";
+import { createStudentPreviewStorage, verifyStudentPreview, watchStudentPreviewSession } from "./app/student-preview.js";
 
 const APP_TITLE = "خطوة";
 const ROCKY_TOUR_ENABLED = true;
@@ -38,6 +38,7 @@ const initialUrl = new URL(window.location.href);
 const previewRequested = initialUrl.searchParams.has("student-preview");
 const referralRequested = initialUrl.searchParams.has("ref");
 const studentPreview = previewRequested ? await verifyStudentPreview(initialUrl.searchParams, appConfig.apiBase) : null;
+if (studentPreview?.targetId) watchStudentPreviewSession(appConfig.apiBase);
 if (previewRequested) {
   if (!studentPreview && initialUrl.searchParams.get("student-preview") === "student") {
     throw Object.assign(new Error("تعذّر فتح معاينة الطالب. أعد المحاولة أو ارجع إلى لوحة إدارة الطلاب."), {code:"account-unavailable"});

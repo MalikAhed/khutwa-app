@@ -7,7 +7,8 @@ export async function loadOutsideGazaLessonPart(subjectId, lessonId, partId) {
   const load = OUTSIDE_GAZA_LOADERS.get(`${subjectId}:${lessonId}`);
   if (!load || !getPartQuestionIds({ subjectId, lessonId, partId }).length) return null;
   // Each practice group is a published lesson with exactly one part.
-  return (await load()).default;
+  const { default:lesson } = await load();
+  return lesson?.status === 'published' ? lesson : null;
 }
 
 export async function readOutsideGazaExplanation(key) {

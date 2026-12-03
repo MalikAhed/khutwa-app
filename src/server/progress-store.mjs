@@ -122,9 +122,15 @@ export function createDatabaseProgressStore(database, { questionFeedback, now = 
   const readResources = (accountId, key) => {
     const saved = lookupResources.get(accountId) || resourceSnapshot(null, false, now());
     const account = accountType.get(accountId);
-    const subscribed = account?.account_type === 'subscribed' && !account.access_disabled
-      && subscriptionCovers(readSubscriptionSubjects(subscriptionScope.get(accountId)?.subjects),key)
-      && (!account.subscription_expires_at || Date.parse(account.subscription_expires_at) > now());
+    let subscribed = false;
+    if (account?.account_type === 'subscribed' && !account.access_disabled
+      && (!account.subscription_expires_at || Date.parse(account.subscription_expires_at) > now())) {
+      // The isolated server has the authoritative account row. The deployed
+      // progress object receives the subscription scope through its mirror.
+      const scope = Object.hasOwn(account,'subscription_subjects')
+        ? account.subscription_subjects : subscriptionScope.get(accountId)?.subjects;
+      subscribed = subscriptionCovers(readSubscriptionSubjects(scope),key);
+    }
     const reward = gemRewards.get(accountId);
     return resourceSnapshot({ ...saved, ...navigationBalance(accountId),
       navigationCursors:Object.fromEntries(database.prepare('SELECT subject_id,lesson_id,step_id FROM question_navigation_cursors WHERE account_id=?').all(accountId)

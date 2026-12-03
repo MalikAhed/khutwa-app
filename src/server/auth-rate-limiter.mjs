@@ -28,13 +28,19 @@ export function createAuthRateLimiter({ now = Date.now } = {}) {
       const bucket = !existing || existing.resetAt <= currentTime
         ? { count:0, resetAt:currentTime + policy.windowMs }
         : existing;
-      bucket.count += 1;
+      const allowed = bucket.count < policy.limit;
+      if (allowed) bucket.count += 1;
       buckets.set(key, bucket);
+      let charged = allowed;
       return {
-        allowed:bucket.count <= policy.limit,
+        allowed,
         retryAfterSeconds:Math.max(1, Math.ceil((bucket.resetAt - currentTime) / 1_000)),
+        release() {
+          if (!charged || buckets.get(key) !== bucket) return;
+          charged = false;
+          if (--bucket.count === 0) buckets.delete(key);
+        },
       };
     },
-    reset(key) { buckets.delete(key); },
   });
 }

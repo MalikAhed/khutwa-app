@@ -15,7 +15,6 @@ on:
 
 permissions:
   contents: read
-  deployments: write
 
 concurrency:
   group: cloudflare-pages-${{ github.ref }}
@@ -23,14 +22,35 @@ concurrency:
 
 jobs:
   deploy:
+    # Keep the existing PR check name for branch protection.
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      SITE_DIR: _site
-      CHECK_BASE: ${{ github.event.pull_request.base.sha || 'HEAD' }}
+      CHECK_BASE: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Check the pull request without publishing
+        run: npm run check && npm run test:deployment
+
+  publish:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      deployments: write
     steps:
       - name: Require an approved commit
-        if: github.event_name == 'workflow_dispatch'
         env:
           APPROVED_COMMIT: ${{ inputs.commit }}
         run: |
@@ -40,24 +60,19 @@ jobs:
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           fetch-depth: 0
-          ref: ${{ inputs.commit || github.sha }}
+          persist-credentials: false
+          ref: ${{ inputs.commit }}
       - name: Require the approved commit to be on main
-        if: github.event_name == 'workflow_dispatch'
         run: git merge-base --is-ancestor HEAD origin/main
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
         with:
           node-version: 24
-          cache: npm
+          package-manager-cache: false
       - name: Install locked dependencies
         run: npm ci --ignore-scripts --no-audit --no-fund
-      - name: Check the pull request without publishing
-        if: github.event_name == 'pull_request'
-        run: npm run check && npm run test:deployment
       - name: Fast checks and one build
-        if: github.event_name == 'workflow_dispatch'
         run: npm run release
       - name: Test the release against the existing staging account service
-        if: github.event_name == 'workflow_dispatch'
         id: preview
         uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4
         with:

@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { readJsonBody, sendJson } from './http.mjs';
+import { hasJsonContentType, readJsonBody, sendJson } from './http.mjs';
 import { renderStudentDashboard } from './student-dashboard.mjs';
 import { DEVICE_COOKIE, readCookie } from './browser-registration.mjs';
 
@@ -11,6 +11,15 @@ const digest = token => createHash('sha256').update(token).digest('hex');
 const profile = account => account && Object.fromEntries(
   ['id', 'username', 'displayName', 'accountType', 'curriculum', 'path', 'isOwner', 'subscriptionSubjects', 'subscriptionExpiresAt']
     .filter(key => Object.hasOwn(account, key)).map(key => [key, account[key]]));
+
+const dashboardHeaders = {
+  'Content-Type':'text/html; charset=utf-8',
+  'Cache-Control':'no-store',
+  'Content-Security-Policy':"frame-ancestors 'none'",
+  'X-Frame-Options':'DENY',
+  'X-Content-Type-Options':'nosniff',
+  'Referrer-Policy':'no-referrer',
+};
 
 const dashboardUnavailable = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -73,8 +82,14 @@ export async function createCloudflareDevelopmentBackend({ cachePath,
     if (cookiesToForward.length) headers.set('Cookie', cookiesToForward.join('; '));
     if (request.headers['user-agent']) headers.set('User-Agent', request.headers['user-agent']);
     if (request.headers['x-progress-owner']) headers.set('X-Progress-Owner', request.headers['x-progress-owner']);
-    const body = ['GET', 'HEAD'].includes(request.method) ? undefined : JSON.stringify(await readJsonBody(request));
-    if (body) headers.set('Content-Type', 'application/json');
+    const hasBody = !['GET', 'HEAD'].includes(request.method)
+      && (Number(request.headers['content-length']) > 0 || request.headers['transfer-encoding']);
+    if (hasBody && !hasJsonContentType(request)) {
+      sendJson(response, 415, { status:'invalid', error:'حدّث الصفحة وحاول مجددًا.' });
+      return true;
+    }
+    const body = hasBody ? JSON.stringify(await readJsonBody(request)) : undefined;
+    if (request.headers['content-type']) headers.set('Content-Type', request.headers['content-type']);
     const dashboard = local.pathname === '/students' && request.method === 'GET';
     const ownerRead = dashboard || request.method === 'GET' && local.pathname.startsWith('/api/owner/');
     let upstream, bytes;
@@ -94,7 +109,7 @@ export async function createCloudflareDevelopmentBackend({ cachePath,
     if (!upstream) {
       const cached = key && profiles[key];
       if (dashboard) {
-        response.writeHead(503, { 'Content-Type':'text/html; charset=utf-8', 'Cache-Control':'no-store' }).end(dashboardUnavailable);
+        response.writeHead(503, dashboardHeaders).end(dashboardUnavailable);
       } else if (local.pathname === '/api/app-state' && request.method === 'GET') {
         sendJson(response, 200, { resetId:null, offline:true });
       } else if (local.pathname === '/api/auth/session' && request.method === 'GET') {
@@ -110,7 +125,13 @@ export async function createCloudflareDevelopmentBackend({ cachePath,
 
     // The upstream still authorizes the owner page; only its HTML is local.
     // This keeps local UI edits visible without changing live auth or records.
-    if (dashboard && upstream.status === 200) {
+    const replaceDashboard = dashboard && upstream.status === 200;
+    const upstreamContentType = upstream.headers.get('Content-Type');
+    if (replaceDashboard) {
+      if (upstreamContentType?.split(';', 1)[0].trim().toLowerCase() !== 'text/html') {
+        response.writeHead(503, dashboardHeaders).end(dashboardUnavailable);
+        return true;
+      }
       bytes = Buffer.from(renderStudentDashboard());
     }
     const cookies = upstream.headers.getSetCookie().map(cookie => cookie
@@ -127,7 +148,8 @@ export async function createCloudflareDevelopmentBackend({ cachePath,
         delete profiles[key]; await persist();
       }
     }
-    const outgoing = { 'Content-Type':upstream.headers.get('content-type') || 'application/json', 'Cache-Control':'no-store' };
+    const outgoing = replaceDashboard ? { ...dashboardHeaders }
+      : { 'Content-Type':upstreamContentType || 'application/json', 'Cache-Control':'no-store' };
     if (cookies.length) outgoing['Set-Cookie'] = cookies;
     const location = upstream.headers.get('location');
     if (location) {

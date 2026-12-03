@@ -167,7 +167,7 @@ test('old batch counters never trigger retroactive credits and paid students als
   }
 });
 
-async function fixture(t, {subscribed = false} = {}) {
+async function fixture(t, {subscribed = false, wrapStore = store => store} = {}) {
   const directory=await mkdtemp(path.join(tmpdir(),'learn-progress-api-'));
   const databasePath=path.join(directory,'test.sqlite');
   const store=createAccountStore({databasePath});
@@ -181,7 +181,7 @@ async function fixture(t, {subscribed = false} = {}) {
     db.prepare("UPDATE accounts SET account_type='subscribed' WHERE id=?").run(Number(accounts[0].id));
     db.close();
   }
-  const handler=createProgressApi({accountStore:store,readJsonBody});
+  const handler=createProgressApi({accountStore:wrapStore(store),readJsonBody});
   const server=createServer(handler);
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   const url=`http://127.0.0.1:${server.address().port}/api/progress`;
@@ -204,6 +204,28 @@ test('progress requires its authenticated owner, origin and published identities
   assert.equal((await request({...update,completedStepIds:['invented']})).status,422);
   assert.equal((await request(update)).status,200);
   assert.deepEqual((await request(null,accounts[1])).body.records,[]);
+});
+
+test('a session ending during a progress write leaves the answer available to retry after sign-in',async t=>{
+  let sessionReads=0;
+  const {request,accounts,store}=await fixture(t,{wrapStore:store=>({...store,getAccountForSession(token){
+    const active=store.getAccountForSession(token);
+    // End the session after the progress handler has authorized the request,
+    // while it awaits the body and published lesson.
+    if (active && ++sessionReads === 2) queueMicrotask(() => store.deleteSession(token));
+    return active;
+  }})});
+  const [account]=accounts;
+  const [stepId]=getPartQuestionIds(part);
+  const update={...part,id:'session-ended-answer',type:'answer',stepId,correct:true};
+  assert.deepEqual(await request(update),{status:401,body:{error:'Sign in to save progress.'}});
+  assert.equal(store.progress.hasUpdate(account.id,update.id),false);
+  assert.deepEqual(store.progress.read(account.id),[]);
+  const signedInAgain={...account,token:store.createSession(account.id).token};
+  const retried=await request(update,signedInAgain);
+  assert.equal(retried.status,200);
+  assert.equal(retried.body.resources.gems,207);
+  assert.equal((await request(update,signedInAgain)).body.resources.gems,207);
 });
 
 test('current Access questions, mistake review and completion all save',async t=>{

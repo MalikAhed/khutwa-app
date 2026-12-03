@@ -135,3 +135,17 @@ test("authentication rate limiter blocks repeated attempts and recovers after it
   currentTime += 10 * 60_000;
   assert.equal(limiter.consume("client:sign-in", "signIn").allowed, true);
 });
+
+test("successful sign-in releases its own charge on a shared connection", async () => {
+  const rateLimiter = createAuthRateLimiter();
+  const handler = createAuthApi({
+    accountStore:createStore({ authenticate:async identifier => identifier === "student" ? {id:"1", username:"student"} : null }),
+    readJsonBody, rateLimiter,
+  });
+  const signIn = identifier => requestApi(handler, "/api/auth/sign-in", {body:{ identifier, password:"fixture-password" }});
+  for (let attempt = 0; attempt < 9; attempt += 1) assert.equal((await signIn("unknown")).statusCode, 401);
+  assert.equal((await signIn("student")).statusCode, 200);
+  assert.equal((await signIn("student")).statusCode, 200);
+  assert.equal((await signIn("unknown")).statusCode, 401);
+  assert.equal((await signIn("unknown")).statusCode, 429);
+});

@@ -74,11 +74,28 @@ test('a late session read cannot resurrect an explicitly signed-out account',asy
  assert.equal(service.getAccountType(),'guest');assert.equal(createOfflineAccess(x.options).inspect().allowed,false);
 });
 test('another tab changing accounts does not authorize this tab with the wrong offline profile',async()=>{
- const x=setup();const grant=createOfflineAccess(x.options);
- const service=createLearnerSession({apiBase:'/api/auth',offlineAccess:grant,fetchImpl:async()=>({ok:true,status:200,headers:new Headers({Date:new Date(1700000000000).toUTCString()}),json:async()=>({account})})});
+ const x=setup();const grant=createOfflineAccess(x.options);let mode='online', serverAccount=account;
+ const createSession=()=>createLearnerSession({apiBase:'/api/auth',offlineAccess:grant,onError:()=>{},fetchImpl:async()=>{
+  if(mode==='disconnected')throw new Error('offline');
+  return {ok:true,status:200,headers:new Headers({Date:new Date(1700000000000).toUTCString()}),json:async()=>({account:serverAccount,offline:mode==='cached'})};
+ }});
+ const service=createSession();
  await service.restoreSession();assert.equal(service.getAccessState().allowed,true);
  createOfflineAccess(x.options).verify({...account,id:'other'},1700000000000);
  assert.equal(service.getAccessState().allowed,false);assert.equal(service.getLearnerProgressOwner(),'account:1');
+ for(const outage of ['cached','disconnected']){
+  mode=outage;
+  assert.equal((await service.restoreSession()).status,'unavailable');
+  assert.equal(service.getAccessState().allowed,false);assert.equal(service.getLearnerProgressOwner(),'account:1');
+ }
+ mode='cached';
+ assert.equal((await createSession().restoreSession()).status,'unavailable');
+ grant.verify(account,1700000000000);serverAccount={...account,id:'other'};
+ assert.equal((await service.restoreSession()).status,'unavailable');
+ assert.equal(service.getAccessState().allowed,false);
+ mode='online';
+ assert.equal((await service.restoreSession()).status,'signed-in');
+ assert.equal(service.getAccessState().allowed,true);assert.equal(service.getLearnerProgressOwner(),'account:other');
 });
 
 test('paid accounts must reconnect weekly for synchronization and updates, with earlier subscription expiry honored',()=>{

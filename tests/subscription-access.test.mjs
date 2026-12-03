@@ -46,6 +46,20 @@ test('selected subjects control server heart charges, question jumps and explana
   assert.ok(store.read(1).length);db.close();
 });
 
+test('progress resources use the current local subscription scope when the mirror is stale', t=>{
+  const db = new DatabaseSync(':memory:');
+  t.after(() => db.close());
+  db.exec(`CREATE TABLE accounts(id INTEGER PRIMARY KEY,account_type TEXT,subscription_expires_at TEXT,
+    access_disabled INTEGER,subscription_subjects TEXT)`);
+  db.prepare("INSERT INTO accounts VALUES(1,'subscribed',NULL,0,?)").run('["physics"]');
+  const store = createDatabaseProgressStore(db);
+  db.prepare('INSERT INTO account_subscription_scopes VALUES(1,?)').run('["ict"]');
+  assert.equal(store.readResources(1,'physics').unlimited,true);
+  assert.equal(store.readResources(1,'ict').unlimited,false);
+  db.exec('UPDATE accounts SET subscription_subjects=NULL WHERE id=1');
+  assert.equal(store.readResources(1,'ict').unlimited,true);
+});
+
 test('partial Super uses paid behavior only inside selected subjects and retains scope offline',async()=>{
   const owner='account:1',key={subjectId:'ict',lessonId:'smartphone-operating-systems'};
   const resources=createLearnerResources({getAccountType:()=> 'subscribed',hasSuperAccess:key=>subscriptionCovers(['ict'],key),apiBase:'/api/progress',fetchImpl:async()=>{throw new Error('offline');}});

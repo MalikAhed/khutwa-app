@@ -71,6 +71,7 @@ export function createLearnerSession({
   let activeAccount = null;
   const subscribers = new Set();
   let offline = false;
+  let offlineIdentityMismatch = false;
   let restoreInFlight;
   let authRevision = 0;
   const accountApi = apiBase ? createAuthClient({ baseUrl:apiBase, fetchImpl, onError }) : null;
@@ -102,6 +103,7 @@ export function createLearnerSession({
   /** @param {ApiAccount|null} account */
   const useApiAccount = (account) => {
     const previous = JSON.stringify([activeAccount, visitorSelection]);
+    offlineIdentityMismatch = false;
     activeAccount = account ? {
       progressOwner:`account:${account.id}`,
       type:availableAccountType(account.accountType),
@@ -160,7 +162,8 @@ export function createLearnerSession({
       if (!accountApi || !activeAccount) return { allowed:true };
       const grant = offlineAccess.inspect();
       return { ...grant, allowed:grant.allowed && `account:${grant.account?.id}` === activeAccount.progressOwner
-        && (!offline || activeAccount.type === "subscribed" && (!key?.subjectId || !key?.lessonId || subscriptionCovers(activeAccount.subscriptionSubjects,key) || hasFreeLessonPractice(key))) };
+        && (!offline || !offlineIdentityMismatch && activeAccount.type === "subscribed"
+          && (!key?.subjectId || !key?.lessonId || subscriptionCovers(activeAccount.subscriptionSubjects,key) || hasFreeLessonPractice(key))) };
     },
     getEffectiveNow:() => accountApi ? offlineAccess.inspect().now : Date.now(),
     isOffline:() => offline,
@@ -178,7 +181,7 @@ export function createLearnerSession({
     getAccountType:() => activeAccount?.type || "guest",
     /** @param {{subjectId?:string|null,lessonId?:string|null}|string|undefined} [key] */
     hasSuperAccess:(key = undefined) => activeAccount?.type === 'subscribed' && subscriptionCovers(activeAccount.subscriptionSubjects,key),
-    isOwner:() => Boolean(accountApi && activeAccount?.isOwner),
+    isOwner:() => Boolean(accountApi && !offline && activeAccount?.isOwner),
     getLearnerProgressOwner:() => activeAccount?.progressOwner || (activeAccount ? `legacy:${activeAccount.displayName}` : "guest"),
     getLearnerDisplayName:() => activeAccount?.displayName || "",
     /** @param {string} expectedOwner */
@@ -210,11 +213,17 @@ export function createLearnerSession({
         if (cachedResponse || (!result.ok && (result.status === 0 || result.status >= 500))) {
           const grant = offlineAccess.inspect();
           offline = true;
-          if (grant.allowed && isApiAccount(grant.account)) {
+          const cachedAccount = cachedResponse && result.body && typeof result.body === "object" && "account" in result.body
+            ? result.body.account : null;
+          if (cachedResponse) offlineIdentityMismatch = !isApiAccount(cachedAccount) || cachedAccount.id !== grant.account?.id;
+          if (grant.allowed && isApiAccount(grant.account)
+            && (!activeAccount || activeAccount.progressOwner === `account:${grant.account.id}`)
+            && !offlineIdentityMismatch) {
             useApiAccount({ ...grant.account, isOwner:false });
             return { status:"offline", accountType:availableAccountType(grant.account.accountType) };
           }
           if (!grant.account) useApiAccount(null);
+          else notify();
           return { status:"unavailable", accountType:activeAccount?.type || "guest" };
         }
         offline = false;

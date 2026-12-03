@@ -50,7 +50,8 @@ export function createReferralAttribution({ baseUrl, storage, fetchImpl }) {
   return Object.freeze({
     /** @param {string|null} code */
     capture(code) {
-      if (isReferralCode(code)) savePending({ code });
+      // Preserve an account-bound claim until the server confirms or rejects it.
+      if (isReferralCode(code) && readPending()?.accountId === undefined) savePending({ code });
     },
     /** @param {number} accountId */
     getCode:(accountId) => confirmed.get(accountId) || null,
