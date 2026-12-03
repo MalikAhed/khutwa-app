@@ -48,7 +48,7 @@ export function withTeacherReferrals(original, {paymentsOnly=false} = {}) {
         const response = await original.fetch(request,env,ctx);
         if (!response.ok) return response;
         const payload = await response.clone().json();
-        if (!payload.account || payload.account.isOwner) return response;
+        if (!payload.account) return response;
         const rule = await env.ACCOUNTS.prepare(READ_OFFLINE_EXCEPTION).bind(Number(payload.account.id)).first();
         if (rule?.enabled !== 1) return response;
         payload.account.offlineReconnectExempt = true;

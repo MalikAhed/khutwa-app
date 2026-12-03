@@ -188,3 +188,15 @@ test('a free student with an exception can practice free starters offline withou
  assert.equal(service.getAccessState({subjectId:'mathematics',lessonId:'trigonometric-derivatives'}).allowed,false);
  assert.equal(service.hasSuperAccess({subjectId:'mathematics'}),false);
 });
+
+test('a verified owner with a reconnect exception retains study access without offline owner privileges',async()=>{
+  const clock=setup();
+  const lease=createOfflineAccess(clock.options);
+  lease.verify({...account,isOwner:true,offlineReconnectExempt:true},1700000000000);
+  clock.advance(90*86400000);
+  const service=createLearnerSession({apiBase:'/api/auth',offlineAccess:lease,onError:()=>{},fetchImpl:async()=>{throw Error('offline');}});
+  assert.equal((await service.restoreSession()).status,'offline');
+  assert.equal(service.getAccessState({subjectId:'ict',lessonId:'smartphone-operating-systems'}).allowed,true);
+  assert.equal(service.isOwner(),false);
+  assert.equal(lease.inspect().account.isOwner,undefined);
+});
