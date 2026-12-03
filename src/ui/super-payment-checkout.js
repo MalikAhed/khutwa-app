@@ -94,7 +94,6 @@ export function mountPaymentCheckout(dialog, getContact) {
         `معرّف الحساب: ${record.studentId}`, '',
         `الخطة: ${order.planLabel}`,
         `المواد: ${order.label}`,
-        'المدة: سنة',
         `المبلغ: ${record.quotedAmountMinor / 100} شيكل`,
         `طريقة الدفع: ${providers[record.provider]}`,
       ];
@@ -122,7 +121,8 @@ export function mountPaymentCheckout(dialog, getContact) {
     panel.querySelector('[data-checkout-summary]').textContent = `${order.label} · ${order.amountMinor / 100} ₪ / سنة`;
     status.textContent = '';
     save.textContent = 'حفظ الطلب وفتح واتساب';
-    phone.value = '';
+    const accountPhone = getContact()?.phone;
+    phone.value = normalizePaymentReplyPhone(accountPhone) ? accountPhone : '';
     phone.removeAttribute('aria-invalid');
     phone.disabled = provider.disabled = save.disabled = save.hidden = false;
     chat.hidden = true;

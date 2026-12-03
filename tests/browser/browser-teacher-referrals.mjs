@@ -18,7 +18,7 @@ try {
   await provisionOwner({ databasePath, username:'teacher-admin', password:'Admin1234' });
   const base = `http://127.0.0.1:${await app.listen()}`;
   const owner = await app.accountStore.authenticate('teacher-admin', 'Admin1234');
-  const { account:student } = await app.accountStore.createAccount({ username:'Nour-Student', password:'Student123', curriculum:'gaza', path:'scientific' });
+  const { account:student } = await app.accountStore.createAccount({ username:'Nour-Student', phone:'0591112233', password:'Student123', curriculum:'gaza', path:'scientific' });
   const { account:sibling } = await app.accountStore.createAccount({ username:'Sibling-Student', password:'Student123', curriculum:'gaza', path:'scientific' });
   const store = app.accountStore.teacherReferrals;
   browser = await chromium.launch({ executablePath:await findChrome(), args:['--no-sandbox'] });
@@ -165,6 +165,9 @@ try {
   const assertHandoff = async selector => {
     await learner.locator(selector).click();
     await learner.locator('[data-checkout-provider]').selectOption('bank');
+    const phone = learner.locator('[data-checkout-phone]');
+    assert.equal(await phone.inputValue(), '0591112233');
+    await phone.fill('+970599000123');
     const popup = learnerBrowser.waitForEvent('page');
     const saved = learner.waitForResponse(response => response.url() === base + '/api/payment-requests' && response.request().method() === 'POST');
     await learner.locator('[data-checkout-save]').click();
@@ -175,6 +178,9 @@ try {
     try {
       await chat.waitForURL('https://wa.me/**');
       const message = new URL(chat.url()).searchParams.get('text');
+      assert.doesNotMatch(message,/المدة:/);
+      assert.match(message,/الخطة: .+/);
+      assert.ok(message.includes(`المبلغ: ${record.quotedAmountMinor / 100} شيكل`));
       assert.ok(message.includes(record.orderCode ?? record.requestId));
       assert.ok(message.includes(`معرّف الحساب: ${student.id}`));
       assert.ok(message.includes(`رمز إحالة المعلّم: ${code}`));
@@ -390,8 +396,7 @@ try {
   await reply.waitFor();
   assert.ok((await reply.inputValue()).includes(selectedOrder.orderCode ?? selectedOrder.requestId));
   const replyLink = inbox.locator('[data-send-reply]');
-  assert.equal(await replyLink.isVisible(), false);
-  await inbox.locator('[data-reply-form] input[name=phone]').fill('+970599000123');
+  assert.match(await replyLink.innerText(),/\+970599000123/);
   const draft = new URL(await replyLink.getAttribute('href'));
   assert.equal(draft.origin, 'https://wa.me');
   assert.equal(draft.pathname, '/970599000123');

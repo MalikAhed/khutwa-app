@@ -1,3 +1,4 @@
+import { agentAction,agentOwnerGuard } from './payment-agent-keys.mjs';
 import { referralError } from './teacher-referral-store.mjs';
 
 const localDay = new Intl.DateTimeFormat('en-CA', {
@@ -42,15 +43,16 @@ const candidates = `WITH balances AS (
 
 export function createStatementStore(database, now) {
   const query = (sql,...args) => database.prepare(sql).bind(...args);
-  return async function statements(month, ownerId) {
+  return async function statements(month, ownerId, agent) {
     const stamp = now();
     const cutoff = cutoffFor(month,stamp);
     const token = crypto.randomUUID();
     const operations = [];
     if (ownerId) {
       operations.push(query(`INSERT INTO teacher_statement_months
-        SELECT ?,?,?,? WHERE NOT EXISTS(SELECT 1 FROM teacher_statement_months WHERE month>?)
-        ON CONFLICT(month) DO NOTHING`, month,token,stamp,ownerId,month),
+        SELECT ?,?,?,? WHERE NOT EXISTS(SELECT 1 FROM teacher_statement_months WHERE month>?) AND ${agent ? agentOwnerGuard : '1'}
+        ON CONFLICT(month) DO NOTHING`, month,token,stamp,ownerId,month,...(agent ? [ownerId,agent.id] : [])),
+      ...(agent ? [agentAction(database,agent.id,'prepare-month',month)] : []),
       query(`INSERT INTO teacher_monthly_statements SELECT * FROM (${candidates})
         WHERE EXISTS(SELECT 1 FROM teacher_statement_months WHERE preparation_id=?3)`,cutoff,month,token));
     }

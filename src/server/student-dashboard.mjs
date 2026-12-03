@@ -26,6 +26,15 @@ export function renderStudentDashboard({version="", reportsAvailable=true}={}) {
     <button id="open-preview" class="button button-outline" type="button" aria-haspopup="dialog"><span data-icon="eye"></span>Preview by plan</button>
   </header>
   <div id="student-workspace">
+    <details id="payment-agent-access">
+      <summary>Payment agent access</summary>
+      <p>Each key expires after 30 days. It lets your agent review orders and receipts, confirm payments and grant annual access, prepare monthly statements, and record completed teacher payouts.</p>
+      <form><label>Agent name <input name="label" maxlength="80" autocomplete="off" required placeholder="My payment agent"></label> <button class="button button-outline">Create key</button></form>
+      <div data-agent-secret hidden><label>One-time key <input readonly autocomplete="off" spellcheck="false"></label>
+        <p>Copy this key into your agent’s secret settings as <code>KHUTWA_PAYMENT_AGENT_TOKEN</code>.</p>
+        <button type="button" class="button button-outline" data-dismiss-secret>Hide key</button></div>
+      <p role="status"></p><ul aria-label="Payment agent keys"></ul>
+    </details>
     <section id="students-panel" class="student-panel" aria-labelledby="list-title">
       <div class="directory-controls">
         <div class="directory-toolbar">

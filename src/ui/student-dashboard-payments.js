@@ -2,14 +2,13 @@ import { escapeHtml as esc } from '../lib/dom.js';
 import { normalizePaymentReplyPhone } from '../lib/payment-reply-phone.js';
 import { COURSE_SUBJECTS } from '../data/course.js';
 import { date,formatIls } from './student-dashboard-view.js';
-import { installPaymentHelper } from './student-dashboard-payment-helper.js';
 
 const endpoint = '/api/owner/payment-requests';
 const providers = {bank:'Bank transfer',palpay:'PalPay','jawwal-pay':'Jawwal Pay'};
 const subjectNames = ids => ids?.map(id => COURSE_SUBJECTS.find(s => s.id === id)?.name || id).join('، ') || 'جميع المواد';
 
 export function mountPayments(panel,{request}) {
-  panel.innerHTML = `<div data-payment-helper></div><section class="teacher-panel panel"><div class="teacher-toolbar">
+  panel.innerHTML = `<section class="teacher-panel panel"><div class="teacher-toolbar">
     <h2>Payment inbox</h2><button class="button button-outline" data-payment-refresh>Refresh</button></div>
     <div class="teacher-detail-actions"><button class="button button-outline" data-payment-list="pending">Open requests</button>
     <button class="button button-outline" data-payment-list="verified">Receipt history</button></div>
@@ -65,14 +64,13 @@ export function mountPayments(panel,{request}) {
     detail.hidden = false;
     const verified = record.status === 'verified';
     const subjects = subjectNames(record.subscriptionSubjects);
+    const phone = normalizePaymentReplyPhone(record.replyPhone);
     detail.innerHTML = `<h2 tabindex="-1">${verified ? 'Verified receipt' : 'Review payment'}</h2>
       <p><strong><bdi>${esc(record.studentName)}</bdi></strong> · Account ${esc(record.studentId)}</p>
       <dl class="payment-facts">${[['Request number',record.orderCode || record.requestId],['Subjects',subjects],['Plan','Annual'],['Payment method',providers[record.provider]],['Quoted amount',formatIls(record.quotedAmountMinor)],['Requested',date(record.createdAt)],...(verified ? [['Reference',record.reference],['Received',formatIls(record.amountMinor)],...(record.differenceReason ? [['Amount difference',record.differenceReason]] : []),['Verified',date(record.verifiedAt)],['Verified by',`Account ${record.verifiedBy}`]] : [])].map(([label,value])=>`<div><dt>${label}</dt><dd><bdi>${esc(value)}</bdi></dd></div>`).join('')}</dl>
-      ${verified ? `<label>Reply to student<textarea readonly data-payment-reply dir="rtl"></textarea></label><button class="button button-outline" data-copy-reply>Copy reply</button>
-      <div data-reply-form><label>Student’s WhatsApp number, including country code
-      <input type="tel" dir="ltr" name="phone" autocomplete="off" aria-describedby="reply-phone-help" placeholder="+970…"></label>
-      <p class="field-help" id="reply-phone-help">${record.replyPhone ? 'The student provided this WhatsApp number for their confirmation. You can change it before opening the draft.' : 'Use the number from the student’s WhatsApp conversation, or copy the reply into that chat.'}</p>
-      <a class="button button-primary" data-send-reply target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp draft</a></div>`
+      ${verified ? `<label>Reply to student<textarea readonly data-payment-reply dir="rtl"></textarea></label><div class="teacher-detail-actions">
+      ${phone ? `<a class="button button-primary" data-send-reply target="_blank" rel="noopener noreferrer">WhatsApp <bdi>+${phone}</bdi></a>` : '<span>No WhatsApp number provided.</span>'}
+      <button type="button" class="button button-outline" data-copy-reply aria-label="Copy reply" title="Copy reply"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div>`
       : `<form data-payment-verify><label>Transaction reference<input name="reference" required maxlength="120" autocomplete="off"></label>
       <details><summary>Received a different amount?</summary><label>Received amount (ILS)<input type="number" name="amount" min=".01" step=".01" value="${record.quotedAmountMinor/100}" required></label>
       <label>Reason for the difference<input name="reason" maxlength="500"></label></details>
@@ -80,14 +78,13 @@ export function mountPayments(panel,{request}) {
       <button class="button button-primary" type="submit">Approve payment and grant access</button></form>`}
       <p role="status"></p>`;
     if (verified) detail.querySelector('textarea').value = `مرحبًا ${record.studentName}، تم تأكيد دفعتك وتفعيل اشتراكك في خطوة سوبر.\n\nرقم الطلب: ${record.orderCode || record.requestId}\nالمبلغ المستلم: ${record.amountMinor/100} شيكل\nالمواد: ${subjects}\n\nافتح خطوة بحسابك لتبدأ الدراسة.`;
-    if (verified && record.replyPhone) {
-      const phone = detail.querySelector('[name=phone]');
-      phone.value = '+' + record.replyPhone;
-      updateReplyDestination(phone);
+    if (verified && phone) {
+      const reply = detail.querySelector('[data-payment-reply]').value;
+      detail.querySelector('[data-send-reply]').href = `https://wa.me/${phone}?text=${encodeURIComponent(reply)}`;
     }
     detail.querySelector('h2').focus();
   }
-  async function openRequest(requestId, transfer) {
+  async function openRequest(requestId) {
     if (saving) return;
     detailController?.abort();
     const controller = detailController = new AbortController();
@@ -96,26 +93,7 @@ export function mountPayments(panel,{request}) {
     try {
       const record = await request(`${endpoint}/${encodeURIComponent(requestId)}`,{signal:controller.signal});
       if (controller.signal.aborted) return;
-      if (transfer && (record.orderCode !== requestId || !transfer.fromStudentMessage && record.provider !== transfer.provider)) {
-        throw new Error('The order code or payment method does not match the transfer. Check the original request.');
-      }
-      if (transfer && !transfer.fromStudentMessage && record.status === 'verified' && (record.reference !== transfer.reference || record.amountMinor !== transfer.amountMinor)) {
-        throw new Error('This order already has a receipt with different transfer details.');
-      }
       render(record);
-      if (transfer && record.status === 'pending') {
-        const form = detail.querySelector('[data-payment-verify]');
-        if (transfer.fromStudentMessage) {
-          form.insertAdjacentHTML('afterbegin', `<label>Provider in your transfer record<select name="receivedProvider" required>
-            <option value="">Choose provider</option>${Object.entries(providers).map(([key,label]) => `<option value="${key}">${label}</option>`).join('')}</select></label>`);
-          form.elements.amount.value = '';
-          form.querySelector('summary').textContent = 'Transfer amount from your payment account';
-        } else {
-          form.elements.reference.value = transfer.reference;
-          form.elements.amount.value = String(transfer.amountMinor / 100);
-        }
-        form.querySelector('details').open = true;
-      }
     } catch (error) {if (!controller.signal.aborted) detail.textContent = error.message;}
   }
   async function verify(form) {
@@ -125,9 +103,6 @@ export function mountPayments(panel,{request}) {
     const amountMinor = Math.round(Number(data.get('amount')) * 100);
     const differenceReason = String(data.get('reason')).trim();
     const feedback = detail.querySelector('[role=status]');
-    if (data.has('receivedProvider') && data.get('receivedProvider') !== record.provider) {
-      feedback.textContent = 'The transfer provider does not match this order.';return;
-    }
     if (amountMinor !== record.quotedAmountMinor && !differenceReason) {
       feedback.textContent = 'Enter the reason for the amount difference.';return;
     }
@@ -157,28 +132,10 @@ export function mountPayments(panel,{request}) {
       catch {reply.focus();reply.select();detail.querySelector('[role=status]').textContent = 'Copy the selected reply.';}
     }
   });
-  function updateReplyDestination(phone) {
-    const digits = normalizePaymentReplyPhone(phone.value);
-    const link = detail.querySelector('[data-send-reply]');
-    phone.setAttribute('aria-invalid',String(digits === undefined));
-    link.hidden = !digits;
-    if (digits) link.href = `https://wa.me/${digits}?text=${encodeURIComponent(detail.querySelector('[data-payment-reply]').value)}`;
-    else link.removeAttribute('href');
-  }
-  detail.addEventListener('input',event => {
-    if (event.target.matches('[data-reply-form] input[name=phone]')) updateReplyDestination(event.target);
-  });
   panel.addEventListener('submit',event => {
     if (event.target.matches('[data-payment-verify]')) {event.preventDefault();void verify(event.target);}
     if (event.target.matches('[data-payment-find]')) {event.preventDefault();void openRequest(String(new FormData(event.target).get('requestId')).trim());}
   });
-  installPaymentHelper(panel.querySelector('[data-payment-helper]'),{request,openRequest,clearReview() {
-    if (saving) throw new Error('Wait for the current payment to finish.');
-    detailController?.abort();
-    active = null;
-    detail.replaceChildren();
-    detail.hidden = true;
-  }});
   return {show() {
     clearInterval(timer);
     timer = setInterval(() => {

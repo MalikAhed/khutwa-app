@@ -1,10 +1,11 @@
+import { agentAction, PAYMENT_AGENT_SCHEMA } from './payment-agent-keys.mjs';
 import {createHash, randomUUID} from 'node:crypto';
 import {normalizePaymentReplyPhone} from '../lib/payment-reply-phone.js';
 import {COURSE_SUBJECTS} from '../data/course.js';
 import {superPriceIls} from '../domain/super-prices.js';
 import {referralError} from './teacher-referral-store.mjs';
 
-export const PAYMENT_SCHEMA = `
+export const PAYMENT_SCHEMA = PAYMENT_AGENT_SCHEMA + `
 CREATE TABLE IF NOT EXISTS payment_requests (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   request_id TEXT NOT NULL UNIQUE,
@@ -88,8 +89,9 @@ export function createPaymentRequestStore(database, subscriptions) {
     if (!row) throw referralError(403,'Sign in again to continue.');
     return replay(row);
   }
-  async function verify(key,ownerId,token,body) {
+  async function verify(key,ownerId,token,body,agent) {
     const row = await detail(key);
+    if (agent && (body.provider!==row.provider || body.duration!=='year')) throw referralError(422,'Match the saved payment provider and annual plan.');
     key = row.requestId;
     const {amountMinor,duration} = body;
     const reference = typeof body.reference==='string' ? body.reference.normalize('NFKC').trim() : '';
@@ -114,13 +116,13 @@ export function createPaymentRequestStore(database, subscriptions) {
       await subscriptions.grant(row.studentId,ownerId,token,{requestId:grantId,version:account.version,duration,
         subscriptionSubjects:row.subscriptionSubjects,payment:'paid',amountMinor,
         teacherId:teacher?.id ?? null,teacherRateBps:teacher?.rateBps ?? null},{
-        guard:{sql:`a.access_disabled=0 AND a.account_type!='banned' AND EXISTS(SELECT 1 FROM payment_requests
+        agent,guard:{sql:`a.access_disabled=0 AND a.account_type!='banned' AND EXISTS(SELECT 1 FROM payment_requests
           WHERE request_id=? AND student_id=a.id AND grant_id IS NULL) AND ${available}`,args:[key,row.provider,referenceKey]},
         statements:[query(`UPDATE payment_requests SET grant_id=?,reference=?,reference_key=?,amount_minor=?,
           difference_reason=?,verified_at=(SELECT recorded_at FROM student_subscription_grants WHERE request_id=?),
           verified_by=?,duration=? WHERE request_id=? AND grant_id IS NULL
           AND EXISTS(SELECT 1 FROM student_subscription_grants WHERE request_id=? AND student_id=? AND actor_id=?)`,
-          grantId,reference,referenceKey,amountMinor,reason||null,grantId,ownerId,duration,key,grantId,row.studentId,ownerId)],
+          grantId,reference,referenceKey,amountMinor,reason||null,grantId,ownerId,duration,key,grantId,row.studentId,ownerId),...(agent ? [agentAction(database,agent.id,'verify',key)] : [])],
       });
     } catch (error) {
       const saved = await detail(key);

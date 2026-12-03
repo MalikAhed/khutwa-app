@@ -1,3 +1,4 @@
+import { createPaymentAgentKeys } from './payment-agent-keys.mjs';
 import {createPaymentRequestStore} from './payment-requests.mjs';
 import { handleTeacherReferralApi,isPaymentPath,isTeacherReferralPath,STUDENT_DETAIL_ROUTE } from './teacher-referral-api.mjs';
 import { createTeacherReferralStore, referralError } from './teacher-referral-store.mjs';
@@ -57,6 +58,7 @@ export function withTeacherReferrals(original, {paymentsOnly=false} = {}) {
           return Response.json({...student,subscriptionBilling},{headers:profileHeaders});
         }
         const result = await handleTeacherReferralApi({ url, method:request.method, crossSite:rejectOrigin(request, url),
+          authorization:request.headers.get('Authorization'), agentKeys:createPaymentAgentKeys(env.ACCOUNTS),
           store:createTeacherReferralStore(env.ACCOUNTS), subscriptions, payments:createPaymentRequestStore(env.ACCOUNTS,subscriptions), readBody:() => readBody(request),
           sessionToken:getSessionToken({headers:{cookie:request.headers.get('Cookie') || ''}}),
           async getAccount() {

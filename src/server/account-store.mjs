@@ -1,3 +1,4 @@
+import { createPaymentAgentKeys } from './payment-agent-keys.mjs';
 import { publicPeriodFields } from '../domain/subscription-periods.js';
 import { assertSupportedDatabaseVersion, createDatabaseProgressStore } from "./progress-store.mjs";
 import { createHash, randomBytes, scrypt as scryptCallback, scryptSync, timingSafeEqual } from "node:crypto";
@@ -248,6 +249,7 @@ export function createAccountStore({ databasePath } = {}) {
     students:createStudentDirectory(database),
     teacherReferrals:createTeacherReferralStore(sqliteBrowserDatabase(database)),
     studentSubscriptions,
+    agentKeys:createPaymentAgentKeys(billingDatabase),
     payments:createPaymentRequestStore(billingDatabase,studentSubscriptions),
     getDataResetId:() => database.prepare("SELECT value FROM app_metadata WHERE key='data_reset_id'").get()?.value || null,
     createAccount,

@@ -655,6 +655,14 @@ input[type="radio"], input[type="checkbox"] { flex: none; width: 17px; height: 1
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
 
+#payment-agent-access { margin-bottom: 16px; }
+#payment-agent-access summary { width: fit-content; padding: 8px 0; cursor: pointer; }
+#payment-agent-access input { max-width: 100%; padding: 8px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+#payment-agent-access :is(p,li) { overflow-wrap: anywhere; }
+#payment-agent-access li { margin-block: 8px; }
+#payment-agent-access [data-agent-secret] { margin-block: 16px; }
+#payment-agent-access [data-agent-secret] input { width: min(100%, 38em); }
+
 #payments-panel { display: grid; gap: 18px; }
 #payments-panel[hidden], #payments-panel [hidden] { display: none; }
 #payments-panel form, #payments-panel label { display: grid; gap: 8px; }

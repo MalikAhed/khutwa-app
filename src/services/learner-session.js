@@ -11,7 +11,7 @@ import { createLearnerStorage, defaultErrorReporter, GUEST_TRIAL_STORAGE_KEY, TE
 
 /** @typedef {'free'|'subscribed'|'banned'} AccountType */
 /** @typedef {{curriculum:string, path:string}} VisitorSelection */
-/** @typedef {VisitorSelection & {id:string, username:string, accountType:AccountType, displayName?:string, isOwner?:boolean, subscriptionPeriods?:Record<string,string|null>, subscriptionSubjects?:string[]|null}} ApiAccount */
+/** @typedef {VisitorSelection & {id:string, username:string, phone?:string, accountType:AccountType, displayName?:string, isOwner?:boolean, subscriptionPeriods?:Record<string,string|null>, subscriptionSubjects?:string[]|null}} ApiAccount */
 /** @typedef {{progressOwner:string, type:AccountType, displayName:string, homeScenarioId:string, isOwner?:boolean, subscriptionPeriods?:Record<string,string|null>, subscriptionSubjects?:string[]|null}} LearnerAccount */
 /** @typedef {VisitorSelection & {username:string, password:string, phone:string}} Registration */
 /** @typedef {{status:'invalid'|'unavailable'|'aborted'|'forbidden'|'rate-limited'|'duplicate'|'device-limit'|'browser-account-limit', error?:string, field?:string, fieldErrors?:Record<string,string>}} AccountFailure */
@@ -96,6 +96,7 @@ export function createLearnerSession({
   const notify = () => subscribers.forEach((subscriber) => subscriber());
   /** @type {number|null} */
   let referralAccountId = null;
+  let verifiedAccountPhone = "";
   /** @type {string|null} */
   let referralCode = null;
   referralAttribution?.subscribe(() => {
@@ -130,6 +131,7 @@ export function createLearnerSession({
       save(VISITOR_SELECTION_STORAGE_KEY, JSON.stringify(visitorSelection));
     }
     saveActiveAccount();
+    verifiedAccountPhone = account?.phone || "";
     const accountId = Number(account?.id);
     referralAccountId = account && !account.isOwner && account.accountType !== "banned" && Number.isSafeInteger(accountId) && accountId > 0 ? accountId : null;
     referralCode = referralAccountId === null ? null : referralAttribution?.getCode(referralAccountId) ?? null;
@@ -206,7 +208,7 @@ export function createLearnerSession({
       if (!accountApi || activeAccount?.isOwner || owner !== expectedOwner || !owner.startsWith("account:")) return null;
       const accountId = Number(owner.slice("account:".length));
       if (!Number.isSafeInteger(accountId) || accountId <= 0) return null;
-      return { accountId, referralCode:referralAttribution?.getCode(accountId) || null };
+      return { accountId, ...(referralAccountId === accountId && verifiedAccountPhone ? {phone:verifiedAccountPhone} : {}), referralCode:referralAttribution?.getCode(accountId) || null };
     },
     getLearnerHomeSnapshot:() => {
       if (!activeAccount) return null;

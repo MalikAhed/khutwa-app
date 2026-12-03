@@ -55,6 +55,7 @@ export async function createAppServer({root,config,contentManifest=null,remoteBa
       if(isTeacherReferralPath(pathname)) {
         const result = await handleTeacherReferralApi({
           url:new URL(request.url, 'http://localhost'), method:request.method, crossSite:policy.rejectOrigin(request),
+          authorization:request.headers.authorization, agentKeys:accountStore.agentKeys,
           store:accountStore.teacherReferrals, subscriptions:accountStore.studentSubscriptions, payments:accountStore.payments, sessionToken:getSessionToken(request),
           getAccount:() => accountStore.getAccountForSession(getSessionToken(request)),
           readBody:() => {

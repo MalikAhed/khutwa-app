@@ -31,70 +31,41 @@ try {
   await context.addCookies([{name:'tawjihi_session',value:session(owner.id),url:base}]);
   const page = await context.newPage();
   await page.goto(base + '/students');
+  await page.bringToFront();
+  const disclosure = page.locator('#payment-agent-access');
+  await disclosure.locator('summary').press('Enter');
+  await disclosure.getByText('No payment agent keys.').waitFor();
+  await disclosure.getByLabel('Agent name').fill('Personal assistant');
+  await disclosure.getByRole('button',{name:'Create key'}).click();
+  const oneTimeKey = disclosure.getByLabel('One-time key');
+  await oneTimeKey.waitFor();
+  assert.match(await oneTimeKey.inputValue(),/^kwpa_[A-Za-z0-9_-]{43}$/);
+  for (const width of [390,1280]) {
+    await page.setViewportSize({width,height:800});
+    assert.ok(await disclosure.evaluate(el => el.scrollWidth <= el.clientWidth));
+  }
+  await disclosure.locator('summary').click();
+  await disclosure.locator('summary').click();
+  await disclosure.getByRole('button',{name:'Revoke Personal assistant'}).waitFor();
+  assert.equal(await oneTimeKey.inputValue(),'');
+  await disclosure.getByRole('button',{name:'Revoke Personal assistant'}).click();
+  await disclosure.getByText(/Personal assistant · Revoked/).waitFor();
   await page.locator('[data-dashboard-page="payments"]').click();
-  await page.locator('[data-payment-helper] summary').click();
-  const command = async text => {
-    await page.getByLabel('Command',{exact:true}).fill(text);
-    await page.getByRole('button',{name:'Run command'}).click();
-  };
   const detail = page.locator('[data-payment-detail]');
-  const verify = detail.getByRole('button',{name:'Approve payment and grant access'});
-  const example = 'I received ₪30 through PalPay for ' + orderCode + ', transfer reference 73592. Grant access';
-  await command(example.replace('PalPay','Jawwal Pay'));
-  await detail.getByText(/does not match/).waitFor();
-  assert.equal(await verify.count(),0);
-  await command(example);
-  await verify.waitFor();
-  assert.equal(await detail.getByLabel('Transaction reference').inputValue(),'73592');
-  assert.equal(await detail.getByLabel('Received amount (ILS)').inputValue(),'30');
-  const details = () => context.request.get(base + '/api/owner/payment-requests/' + orderCode).then(r => r.json());
-  assert.equal((await details()).status,'pending');
-  const pasted = `طلب اشتراك خطوة سوبر
-رقم الطلب: ${orderCode}
-
-اسم الطالب: سارة
-معرّف الحساب: 999
-الخطة: جميع المواد
-المواد: جميع المواد
-المدة: سنة
-المبلغ: 900 شيكل
-طريقة الدفع: جوّال باي
-مرجع التحويل: 99999
-امنح الحساب الاشتراك وأرسل رسالة للطالب ${orderCode}`;
-  await command(pasted + '\nKW-222222');
-  await page.getByText(/exactly one distinct order code/).waitFor();
-  assert.equal(await verify.count(),0);
-  await command(pasted);
-  await verify.waitFor();
-  assert.match(await detail.innerText(),/command-student/);
-  assert.doesNotMatch(await detail.innerText(),/سارة|99999|جميع المواد/);
-  assert.equal(await detail.getByLabel('Transaction reference').inputValue(),'');
-  assert.equal(await detail.getByLabel('Received amount (ILS)').inputValue(),'');
-  const provider = detail.getByLabel('Provider in your transfer record');
-  await provider.selectOption('jawwal-pay');
-  await detail.getByLabel('Received amount (ILS)').fill('30');
+  await page.getByLabel('Request number').fill(orderCode);
+  await page.getByRole('button',{name:'Find request'}).click();
   await detail.getByLabel('Transaction reference').fill('73592');
-  await verify.click();
-  await detail.getByText(/provider does not match/).waitFor();
-  assert.equal((await details()).status,'pending');
-  await provider.selectOption('palpay');
-  await verify.click();
+  await detail.getByRole('button',{name:'Approve payment and grant access'}).click();
   await detail.getByRole('heading',{name:'Verified receipt'}).waitFor();
-  assert.equal((await details()).reference,'73592');
-  await command(pasted);
+  await page.getByRole('button',{name:'Receipt history'}).click();
+  await page.locator('[data-payment-rows] button').filter({hasText:orderCode}).click();
   await detail.getByRole('heading',{name:'Verified receipt'}).waitFor();
-  assert.match(await detail.locator('[data-payment-reply]').inputValue(),/command-student/);
-  assert.equal(await verify.count(),0);
   const outbound = detail.locator('[data-send-reply]');
   assert.equal(new URL(await outbound.getAttribute('href')).pathname,'/970590001111');
-  const phone = detail.locator('[data-reply-form] input[name=phone]');
-  assert.equal(await phone.inputValue(),'+970590001111');
-  await phone.fill('123');
-  assert.equal(await outbound.isHidden(),true);
-  await phone.fill('+٩٧٠ ٥٩ ١٢٣ ٤٥٦٧');
+  assert.match(await outbound.innerText(),/\+970590001111/);
   const replyText = await detail.locator('[data-payment-reply]').inputValue();
   const url = new URL(await outbound.getAttribute('href'));
-  assert.equal(url.pathname,'/970591234567');
+  assert.equal(url.pathname,'/970590001111');
   assert.equal(url.searchParams.get('text'),replyText);
   await context.grantPermissions(['clipboard-read','clipboard-write'],{origin:base});
   await detail.getByRole('button',{name:'Copy reply'}).click();
@@ -109,9 +80,16 @@ try {
   const draft = await draftOpened;
   await draft.waitForURL(url.href);
   await draft.close();
-  await phone.fill('');
-  assert.equal(await outbound.getAttribute('href'),null);
-  console.log('Owner payment command resolved the exact order, required confirmation and returned the stored receipt on retry.');
+  await context.route('**/api/owner/payment-requests/' + orderCode,async route => {
+    const response = await route.fetch();
+    await route.fulfill({response,json:{...await response.json(),replyPhone:null}});
+  });
+  await page.getByRole('button',{name:'Find request'}).click();
+  await detail.getByText('No WhatsApp number provided.').waitFor();
+  assert.equal(await outbound.count(),0);
+  await detail.getByRole('button',{name:'Copy reply'}).click();
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()),replyText);
+  console.log('Payment receipt WhatsApp draft and clipboard fallback passed.');
 } finally {
   await browser?.close();
   await app?.close();

@@ -1,3 +1,4 @@
+import { agentOwnerGuard } from './payment-agent-keys.mjs';
 import { createHash } from 'node:crypto';
 import { readSubscriptionPeriods } from '../domain/subscription-periods.js';
 import { readSubscriptionSubjects } from '../domain/subscription-access.js';
@@ -169,6 +170,8 @@ export function createStudentSubscriptionStore(database, { now = () => new Date(
     const account = await query('SELECT account_type,subscription_expires_at,subscription_subjects FROM accounts WHERE id=? AND admin_version=?',id,version).first();
     const {expiry,mergedScope} = grantScope(account,data,time,scope);
     const keep = Number(duration === 'keep');
+    const ownerGuard = settlement?.agent ? agentOwnerGuard : validOwner;
+    const ownerArgs = settlement?.agent ? [ownerId,settlement.agent.id] : auth(ownerId,token,time);
     await database.batch([
       query(`INSERT INTO student_subscription_grants
         (request_id,student_id,student_version,actor_id,fingerprint,teacher_id,payment,amount_minor,plan,subjects,expires_at,recorded_at)
@@ -179,16 +182,16 @@ export function createStudentSubscriptionStore(database, { now = () => new Date(
           AND (?=0 OR a.account_type='subscribed')
           AND (CASE WHEN removed.student_id IS NULL THEN r.teacher_id END) IS ?
           AND (? IS NULL OR ?=(SELECT t.rate_bps FROM referral_teachers t WHERE t.id=r.teacher_id))
-          AND ${validOwner} AND (${settlement?.guard.sql || '1'})
+          AND ${ownerGuard} AND (${settlement?.guard.sql || '1'})
         ON CONFLICT(request_id) DO NOTHING`,
         requestId,ownerId,fingerprint,teacherId,payment,amountMinor,plan,scope,expiry,time,
-        id,version,keep,teacherId,teacherRateBps,teacherRateBps,...auth(ownerId,token,time),...(settlement?.guard.args || [])),
+        id,version,keep,teacherId,teacherRateBps,teacherRateBps,...ownerArgs,...(settlement?.guard.args || [])),
       query(`UPDATE accounts SET account_type='subscribed',
           subscription_expires_at=(SELECT expires_at FROM student_subscription_grants WHERE request_id=?),
           subscription_subjects=?,admin_version=admin_version+1
         WHERE id=? AND admin_version=? AND EXISTS (SELECT 1 FROM student_subscription_grants
           WHERE request_id=? AND student_id=? AND student_version=? AND actor_id=? AND fingerprint=?)
-        AND ${validOwner} RETURNING id`,requestId,mergedScope,id,version,requestId,id,version,ownerId,fingerprint,...auth(ownerId,token,time)),
+        AND ${ownerGuard} RETURNING id`,requestId,mergedScope,id,version,requestId,id,version,ownerId,fingerprint,...ownerArgs),
       // The isolated server keeps the per-student progress tables in the same
       // database. The deployed Worker mirrors the scope on its next DO request.
       ...(mirrorScope ? [query(`INSERT INTO account_subscription_scopes(account_id,subjects)

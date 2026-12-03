@@ -1,3 +1,4 @@
+import { agentAction,agentOwnerGuard } from './payment-agent-keys.mjs';
 import { normalizePhone, validateAccountField } from '../domain/account.js';
 import { createStatementStore } from './teacher-statements.mjs';
 import { createHash } from 'node:crypto';
@@ -250,7 +251,7 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
       }
       return { sale };
     },
-    async recordPayout(id, ownerId, { throughSaleId, amountMinor, reference, reviewedBalance = false, month = null }) {
+    async recordPayout(id, ownerId, { throughSaleId, amountMinor, reference, reviewedBalance = false, month = null }, agent) {
       throughSaleId = referralId(throughSaleId);
       amountMinor = integer(amountMinor, 1, Number.MAX_SAFE_INTEGER, 'Enter a valid payout amount.');
       reference = requiredText(reference, 120, 'a payout reference');
@@ -258,7 +259,7 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
       if (month !== null && (typeof month !== 'string' || !/^20\d\d-(0[1-9]|1[0-2])$/.test(month))) throw referralError(422,'Choose a valid statement month.');
       // Older clients require the current full balance. Both scopes verify
       // the range and amount atomically so competing payouts cannot reuse it.
-      await query(`WITH previous AS (
+      const insert = query(`WITH previous AS (
           SELECT COALESCE(MAX(through_sale_id),0) AS last_id FROM teacher_referral_payouts WHERE teacher_id=?
         ), balance AS (
           SELECT COALESCE(MAX(s.id),0) AS through_id,COALESCE(SUM(s.commission_minor),0) AS amount
@@ -267,13 +268,15 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
         ) INSERT INTO teacher_referral_payouts
           (teacher_id,after_sale_id,through_sale_id,amount_minor,reference,recorded_at,recorded_by)
           SELECT ?,p.last_id,b.through_id,b.amount,?,?,? FROM previous p,balance b
-          WHERE b.through_id=? AND b.amount=? AND (
+          WHERE b.through_id=? AND b.amount=? AND ${agent ? agentOwnerGuard : '1'} AND (
             (? IS NULL AND NOT EXISTS (SELECT 1 FROM teacher_monthly_statements m WHERE m.teacher_id=?
               AND m.through_sale_id>p.last_id AND m.after_sale_id<b.through_id))
             OR EXISTS (SELECT 1 FROM teacher_monthly_statements m WHERE m.teacher_id=? AND m.month=?
               AND m.after_sale_id=p.last_id AND m.through_sale_id=b.through_id AND m.amount_minor=b.amount)
           ) ON CONFLICT(teacher_id,reference) DO NOTHING`,
-        id, id, Number(reviewedBalance), throughSaleId, id, reference, now(), ownerId, throughSaleId, amountMinor, month, id, id, month).run();
+        id, id, Number(reviewedBalance), throughSaleId, id, reference, now(), ownerId, throughSaleId, amountMinor, ...(agent ? [ownerId,agent.id] : []), month, id, id, month);
+      if (agent) await database.batch([insert,agentAction(database,agent.id,'record-payout',id+'/'+month)]);
+      else await insert.run();
       const payout = await query(`SELECT ${payoutFields} FROM teacher_referral_payouts WHERE teacher_id=? AND reference=?
         AND (? IS NULL OR EXISTS (SELECT 1 FROM teacher_monthly_statements m WHERE m.teacher_id=teacher_referral_payouts.teacher_id
           AND m.through_sale_id=teacher_referral_payouts.through_sale_id AND m.month=?))`, id, reference, month, month).first();

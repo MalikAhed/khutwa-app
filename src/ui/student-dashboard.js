@@ -4,6 +4,7 @@ import { superPriceIls } from '../domain/super-prices.js';
 import { mountStudentReports } from './student-dashboard-reports.js';
 import { createTeacherWorkspace } from './student-dashboard-teachers.js';
 
+import { mountPaymentAgentAccess } from './student-dashboard-agent-access.js';
 import { mountPayments } from './student-dashboard-payments.js';
 
 const adminLiquidGlass = false;
@@ -65,6 +66,7 @@ async function request(url, {signal, body, method = body === undefined ? 'GET' :
   } finally {clearTimeout(timeout);signal?.removeEventListener('abort',cancel);}
 }
 
+const agentAccess = mountPaymentAgentAccess(document.querySelector('#payment-agent-access'), request);
 const reports = mountStudentReports({request});
 const payments = mountPayments(sections.payments.panel,{request});
 const teachers = createTeacherWorkspace(sections.teachers.panel, {request});
@@ -93,6 +95,7 @@ async function refreshTotals() {
 function selectDashboardPage(page) {
   if (dashboardPage === page) return;
   dashboardPage = page;
+  if (page !== 'students') agentAccess.close();
   Object.entries(sections).forEach(([name, section]) => { section.panel.hidden = name !== page; });
   pageButtons.forEach(button => {
     if (button.dataset.dashboardPage === page) button.setAttribute('aria-current','page');
@@ -421,7 +424,7 @@ dialog.addEventListener('close', () => {
     : list.querySelector(`[data-student-id="${CSS.escape(detailStudentId || '')}"]`);
   (trigger || document.querySelector('#refresh')).focus({preventScroll:true});
 });
-window.addEventListener('pagehide', () => { listRequest?.abort(); detailRequest?.abort(); totalsRequest?.abort(); reports.cancel(); teachers.hide(); scrollObserver.disconnect(); });
+window.addEventListener('pagehide', () => { agentAccess.close(); listRequest?.abort(); detailRequest?.abort(); totalsRequest?.abort(); reports.cancel(); teachers.hide(); scrollObserver.disconnect(); });
 window.addEventListener('pageshow', event => { if (event.persisted) location.reload(); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden && !saving) {if (dashboardPage === 'reports') void reports.load(); else if (dashboardPage === 'students') void loadStudents();} });
 void loadStudents();
