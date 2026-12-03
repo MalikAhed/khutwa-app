@@ -1,3 +1,4 @@
+import { OFFLINE_EXCEPTION_SCHEMA } from './offline-exceptions.mjs';
 import { DEVICE_SCHEMA } from "./browser-registration.mjs";
 import { BROWSER_POLICY_SCHEMA } from './browser-policy-store.mjs';
 
@@ -104,4 +105,5 @@ export function initializeAccountSchema(database) {
   `);
   database.exec(DEVICE_SCHEMA);
   database.exec(BROWSER_POLICY_SCHEMA);
+  database.exec(OFFLINE_EXCEPTION_SCHEMA);
 }

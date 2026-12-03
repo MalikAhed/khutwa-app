@@ -259,7 +259,7 @@ async function changeAccount(change) {
   document.querySelector('#close-detail').disabled = true;
   actionStatus.textContent = 'Saving changes…';
   try {
-    const billingAction = change.action === 'remove-referral' || change.action === 'grant';
+    const billingAction = ['remove-referral','grant','offline-exception'].includes(change.action);
     const result = await request(`/api/owner/students/${encodeURIComponent(student.id)}${billingAction ? '/subscription' : ''}`,
       {body:{...change, version:student.version}});
     if (change.action === 'delete') {
@@ -362,6 +362,7 @@ detail.addEventListener('click', event => {
   if (button.dataset.detailTab) selectDetailTab(button.dataset.detailTab);
   else if (button.dataset.retryId) void showStudent(button.dataset.retryId);
   else if (button.hasAttribute('data-reload-student') && activeStudent) void showStudent(activeStudent.id,'subscription');
+  else if (button.hasAttribute('data-offline-exception') && activeStudent) void changeAccount({action:'offline-exception',enabled:!activeStudent.subscriptionBilling?.offlineReconnectExempt});
   else if (button.dataset.accountAction) confirmAction(button.dataset.accountAction);
   else if (button.dataset.confirmAction) {
     const action = button.dataset.confirmAction;

@@ -112,7 +112,7 @@ export function createStudentSubscriptionStore(database, { now = () => new Date(
   const auth = (ownerId, token, time) => [ownerId,digest(String(token || '')),time];
 
   async function info(id) {
-    const row = await query(`SELECT a.id,t.id AS teacherId,t.name,t.rate_bps AS rateBps
+    const row = await query(`SELECT a.id,(SELECT enabled FROM offline_exceptions WHERE student_id=a.id) AS offlineException,t.id AS teacherId,t.name,t.rate_bps AS rateBps
       FROM accounts a LEFT JOIN teacher_referrals r ON r.student_id=a.id
       LEFT JOIN teacher_referral_removals removed ON removed.student_id=a.id
       LEFT JOIN referral_teachers t ON t.id=r.teacher_id AND removed.student_id IS NULL
@@ -124,7 +124,7 @@ export function createStudentSubscriptionStore(database, { now = () => new Date(
       query(`SELECT amount_minor AS amountMinor,recorded_at AS recordedAt,payment_reference AS reference
         FROM teacher_referral_sales WHERE student_id=? AND payment_reference NOT GLOB 'grant:*' ORDER BY id DESC LIMIT 1`,id).first(),
     ]);
-    return {teacher:row.teacherId == null ? null : {id:row.teacherId,name:row.name,rateBps:row.rateBps},
+    return {offlineReconnectExempt:row.offlineException === 1,teacher:row.teacherId == null ? null : {id:row.teacherId,name:row.name,rateBps:row.rateBps},
       lastGrant:lastGrant || null,lastManualPayment:lastManualPayment || null};
   }
 
@@ -214,5 +214,14 @@ export function createStudentSubscriptionStore(database, { now = () => new Date(
     await info(id);
     throw referralError(409, 'The student, referral, commission rate, or owner session changed. Refresh the student profile.');
   }
-  return {info,removeReferral,grant};
+  async function setOfflineException(id, ownerId, token, body) {
+    if (typeof body.enabled !== 'boolean' || !Number.isSafeInteger(body.version)) throw referralError(422,'Choose an offline setting and refresh the student profile.');
+    const result = await query(`INSERT INTO offline_exceptions(student_id,enabled)
+      SELECT id,? FROM accounts WHERE id=? AND staff_role IS NULL AND admin_version=? AND ${validOwner}
+      ON CONFLICT(student_id) DO UPDATE SET enabled=excluded.enabled RETURNING enabled`,
+      Number(body.enabled),id,body.version,...auth(ownerId,token,now())).first();
+    if (!result) throw referralError(409,'Refresh this student profile before changing offline access.');
+    return {offlineReconnectExempt:result.enabled === 1};
+  }
+  return {info,removeReferral,grant,setOfflineException};
 }

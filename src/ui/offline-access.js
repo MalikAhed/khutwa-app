@@ -15,7 +15,9 @@ export function mountOfflineAccess({ service, resourceStore, reconnect, getStudy
   let paywall = null, attemptedKey = null;
   const closePaywall = () => {paywall?.destroy();paywall = null;attemptedKey = null;};
   const check = (key = attemptedKey || getStudyKey()) => {
-    dialog.querySelector('[data-offline-access-message]').textContent = service.getAccountType() === 'subscribed'
+    dialog.querySelector('[data-offline-access-message]').textContent = service.hasOfflineException?.()
+      ? 'اتصل بالإنترنت للتحقّق من حسابك وصلاحية الوصول إلى هذه المادة.'
+      : service.getAccountType() === 'subscribed'
       ? 'اتصل بالإنترنت مرة كل ٧ أيام للتحقّق من الاشتراك، ومزامنة تقدّمك، واستقبال التحديثات والمزايا الجديدة. قد نطلب الاتصال أيضًا عند تغيّر ساعة الجهاز.'
       : 'الحساب المجاني يحتاج إلى اتصال بالإنترنت للدراسة. تحقّق من الاتصال للمتابعة؛ الدراسة دون إنترنت متاحة مع سوبر.';
     const grant = service.getAccessState(key);

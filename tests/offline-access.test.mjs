@@ -159,3 +159,32 @@ test('selected-subject subscriptions resume offline and gate only unpurchased su
   assert.equal(resumed.getAccessState({subjectId:'mathematics',lessonId}).allowed,true,'both unpaid starter lessons work offline');
  assert.equal(resumed.getAccessState({subjectId:'mathematics',lessonId:'trigonometric-derivatives'}).allowed,false,'later unpurchased lessons still require internet');
 });
+
+test('a verified reconnect exception survives offline restart, retains scope, and clears after online revocation',async()=>{
+ const x=setup(); let disconnected=false, exempt=true;
+ const stamp=1700000000000;
+ const session=()=>createLearnerSession({apiBase:'/api/auth',offlineAccess:createOfflineAccess(x.options),onError:()=>{},fetchImpl:async()=>{
+   if(disconnected) throw Error('offline');
+   return {ok:true,status:200,headers:new Headers({Date:new Date(stamp).toUTCString()}),json:async()=>({account:{...account,isOwner:false,subscriptionSubjects:['ict'],offlineReconnectExempt:exempt}})};
+ }});
+ await session().restoreSession();disconnected=true;x.advance(120*86400000);
+ const resumed=session();assert.equal((await resumed.restoreSession()).status,'offline');
+ assert.equal(resumed.getAccessState({subjectId:'ict',lessonId:'smartphone-operating-systems'}).allowed,true);
+ assert.equal(resumed.getAccessState({subjectId:'mathematics',lessonId:'trigonometric-derivatives'}).allowed,false);
+ disconnected=false;exempt=false;await resumed.restoreSession();disconnected=true;x.advance(OFFLINE_WINDOW_MS+1);
+ assert.equal((await session().restoreSession()).status,'unavailable');
+ const lease=createOfflineAccess(x.options);
+ lease.verify({...account,offlineReconnectExempt:true,subscriptionExpiresAt:stamp+4000},stamp);
+ x.advance(4001);assert.equal(lease.inspect().allowed,false);
+});
+
+test('a free student with an exception can practice free starters offline without acquiring Super',async()=>{
+ const x=setup();const grant=createOfflineAccess(x.options);
+ grant.verify({...account,accountType:'free',offlineReconnectExempt:true},1700000000000);
+ x.advance(60*86400000);
+ const service=createLearnerSession({apiBase:'/api/auth',offlineAccess:grant,onError:()=>{},fetchImpl:async()=>{throw Error('offline');}});
+ await service.restoreSession();
+ assert.equal(service.getAccessState({subjectId:'mathematics',lessonId:'average-change'}).allowed,true);
+ assert.equal(service.getAccessState({subjectId:'mathematics',lessonId:'trigonometric-derivatives'}).allowed,false);
+ assert.equal(service.hasSuperAccess({subjectId:'mathematics'}),false);
+});

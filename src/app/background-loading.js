@@ -7,6 +7,7 @@ import { canPrefetchAssets, useManagedImagePreloading } from "../ui/media-ready.
 let initialization, queue, manifest, cache, selected, started = false;
 let offlineFiles = new Set(), offlineReady = false, savingShell, finishOffline = async () => {};
 let offlineIssue = false;
+let hasOfflineException = () => false;
 let getAccountType = () => "guest";
 let getSelection = () => null;
 let offlineCatalog = null;
@@ -30,7 +31,7 @@ function refreshOfflineScope() {
   offlineTotal = required.length;
   offlineFiles = new Set(required.filter(file => !verifiedFiles.has(file)));
 }
-const installsOffline = () => getAccountType() === "subscribed";
+const installsOffline = () => getAccountType() === "subscribed" || hasOfflineException();
 let offlineTotal = 0, lastRefresh = 0;
 let quietUntil = 0, interactionTimer, refreshDownloads = () => {};
 let catalogController, shellController;
@@ -212,8 +213,9 @@ async function initialize() {
 }
 
 // Account changes replace only pending work; previously saved files stay intact.
-export function configureBackgroundLoading({ getAccountType:readAccountType, getSelection:readSelection = () => null }) {
+export function configureBackgroundLoading({ getAccountType:readAccountType, hasOfflineException:readException = () => false, getSelection:readSelection = () => null }) {
   getAccountType = readAccountType;
+  hasOfflineException = readException;
   getSelection = readSelection;
   const refresh = () => {
     queue?.pause();
@@ -226,11 +228,11 @@ export function configureBackgroundLoading({ getAccountType:readAccountType, get
   return refresh;
 }
 
-export function backgroundFiles(catalog, { accountType, selectedLesson, connection, selection = undefined } = {}) {
+export function backgroundFiles(catalog, { accountType, selectedLesson, connection, selection = undefined, fullInstall = accountType === "subscribed" } = {}) {
   const current = selectedLesson && catalog.lessons.find(lesson => lesson.subjectId === selectedLesson.subjectId && lesson.lessonId === selectedLesson.lessonId);
   const currentFiles = current ? [...current.first, ...current.files] : [];
   const paywallFiles = catalog.helpers.filter(file => SUPER_PAYWALL_ASSETS.includes(file));
-  if (accountType === "subscribed") return [...new Set([...currentFiles, ...paywallFiles, ...catalog.onboarding, ...catalog.helpers,
+  if (fullInstall) return [...new Set([...currentFiles, ...paywallFiles, ...catalog.onboarding, ...catalog.helpers,
     ...pathLessons(catalog, selection).flatMap(lesson => lesson.first), ...pathLessons(catalog, selection).flatMap(lesson => lesson.files)])];
   if (accountType !== "free") return [];
   if (!current) return paywallFiles;
@@ -262,7 +264,7 @@ export function warmLearningExperience() {
       if (!downloads) return;
       if (!backgroundAllowed()) { downloads.pause(); return; }
       showOfflineStatus();
-      downloads.start(backgroundFiles(manifest, { accountType:getAccountType(), selection:getSelection(),
+      downloads.start(backgroundFiles(manifest, { accountType:getAccountType(), fullInstall:installsOffline(), selection:getSelection(),
         selectedLesson:!selected?.signal?.aborted ? selected : null, connection:navigator.connection }));
       downloads.resume();
       void finishOffline();

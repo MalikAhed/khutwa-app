@@ -1,3 +1,4 @@
+import { READ_OFFLINE_EXCEPTION } from './offline-exceptions.mjs';
 import { createPaymentAgentKeys } from './payment-agent-keys.mjs';
 import {createPaymentRequestStore} from './payment-requests.mjs';
 import { handleTeacherReferralApi,isPaymentPath,isTeacherReferralPath,STUDENT_DETAIL_ROUTE } from './teacher-referral-api.mjs';
@@ -42,7 +43,21 @@ export function withTeacherReferrals(original, {paymentsOnly=false} = {}) {
     async fetch(request, env, ctx) {
       const url = new URL(request.url);
       const profile = request.method === 'GET' && url.pathname.match(STUDENT_DETAIL_ROUTE);
-      if (paymentsOnly && !url.pathname.startsWith('/api/owner/teachers') && !isPaymentPath(url.pathname) && !/^\/api\/owner\/students\/[1-9]\d*\/subscription$/.test(url.pathname)) return original.fetch(request,env,ctx);
+      if ((request.method === 'GET' && url.pathname === '/api/auth/session') ||
+          (request.method === 'POST' && url.pathname === '/api/auth/sign-in')) {
+        const response = await original.fetch(request,env,ctx);
+        if (!response.ok) return response;
+        const payload = await response.clone().json();
+        if (!payload.account || payload.account.isOwner) return response;
+        const rule = await env.ACCOUNTS.prepare(READ_OFFLINE_EXCEPTION).bind(Number(payload.account.id)).first();
+        if (rule?.enabled !== 1) return response;
+        payload.account.offlineReconnectExempt = true;
+        const headers = new Headers(response.headers);
+        headers.delete('Content-Length');
+        headers.delete('Content-Encoding');
+        return Response.json(payload,{status:response.status,headers});
+      }
+      if (paymentsOnly && !profile && !url.pathname.startsWith('/api/owner/teachers') && !isPaymentPath(url.pathname) && !/^\/api\/owner\/students\/[1-9]\d*\/subscription$/.test(url.pathname)) return original.fetch(request,env,ctx);
       if (!profile && !isTeacherReferralPath(url.pathname)) return original.fetch(request, env, ctx);
       const headers = { 'Cache-Control':'no-store', 'X-Content-Type-Options':'nosniff' };
       try {

@@ -91,6 +91,7 @@ export async function handleTeacherReferralApi({ url, method, getAccount, readBo
       } else if (subscription) {
         const studentId = referralId(subscription[1]);
         if (body.action === 'grant') result = await subscriptions.grant(studentId,accountId,sessionToken,body);
+        else if (body.action === 'offline-exception') result = await subscriptions.setOfflineException(studentId,accountId,sessionToken,body);
         else if (body.action === 'remove-referral') result = await subscriptions.removeReferral(studentId,accountId,sessionToken,body);
         else throw referralError(422, 'Choose a subscription action.');
       } else if (statements) result = await store.statements(body.month,accountId,agent);

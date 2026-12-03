@@ -11,8 +11,8 @@ import { createLearnerStorage, defaultErrorReporter, GUEST_TRIAL_STORAGE_KEY, TE
 
 /** @typedef {'free'|'subscribed'|'banned'} AccountType */
 /** @typedef {{curriculum:string, path:string}} VisitorSelection */
-/** @typedef {VisitorSelection & {id:string, username:string, phone?:string, accountType:AccountType, displayName?:string, isOwner?:boolean, subscriptionPeriods?:Record<string,string|null>, subscriptionSubjects?:string[]|null}} ApiAccount */
-/** @typedef {{progressOwner:string, type:AccountType, displayName:string, homeScenarioId:string, isOwner?:boolean, subscriptionPeriods?:Record<string,string|null>, subscriptionSubjects?:string[]|null}} LearnerAccount */
+/** @typedef {VisitorSelection & {id:string, username:string, phone?:string, accountType:AccountType, displayName?:string, isOwner?:boolean, offlineReconnectExempt?:boolean, subscriptionPeriods?:Record<string,string|null>, subscriptionSubjects?:string[]|null}} ApiAccount */
+/** @typedef {{progressOwner:string, type:AccountType, displayName:string, homeScenarioId:string, isOwner?:boolean, offlineReconnectExempt?:boolean, subscriptionPeriods?:Record<string,string|null>, subscriptionSubjects?:string[]|null}} LearnerAccount */
 /** @typedef {VisitorSelection & {username:string, password:string, phone:string}} Registration */
 /** @typedef {{status:'invalid'|'unavailable'|'aborted'|'forbidden'|'rate-limited'|'duplicate'|'device-limit'|'browser-account-limit', error?:string, field?:string, fieldErrors?:Record<string,string>}} AccountFailure */
 /** @typedef {{status:'created'|'signed-in', accountType:AccountType}|AccountFailure} AccountResult */
@@ -122,6 +122,7 @@ export function createLearnerSession({
       subscriptionSubjects:readSubscriptionSubjects(account.subscriptionSubjects),
       subscriptionPeriods:account.subscriptionPeriods,
       isOwner:account.isOwner === true,
+      offlineReconnectExempt:account.offlineReconnectExempt === true,
       displayName:account.displayName || account.username,
       homeScenarioId:account.accountType === "subscribed" ? "student-paid" : "student-free-new",
     } : null;
@@ -176,11 +177,12 @@ export function createLearnerSession({
       const grant = offlineAccess.inspect();
       const scope = currentScope(grant.now);
       return { ...grant, allowed:grant.allowed && `account:${grant.account?.id}` === activeAccount.progressOwner
-        && (!offline || !offlineIdentityMismatch && paid(scope)
-          && (!key?.subjectId || !key?.lessonId || subscriptionCovers(scope,key) || hasFreeLessonPractice(key))) };
+        && (!offline || !offlineIdentityMismatch && (paid(scope) || activeAccount.offlineReconnectExempt)
+          && (!key?.subjectId || !key?.lessonId || (paid(scope) && subscriptionCovers(scope,key)) || hasFreeLessonPractice(key))) };
     },
     getEffectiveNow:effectiveNow,
     isOffline:() => offline,
+    hasOfflineException:() => activeAccount?.offlineReconnectExempt === true,
     getVisitorSelection:() => {
       const selection = studySelection();
       return selection ? { ...selection } : null;

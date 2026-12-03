@@ -1,3 +1,4 @@
+import { READ_OFFLINE_EXCEPTION } from './offline-exceptions.mjs';
 import { createPaymentAgentKeys } from './payment-agent-keys.mjs';
 import { publicPeriodFields } from '../domain/subscription-periods.js';
 import { assertSupportedDatabaseVersion, createDatabaseProgressStore } from "./progress-store.mjs";
@@ -24,7 +25,7 @@ const SESSION_LIFETIME_MS = 7 * 24 * 60 * 60 * 1_000;
 const DUMMY_PASSWORD_SALT = "tawjihi-invalid-account";
 const DUMMY_PASSWORD_HASH = scryptSync("invalid-password-sentinel", DUMMY_PASSWORD_SALT, 64).toString("base64url");
 
-function publicAccount(row) {
+function serializeAccount(row) {
   // A suspended identity must not become a free account with a valid session.
   if (!row || row.account_type === "banned" || row.access_disabled) return null;
   const subscribed = row.account_type === "subscribed"
@@ -77,6 +78,13 @@ export function createAccountStore({ databasePath } = {}) {
   } catch (error) {
     database.close();
     throw error;
+  }
+
+  const readException = database.prepare(READ_OFFLINE_EXCEPTION);
+  function publicAccount(row) {
+    const account = serializeAccount(row);
+    if (account && readException.get(row.id)?.enabled === 1) account.offlineReconnectExempt = true;
+    return account;
   }
 
   const insertAccount = database.prepare(`

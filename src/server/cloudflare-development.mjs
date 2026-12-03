@@ -10,7 +10,7 @@ const COOKIE = 'khutwa_cloudflare_session';
 const MAX_OFFLINE_AGE = 30 * 24 * 60 * 60 * 1000;
 const digest = token => createHash('sha256').update(token).digest('hex');
 const profile = account => account && Object.fromEntries(
-  ['id', 'username', 'displayName', 'accountType', 'curriculum', 'path', 'isOwner', 'subscriptionSubjects', 'subscriptionExpiresAt', 'subscriptionPeriods', 'subscriptionFinalExpiresAt']
+  ['id', 'username', 'displayName', 'accountType', 'curriculum', 'path', 'isOwner', 'offlineReconnectExempt', 'subscriptionSubjects', 'subscriptionExpiresAt', 'subscriptionPeriods', 'subscriptionFinalExpiresAt']
     .filter(key => Object.hasOwn(account, key)).map(key => [key, account[key]]));
 
 const dashboardHeaders = {
@@ -115,7 +115,7 @@ export async function createCloudflareDevelopmentBackend({ cachePath,
       } else if (local.pathname === '/api/app-state' && request.method === 'GET') {
         sendJson(response, 200, { resetId:null, offline:true });
       } else if (local.pathname === '/api/auth/session' && request.method === 'GET') {
-        const account = cached && Date.now() - cached.verifiedAt < MAX_OFFLINE_AGE
+        const account = cached && (cached.account?.offlineReconnectExempt === true || Date.now() - cached.verifiedAt < MAX_OFFLINE_AGE)
           ? { ...cached.account, isOwner:false } : null;
         sendJson(response, 200, { account, offline:true });
       } else if (local.pathname === '/api/auth/sign-out' && request.method === 'POST') {

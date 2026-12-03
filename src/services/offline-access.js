@@ -12,7 +12,7 @@ export function createOfflineAccess({ storage, wallNow = Date.now, monotonicNow 
       const value = JSON.parse(storage?.getItem(OFFLINE_ACCESS_KEY) || 'null');
       return value?.version === 1 && value.account?.id &&
         ['verifiedAt','expiresAt','lastWall','elapsed'].every(key => Number.isFinite(value[key]))
-        && value.elapsed >= 0 && value.expiresAt <= value.verifiedAt + OFFLINE_WINDOW_MS ? value : null;
+        && value.elapsed >= 0 && (value.account.offlineReconnectExempt === true || value.expiresAt <= value.verifiedAt + OFFLINE_WINDOW_MS) ? value : null;
     } catch { return null; }
   };
   const save = value => { try { storage?.setItem(OFFLINE_ACCESS_KEY, JSON.stringify(value)); return Boolean(storage); } catch { return false; } };
@@ -40,11 +40,11 @@ export function createOfflineAccess({ storage, wallNow = Date.now, monotonicNow 
       const expires = [account.accessExpiresAt, account.accountType === 'subscribed' ? end : null].filter(Boolean)
         .map(value => typeof value === 'number' ? value : Date.parse(value)).filter(Number.isFinite);
       // Persist only the minimal profile; never passwords, cookies or tokens.
-      const profile = Object.fromEntries(['id','username','displayName','accountType','curriculum','path','subscriptionSubjects','subscriptionPeriods']
+      const profile = Object.fromEntries(['id','username','displayName','accountType','curriculum','path','subscriptionSubjects','subscriptionPeriods','offlineReconnectExempt']
         .filter(key => Object.hasOwn(account,key)).map(key => [key,account[key]]));
       anchor = null;
       return save({ version:1, account:profile, verifiedAt:serverTime,
-        expiresAt:Math.min(serverTime + OFFLINE_WINDOW_MS, ...expires), lastWall:wallNow(), elapsed:0, blocked:false });
+        expiresAt:Math.min(account.offlineReconnectExempt === true ? Number.MAX_SAFE_INTEGER : serverTime + OFFLINE_WINDOW_MS, ...expires), lastWall:wallNow(), elapsed:0, blocked:false });
     },
     revoke() {
       const value = read();

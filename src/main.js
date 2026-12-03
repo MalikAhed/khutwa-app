@@ -99,7 +99,7 @@ const guestProgress = studentPreview ? null : createSessionProgressAdapter({
 });
 const memberProgress = studentPreview ? null : createIndexedDbProgressAdapter({ legacyStorage:browserLocalStorage(), onError:reportProgressRecovery });
 const serverProgress = remoteAccounts ? createServerProgressAdapter({local:memberProgress, onError:reportProgressRecovery, onResources:resourceStore.confirm,
-  requiresOnlineAnswer:(_owner,key) => !productService.hasSuperAccess(key) && !(productService.getAccountType() === "subscribed" && hasFreeLessonPractice(key))}) : null;
+  requiresOnlineAnswer:(_owner,key) => !productService.hasSuperAccess(key) && !((productService.getAccountType() === "subscribed" || (productService.isOffline() && productService.hasOfflineException())) && hasFreeLessonPractice(key))}) : null;
 const progressAdapterFor = (owner) => owner === "guest" ? guestProgress : owner.startsWith("account:") && serverProgress ? serverProgress : memberProgress;
 const progressStore = createSubjectProgressStore({ resourceStore, storage:previewStorage, adapter:studentPreview ? undefined : {
   isRemoteOwner:(owner) => owner.startsWith("account:") && Boolean(serverProgress),
@@ -125,7 +125,7 @@ if (restoredSession.status === "unavailable") {
   const message = 'error' in restoredSession && restoredSession.error;
   throw Object.assign(new Error(message || "Reconnect to verify offline access. Saved work is preserved."), { code:message ? "account-unavailable" : "offline-reconnect" });
 }
-productService.subscribe(configureBackgroundLoading({getAccountType:() => productService.getAccountType(), getSelection:() => productService.getVisitorSelection()}));
+productService.subscribe(configureBackgroundLoading({hasOfflineException:() => productService.hasOfflineException(), getAccountType:() => productService.getAccountType(), getSelection:() => productService.getVisitorSelection()}));
 await progressStore.ready(productService.getLearnerProgressOwner());
 let progressOwner = productService.getLearnerProgressOwner();
 productService.subscribe(() => {
