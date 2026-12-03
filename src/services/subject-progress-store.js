@@ -214,7 +214,7 @@ export function createSubjectProgressStore({ storage = null, onError = console.w
           state.queue = ready;
           const retried = await ready;
           // Retry the retained update ID, never enqueue a second answer or spend
-          // another local heart after a lost acknowledgement.
+          // another unit of energy after a lost acknowledgement.
           return { status:retried.status, updateId:result.updateId, ...streakResult(retried.status), ...(retried.status === "failed" ? { retry } : {}) };
         };
         return { ...saved, retry };

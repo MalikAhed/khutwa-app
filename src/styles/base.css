@@ -100,7 +100,7 @@
 * { box-sizing:border-box; }
 body { margin:0; overflow-x:hidden; background:var(--canvas); color:var(--system-ink); font:var(--type-body); direction:rtl; }
 button { appearance:none; }
-.nav-item[hidden], [data-auth-sign-out][hidden], [data-owner-dashboard][hidden] { display:none !important; }
+.nav-item[hidden], :is([data-auth-sign-out],[data-auth-switch])[hidden], [data-owner-dashboard][hidden] { display:none !important; }
 button,input,select,textarea { font:inherit; }
 .page { width:min(1240px, calc(100% - var(--page-gutter-left) - var(--page-gutter-right))); margin:0 auto; }
 .visually-hidden { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
@@ -136,7 +136,9 @@ button,input,select,textarea { font:inherit; }
 .mobile-profile-card>.nav-profile__initial { width:56px; height:56px; margin:0 auto 12px; font-size:30px; }
 .mobile-profile-card h2 { margin:0; overflow-wrap:anywhere; font:var(--type-section); }
 .mobile-profile-card p { margin:6px 0 18px; color:var(--system-muted); font-size:14px; }
-.mobile-profile-card>[data-profile-sign-out] { width:100%; --action-ink:#b52b2b; --action-border:#f3c5c5; }
+.mobile-profile-card__actions { display:grid; gap:10px; }
+.mobile-profile-card [data-profile-switch][hidden] { display:none; }
+.mobile-profile-card [data-profile-sign-out] { --action-ink:#b52b2b; --action-border:#f3c5c5; }
 .mobile-profile-card>[role="status"] { margin:12px 0 0; color:#b52b2b; }
 .mobile-profile-card>[role="status"]:empty { display:none; }
 .nav-icon { width:32px; height:36px; display:grid; place-items:center; }
@@ -148,7 +150,7 @@ button,input,select,textarea { font:inherit; }
 .app-stat--streak[data-streak-active="true"] { color:#ff9600; }
 .app-stat--streak[data-streak-active="true"] img { filter:none; opacity:1; }
 .app-stat--gems { color:#2bafd4; }
-.app-stat--hearts { color:#159e35; }
+.app-stat--energy { color:#159e35; }
 body:is(.product-flow-active,.ui-lab-open,.rocky-lesson-open)>.app-stats-bar { display:none; }
 
 @media (min-width:761px) {
@@ -202,7 +204,7 @@ body[data-account-type="free"] .topbar-auth-member [data-account-label] {
 .topbar-profile__avatar svg { width:30px; height:30px; }
 body[data-account-type="free"] .topbar-profile [data-account-label] { align-self:center; margin:0; }
 
-.topbar-login[data-auth-sign-out] {
+.topbar-login:is([data-auth-sign-out],[data-auth-switch]) {
   border-color:var(--system-border);
   background:var(--system-white);
   color:var(--system-blue);
@@ -210,7 +212,7 @@ body[data-account-type="free"] .topbar-profile [data-account-label] { align-self
   transition:transform 140ms ease,box-shadow 140ms ease,background-color 160ms ease,border-color 160ms ease,color 160ms ease;
 }
 @media (prefers-reduced-motion:reduce) {
-  .topbar-login[data-auth-sign-out] { transition:none; }
+  .topbar-login:is([data-auth-sign-out],[data-auth-switch]) { transition:none; }
 }
 
 /* Shared arrival motion: newly mounted/revealed components move with their screen. */
@@ -262,7 +264,7 @@ body:is(.product-flow-active,.ui-lab-open,.rocky-lesson-open)>.nav-resources { d
   body:not(.product-flow-active) .topbar-auth { position:fixed; top:calc(8px + env(safe-area-inset-top,0px)); inset-inline-end:var(--page-gutter); }
   body:not(:is(.product-flow-active,.ui-lab-open,.rocky-lesson-open)) .topbar-auth { top:calc(var(--app-top-space) + 6px); }
   body:is([data-account-type="free"],[data-account-type="subscribed"]) .topbar-auth-member>.topbar-profile { display:none; }
-  body:is([data-account-type="free"],[data-account-type="subscribed"]) [data-auth-sign-out] { display:none; }
+  body:is([data-account-type="free"],[data-account-type="subscribed"]) :is([data-auth-sign-out],[data-auth-switch]) { display:none; }
   body:is([data-account-type="free"],[data-account-type="subscribed"]) .topbar-login { padding-inline:var(--space-2); font-size:.8125rem; }
   body:not(.product-flow-active) main.page { padding-top:calc(86px + env(safe-area-inset-top,0px)); padding-bottom:30px; }
   body:not(:is(.product-flow-active,.ui-lab-open,.rocky-lesson-open)) main.page { padding-top:calc(var(--app-top-space) + var(--space-3)); }
@@ -287,7 +289,7 @@ body:is(.product-flow-active,.ui-lab-open,.rocky-lesson-open)>.nav-resources { d
 .nav-resource[hidden] { display:none; }
 .nav-resource bdi { direction:ltr; }
 .nav-resource--gems { color:#1cb0f6; }
-.nav-resource--hearts { color:#159e35; }
+.nav-resource--energy { color:#159e35; }
 .nav-resource--freeze { color:var(--system-blue); }
 .level-value { display:inline-flex; align-items:center; gap:5px; direction:ltr; white-space:nowrap; }
 .nav-resources .level-up-arrow { width:18px; height:18px; }

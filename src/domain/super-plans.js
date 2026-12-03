@@ -24,7 +24,7 @@ export const SUPER_PAYWALL_ASSETS = Object.freeze([
   'assets/illustrations/sky-mobile.webp', 'assets/illustrations/sky-desktop.webp',
   'assets/illustrations/clouds-foreground-mobile.webp', 'assets/illustrations/clouds-foreground-desktop.webp',
   'assets/illustrations/super-banner.svg', 'assets/mascot/rocky-floating-banner.svg',
-  'assets/icons/nav-gem.svg', 'assets/icons/green_battery_icon_transparent.svg', 'assets/icons/dashboard-levels.svg',
+  'assets/icons/nav-gem.svg', 'assets/icons/nav-energy.svg', 'assets/icons/dashboard-levels.svg',
   ...SUPER_BENEFITS.map(benefit => benefit.icon),
   ...new Set(COURSE_SUBJECTS.filter(subject => subject.status === 'available')
     .map(subject => `assets/subjects/super-icons/${subject.artwork || subject.id}.webp`)),

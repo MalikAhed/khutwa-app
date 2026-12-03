@@ -10,7 +10,7 @@ const base=`http://127.0.0.1:${await app.listen()}`;
 const browser=await chromium.launch({executablePath:await findChrome(),args:['--no-sandbox']});
 try {
   const context=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
-  const registration=await context.request.post(`${base}/api/auth/register`,{data:{username:'online-answer',phone:'0591234567',password:'Hearts123',curriculum:'gaza',path:'scientific'}});
+  const registration=await context.request.post(`${base}/api/auth/register`,{data:{username:'online-answer',phone:'0591234567',password:'Energy123',curriculum:'gaza',path:'scientific'}});
   assert.equal(registration.status(),201);
   const {account}=await registration.json();
   const page=await context.newPage();
@@ -33,14 +33,14 @@ try {
   await page.waitForFunction(()=>document.querySelector('.level-feedback.is-blocked')?.textContent.includes('احتُفظ'));
   assert.equal(await page.locator('.level-feedback.is-correct').count(),0,'a lost acknowledgement must not authorize the result');
   assert.equal(await page.locator('.lesson-top-title').getAttribute('aria-valuenow'),'0','unconfirmed answers do not enter lesson progress or result totals');
-  const balance=async()=> (await (await context.request.get(`${base}/api/progress`,{headers:{'X-Progress-Owner':`account:${account.id}`}})).json()).resources.hearts;
-  assert.equal(await balance(),7,'starter lessons do not consume hearts even when the reply is lost');
+  const balance=async()=> (await (await context.request.get(`${base}/api/progress`,{headers:{'X-Khutwa-Energy':'1','X-Progress-Owner':`account:${account.id}`}})).json()).resources.energy;
+  assert.equal(await balance(),7,'starter lessons do not spend energy even when the reply is lost');
   await page.locator('[data-ui-lab-check]').click();
   await page.locator('.level-feedback.is-correct').waitFor();
   assert.equal(await page.locator('.lesson-top-title').getAttribute('aria-valuenow'),'1','the retained answer enters lesson progress after acknowledgement');
   assert.ok(ids.length>=2);
   assert.equal(new Set(ids).size,1,'the UI retries the original persisted answer ID');
-  assert.equal(await balance(),7,'retry does not cost a heart');
+  assert.equal(await balance(),7,'retry does not spend energy');
   await context.close();
   console.log('Free-answer UI waits for server confirmation and retries a lost receipt without losing the answer or spending twice.');
 } finally {await browser.close();await app.close();}

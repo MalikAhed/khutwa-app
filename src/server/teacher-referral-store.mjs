@@ -1,6 +1,14 @@
+import { createHash } from 'node:crypto';
+
 const PAGE_SIZE = 30;
 const MAX_SALE_MINOR = 100_000_000;
 const CODE = /^[a-f0-9]{32}$/;
+export const isReferralCode = value => typeof value === 'string' && CODE.test(value);
+
+export const RECORD_REFERRAL_REGISTRATION = `INSERT INTO referral_registration_sources (student_id,teacher_id)
+  SELECT ?,id FROM referral_teachers WHERE code=? AND active=1
+  ON CONFLICT(student_id) DO NOTHING`;
+
 const REQUEST_ID = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/;
 
 export const referralError = (status, message, code) => Object.assign(new Error(message), { status, code });
@@ -27,8 +35,11 @@ function searchOf(value = '') {
 }
 
 const activeReferral = 'NOT EXISTS (SELECT 1 FROM teacher_referral_removals removed WHERE removed.student_id=r.student_id)';
+const signupReferral = `EXISTS (SELECT 1 FROM referral_registration_sources source
+  WHERE source.student_id=r.student_id AND source.teacher_id=r.teacher_id)`;
 const teacherFields = `t.id,t.name,t.code,t.rate_bps AS rateBps,t.active,t.version,t.created_at AS createdAt,
   (SELECT COUNT(*) FROM teacher_referrals r WHERE r.teacher_id=t.id AND ${activeReferral}) AS studentCount,
+  (SELECT COUNT(*) FROM teacher_referrals r WHERE r.teacher_id=t.id AND ${activeReferral} AND ${signupReferral}) AS signupCount,
   (SELECT COUNT(*) FROM teacher_referral_sales s WHERE s.teacher_id=t.id) AS saleCount,
   COALESCE((SELECT SUM(s.amount_minor) FROM teacher_referral_sales s WHERE s.teacher_id=t.id),0) AS grossMinor,
   COALESCE((SELECT SUM(s.commission_minor) FROM teacher_referral_sales s WHERE s.teacher_id=t.id
@@ -63,24 +74,49 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
   }
 
   async function attribution(studentId) {
-    const row = await query(`SELECT t.code FROM teacher_referrals r
+    const row = await query(`SELECT t.code,t.name AS teacherName FROM teacher_referrals r
       JOIN referral_teachers t ON t.id=r.teacher_id WHERE r.student_id=? AND ${activeReferral}`, studentId).first();
-    return row ? { status:'attributed', code:row.code } : { status:'unattributed' };
+    return row ? { status:'attributed', ...row } : { status:'unattributed' };
   }
+
+  const unavailable = () => referralError(404, 'This referral link is unavailable.', 'unavailable');
+  const eligibleStudent = `a.id=? AND a.staff_role IS NULL AND a.account_type!='banned'
+    AND a.access_disabled=0 AND s.token_hash=? AND s.expires_at>?`;
 
   return {
     attribution,
-    async claim(studentId, code) {
-      if (typeof code !== 'string' || !CODE.test(code)) throw referralError(422, 'Invalid referral link.');
-      // Claim and link status are evaluated together. The account ID is the
-      // primary key, so concurrent visits cannot change a successful claim.
+    async invitation(code) {
+      if (!isReferralCode(code)) throw unavailable();
+      const teacher = await query('SELECT name AS teacherName FROM referral_teachers WHERE code=? AND active=1', code).first();
+      if (!teacher) throw unavailable();
+      return teacher;
+    },
+    async confirm(studentId, code, sessionToken) {
+      if (!isReferralCode(code)) throw unavailable();
+      if (!sessionToken) throw referralError(401, 'Sign in to continue.');
+      const tokenHash = createHash('sha256').update(sessionToken).digest('hex');
+      const recordedAt = now();
+      // Check the invitation, current session and eligibility in the same statement
+      // as the write. The student key keeps the first association, including removals.
       await query(`INSERT INTO teacher_referrals (student_id, teacher_id, attributed_at)
-        SELECT a.id, t.id, ? FROM referral_teachers t JOIN accounts a ON a.id=?
-        WHERE t.code=? AND t.active=1 AND a.staff_role IS NULL AND a.account_type!='banned'
-        ON CONFLICT(student_id) DO NOTHING`, now(), studentId, code).run();
-      const result = await attribution(studentId);
-      if (result.status === 'unattributed') throw referralError(404, 'This referral link is inactive.', 'inactive');
-      return result;
+        SELECT a.id,t.id,? FROM accounts a JOIN sessions s ON s.account_id=a.id
+        CROSS JOIN referral_teachers t
+        WHERE ${eligibleStudent} AND t.code=? AND t.active=1
+        ON CONFLICT(student_id) DO NOTHING`, recordedAt, studentId, tokenHash, recordedAt, code).run();
+
+      const state = await query(`SELECT r.student_id AS referredId,t.code,t.name AS teacherName,
+        m.student_id AS removedId,(SELECT 1 FROM referral_teachers WHERE code=? AND active=1) AS activeInvitation
+        FROM accounts a JOIN sessions s ON s.account_id=a.id
+        LEFT JOIN teacher_referrals r ON r.student_id=a.id
+        LEFT JOIN referral_teachers t ON t.id=r.teacher_id
+        LEFT JOIN teacher_referral_removals m ON m.student_id=r.student_id
+        WHERE ${eligibleStudent}`, code, studentId, tokenHash, now()).first();
+      if (!state) throw referralError(403, 'This account cannot perform this action.');
+      if (state.removedId) throw referralError(409, 'This referral was removed.', 'removed');
+      if (state.referredId && (state.code === code || state.activeInvitation)) {
+        return { status:'attributed', code:state.code, teacherName:state.teacherName };
+      }
+      throw unavailable();
     },
     async list(params) {
       const offset = offsetOf(params.get('offset'));
@@ -97,6 +133,7 @@ export function createTeacherReferralStore(database, { now = () => new Date().to
           ORDER BY t.id DESC LIMIT ? OFFSET ?`, search, search, code, studentId, PAGE_SIZE + 1, offset),
         query(`SELECT (SELECT COUNT(*) FROM referral_teachers) AS teacherCount,
           (SELECT COUNT(*) FROM teacher_referrals r WHERE ${activeReferral}) AS studentCount,
+          (SELECT COUNT(*) FROM teacher_referrals r WHERE ${activeReferral} AND ${signupReferral}) AS signupCount,
           (SELECT COUNT(*) FROM teacher_referral_sales) AS saleCount,
           COALESCE((SELECT SUM(amount_minor) FROM teacher_referral_sales),0) AS grossMinor,
           COALESCE((SELECT SUM(commission_minor) FROM teacher_referral_sales),0)

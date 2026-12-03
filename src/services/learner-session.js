@@ -13,7 +13,7 @@ import { createLearnerStorage, defaultErrorReporter, GUEST_TRIAL_STORAGE_KEY, TE
 /** @typedef {VisitorSelection & {id:string, username:string, accountType:AccountType, displayName?:string, isOwner?:boolean, subscriptionSubjects?:string[]|null}} ApiAccount */
 /** @typedef {{progressOwner:string, type:AccountType, displayName:string, homeScenarioId:string, isOwner?:boolean, subscriptionSubjects?:string[]|null}} LearnerAccount */
 /** @typedef {VisitorSelection & {username:string, password:string, phone:string}} Registration */
-/** @typedef {{status:'invalid'|'unavailable'|'aborted'|'forbidden'|'rate-limited'|'duplicate'|'device-limit', error?:string, field?:string, fieldErrors?:Record<string,string>}} AccountFailure */
+/** @typedef {{status:'invalid'|'unavailable'|'aborted'|'forbidden'|'rate-limited'|'duplicate'|'device-limit'|'browser-account-limit', error?:string, field?:string, fieldErrors?:Record<string,string>}} AccountFailure */
 /** @typedef {{status:'created'|'signed-in', accountType:AccountType}|AccountFailure} AccountResult */
 /** @typedef {{status:'available', field:string}|AccountFailure} AvailabilityResult */
 /** @typedef {VisitorSelection & {accountType:'free'|'subscribed',displayName?:string,subscriptionSubjects?:string[]|null}} StudentPreview */
@@ -22,7 +22,7 @@ import { createLearnerStorage, defaultErrorReporter, GUEST_TRIAL_STORAGE_KEY, TE
 
 /** @param {unknown} body @returns {AccountFailure} */
 function accountFailure(body) {
-  if (body && typeof body === "object" && "status" in body && ["invalid", "unavailable", "aborted", "forbidden", "rate-limited", "duplicate", "device-limit"].includes(String(body.status))) {
+  if (body && typeof body === "object" && "status" in body && ["invalid", "unavailable", "aborted", "forbidden", "rate-limited", "duplicate", "device-limit", "browser-account-limit"].includes(String(body.status))) {
     // Only this transport boundary narrows the untrusted response after validation.
     const status = /** @type {AccountFailure['status']} */ (body.status);
     const fieldErrors = "fieldErrors" in body && body.fieldErrors && typeof body.fieldErrors === "object"
@@ -93,6 +93,16 @@ export function createLearnerSession({
   const studySelection = () => !fullPalestineAvailable && visitorSelection?.curriculum === "full-palestinian"
     ? { ...visitorSelection, curriculum:"gaza" } : visitorSelection;
   const notify = () => subscribers.forEach((subscriber) => subscriber());
+  /** @type {number|null} */
+  let referralAccountId = null;
+  /** @type {string|null} */
+  let referralCode = null;
+  referralAttribution?.subscribe(() => {
+    const code = referralAccountId === null ? null : referralAttribution.getCode(referralAccountId);
+    if (code === referralCode) return;
+    referralCode = code;
+    notify();
+  });
   // A browser disconnect locks free study immediately. Only an actual account
   // response clears it; the online event alone never proves connectivity.
   if (accountApi) globalThis.window?.addEventListener("offline", () => { offline = true; notify(); });
@@ -118,15 +128,10 @@ export function createLearnerSession({
       save(VISITOR_SELECTION_STORAGE_KEY, JSON.stringify(visitorSelection));
     }
     saveActiveAccount();
-    if (account && !offline && !account.isOwner && account.accountType !== "banned" && referralAttribution) {
-      const accountId = Number(account.id);
-      if (Number.isSafeInteger(accountId) && accountId > 0) {
-        const previousCode = referralAttribution.getCode(accountId);
-        void referralAttribution.synchronize(accountId).then(() => {
-          if (activeAccount?.progressOwner === `account:${account.id}` && previousCode !== referralAttribution.getCode(accountId)) notify();
-        });
-      }
-    }
+    const accountId = Number(account?.id);
+    referralAccountId = account && !account.isOwner && account.accountType !== "banned" && Number.isSafeInteger(accountId) && accountId > 0 ? accountId : null;
+    referralCode = referralAccountId === null ? null : referralAttribution?.getCode(referralAccountId) ?? null;
+    if (referralAccountId !== null && !offline) void referralAttribution?.synchronize(referralAccountId);
     if (previous !== JSON.stringify([activeAccount, visitorSelection])) notify();
   };
   /** @param {import('./auth-client.js').HttpResult} result @param {{optional?:boolean}} [options] @returns {{valid:true, account:ApiAccount|null}|{valid:false, account:null}} */
@@ -184,6 +189,7 @@ export function createLearnerSession({
     isOwner:() => Boolean(accountApi && !offline && activeAccount?.isOwner),
     getLearnerProgressOwner:() => activeAccount?.progressOwner || (activeAccount ? `legacy:${activeAccount.displayName}` : "guest"),
     getLearnerDisplayName:() => activeAccount?.displayName || "",
+    getReferralAccountId:() => referralAccountId,
     /** @param {string} expectedOwner */
     getSubscriptionContact:(expectedOwner) => {
       const owner = activeAccount?.progressOwner;
@@ -248,7 +254,10 @@ export function createLearnerSession({
       const phoneError = validateAccountField("phone", phone);
       if (phoneError) return { status:"invalid", field:"phone", error:phoneError, fieldErrors:{ phone:phoneError } };
       if (accountApi) {
-        const result = await accountApi.register({ username, phone, curriculum, path, password }, { signal });
+        const invitationCode = await referralAttribution?.getRegistrationCode();
+        const result = await accountApi.register({
+          username, phone, curriculum, path, password, ...(invitationCode ? { referralCode:invitationCode } : {}),
+        }, { signal });
         if (!result.ok) return accountFailure(result.body);
         const payload = readApiAccount(result);
         if (!payload.valid || !payload.account) return unavailableAccountResponse();

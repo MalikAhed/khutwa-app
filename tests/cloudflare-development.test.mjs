@@ -90,6 +90,8 @@ test('real account proxy preserves admin access, isolates old local cookies and 
   assert.equal((await request('/api/progress', { method:'POST',headers:{ Origin:'https://unrelated.example' },body:'{}' })).status, 403);
   assert.equal((await requestHost('/api/auth/session', 'unrelated.example')).status, 403);
   assert.equal(calls.length, count);
+  await request('/api/progress', { headers:{ 'X-Khutwa-Energy':'1' } });
+  assert.equal(calls.at(-1).options.headers.get('X-Khutwa-Energy'), '1');
   const redirect = await requestHost('/?page=learn', `localhost:${server.address().port}`);
   assert.equal(redirect.headers.location, base + '/?page=learn');
   const saved = await readFile(cachePath, 'utf8');

@@ -14,7 +14,7 @@ export function createServerProgressAdapter({ local, baseUrl = "/api/progress", 
     const timeout=setTimeout(()=>controller.abort(),12000);
     try {
       const response=await fetchImpl(baseUrl,{method:body?'POST':'GET',credentials:'same-origin',signal:controller.signal,
-        headers:{'X-Progress-Owner':ownerId,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});
+        headers:{'X-Progress-Owner':ownerId,'X-Khutwa-Energy':'1',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});
       const result=await response.json();
       if(!response.ok) {
         if(response.status === 429 && result.resources) onResources?.(ownerId, result.resources);

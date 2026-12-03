@@ -34,7 +34,6 @@ async function requestApi(handler, pathname, { method = "POST", body = {}, heade
 
 function createStore(overrides = {}) {
   return {
-    browserPolicy:{beginRegistration:async () => 'claim',finishRegistration:async () => {},cancelRegistration:async () => {}},
     getAccountForSession:() => null,
     deleteSession:() => {},
     isIdentifierAvailable:() => true,
@@ -47,6 +46,27 @@ function createStore(overrides = {}) {
 }
 
 const readJsonBody = async (request) => request.body;
+
+test("registration status remains available without changing cookies or accepting cross-site requests", async () => {
+  const handler = createAuthApi({ accountStore:createStore(), readJsonBody, secureCookies:true });
+  const pathname = "/api/auth/registration-status";
+  const crossSite = await requestApi(handler, pathname, { method:"GET", headers:{ origin:"https://elsewhere.test" } });
+  assert.equal(crossSite.statusCode, 403);
+  assert.deepEqual(crossSite.json, { status:"forbidden" });
+  assert.equal(crossSite.headers["Set-Cookie"], undefined);
+  const wrongMethod = await requestApi(handler, pathname);
+  assert.equal(wrongMethod.statusCode, 405);
+  assert.equal(wrongMethod.headers.Allow, "GET");
+  const fresh = await requestApi(handler, pathname, { method:"GET" });
+  assert.equal(fresh.statusCode, 200);
+  assert.equal(fresh.headers["Cache-Control"], "no-store");
+  assert.equal(fresh.headers["Set-Cookie"], undefined);
+  assert.deepEqual(fresh.json, { status:"available" });
+  const cookie = "tawjihi_device=" + "A".repeat(43);
+  const existing = await requestApi(handler, pathname, { method:"GET", headers:{ cookie } });
+  assert.deepEqual(existing.json, fresh.json);
+  assert.equal(existing.headers["Set-Cookie"], undefined);
+});
 
 test("availability reports a duplicate on the field being continued", async () => {
   const handler = createAuthApi({ accountStore:createStore({ isIdentifierAvailable:() => false }), readJsonBody });

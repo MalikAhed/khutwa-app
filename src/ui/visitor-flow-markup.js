@@ -17,10 +17,10 @@ function backControl(label, attribute) {
   return `<button class="auth-back" type="button" ${attribute} aria-label="العودة إلى ${label}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg><span data-back-label>${label}</span></button>`;
 }
 
-function onboardingActions({ submit = false, complete = false } = {}) {
+function onboardingActions({ intro = false, submit = false, complete = false } = {}) {
   return `<div class="onboarding-actions">
-    <button class="visitor-primary system-action system-action--primary system-action--prominent" type="${submit ? "submit" : "button"}" ${complete ? "data-registration-continue" : submit ? "" : "data-step-next"}>${complete ? "متابعة إلى المواد" : submit ? "إنشاء الحساب" : "متابعة"}</button>
-    ${complete ? "" : '<div class="auth-links"><span>لديك حساب؟</span><button type="button" data-flow="sign-in">تسجيل الدخول</button></div>'}
+    <button class="visitor-primary system-action system-action--primary system-action--prominent" type="${submit ? "submit" : "button"}" ${complete ? "data-registration-continue" : submit ? "" : "data-step-next"}>${complete ? "متابعة إلى المواد" : submit ? "إنشاء الحساب" : intro ? "إنشاء حساب جديد" : "متابعة"}</button>
+    ${complete ? "" : `<div class="auth-links"><span>لديك حساب؟</span><button type="button" data-flow="sign-in">تسجيل الدخول</button></div>`}
   </div>`;
 }
 
@@ -37,9 +37,9 @@ function rocky(animation, label, { trackPointer = false, defer = false } = {}) {
   </div>`;
 }
 
-function authShell(title, intro, form, alternate) {
+function authShell(title, intro, form, alternate, { signedIn }) {
   return shell(`<section class="auth-page auth-page--sign-in">
-    ${backControl("الرئيسية", 'data-flow="entry"')}
+    ${signedIn ? backControl("المواد", "data-flow-home") : backControl("الرئيسية", 'data-flow="entry"')}
     <div class="auth-card">
       <header class="auth-card__hero"><h1 id="visitor-title" tabindex="-1">${title}</h1><p>${intro}</p></header>
       <div class="auth-card__body">${form}<div class="auth-links">${alternate}</div></div>
@@ -64,10 +64,10 @@ export function entryMarkup() {
   </section>`, { landing:true });
 }
 
-export function registerMarkup() {
+export function registerMarkup({ signedIn = false } = {}) {
   return shell(`<section class="auth-page onboarding-page" aria-label="إنشاء حساب">
     <div class="onboarding-nav">
-      ${backControl("الرئيسية", "data-onboarding-back")}
+      ${backControl(signedIn ? "تسجيل الدخول" : "الرئيسية", "data-onboarding-back")}
       <div class="onboarding-progress" role="progressbar" aria-label="تقدّم إنشاء الحساب" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" data-onboarding-progress>${Array.from({ length:5 }, (_, index) => `<span${index === 0 ? ' class="is-complete"' : ""}></span>`).join("")}</div>
     </div>
     <form class="auth-form onboarding-form" data-register-form novalidate>
@@ -77,7 +77,7 @@ export function registerMarkup() {
         <h1 id="visitor-title" tabindex="-1">مرحبًا! أنا روكي</h1>
         <div class="onboarding-step-fields"><p>أُشبه حجارة ركام البيوت في غزة، وسأكون معك خطوة بخطوة.</p></div>
         </div>
-        ${onboardingActions()}
+        ${onboardingActions({ intro:true })}
       </section>
       <section class="onboarding-step" data-onboarding-step="0" hidden>
         <div class="onboarding-step-content">
@@ -132,6 +132,7 @@ export function registerMarkup() {
         ${onboardingActions({ submit:true })}
       </section>
       <div class="visitor-callout visitor-callout--error" data-auth-error role="alert" hidden></div>
+      <div class="visitor-callout visitor-callout--error" data-registration-blocked role="alert" tabindex="-1" hidden></div>
     </form>
   </section>`);
 }
@@ -146,14 +147,14 @@ export function accountCompleteMarkup() {
   </section>`);
 }
 
-export function signInMarkup() {
+export function signInMarkup({ signedIn = false } = {}) {
   const form = `<form class="auth-form" data-sign-in-form novalidate>
     ${field("identifier", "اسم المستخدم أو رقم الهاتف", 'autocomplete="username" maxlength="254" required')}
     ${field("password", "كلمة المرور", 'type="password" autocomplete="current-password" maxlength="128" required')}
-    <p class="auth-hint">متصفح كمبيوتر واحد ومتصفح هاتف واحد للحساب. تسجيل الخروج لا يغيّر المتصفحات المسجّلة. لا تحذف بيانات الموقع.</p>
+    <p class="auth-hint">لكل حساب متصفح كمبيوتر واحد ومتصفح هاتف واحد. تسجيل الخروج لا يغيّر المتصفحات المسجّلة. لا تحذف بيانات الموقع.</p>
     <div class="auth-form-status"><div class="visitor-callout visitor-callout--error" data-auth-error role="alert" hidden></div></div>
     <button class="visitor-primary system-action system-action--primary system-action--prominent" type="submit">تسجيل الدخول</button>
   </form>`;
-  return authShell("تسجيل الدخول", "مرحبًا بعودتك. أدخل بيانات حسابك للمتابعة.", form,
-    '<span>ليس لديك حساب؟</span><button type="button" data-flow="register">إنشاء حساب</button>');
+  return authShell("تسجيل الدخول", signedIn ? "أدخل بيانات حسابك الآخر، أو أنشئ حسابًا جديدًا." : "مرحبًا بعودتك. أدخل بيانات حسابك للمتابعة.", form,
+    '<span>ليس لديك حساب؟</span><button type="button" data-flow="register">إنشاء حساب</button>', { signedIn });
 }

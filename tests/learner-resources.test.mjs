@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { HEART_REFILL_MS, SUPER_TRIAL_MS, nextHeartReset, heartDay, refillResources, resourceSnapshot, spendHeart } from "../src/domain/learner-resources.js";
+import { ENERGY_REFILL_MS, SUPER_TRIAL_MS, nextEnergyReset, energyDay, refillResources, resourceSnapshot, spendEnergy } from "../src/domain/learner-resources.js";
 import { createLearnerResources } from "../src/services/learner-resources.js";
 import { questionRewardKey } from "../src/domain/question-rewards.js";
 
@@ -82,13 +82,13 @@ test('a queued local explanation purchase rechecks cancellation after acquiring 
 
 test('versioned gem rewards can increase the balance and stale receipts cannot undo rewards or refund purchases',()=>{
   const resources=createLearnerResources({getAccountType:()=>"free",apiBase:'/api/progress',now:()=>1_000_000});
-  resources.confirm('account:1',{hearts:7,gems:100,refillAt:1_000_000,gemRevision:0});
-  resources.confirm('account:1',{hearts:0,gems:350,refillAt:1_000_000,gemRevision:1});
+  resources.confirm('account:1',{energy:7,gems:100,refillAt:1_000_000,gemRevision:0});
+  resources.confirm('account:1',{energy:0,gems:350,refillAt:1_000_000,gemRevision:1});
   assert.equal(resources.get('account:1').gems,350);
-  resources.confirm('account:1',{hearts:0,gems:300,refillAt:1_000_000,gemRevision:2});
-  resources.confirm('account:1',{hearts:0,gems:300,refillAt:1_000_000,gemRevision:2,correctTowardGems:3});
-  resources.confirm('account:1',{hearts:0,gems:350,refillAt:1_000_000,gemRevision:1});
-  resources.confirm('account:1',{hearts:6,gems:100,refillAt:1_000_000,gemRevision:0});
+  resources.confirm('account:1',{energy:0,gems:300,refillAt:1_000_000,gemRevision:2});
+  resources.confirm('account:1',{energy:0,gems:300,refillAt:1_000_000,gemRevision:2,correctTowardGems:3});
+  resources.confirm('account:1',{energy:0,gems:350,refillAt:1_000_000,gemRevision:1});
+  resources.confirm('account:1',{energy:6,gems:100,refillAt:1_000_000,gemRevision:0});
   assert.equal(resources.get('account:1').gems,300);
   assert.equal(resources.get('account:1').correctTowardGems,3);
 });
@@ -96,7 +96,7 @@ test('versioned gem rewards can increase the balance and stale receipts cannot u
 test("a purchase on a removed duplicate remains unlocked without another charge", async () => {
   const owner = "demo:retired-question";
   const canonical = { subjectId:"arabic", stepId:"arabic-p157-mcq04" };
-  const saved = { hearts:7, gems:150, refillAt:1_000_000,
+  const saved = { energy:7, gems:150, refillAt:1_000_000,
     explanationUnlocks:[JSON.stringify(["arabic", "arabic-p157-mcq04-occurrence2"])] };
   const storage = { getItem:() => JSON.stringify(saved), setItem:assert.fail };
   const resources = createLearnerResources({ storage, now:() => 1_000_000, getAccountType:() => "free" });
@@ -114,7 +114,7 @@ test("fixture purchases follow both cross-part ICT aliases without rewriting sto
     ["smartphone-operating-systems","ios-files","exam-p09-q1-7","android-features","ict-unit2-p069-mobile-q46"],
     ["my-mobile-app","calculator-events","classified-u2-p72-mcq-3","app-inventor-blocks","ict-unit2-p072-app-mcq-q03"],
   ];
-  const saved = { hearts:7, gems:100, refillAt:1_000_000,
+  const saved = { energy:7, gems:100, refillAt:1_000_000,
     explanationUnlocks:moves.map(([, , oldId])=>JSON.stringify(["ict",oldId])) };
   const original = structuredClone(saved);
   const resources = createLearnerResources({storage:{getItem:()=>JSON.stringify(saved),setItem:assert.fail},now:()=>1_000_000,getAccountType:()=>"free"});
@@ -130,18 +130,18 @@ test("fixture purchases follow both cross-part ICT aliases without rewriting sto
   assert.deepEqual(saved,original);
 });
 
-test("all seven hearts reset together at Palestine midnight, including DST boundaries", () => {
+test("all seven units of energy reset together at Palestine midnight, including DST boundaries", () => {
   for (const start of [Date.parse('2026-11-05T12:00:00Z'), Date.parse('2026-03-27T12:00:00Z'), Date.parse('2026-10-23T12:00:00Z')]) {
     let balance = refillResources(null, start);
-    for (let i=0;i<7;i++) balance=spendHeart(balance,start);
-    const midnight=nextHeartReset(start);
-    assert.equal(heartDay(midnight-1),heartDay(start));
-    assert.notEqual(heartDay(midnight),heartDay(start));
-    assert.equal(refillResources(balance,midnight-1).hearts,0);
-    assert.equal(refillResources(balance,midnight).hearts,7);
-    assert.equal(refillResources(balance,start-86400000).hearts,0,'clock rollback never refills');
-    assert.equal(refillResources(balance,midnight+86400000,{allowRefill:false}).hearts,0,'offline clients cannot grant another day');
-    assert.equal(resourceSnapshot(balance,false,start).nextHeartAt,midnight);
+    for (let i=0;i<7;i++) balance=spendEnergy(balance,start);
+    const midnight=nextEnergyReset(start);
+    assert.equal(energyDay(midnight-1),energyDay(start));
+    assert.notEqual(energyDay(midnight),energyDay(start));
+    assert.equal(refillResources(balance,midnight-1).energy,0);
+    assert.equal(refillResources(balance,midnight).energy,7);
+    assert.equal(refillResources(balance,start-86400000).energy,0,'clock rollback never refills');
+    assert.equal(refillResources(balance,midnight+86400000,{allowRefill:false}).energy,0,'offline clients cannot grant another day');
+    assert.equal(resourceSnapshot(balance,false,start).nextEnergyAt,midnight);
   }
 });
 
@@ -153,33 +153,71 @@ test("fixture balances survive reopening, stay isolated and regenerate while clo
   const create = () => createLearnerResources({ storage, now:() => time, getAccountType:() => type });
   const resources = create();
   await resources.spend("demo:a", "answer-1");
-  assert.equal(create().get("demo:a").hearts, 6);
-  assert.equal(resources.get("demo:b").hearts, 7);
-  time += HEART_REFILL_MS;
-  assert.equal(create().get("demo:a").hearts, 7);
+  assert.equal(create().get("demo:a").energy, 6);
+  assert.equal(resources.get("demo:b").energy, 7);
+  time += ENERGY_REFILL_MS;
+  assert.equal(create().get("demo:a").energy, 7);
   type = "subscribed";
   for (let i = 0; i < 20; i++) await resources.spend("demo:a", `pro-${i}`);
   assert.equal(resources.get("demo:a").unlimited, true);
   type = "free";
-  assert.equal(resources.get("demo:a").hearts, 7);
+  assert.equal(resources.get("demo:a").energy, 7);
 });
 
-test("server receipts acknowledge once and preserve other pending heart reservations", async () => {
+test("cached and current tabs share one local balance without losing gems or unlocks", async () => {
+  const owner="demo:existing", key="tawjihi:resources:v1:demo%3Aexisting", now=1_000_000;
+  const original={hearts:3,gems:443,refillAt:now,explanationUnlocks:['["ict","exam-p09-q1-1"]']};
+  const values=new Map([[key,JSON.stringify(original)]]);
+  const storage={getItem:key=>values.get(key),setItem:(key,value)=>values.set(key,value)};
+  const create=()=>createLearnerResources({storage,now:()=>now,getAccountType:()=>"free"});
+  const current=create();
+  assert.equal(current.get(owner).energy,3);
+
+  storage.setItem(key,JSON.stringify({...original,hearts:2}));
+  await current.spend(owner,"current-answer");
+  const saved=JSON.parse(storage.getItem(key));
+  assert.equal(saved.hearts,1);
+  assert.equal(saved.energy,undefined,"the shared storage has a single balance field");
+  assert.equal(saved.gems,443);
+  assert.deepEqual(saved.explanationUnlocks,original.explanationUnlocks);
+  assert.equal(create().get(owner).energy,1);
+});
+
+test("answer access requests negotiate energy and also accept the previous server field", async () => {
+  const now=Date.parse("2026-11-05T12:00:00Z");
+  for (const balanceField of ["energy","hearts"]) {
+    let requests=0;
+    const resources=createLearnerResources({getAccountType:()=>"free",now:()=>now,apiBase:"/api/progress",
+      fetchImpl:async (url,{headers})=>{
+        requests++;
+        assert.equal(url,"/api/progress");
+        assert.equal(new Headers(headers).get("x-khutwa-energy"),"1");
+        return Response.json({accountId:"1",resources:{[balanceField]:0,gems:193,refillAt:now}});
+      }});
+    assert.match(await resources.checkAnswerAccess("account:1"),/نفدت/);
+    assert.equal(requests,1);
+    assert.equal(resources.get("account:1").energy,0);
+    assert.equal(resources.get("account:1").nextEnergyAt,nextEnergyReset(now));
+    assert.equal(resources.get("account:1").gems,193);
+  }
+});
+
+test("server receipts acknowledge once and preserve other pending energy reservations", async () => {
   const resources = createLearnerResources({ now:() => 1_000_000, getAccountType:() => "free" });
   await resources.spend("account:1", "answer-1");
   await resources.spend("account:1", "answer-2");
-  resources.confirm("account:1", { hearts:7, gems:200, refillAt:1_000_000 });
-  assert.equal(resources.get("account:1").hearts, 5);
-  resources.confirm("account:1", { hearts:6, gems:200, refillAt:1_000_000 }, "answer-1");
-  assert.equal(resources.get("account:1").hearts, 5);
-  resources.confirm("account:1", { hearts:5, gems:200, refillAt:1_000_000 }, "answer-2");
-  resources.confirm("account:1", { hearts:5, gems:200, refillAt:1_000_000 }, "answer-2");
-  assert.equal(resources.get("account:1").hearts, 5);
+  resources.confirm("account:1", { energy:7, gems:200, refillAt:1_000_000 });
+  assert.equal(resources.get("account:1").energy, 5);
+  resources.confirm("account:1", { energy:6, gems:200, refillAt:1_000_000 }, "answer-1");
+  assert.equal(resources.get("account:1").energy, 5);
+  resources.confirm("account:1", { energy:5, gems:200, refillAt:1_000_000 }, "answer-2");
+  resources.confirm("account:1", { energy:5, gems:200, refillAt:1_000_000 }, "answer-2");
+  assert.equal(resources.get("account:1").energy, 5);
 });
 
-test("retired trials never grant unlimited hearts, including saved active trials", async () => {
+test("retired trials never grant unlimited energy, including saved active trials", async () => {
   const time=Date.parse('2026-11-05T12:00:00Z');
-  const saved={hearts:0,gems:200,refillAt:time,trialEndsAt:time+SUPER_TRIAL_MS};
+  const saved={energy:0,gems:200,refillAt:time,trialEndsAt:time+SUPER_TRIAL_MS};
   const resources=createLearnerResources({storage:{getItem:()=>JSON.stringify(saved)},getAccountType:()=>"free",now:()=>time});
   assert.equal(resources.get("account:1").unlimited,false);
   assert.equal(resources.get("account:1").trialEligible,false);
@@ -192,13 +230,13 @@ test("HTTP balances never refill from device time or reopening and new answers n
   const values=new Map();
   const storage={getItem:key=>values.get(key),setItem:(key,value)=>values.set(key,value)};
   const create=()=>createLearnerResources({storage,getAccountType:()=>"free",now:()=>time,apiBase:"/api/progress",
-    fetchImpl:async()=>{if(!online)throw new Error('Offline');return {ok:true,json:async()=>({accountId:'1',resources:{hearts:0,gems:200,refillAt:Date.parse('2026-11-05T12:00:00Z')}})};}});
+    fetchImpl:async()=>{if(!online)throw new Error('Offline');return {ok:true,json:async()=>({accountId:'1',resources:{energy:0,gems:200,refillAt:Date.parse('2026-11-05T12:00:00Z')}})};}});
   const resources=create();
-  resources.confirm('account:1',{hearts:0,gems:200,refillAt:time});
+  resources.confirm('account:1',{energy:0,gems:200,refillAt:time});
   time+=10*86400000;
-  assert.equal(create().get('account:1').hearts,0);
+  assert.equal(create().get('account:1').energy,0);
   time-=20*86400000;
-  assert.equal(create().get('account:1').hearts,0);
+  assert.equal(create().get('account:1').energy,0);
   assert.match(await resources.checkAnswerAccess('account:1'),/نفدت/);
   online=false;
   assert.match(await resources.checkAnswerAccess('account:1'),/اتصل بالإنترنت/);
@@ -208,7 +246,7 @@ test('a reachable API rejection is not reported as an internet outage and never 
   for(const response of [
     Response.json({error:'Sign in first.'},{status:401}),
     Response.json({error:'Unsupported policy.'},{status:422}),
-    Response.json({accountId:'different',resources:{hearts:7}}),
+    Response.json({accountId:'different',resources:{energy:7}}),
     new Response('<html>Upstream error</html>',{status:502}),
   ]) {
     const resources=createLearnerResources({getAccountType:()=> 'free',apiBase:'/api/progress',fetchImpl:async()=>response});
@@ -221,7 +259,7 @@ test('a reachable API rejection is not reported as an internet outage and never 
 });
 
 test('normal continuation stays free and jumping requires Super without touching retired counters',async()=>{
-  const saved={hearts:0,gems:0,refillAt:Date.now(),navigationRemaining:0,navigationRefillAt:Date.now(),navigationCursors:{'ict:database-management':'old-question'}};
+  const saved={energy:0,gems:0,refillAt:Date.now(),navigationRemaining:0,navigationRefillAt:Date.now(),navigationCursors:{'ict:database-management':'old-question'}};
   for(const accountType of ['free','subscribed']) {
     const resources=createLearnerResources({storage:{getItem:()=>JSON.stringify(saved),setItem:assert.fail},getAccountType:()=>accountType,apiBase:'/api/progress',fetchImpl:assert.fail});
     for(let n=0;n<20;n++)await resources.navigate('account:1',{subjectId:'ict',lessonId:'database-management',partId:'access-basics',stepId:`question-${n}`},{kind:'continue'});
@@ -230,8 +268,8 @@ test('normal continuation stays free and jumping requires Super without touching
     await resources.navigate('account:1',{}, {kind:'jump',solved:true});
     assert.equal(resources.getNavigationCursor('account:1',{subjectId:'ict',lessonId:'database-management'}),undefined);
     assert.equal(resources.get('account:1').navigationUnlimited,accountType==='subscribed');
-    assert.equal(resources.get('account:1').hearts,0);
-    assert.equal(resources.get('account:1').unlimited,accountType==='subscribed','free hearts and explanations stay limited');
+    assert.equal(resources.get('account:1').energy,0);
+    assert.equal(resources.get('account:1').unlimited,accountType==='subscribed','free energy and explanations stay limited');
   }
 });
 
@@ -239,14 +277,14 @@ test("explanation receipts update balances without letting older progress receip
   const key = {subjectId:"ict",lessonId:"database-management",partId:"access-basics",stepId:"exam-p09-q1-1"};
   const unlock = JSON.stringify([key.subjectId,key.stepId]);
   const time = 1_000_000;
-  const receipt = {hearts:7,gems:150,refillAt:time,explanationUnlocks:[unlock]};
+  const receipt = {energy:7,gems:150,refillAt:time,explanationUnlocks:[unlock]};
   const resources = createLearnerResources({getAccountType:() => "free",now:() => time,apiBase:"/api/progress",
     fetchImpl:async () => ({ok:true,json:async () => ({accountId:"1",resources:receipt,explanation:{markdown:"شرح السؤال"}})})});
   assert.equal((await resources.unlockExplanation("account:1",key)).markdown,"شرح السؤال");
   assert.equal(resources.hasExplanation("account:1",key),true);
-  resources.confirm("account:1",{hearts:6,gems:200,refillAt:time,explanationUnlocks:[]});
+  resources.confirm("account:1",{energy:6,gems:200,refillAt:time,explanationUnlocks:[]});
   assert.equal(resources.get("account:1").gems,150);
-  assert.equal(resources.get("account:1").hearts,6);
+  assert.equal(resources.get("account:1").energy,6);
   assert.equal(resources.hasExplanation("account:1",key),true);
   assert.equal(resources.hasExplanation("account:2",key),false);
 });
@@ -260,7 +298,7 @@ test("new HTTP purchases show the current lesson explanation after server confir
       fetchImpl:async () => {
         requests++;
         return {ok:true,json:async () => ({accountId:"1",
-          resources:{hearts:7,gems:150,refillAt:1_000_000,explanationUnlocks:[questionRewardKey(key)]},
+          resources:{energy:7,gems:150,refillAt:1_000_000,explanationUnlocks:[questionRewardKey(key)]},
           explanation:{markdown:"Older account-service explanation"}})};
       }});
     assert.equal((await resources.unlockExplanation("account:1",key,{step})).markdown,"Reviewed explanation");
@@ -278,7 +316,7 @@ test("current authored text cannot bypass a rejected or wrong-account purchase",
   for (const status of [402,200]) {
     const resources = createLearnerResources({getAccountType:() => "free",now:() => 1_000_000,apiBase:"/api/progress",
       fetchImpl:async () => ({ok:status === 200,status,json:async () => ({accountId:status === 200 ? "2" : "1",
-        resources:{hearts:7,gems:0,refillAt:1_000_000,explanationUnlocks:[]},
+        resources:{energy:7,gems:0,refillAt:1_000_000,explanationUnlocks:[]},
         explanation:{markdown:"Older account-service explanation"}})})});
     await assert.rejects(resources.unlockExplanation("account:1",key,{step}),
       status === 402 ? {code:"insufficient-gems"} : /active account changed/);
@@ -317,8 +355,8 @@ test("downloaded paid-lesson explanations open offline for confirmed purchases a
   const create=()=>createLearnerResources({storage,now:()=>time,getAccountType:()=>type,apiBase:"/api/progress",
     fetchImpl:async()=>{requests++;throw new TypeError("Offline");}});
   const resources=create();
-  resources.confirm("account:purchased",{hearts:7,gems:150,refillAt:time,explanationUnlocks:[questionRewardKey(key)]});
-  resources.confirm("account:trial",{hearts:7,gems:200,refillAt:time,trialEndsAt:time+SUPER_TRIAL_MS});
+  resources.confirm("account:purchased",{energy:7,gems:150,refillAt:time,explanationUnlocks:[questionRewardKey(key)]});
+  resources.confirm("account:trial",{energy:7,gems:200,refillAt:time,trialEndsAt:time+SUPER_TRIAL_MS});
   const saved=new Map(values);
   const reopened=create();
   assert.equal((await reopened.unlockExplanation("account:purchased",key,{step})).markdown,step.content.correctFeedback);
@@ -339,16 +377,16 @@ test("downloaded paid-lesson explanations open offline for confirmed purchases a
 });
 
 
-test('lowering legacy hearts preserves gems, purchased solutions and reward versions',()=>{
+test('lowering a legacy balance preserves gems, purchased solutions and reward versions',()=>{
   const saved={hearts:10,gems:631,refillAt:1_000_000,gemRevision:12,explanationUnlocks:['["ict","exam-p09-q1-1"]']};
   const balance=refillResources(saved,1_000_000);
-  assert.equal(balance.hearts,7); assert.equal(balance.gems,631); assert.equal(balance.gemRevision,12);
+  assert.equal(balance.energy,7); assert.equal(balance.gems,631); assert.equal(balance.gemRevision,12);
   assert.deepEqual(balance.explanationUnlocks,saved.explanationUnlocks);
 });
 
-test('starter lesson jumps are free even with no hearts, including persisted Math 2 identities',async()=>{
+test('starter lesson jumps are free even with no energy, including persisted Math 2 identities',async()=>{
   const resources=createLearnerResources({getAccountType:()=> 'free',apiBase:'/api/progress',fetchImpl:assert.fail});
-  resources.confirm('account:1',{hearts:0,gems:0,refillAt:Date.now(),gemRevision:0});
+  resources.confirm('account:1',{energy:0,gems:0,refillAt:Date.now(),gemRevision:0});
   for(const key of [{subjectId:'ict',lessonId:'database-management'},{subjectId:'mathematics',lessonId:'average-change'},{subjectId:'mathematics',lessonId:'indefinite-integral'},{subjectId:'mathematics',lessonId:'indefinite-integral-rules'}])
     await resources.navigate('account:1',key,{kind:'jump',solved:false});
 });
@@ -359,7 +397,7 @@ test('starter explanations are included for free and partial subscribers without
   let requests=0;
   const resources=createLearnerResources({getAccountType:()=>accountType,hasSuperAccess:()=>false,apiBase:'/api/progress',fetchImpl:async()=>{requests++;throw Error('offline');}});
   const key={subjectId:'ict',lessonId:'database-management',partId:'access-basics',stepId:'exam-p09-q1-1'};
-  resources.confirm('account:starter',{hearts:0,gems:0,refillAt:Date.now()});
+  resources.confirm('account:starter',{energy:0,gems:0,refillAt:Date.now()});
   const explanation=await resources.unlockExplanation('account:starter',key,{step:{type:'mcq',content:{correctFeedback:'Free full-trial solution'}}});
   assert.equal(explanation.markdown,'Free full-trial solution');assert.equal(requests,0);
   assert.equal(resources.get('account:starter').gems,0);assert.equal(resources.hasExplanation('account:starter',key),false);

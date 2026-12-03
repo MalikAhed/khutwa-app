@@ -106,11 +106,11 @@ try{
   await page.locator('[data-rated-subject="ict"]').first().click();await stage(page,'rated-filter');assert.equal(await page.locator('.rocky-tour-gesture').isVisible(),true);
   await page.locator('[data-rated-filter="hard"]').check();await page.waitForTimeout(700);
   assert.equal(await page.locator('.rocky-tour-gesture').isVisible(),false,'the cue stops after the requested filter action');await next(page);
-  for(const id of ['free','hearts','gems','companion','goodbye']){
+  for(const id of ['free','energy','gems','companion','goodbye']){
    await stage(page,id);await shot(page,`${width}-${id}`);
-   if(id==='hearts'||id==='gems'){
-    assert.deepEqual(await page.locator('.rocky-inline-equation .ui-number').allTextContents(),[id==='hearts'?'1':'50','1']);
-    assert.ok((await page.locator('.rocky-inline-equation img').getAttribute('src')).endsWith(id==='hearts'?'green_battery_icon_transparent.svg':'nav-gem.svg'));
+   if(id==='energy'||id==='gems'){
+    assert.deepEqual(await page.locator('.rocky-inline-equation .ui-number').allTextContents(),[id==='energy'?'1':'50','1']);
+    assert.ok((await page.locator('.rocky-inline-equation img').getAttribute('src')).endsWith(id==='energy'?'nav-energy.svg':'nav-gem.svg'));
    }
    if(id==='companion'||id==='goodbye'){
     assert.equal(await page.locator('.rocky-app-tour').getAttribute('data-layout'),'centered');

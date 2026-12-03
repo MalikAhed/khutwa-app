@@ -117,14 +117,7 @@ try {
               await streak.waitFor({state:'hidden'});
               continue;
             }
-            const depletion=page.locator('.heart-depletion[open]');
-            if (await depletion.count()) {
-              await depletion.locator('[data-heart-activate]').click();
-              await page.locator('.heart-depletion[data-state=super]').waitFor();
-              await depletion.locator('[data-heart-resume]').click();
-              await depletion.waitFor({state:'hidden'});
-              continue;
-            }
+            assert.equal(await page.locator('.energy-depletion[open]').count(),0,'the starter lesson opens without the energy dialog');
             if (await page.locator('[data-authored-restart]').count()) return;
             const answer = page.locator('[data-ui-lab-answer][data-correct=true]');
             if (await answer.count() && await answer.getAttribute('aria-pressed') !== 'true') { await answer.focus(); await page.keyboard.press('Enter'); }

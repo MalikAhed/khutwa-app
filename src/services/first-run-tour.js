@@ -1,4 +1,6 @@
-const STAGES = new Set(['wait-question','wait-answer','rating','easy','hard','explain','solution','solution-close','slider','report','exit','flashcard','assess','flip-back','report-send','report-hide','report-close','side-scroll','rewards','session-leave','streak-wait','streak','rated-open','rated-subject','rated-filter','free','hearts','gems','companion','goodbye']);
+const STAGES = new Set(['wait-question','wait-answer','rating','easy','hard','explain','solution','solution-close','slider','report','exit','flashcard','assess','flip-back','report-send','report-hide','report-close','side-scroll','rewards','session-leave','streak-wait','streak','rated-open','rated-subject','rated-filter','free','energy','gems','companion','goodbye']);
+const currentStage = stage => stage === 'hearts' ? 'energy' : stage;
+const storedStage = stage => stage === 'energy' ? 'hearts' : stage;
 
 // Only coaching state lives here. Accounts, answers and reward records are never reset.
 export function createFirstRunTourState({ service, storage = null }) {
@@ -17,6 +19,8 @@ export function createFirstRunTourState({ service, storage = null }) {
     const finished = value => value?.status === 'complete' || value?.status === 'active' && (value.homeDone || [1,2].includes(value.version));
     let value = saved || cached;
     if (unpersisted.has(owner())) value = { ...saved,...cached };
+    if (value) value = {...value, ...(value.stage ? {stage:currentStage(value.stage)} : {}),
+      ...(Array.isArray(value.seen) ? {seen:value.seen.map(currentStage)} : {})};
     if (completed || finished(saved) || finished(cached)) return { ...(value || {version:3}),status:'complete' };
     if (!value || ![1,2,3].includes(value.version) || !['active','complete'].includes(value.status)) return null;
     if (!STAGES.has(value.stage)) return null;
@@ -29,7 +33,10 @@ export function createFirstRunTourState({ service, storage = null }) {
     // This marker is only ever set, so a racing tab cannot undo completion by
     // writing an active snapshot after it has already read the older record.
     if (value.status === 'complete') { try { storage?.setItem(`${key()}:complete`,'1'); } catch { /* The full record and memory also retain completion. */ } }
-    try { if (storage?.setItem) { storage.setItem(key(),JSON.stringify(value)); unpersisted.delete(owner()); } } catch { /* Memory still owns this visit. */ }
+    // Cached tabs still read the original stage name from the same record.
+    const saved = {...value,stage:storedStage(value.stage),
+      ...(Array.isArray(value.seen) ? {seen:value.seen.map(storedStage)} : {})};
+    try { if (storage?.setItem) { storage.setItem(key(),JSON.stringify(saved)); unpersisted.delete(owner()); } } catch { /* Memory still owns this visit. */ }
     return value;
   };
   const patch = changes => { const value = read(); if (value) return write({ ...value,...changes,status:value.status }); };

@@ -21,9 +21,10 @@ export async function prepareAccountPolicyWorker({ baseline, directory }) {
   const entry = `import original, { Authentication as BaseAuthentication, StudentProgress as BaseStudentProgress } from './baseline.mjs';
 import { withBrowserRegistration } from ${JSON.stringify(relativeImport("src/server/cloudflare-browser-registration.mjs"))};
 import { withDailyResources } from ${JSON.stringify(relativeImport("src/server/cloudflare-daily-resources.mjs"))};
+import { withRegistrationStatus } from ${JSON.stringify(relativeImport("src/server/cloudflare-registration-status.mjs"))};
 export const Authentication = withBrowserRegistration(BaseAuthentication);
 export const StudentProgress = withDailyResources(BaseStudentProgress);
-export default original;
+export default withRegistrationStatus(original);
 `;
   await writeFile(path.join(directory, "entry.mjs"), entry);
   await writeFile(path.join(directory, "account-devices.sql"), DEVICE_SCHEMA + '\n' + BROWSER_POLICY_SCHEMA + "\n");

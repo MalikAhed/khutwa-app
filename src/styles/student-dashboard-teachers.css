@@ -13,6 +13,9 @@
   gap: 14px;
   margin: 0 0 20px;
 }
+.teacher-workspace-facts, .teacher-detail-facts {
+  grid-template-columns: repeat(auto-fit, minmax(min(118px, 100%), 1fr));
+}
 .teacher-facts > div { min-width: 0; padding: 18px; }
 .teacher-fact-icon {
   display: grid;
@@ -48,6 +51,7 @@
 .teacher-toolbar > div { display: flex; gap: 8px; }
 .teacher-toolbar button[data-teacher-action="refresh"] { width: 44px; padding-inline: 0; }
 .teacher-hint { color: var(--muted); font-size: .82rem; }
+.teacher-signup-hint { margin: -8px 0 16px; }
 .teacher-search-row { margin-bottom: 12px; }
 .teacher-search {
   display: flex;
@@ -127,7 +131,7 @@
 .teacher-dialog-bar h2 { font-size: 1.3rem; line-height: 1.25; overflow-wrap: anywhere; }
 .teacher-dialog-bar button { flex: none; }
 .teacher-detail-actions { justify-content: flex-start; color: var(--muted); font-size: .83rem; }
-.teacher-detail-actions > button { margin-inline-start: auto; }
+.teacher-detail-actions > div { display: flex; flex-wrap: wrap; gap: 8px; margin-inline-start: auto; }
 .teacher-share {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;

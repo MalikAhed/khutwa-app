@@ -9,10 +9,20 @@ export function createAuthHeader({ guest, member, label, flowButtons, signOutBut
   const streakCount = document.querySelector?.("[data-header-streak-count]");
   const ownerLink = document.querySelector?.("[data-owner-dashboard]");
   const profileButton = document.querySelector?.("[data-mobile-profile]");
+  const switchButton = member.querySelector("[data-auth-switch]");
   const signOutLabel = onExitPreview ? 'إنهاء المعاينة' : 'تسجيل الخروج';
-  if (onExitPreview) signOutButton.textContent = signOutLabel;
+  if (onExitPreview) {
+    signOutButton.textContent = signOutLabel;
+    if (switchButton) switchButton.hidden = true;
+  }
   let profileCard = null, profileOwner = null, signingOut = false;
   const closeProfile = () => profileCard?.close();
+  const switchAccount = () => {
+    if (onExitPreview || signingOut) return;
+    closeProfile();
+    onFlow("sign-in");
+  };
+  switchButton?.addEventListener("click", switchAccount, { signal });
   const signOut = async () => {
     if (onExitPreview) return onExitPreview();
     if (signingOut) return;
@@ -43,7 +53,7 @@ export function createAuthHeader({ guest, member, label, flowButtons, signOutBut
     card.className = 'mobile-profile-card';
     card.dir = 'rtl';
     card.setAttribute('aria-labelledby','mobile-profile-name');
-    card.innerHTML = '<button class="app-close" type="button" data-profile-close aria-label="إغلاق"></button><b class="nav-profile__initial" aria-hidden="true"></b><h2 id="mobile-profile-name"></h2><p data-profile-plan></p><button class="system-action" type="button" data-profile-sign-out>تسجيل الخروج</button><p role="status"></p>';
+    card.innerHTML = '<button class="app-close" type="button" data-profile-close aria-label="إغلاق"></button><b class="nav-profile__initial" aria-hidden="true"></b><h2 id="mobile-profile-name"></h2><p data-profile-plan></p><div class="mobile-profile-card__actions"><button class="system-action" type="button" data-profile-switch>استخدام حساب آخر</button><button class="system-action" type="button" data-profile-sign-out>تسجيل الخروج</button></div><p role="status"></p>';
     card.querySelector('.nav-profile__initial').textContent = profileButton.querySelector('b').textContent;
     card.style.setProperty('--profile-hue',profileButton.style.getPropertyValue('--profile-hue'));
     card.querySelector('h2').textContent = service.getLearnerDisplayName();
@@ -51,6 +61,9 @@ export function createAuthHeader({ guest, member, label, flowButtons, signOutBut
     card.querySelector('[data-profile-sign-out]').textContent = signOutLabel;
     card.querySelector('[data-profile-close]').addEventListener('click',closeProfile);
     card.querySelector('[data-profile-sign-out]').addEventListener('click',signOut);
+    const profileSwitch = card.querySelector('[data-profile-switch]');
+    profileSwitch.hidden = Boolean(onExitPreview);
+    profileSwitch.addEventListener('click', switchAccount);
     card.addEventListener('close', () => {
       card.remove();
       if (profileCard === card) profileCard = null;
@@ -65,13 +78,14 @@ export function createAuthHeader({ guest, member, label, flowButtons, signOutBut
     if (!resourceStore) return;
     const route = readRoute(globalThis.location?.search);
     const balance = resourceStore.get(service.getLearnerProgressOwner(),{subjectId:route.subject,lessonId:route.lesson});
-    for (const resource of ["hearts", "gems"]) {
+    for (const resource of ["energy", "gems"]) {
       document.querySelectorAll(`[data-resource-${resource}]`).forEach(count => {
         count.textContent = balance.unlimited ? "∞" : String(balance[resource]);
-        const name = resource === "hearts" ? "طاقة" : "جواهر";
-        count.parentElement.setAttribute("aria-label", balance.unlimited ? `${name} غير محدودة` : `${balance[resource]} ${name}`);
-        count.parentElement.title = resource === "hearts" && !balance.unlimited
-          ? "٧ وحدات طاقة يوميًا مشتركة على هذا المتصفح، تتجدد عند منتصف الليل بتوقيت فلسطين. أول درسين في كل مادة دون استهلاك طاقة."
+        const name = resource === "energy" ? "طاقة" : "جواهر";
+        const quantity = resource === "energy" ? `الطاقة: ${balance.energy}` : `${balance.gems} جواهر`;
+        count.parentElement.setAttribute("aria-label", balance.unlimited ? `${name} غير محدودة` : quantity);
+        count.parentElement.title = resource === "energy" && !balance.unlimited
+          ? "تتشارك الحسابات المجانية على هذا المتصفح ٧ وحدات طاقة يوميًا، تتجدد عند منتصف الليل بتوقيت فلسطين. أول درسين في كل مادة دون استهلاك طاقة."
           : balance.unlimited ? `${name} غير محدودة مع سوبر` : `كل سؤال جديد تحلّه بشكل صحيح يمنحك ${CORRECT_ANSWER_GEM_REWARD} جواهر. الشرح مقابل ٥٠ جوهرة.`;
       });
     }

@@ -21,12 +21,12 @@ try {
   const context=await browser.newContext({viewport:{width,height:844},reducedMotion:width===390?'reduce':'no-preference'});
   const response=await context.request.post(base+'/api/auth/register',{data:{username:`policy-${width}`,phone:width===390?'0591234511':'0591234512',password:'Policy123',curriculum:'gaza',path:'scientific'}});
   assert.equal(response.status(),201);const {account}=await response.json();
-  const headers={'X-Progress-Owner':`account:${account.id}`};
+  const headers={'X-Khutwa-Energy':'1','X-Progress-Owner':`account:${account.id}`};
   const balance=async()=> (await(await context.request.get(base+'/api/progress',{headers})).json()).resources;
   for(let n=0;n<7;n++)assert.equal((await context.request.post(base+'/api/progress',{headers,data:{...later,stepId:getPartQuestionIds(later)[0],type:'answer',correct:false,id:`drain-${width}-${n}`}})).status(),200);
   const page=await context.newPage();const errors=[];page.on('pageerror',error=>errors.push(error.message));
   await page.goto(base+'/?subject=ict&lesson=database-management&part=access-basics&question=exam-p09-q1-1');await ready(page);
-  assert.equal(await page.locator('.super-invitation[open]').count(),0,'heart-free lesson opens with an empty allowance');
+  assert.equal(await page.locator('.super-invitation[open]').count(),0,'starter lesson opens with an empty allowance');
   const original=await page.locator('[data-live-authored-step]').getAttribute('data-lesson-step');
   await page.locator('.question-number-track').evaluate(node=>node.scrollLeft+=200);
   assert.equal(await page.locator('.super-invitation[open]').count(),0,'scrolling stays free');
@@ -40,7 +40,7 @@ try {
   await page.locator('[data-ui-lab-answer][data-correct=true]').click();
   await page.locator('[data-ui-lab-check]').click();
   await page.locator('.level-feedback.is-correct').waitFor();
-  assert.equal((await balance()).hearts,0,'unlimited lessons work at zero hearts');
+  assert.equal((await balance()).energy,0,'unlimited lessons work at zero energy');
   await page.locator('[data-ui-lab-check]').click();
   await page.waitForFunction(id=>document.querySelector('[data-live-authored-step]')?.dataset.lessonStep!==id,original);
   assert.equal(await page.locator('.super-invitation[open]').count(),0,'normal Continue stays free');
@@ -55,7 +55,7 @@ try {
   await page.locator(`[data-question-jump="${original}"]`).click();
   assert.equal(await page.locator('.super-invitation[open]').count(),0,'solved access survives reload');
   await page.goto(base+`/?subject=ict&lesson=${later.lessonId}&part=${later.partId}`);
-  await page.locator('.super-invitation[open][data-mode=hearts]').waitFor();
+  await page.locator('.super-invitation[open][data-mode=energy]').waitFor();
   if(process.env.BROWSER_SCREENSHOT_DIR){await mkdir(process.env.BROWSER_SCREENSHOT_DIR,{recursive:true});await page.screenshot({path:path.join(process.env.BROWSER_SCREENSHOT_DIR,`free-policy-${width}.png`)});}
   const db=new DatabaseSync(databasePath);
   db.prepare('UPDATE learner_resources SET refill_at=? WHERE account_id=?').run(Date.now()-48*3600000,Number(account.id));
@@ -73,7 +73,7 @@ try {
     if(keyboard){await laterTarget.focus();await page.keyboard.press('Enter');}else await laterTarget.click();
     await wall.waitFor();
     assert.equal(await page.locator('[data-live-authored-step]').getAttribute('data-lesson-step'),laterIds[0]);
-    assert.equal(await wall.locator('[data-heart-timer-wrap]').isVisible(),false);
+    assert.equal(await wall.locator('[data-energy-timer-wrap]').isVisible(),false);
     assert.match(await wall.innerText(),/اختر أي سؤال مع سوبر/);
     await page.keyboard.press('Escape');await ready(page);
   }
@@ -84,6 +84,6 @@ try {
   assert.equal(await page.locator('.super-invitation[open]').count(),0);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
   assert.deepEqual(errors,[]);
-  await context.close();console.log(`${width}px: zero-heart free lessons, seven-heart later lessons, scroll/keyboard/paywall, Continue and paid jumps passed.`);
+  await context.close();console.log(`${width}px: starter lessons at zero energy, seven-point allowance for later lessons, scroll/keyboard/paywall, Continue and paid jumps passed.`);
  }
 } finally {await browser.close();await app.close();await rm(directory,{recursive:true,force:true});}

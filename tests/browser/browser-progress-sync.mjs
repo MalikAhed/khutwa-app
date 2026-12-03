@@ -30,7 +30,7 @@ await withBrowserPage(async first => {
   assert.equal(await first.evaluate('window.asyncProgressChecks'),2,'async readiness must wait for a true result, not a Promise object');
   const registered=await accountRequest(first,'register',{username:'sync-a',email:'sync-a@example.com',phone:'+972598000021',curriculum:'gaza',path:'scientific',password:'Learn123'});
   assert.equal(registered.status,201);
-  // Sync journeys exercise more answers than a free account's heart allowance.
+  // Sync journeys exercise more answers than a free account's energy allowance.
   database.prepare("UPDATE accounts SET account_type='subscribed' WHERE id=?").run(Number(registered.body.account.id));
   const owner=`account:${registered.body.account.id}`;
   await visit(first);

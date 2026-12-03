@@ -85,8 +85,8 @@ try {
  await page.locator('.subject-roadmap').waitFor();
  await disconnect(true);
  await page.evaluate(()=>dispatchEvent(new Event('offline')));
- await page.locator('.heart-depletion[data-mode=offline][open]').waitFor();
- await page.locator('[data-heart-close]').click();
+ await page.locator('.energy-depletion[data-mode=offline][open]').waitFor();
+ await page.locator('[data-energy-close]').click();
  await page.locator('[data-learner-dashboard]').waitFor();
  assert.equal(await page.locator('.offline-access[open]').count(),0);
  // Paid lease/clock recovery remains distinct from a missing entitlement.
@@ -198,7 +198,7 @@ try {
  const questionUrl=stepId=>`${base}/?${new URLSearchParams({subject:'ict',lesson:'database-management',part:'access-basics',question:stepId})}`;
  await page.goto(questionUrl(explanationKey.stepId));
  await page.locator('[data-question-explain]').waitFor();
- assert.equal(await page.locator('.heart-depletion[open]').count(),0,'purchased subject never shows the empty-heart paywall');
+ assert.equal(await page.locator('.energy-depletion[open]').count(),0,'purchased subject never shows the energy depletion dialog');
  let explanationRequests=0;
  const trackExplanation=request=>{if(request.method()==='POST'&&request.postData()?.includes('explanation-unlock'))explanationRequests++;};
  page.on('request',trackExplanation);
@@ -245,7 +245,7 @@ try {
  // A never-opened explanation in a downloaded lesson is available through active Super.
  await page.goto(questionUrl('exam-p57-q1-b2'));
  await page.locator('[data-question-explain]').waitFor();
- assert.equal(await page.locator('.heart-depletion[open]').count(),0,'purchased subject never shows the empty-heart paywall');
+ assert.equal(await page.locator('.energy-depletion[open]').count(),0,'purchased subject never shows the energy depletion dialog');
  assert.equal(await page.locator('[data-question-explain] .explanation-included').count(),1);
  await page.locator('[data-question-explain]').click();
  await page.locator('.question-explanation-dialog .markdown-rendered').waitFor({timeout:3000});

@@ -10,7 +10,7 @@ import { createStudentDirectory } from "./student-directory.mjs";
 import { createQuestionFeedbackStore } from "./question-feedback-store.mjs";
 import { createBrowserPolicyStore, sqliteBrowserDatabase } from './browser-policy-store.mjs';
 import { TEACHER_REFERRAL_SCHEMA } from './teacher-referral-schema.mjs';
-import { createTeacherReferralStore } from './teacher-referral-store.mjs';
+import { createTeacherReferralStore, isReferralCode, RECORD_REFERRAL_REGISTRATION } from './teacher-referral-store.mjs';
 import { createStudentSubscriptionStore,initializeLocalStudentSubscriptionSchema } from './student-subscription-grants.mjs';
 import { readSubscriptionSubjects } from '../domain/subscription-access.js';
 
@@ -148,7 +148,7 @@ export function createAccountStore({ databasePath } = {}) {
     throw error;
   }
 
-  async function createAccount({ username, email, phone, curriculum, path:learningPath, password }) {
+  async function createAccount({ username, email, phone, curriculum, path:learningPath, password, referralCode }) {
     const usernameNormalized = normalizeUsername(username);
     const emailNormalized = normalizeEmail(email) || null;
     const phoneNormalized = normalizePhone(phone) || null;
@@ -174,6 +174,9 @@ export function createAccountStore({ databasePath } = {}) {
         curriculum, learningPath, credentials.hash, credentials.salt, createdAt,
       );
       addAccountIdentifiers(result.lastInsertRowid, normalizedIdentifiers);
+      if (isReferralCode(referralCode)) {
+        database.prepare(RECORD_REFERRAL_REGISTRATION).run(result.lastInsertRowid, referralCode);
+      }
       database.exec("COMMIT");
       transactionOpen = false;
       return { status:"created", account:publicAccount({

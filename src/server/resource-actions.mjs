@@ -1,5 +1,6 @@
 import { getSessionToken, isCrossSiteRequest } from "./auth-api.mjs";
 import { hasJsonContentType, sendJson } from "./http.mjs";
+import { withEnergyResponse } from './energy-response.mjs';
 import { withBrowserAllowance } from './browser-allowance.mjs';
 
 // Both the Node adapter and recovered live Worker share this new action. The
@@ -48,5 +49,5 @@ export function withResourceActions(handler, { accountStore, readJsonBody, origi
         ...([409,429].includes(error.status) ? {accountId:account.id,resources:accountStore.progress.readResources(account.id)} : {})});
     }
   };
-  return withBrowserAllowance(actions,{accountStore,readJsonBody,originPolicy,secureCookies});
+  return withEnergyResponse(withBrowserAllowance(actions,{accountStore,readJsonBody,originPolicy,secureCookies}));
 }

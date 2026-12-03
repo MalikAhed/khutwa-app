@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="src/styles/lesson/progress.css" media="print" fetchpriority="high" data-app-style />
   <link rel="stylesheet" href="src/styles/visitor-flow.css" media="print" fetchpriority="high" data-app-style />
   <link rel="stylesheet" href="src/styles/rocky-tour.css" media="print" fetchpriority="high" data-app-style />
-  <link rel="stylesheet" href="src/styles/heart-depletion.css" media="print" fetchpriority="high" data-app-style />
+  <link rel="stylesheet" href="src/styles/energy-depletion.css" media="print" fetchpriority="high" data-app-style />
   <link rel="stylesheet" href="src/styles/responsive.css" media="print" fetchpriority="high" data-app-style />
   <link rel="stylesheet" href="src/styles/lesson/explanation.css" media="print" fetchpriority="high" data-app-style />
   <link rel="stylesheet" href="src/styles/system.css" media="print" fetchpriority="high" data-app-style />
@@ -53,9 +53,9 @@
     <div class="app-stats-bar" aria-label="ملخص التقدم" data-shell-obstruction>
       <span class="app-stat app-stat--streak" aria-label="السلسلة اليومية: 0"><img src="assets/icons/dashboard-streak.svg" alt="" aria-hidden="true" /><bdi class="ui-number" data-header-streak-count>0</bdi></span>
       <span class="app-stat app-stat--gems" aria-label="200 جواهر"><img src="assets/icons/nav-gem.svg" alt="" aria-hidden="true" /><bdi class="ui-number" data-resource-gems>200</bdi></span>
-      <span class="app-stat app-stat--hearts" aria-label="10 طاقة"><img src="assets/icons/green_battery_icon_transparent.svg" alt="" aria-hidden="true" /><bdi class="ui-number" data-resource-hearts>10</bdi></span>
+      <span class="app-stat app-stat--energy" aria-label="الطاقة: 7"><img src="assets/icons/nav-energy.svg" alt="" aria-hidden="true" /><bdi class="ui-number" data-resource-energy>7</bdi></span>
     </div>
-    <div class="nav-resources" aria-label="الجواهر والطاقة وتجميد السلسلة" data-shell-obstruction data-expanded-component><span class="nav-resource nav-resource--gems" aria-label="200 جواهر"><img src="assets/icons/nav-gem.svg" alt="" aria-hidden="true" width="36" height="36" /><bdi class="ui-number" data-resource-gems>200</bdi></span><span class="nav-resource nav-resource--hearts" aria-label="10 طاقة"><img src="assets/icons/green_battery_icon_transparent.svg" alt="" aria-hidden="true" width="36" height="36" /><bdi class="ui-number" data-resource-hearts>10</bdi></span><span class="nav-resource nav-resource--freeze" data-learner-streak-freeze aria-label="0 من أدوات تجميد السلسلة" hidden><img src="assets/icons/streak-freeze.svg" alt="" aria-hidden="true" width="36" height="36" /><bdi class="ui-number">0</bdi></span></div>
+    <div class="nav-resources" aria-label="الجواهر والطاقة وتجميد السلسلة" data-shell-obstruction data-expanded-component><span class="nav-resource nav-resource--gems" aria-label="200 جواهر"><img src="assets/icons/nav-gem.svg" alt="" aria-hidden="true" width="36" height="36" /><bdi class="ui-number" data-resource-gems>200</bdi></span><span class="nav-resource nav-resource--energy" aria-label="الطاقة: 7"><img src="assets/icons/nav-energy.svg" alt="" aria-hidden="true" width="36" height="36" /><bdi class="ui-number" data-resource-energy>7</bdi></span><span class="nav-resource nav-resource--freeze" data-learner-streak-freeze aria-label="0 من أدوات تجميد السلسلة" hidden><img src="assets/icons/streak-freeze.svg" alt="" aria-hidden="true" width="36" height="36" /><bdi class="ui-number">0</bdi></span></div>
   <header class="topbar-wrap" data-shell-obstruction><div class="page topbar">
 
     <nav class="nav-links" aria-label="التنقل الرئيسي">
@@ -79,6 +79,7 @@
           <span data-account-label>حساب مجاني</span>
         </div>
         <a class="topbar-login" href="/students" data-owner-dashboard hidden>الطلاب</a>
+        <button class="topbar-login" type="button" data-auth-switch>استخدام حساب آخر</button>
         <button class="topbar-login" type="button" data-auth-sign-out>تسجيل الخروج</button>
       </div>
     </div>

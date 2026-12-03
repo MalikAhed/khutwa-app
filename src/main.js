@@ -2,7 +2,7 @@ import { hasFreeLessonPractice } from './domain/free-practice.js';
 import { createOfflineAccess } from "./services/offline-access.js";
 import { mountOfflineAccess } from "./ui/offline-access.js";
 import { createLearnerResources } from "./services/learner-resources.js";
-import { mountHeartDepletion } from "./ui/heart-depletion.js";
+import { mountEnergyDepletion } from "./ui/energy-depletion.js";
 import { createServerProgressAdapter } from "./services/server-progress.js";
 import { applyServerDataReset } from "./services/server-data-reset.js";
 import { readAppConfig } from "./app/app-config.js";
@@ -13,6 +13,7 @@ import { createRouteUrl, isUnlockedPage, readRoute } from "./app/route.js";
 import { prefersReducedMotion } from "./lib/dom.js";
 import { createLearnerSession } from "./services/learner-session.js";
 import { createReferralAttribution } from "./services/referral-attribution.js";
+import { mountReferralInvitation } from "./ui/referral-invitation.js";
 import { getBrowserLearnerStorage } from "./services/learner-storage.js";
 import { renderCourseMap, updateRatedSubjectCards } from "./ui/course-map.js";
 import { createAuthHeader } from "./ui/auth-header.js";
@@ -59,11 +60,17 @@ const referralAttribution = remoteAccounts ? createReferralAttribution({
   baseUrl:appConfig.apiBase.replace(/\/auth$/, "/referrals"),
   storage:{ ...offlineStorage, removeItem:key => window.localStorage.removeItem(key) },
 }) : null;
-if (referralRequested) {
-  referralAttribution?.capture(initialUrl.searchParams.get("ref"));
-  initialUrl.searchParams.delete("ref");
+if (referralRequested && !referralAttribution) initialUrl.searchParams.delete("ref");
+if (previewRequested || (referralRequested && !referralAttribution)) window.history.replaceState(window.history.state, "", initialUrl);
+if (referralRequested && referralAttribution) {
+  const code = initialUrl.searchParams.get("ref");
+  void referralAttribution.capture(code, () => {
+    const currentUrl = new URL(window.location.href);
+    if (currentUrl.searchParams.get("ref") !== code) return;
+    currentUrl.searchParams.delete("ref");
+    window.history.replaceState(window.history.state, "", currentUrl);
+  });
 }
-if (previewRequested || referralRequested) window.history.replaceState(window.history.state, "", initialUrl);
 const offlineAccess = createOfflineAccess({ storage:offlineStorage });
 if (remoteAccounts) {
   try { await applyServerDataReset({ allowOffline:offlineAccess.inspect().allowed }); }
@@ -146,6 +153,11 @@ const offlineGate = remoteAccounts ? mountOfflineAccess({ service:productService
   getStudyKey:() => {const route=readRoute(window.location.search);return {subjectId:route.subject,lessonId:route.lesson};},
   onReturnHome:() => selectPage(getPageTarget('learn'),{historyMode:'replace'}) }) : null;
 const elements = mountAppShell();
+const page = document.querySelector("main.page");
+if (referralAttribution && page instanceof HTMLElement) {
+  mountReferralInvitation({ container:page, service:productService, attribution:referralAttribution });
+  if (!referralRequested) void referralAttribution.validate();
+}
 if (studentPreview?.targetId) {
   const notice = document.createElement("p");
   notice.className = "student-preview-notice";
@@ -183,7 +195,7 @@ mountLearnerDashboard({
   resourceStore,
   onSuperOffer:() => {
     const operation = viewLifecycle.begin();
-    const offer = mountHeartDepletion({ resourceStore, ownerId:productService.getLearnerProgressOwner(), learnerName:productService.getLearnerDisplayName(), selection:productService.getVisitorSelection(),
+    const offer = mountEnergyDepletion({ resourceStore, ownerId:productService.getLearnerProgressOwner(), learnerName:productService.getLearnerDisplayName(), selection:productService.getVisitorSelection(),
       getSubscriptionContact:productService.getSubscriptionContact,
       signal:operation.signal, autoShowEmpty:false, returnFocus:elements.navigationItems[0] });
     operation.add(offer.destroy);

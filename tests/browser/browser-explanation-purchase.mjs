@@ -18,13 +18,13 @@ try {
     await page.route('**/purchase-fixture',route=>route.fulfill({contentType:'text/html',body:`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">${styles}</head><body><main data-subject="ict"><div class="level-layout-actions"><button data-template-primary>التالي</button></div></main></body></html>`}));
     await page.goto(`${base}/purchase-fixture`);
     await page.evaluate(async initialGems=>{
-      const [{createLearnerResources},{mountHeartDepletion},{mountQuestionExplanation},{questionRewardKey}]=await Promise.all([
-        import('/src/services/learner-resources.js'),import('/src/ui/heart-depletion.js'),
+      const [{createLearnerResources},{mountEnergyDepletion},{mountQuestionExplanation},{questionRewardKey}]=await Promise.all([
+        import('/src/services/learner-resources.js'),import('/src/ui/energy-depletion.js'),
         import('/src/ui/lesson/question-explanation.js'),import('/src/domain/question-rewards.js')]);
       const owner='account:fixture',key={subjectId:'ict',lessonId:'database-management',partId:'access-basics',stepId:'exam-p09-q1-1'};
       const step={type:'question',content:{correctFeedback:'شرح السؤال الذي اشتريته.'}};
       let gems=initialGems,unlocked=false;
-      const snapshot=()=>({hearts:7,gems,gemRevision:unlocked?2:1,refillAt:Date.now(),explanationUnlocks:unlocked?[questionRewardKey(key)]:[]});
+      const snapshot=()=>({energy:7,gems,gemRevision:unlocked?2:1,refillAt:Date.now(),explanationUnlocks:unlocked?[questionRewardKey(key)]:[]});
       const resourceStore=createLearnerResources({getAccountType:()=> 'free',apiBase:'/api/progress',fetchImpl:async()=>{
         document.body.dataset.requests=String(Number(document.body.dataset.requests||0)+1);
         if(gems<50 && !unlocked)return Response.json({accountId:'fixture',resources:snapshot()},{status:402});
@@ -32,7 +32,7 @@ try {
         return Response.json({accountId:'fixture',resources:snapshot(),explanation:{markdown:step.content.correctFeedback}});
       }});
       resourceStore.confirm(owner,snapshot());
-      const invitation=mountHeartDepletion({resourceStore,ownerId:owner,autoShowEmpty:false});
+      const invitation=mountEnergyDepletion({resourceStore,ownerId:owner,autoShowEmpty:false});
       resourceStore.subscribe(()=>{document.body.dataset.gems=String(resourceStore.get(owner).gems);});
       mountQuestionExplanation({host:document.querySelector('main'),signal:new AbortController().signal,explanation:{
         isUnlocked:()=>resourceStore.hasExplanation(owner,key),isIncluded:()=>false,subscribe:resourceStore.subscribe,

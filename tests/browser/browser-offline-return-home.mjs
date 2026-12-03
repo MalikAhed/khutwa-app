@@ -44,8 +44,8 @@ try {
     await sheet.waitFor();
     const message=page.getByText('تعذّر فتح هذا السؤال. حسابك وتقدّمك محفوظان.',{exact:true});
     assert.equal(await message.isVisible(),false);
-    assert.equal(await sheet.locator('[data-heart-resume]').textContent(),'العودة إلى مسار المادة');
-    await sheet.locator('[data-heart-resume]').click();
+    assert.equal(await sheet.locator('[data-energy-resume]').textContent(),'العودة إلى مسار المادة');
+    await sheet.locator('[data-energy-resume]').click();
     await page.locator('.subject-roadmap').waitFor({state:'visible'});
     await page.waitForFunction(()=>!document.body.querySelector('.main.lesson-mode')&&!document.querySelector('.super-invitation[open]'));
     const url=new URL(page.url());

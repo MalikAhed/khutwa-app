@@ -75,7 +75,7 @@ export function createAuthClient({
     checkAvailability(values, { signal } = {}) {
       return request("/availability", { method:"POST", body:JSON.stringify(values), signal });
     },
-    /** @param {import("./learner-session.js").Registration} values @param {RequestOptions} [options] */
+    /** @param {import("./learner-session.js").Registration & {referralCode?:string}} values @param {RequestOptions} [options] */
     register(values, { signal } = {}) {
       return request("/register", { method:"POST", body:JSON.stringify(values), signal });
     },

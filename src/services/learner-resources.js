@@ -1,4 +1,4 @@
-import { CORRECT_ANSWER_GEM_REWARD, MAX_DAILY_SKIPS, QUESTION_NAVIGATION_LIMIT_ENABLED, refillResources, resourceSnapshot, spendHeart } from "../domain/learner-resources.js";
+import { CORRECT_ANSWER_GEM_REWARD, MAX_DAILY_SKIPS, QUESTION_NAVIGATION_LIMIT_ENABLED, energyBalance, refillResources, resourceSnapshot, spendEnergy } from "../domain/learner-resources.js";
 import { EXPLANATION_GEM_COST, questionExplanation } from "../domain/question-explanations.js";
 import { getQuestionXp, normalizeQuestionRewardKey, questionRewardKey } from "../domain/question-rewards.js";
 import { hasFreeLessonPractice, QUESTION_JUMPS_REQUIRE_SUPER } from '../domain/free-practice.js';
@@ -34,7 +34,9 @@ export function createLearnerResources({ storage, getAccountType, hasSuperAccess
     }
     return owners.get(owner);
   };
-  const serialize=(value,ledger,pending)=>JSON.stringify({...value,...(ledger.size?{localGemRewards:[...ledger]}:{}),...(pending.size?{localGemPending:[...pending]}:{})});
+  // The existing storage version is shared with cached tabs. Keep one balance
+  // in its original field so writes from either version remain readable.
+  const serialize=({energy,nextEnergyAt,...value},ledger,pending)=>JSON.stringify({...value,hearts:energy,...(ledger.size?{localGemRewards:[...ledger]}:{}),...(pending.size?{localGemPending:[...pending]}:{})});
   const persist = (owner, state) => {
     try { storage?.setItem(keyFor(owner), serialize(state.value,state.localGemRewards,state.localGemPending)); } catch (error) { onError(error); }
   };
@@ -44,7 +46,8 @@ export function createLearnerResources({ storage, getAccountType, hasSuperAccess
     // this instance was created. Read under the lock before every local write.
     const saved=JSON.parse(storage?.getItem(keyFor(owner)) || 'null');
     if(saved){
-      if(!Number.isSafeInteger(saved.hearts)||saved.hearts<0||!Number.isInteger(saved.gems)||saved.gems<0||!Number.isFinite(saved.refillAt))throw new Error('Saved local resources are unreadable.');
+      const balance=energyBalance(saved);
+      if(!Number.isSafeInteger(balance)||balance<0||!Number.isInteger(saved.gems)||saved.gems<0||!Number.isFinite(saved.refillAt))throw new Error('Saved local resources are unreadable.');
       state.value=refillResources(saved,now(),refillOptions(owner));
       state.localGemRewards=ledgerFrom(saved.localGemRewards);state.localGemPending=ledgerFrom(saved.localGemPending);
     }
@@ -76,7 +79,7 @@ export function createLearnerResources({ storage, getAccountType, hasSuperAccess
       ...(Math.max(receivedRevision,currentRevision) >= 0 ? {gemRevision:Math.max(receivedRevision,currentRevision)} : {}),
       explanationUnlocks:[...receivedUnlocks,...missingUnlocks], trialEndsAt:value.trialEndsAt || state.value.trialEndsAt }, now(), refillOptions(owner));
     if (!get(owner).unlimited) {
-      for (const id of state.pending) state.value = spendHeart(state.value, now(), refillOptions(owner)) || state.value;
+      for (const id of state.pending) state.value = spendEnergy(state.value, now(), refillOptions(owner)) || state.value;
     }
     persist(owner, state);
     notify();
@@ -135,7 +138,7 @@ export function createLearnerResources({ storage, getAccountType, hasSuperAccess
         let response;
         try {
           response = await fetchImpl(apiBase,{method:'POST',credentials:'same-origin',
-            headers:{'Content-Type':'application/json','X-Progress-Owner':owner},
+            headers:{'Content-Type':'application/json','X-Progress-Owner':owner,'X-Khutwa-Energy':'1'},
             signal:signal ? AbortSignal.any([signal,AbortSignal.timeout(12000)]) : AbortSignal.timeout(12000),
             body:JSON.stringify({type:'question-navigation',id:`nav:${crypto.randomUUID()}`,kind,...key})});
         } catch (cause) {
@@ -164,16 +167,16 @@ export function createLearnerResources({ storage, getAccountType, hasSuperAccess
       let response;
       try {
         response = await fetchImpl(apiBase, { credentials:"same-origin", cache:"no-store",
-          headers:{ "X-Progress-Owner":owner },
+          headers:{ "X-Progress-Owner":owner,"X-Khutwa-Energy":"1" },
           signal:signal ? AbortSignal.any([signal, AbortSignal.timeout(12000)]) : AbortSignal.timeout(12000) });
         const result = await response.json();
         signal?.throwIfAborted();
         if (response.status === 401 || response.status === 403)
           return "تعذّر تأكيد جلسة الدخول. سجّل الدخول مجددًا.";
-        if (!response.ok || `account:${result.accountId}` !== owner || !Number.isInteger(result.resources?.hearts))
+        if (!response.ok || `account:${result.accountId}` !== owner || !Number.isInteger(energyBalance(result.resources)))
           return "تعذّر تأكيد الرصيد من الخادم. حاول مجددًا.";
         confirm(owner, result.resources);
-        return hasFreeLessonPractice(key) || get(owner).hearts > 0 ? undefined : "نفدت طاقة اليوم. تتجدد طاقتك اليومية عند منتصف الليل بتوقيت فلسطين.";
+        return hasFreeLessonPractice(key) || get(owner).energy > 0 ? undefined : "نفدت طاقة اليوم. تتجدد طاقتك اليومية عند منتصف الليل بتوقيت فلسطين.";
       } catch {
         if (!response) onConnectionRequired();
         return response ? "تعذّر تأكيد الرصيد من الخادم. حاول مجددًا."
@@ -193,7 +196,7 @@ export function createLearnerResources({ storage, getAccountType, hasSuperAccess
           return explanation;
         const response = await fetchImpl(apiBase,{method:"POST",credentials:"same-origin",
           signal:signal ? AbortSignal.any([signal,AbortSignal.timeout(12000)]) : AbortSignal.timeout(12000),
-          headers:{"Content-Type":"application/json","X-Progress-Owner":owner},
+          headers:{"Content-Type":"application/json","X-Progress-Owner":owner,"X-Khutwa-Energy":"1"},
           body:JSON.stringify({type:"explanation-unlock",...key})}).catch(error => {
             signal?.throwIfAborted();
             throw Object.assign(new Error("Connect to confirm a new explanation purchase."),{code:"connection-required",cause:error});
@@ -230,15 +233,15 @@ export function createLearnerResources({ storage, getAccountType, hasSuperAccess
       if(!remote(owner))return mutateLocal(owner,state=>{
         if(state.pending.has(id))return;
         if(get(owner,key).unlimited){state.pending.add(id);return;}
-        const value=spendHeart(state.value,now(),refillOptions(owner));
-        if(!value)throw new Error('No hearts available.');
+        const value=spendEnergy(state.value,now(),refillOptions(owner));
+        if(!value)throw new Error('No energy available.');
         commitLocal(owner,state,value);state.pending.add(id);notify();
       });
       const state = stateFor(owner);
       if (state.pending.has(id)) return;
       if (!get(owner,key).unlimited) {
-        const value = spendHeart(state.value, now(), refillOptions(owner));
-        if (!value) throw new Error("No hearts available.");
+        const value = spendEnergy(state.value, now(), refillOptions(owner));
+        if (!value) throw new Error("No energy available.");
         state.value = value;
       }
       if (owner.startsWith("account:") && !hasSuperAccess(key)) state.pending.add(id);

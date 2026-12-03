@@ -13,7 +13,7 @@ import { escapeHtml } from "../lib/dom.js";
 import { renderLessonError, renderLessonLoading } from "./lesson/status.js";
 import { mountSubjectRoadmap } from "./subject-roadmap.js";
 import { getShellViewportBounds } from "./app-shell.js";
-import { mountHeartDepletion } from "./heart-depletion.js";
+import { mountEnergyDepletion } from "./energy-depletion.js";
 import { QUESTION_NAVIGATION_LIMIT_ENABLED } from "../domain/learner-resources.js";
 import { hasFreeLessonPractice, QUESTION_JUMPS_REQUIRE_SUPER } from '../domain/free-practice.js';
 import { prioritizeInteraction, prioritizeLesson } from "../app/background-loading.js";
@@ -348,7 +348,7 @@ export function createSubjectLearningController({
         };
         const before = currentOutcome();
         const sessionGemUpdates = new Set();
-        let heartDepletion;
+        let energyDepletion;
         const outcome = () => {
           const after = currentOutcome();
           const result = {
@@ -385,8 +385,8 @@ export function createSubjectLearningController({
               const solved = store.getReview({ ...key, ownerId }).some(item => item.stepId === id && item.solved);
               try { await resourceStore.navigate(ownerId,key,{ ...options, solved }); }
               catch (error) {
-                if (operation.isCurrent() && ['navigation-limit','super-required'].includes(error.code)) heartDepletion?.show('navigation');
-                else if (operation.isCurrent() && error.code === 'connection-required') heartDepletion?.show('connection');
+                if (operation.isCurrent() && ['navigation-limit','super-required'].includes(error.code)) energyDepletion?.show('navigation');
+                else if (operation.isCurrent() && error.code === 'connection-required') energyDepletion?.show('connection');
                 throw error;
               }
               if (!operation.isCurrent() || ownerId !== productService.getLearnerProgressOwner()) throw new Error('The active learner changed.');
@@ -406,7 +406,7 @@ export function createSubjectLearningController({
                   let result;
                   try { result = await resourceStore.unlockExplanation(ownerId,key,{signal,step}); }
                   catch (error) {
-                    if (operation.isCurrent() && error.code === 'insufficient-gems') heartDepletion?.show('gems');
+                    if (operation.isCurrent() && error.code === 'insufficient-gems') energyDepletion?.show('gems');
                     throw error;
                   }
                   if (!operation.isCurrent() || ownerId !== productService.getLearnerProgressOwner()) throw new Error("The active learner changed.");
@@ -443,13 +443,13 @@ export function createSubjectLearningController({
                 onConnectionRequired:() => {connectionRequired = true;} });
               if (!operation.isCurrent() || ownerId !== productService.getLearnerProgressOwner()) return "انتهت جلسة التعلّم.";
               if (blocked) {
-                if (connectionRequired) heartDepletion?.show('connection');
-                else if (resourceStore.get(ownerId).hearts === 0) heartDepletion?.show('hearts');
+                if (connectionRequired) energyDepletion?.show('connection');
+                else if (resourceStore.get(ownerId).energy === 0) energyDepletion?.show('energy');
                 return blocked;
               }
               const balance = resourceStore?.get(ownerId,practiceKey);
-              if (!balance || balance.unlimited || hasFreeLessonPractice(practiceKey) || balance.hearts > 0) return;
-              heartDepletion?.show();
+              if (!balance || balance.unlimited || hasFreeLessonPractice(practiceKey) || balance.energy > 0) return;
+              energyDepletion?.show();
               return "نفدت طاقة اليوم. تتجدد طاقتك اليومية عند منتصف الليل بتوقيت فلسطين. اتصل بالإنترنت لتأكيد الرصيد الجديد.";
             },
             onAnswer: async ({ stepId, correct, reviewing = false }) => {
@@ -504,11 +504,11 @@ export function createSubjectLearningController({
         );
         operation.add(rendered.destroy);
         if (resourceStore) {
-          heartDepletion = mountHeartDepletion({ resourceStore, ownerId, learnerName:productService.getLearnerDisplayName(), selection:productService.getVisitorSelection(), studyKey:{subjectId:nextSubjectId,lessonId:nextLessonId}, signal:operation.signal, returnFocus:elements.lessonContent, onReturnHome,
+          energyDepletion = mountEnergyDepletion({ resourceStore, ownerId, learnerName:productService.getLearnerDisplayName(), selection:productService.getVisitorSelection(), studyKey:{subjectId:nextSubjectId,lessonId:nextLessonId}, signal:operation.signal, returnFocus:elements.lessonContent, onReturnHome,
             getSubscriptionContact:productService.getSubscriptionContact,
             autoShowEmpty:!hasFreeLessonPractice({ subjectId:nextSubjectId, lessonId:nextLessonId }) && !hasFreeLessonPractice(recordKey),
             onReturnToSubject:() => returnToRoadmap() });
-          operation.add(heartDepletion.destroy);
+          operation.add(energyDepletion.destroy);
         }
         showContentView();
         window.scrollTo({ top:0, behavior:"auto" });

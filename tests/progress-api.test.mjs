@@ -33,7 +33,7 @@ test('first entry and re-entry are unlimited without spending resources',async t
     const result=await request(nav(stepId,id,kind));
     assert.equal(result.status,200);
     assert.equal(result.body.resources.navigationUnlimited,false);
-    assert.equal(result.body.resources.hearts,7);
+    assert.equal(result.body.resources.energy,7);
     assert.equal(result.body.resources.gems,200);
   }
 });
@@ -55,12 +55,12 @@ test('navigation honors historical question aliases and the persisted second-mat
   assert.equal((await request(nav(math,questions[1],'math-two-navigation-next','continue'))).body.resources.navigationRemaining,5);
 });
 
-test('starter lessons allow unsolved jumps without charging hearts or gems',async t=>{
+test('starter lessons allow unsolved jumps without charging energy or gems',async t=>{
   const {request}=await fixture(t);
   const before=(await request()).body.resources;
   for(const stepId of getPartQuestionIds(part).slice(0,4)){
     const result=await request({...part,stepId,type:'question-navigation',kind:'jump',id:`starter-jump-${stepId}`});
-    assert.equal(result.status,200);assert.equal(result.body.resources.hearts,before.hearts);assert.equal(result.body.resources.gems,before.gems);
+    assert.equal(result.status,200);assert.equal(result.body.resources.energy,before.energy);assert.equal(result.body.resources.gems,before.gems);
   }
 });
 
@@ -81,7 +81,7 @@ test('later-lesson jumps require Super while normal entry and continuation ignor
     const resources=(await request()).body.resources;
     assert.equal(resources.navigationUnlimited,false);
     assert.equal(Object.keys(resources.navigationCursors).length,0,'unlimited browsing does not write retired cursor locks');
-    assert.equal(resources.hearts,7);
+    assert.equal(resources.energy,7);
     assert.equal(resources.gems,200);
     assert.deepEqual({...db.prepare('SELECT used,refill_at FROM learner_navigation_allowance WHERE account_id=?').get(Number(accounts[0].id))},{used:5,refill_at:savedAt},'retired allowance rows are preserved');
     assert.equal((await request({...nav(ids[8]),navigationRemaining:5})).status,422);
@@ -106,7 +106,7 @@ test('later-lesson jumps use this account’s saved solves, not posted flags or 
   const before=(await request()).body.resources;
   assert.equal((await request(jump())).status,200);
   const after=(await request()).body.resources;
-  assert.equal(after.hearts,before.hearts,'revisiting costs no hearts');
+  assert.equal(after.energy,before.energy,'revisiting costs no energy');
   assert.equal(after.gems,before.gems,'revisiting costs no gems');
   assert.equal((await request(jump(unsolved))).status,402);
   assert.equal((await request({...jump(unsolved),solved:true})).status,422);
@@ -186,8 +186,8 @@ async function fixture(t, {subscribed = false, wrapStore = store => store} = {})
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   const url=`http://127.0.0.1:${server.address().port}/api/progress`;
   t.after(async()=>{await new Promise(resolve=>server.close(resolve));store.close();await rm(directory,{recursive:true,force:true});});
-  const request=async(body,actor=accounts[0],headers={})=>{
-    const response=await fetch(url,{method:body?'POST':'GET',headers:{'Content-Type':'application/json','X-Progress-Owner':`account:${actor.id}`,Cookie:`tawjihi_session=${actor.token}; tawjihi_device=${createHash('sha256').update('fixture-browser:'+actor.id).digest('base64url')}`,...headers},...(body?{body:JSON.stringify(body)}:{})});
+  const request=async(body,actor=accounts[0],{legacyEnergy=false,...headers}={})=>{
+    const response=await fetch(url,{method:body?'POST':'GET',headers:{'Content-Type':'application/json',...(legacyEnergy?{}:{'X-Khutwa-Energy':'1'}),'X-Progress-Owner':`account:${actor.id}`,Cookie:`tawjihi_session=${actor.token}; tawjihi_device=${createHash('sha256').update('fixture-browser:'+actor.id).digest('base64url')}`,...headers},...(body?{body:JSON.stringify(body)}:{})});
     return {status:response.status,body:await response.json()};
   };
   return {request,store,accounts,databasePath};
@@ -318,30 +318,39 @@ test('written questions earn XP only after a correct self check, including retri
   assert.equal((await request()).body.records[0][1].rewardXp, getQuestionXp({ ...key, stepId }));
 });
 
-test('answer hearts are atomic, idempotent, reset daily and remain unlimited for subscribers', async t => {
+test('answer energy is atomic, idempotent, resets daily and remains unlimited for subscribers', async t => {
   const {request, accounts, databasePath} = await fixture(t);
   const initial = (await request()).body.resources;
-  assert.equal(initial.hearts, 7);
+  assert.equal(initial.energy, 7);
   assert.equal(initial.gems, 200);
   const part = {subjectId:'ict',lessonId:'smartphone-operating-systems',partId:'android-features'};
   const stepId = getPartQuestionIds(part)[0];
-  const attempt = n => ({...part, id:`heart-answer-${n}`, type:'answer', stepId, correct:n % 2 === 0});
+  const attempt = n => ({...part, id:`energy-answer-${n}`, type:'answer', stepId, correct:n % 2 === 0});
   for (let n = 0; n < 7; n++) {
     const saved = await request(attempt(n));
     assert.equal(saved.status, 200);
-    assert.equal(saved.body.resources.hearts, 6 - n);
+    assert.equal(saved.body.resources.energy, 6 - n);
   }
-  assert.equal((await request(attempt(6))).status, 200, 'a retry costs no extra heart');
+  assert.equal((await request(attempt(6))).status, 200, 'a retry costs no extra energy');
   assert.equal((await request(attempt(7))).status, 429, 'an empty balance rejects the answer');
-  assert.equal((await request(undefined, accounts[1])).body.resources.hearts, 7, 'separate browsers retain separate allowances');
+  assert.equal((await request(undefined, accounts[1])).body.resources.energy, 7, 'separate browsers retain separate allowances');
   const db = new DatabaseSync(databasePath);
   t.after(() => db.close());
   const exhausted=(await request()).body.resources;
-  assert.equal(exhausted.hearts,0);
-  assert.ok(exhausted.nextHeartAt>Date.now());
+  assert.equal(exhausted.energy,0);
+  assert.ok(exhausted.nextEnergyAt>Date.now());
+  const legacyHeaders = {legacyEnergy:true};
+  const legacy = (await request(undefined,accounts[0],legacyHeaders)).body.resources;
+  assert.equal(exhausted.energy,legacy.hearts);
+  assert.equal(exhausted.nextEnergyAt,legacy.nextHeartAt);
+  assert.equal(Object.hasOwn(exhausted,'hearts'),false);
+  const previousLimit = await request(attempt(7),accounts[0],legacyHeaders);
+  const updatedLimit = await request(attempt(7));
+  assert.equal(previousLimit.body.status,'browser-heart-limit');
+  assert.equal(updatedLimit.body.status,'browser-energy-limit');
   db.prepare('UPDATE learner_resources SET refill_at=? WHERE account_id=?').run(Date.now()-48*60*60*1000,Number(accounts[0].id));
   db.prepare("UPDATE browser_heart_attempts SET day='2000-01-01'").run();
-  assert.equal((await request()).body.resources.hearts,7,'both server-owned allowances reset each day');
+  assert.equal((await request()).body.resources.energy,7,'both server-owned allowances reset each day');
   assert.equal((await request(attempt(7))).status,200);
   db.prepare("UPDATE accounts SET account_type='subscribed' WHERE id=?").run(Number(accounts[0].id));
   for (let n = 11; n < 23; n++) assert.equal((await request(attempt(n))).status, 200);
@@ -382,7 +391,7 @@ test('explanations cost 50 gems once, survive reopening and stay isolated from p
   for (const result of results) {
     assert.equal(result.status,200);
     assert.equal(result.body.resources.gems,150);
-    assert.equal(result.body.resources.hearts,7);
+    assert.equal(result.body.resources.energy,7);
     assert.equal(result.body.resources.explanationUnlocks.length,1);
     assert.match(result.body.explanation.markdown,/الإطار/);
   }
@@ -485,7 +494,7 @@ test('cross-part ICT aliases preserve database history, purchases, imports and r
     const before = await request();
     assert.ok(currentPartProgress(new Map(before.body.records),destination).completedStepIds.includes(stepId));
     assert.equal((await request(legacy)).status,200,'a pre-cleanup replay still matches its original digest');
-    assert.equal((await request()).body.resources.hearts,before.body.resources.hearts);
+    assert.equal((await request()).body.resources.energy,before.body.resources.energy);
     for (const key of [{...source,stepId:oldId},{...destination,stepId}]) {
       const result = await request({...key,type:'explanation-unlock'});
       assert.equal(result.status,200);
@@ -499,8 +508,8 @@ test('cross-part ICT aliases preserve database history, purchases, imports and r
     assert.equal(saved.status,200,JSON.stringify(saved.body));
     const review = currentPartProgress(new Map(saved.body.records),destination).review;
     assert.deepEqual(review,[{stepId,misses:0,active:false,solved:true}]);
-    assert.equal(saved.body.resources.hearts,before.body.resources.hearts-(hasFreeLessonPractice(answer) ? 0 : 1));
-    assert.equal((await request(answer)).body.resources.hearts,saved.body.resources.hearts);
+    assert.equal(saved.body.resources.energy,before.body.resources.energy-(hasFreeLessonPractice(answer) ? 0 : 1));
+    assert.equal((await request(answer)).body.resources.energy,saved.body.resources.energy);
     assert.equal((await request({...answer,correct:false})).status,409);
     assert.equal((await request({...answer,id:`stale-moved-${index}`})).status,409,'a newer destination review cannot be reset from a stale part revision');
     assert.equal((await request({...destination,type:'answer',id:`canonical-ict-${index}`,stepId,correct:true})).status,200);
@@ -581,7 +590,7 @@ test('the first two lessons include explanations at zero gems without answering 
    const lesson=await loadSubjectLessonPart('ict',starter.id,segment.id);
    const step=parseLessonMarkdown(lesson.authoringSource).steps.find(step=>questionExplanation(step));
    const key={subjectId:'ict',lessonId:starter.id,partId:segment.id,stepId:step.id};
-   const result=await request({...key,type:'explanation-unlock'});assert.equal(result.status,200);assert.equal(result.body.resources.gems,0);assert.equal(result.body.resources.hearts,0);assert.ok(result.body.explanation.markdown);
+   const result=await request({...key,type:'explanation-unlock'});assert.equal(result.status,200);assert.equal(result.body.resources.gems,0);assert.equal(result.body.resources.energy,0);assert.ok(result.body.explanation.markdown);
   }
   assert.deepEqual((await request()).body.records,[]);
  } finally {db.close();}

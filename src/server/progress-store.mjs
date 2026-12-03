@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { EXPLANATION_GEM_COST } from "../domain/question-explanations.js";
 import { canonicalQuestionStepId, getPartQuestionIds, getQuestionXp, isSourceQuestionAlias, questionRewardKey, resolveQuestionLocation } from "../domain/question-rewards.js";
-import { CORRECT_ANSWERS_PER_REWARD, CORRECT_ANSWER_GEM_REWARD, MAX_DAILY_SKIPS, QUESTION_NAVIGATION_LIMIT_ENABLED, heartDay, resourceSnapshot, spendHeart } from "../domain/learner-resources.js";
+import { CORRECT_ANSWERS_PER_REWARD, CORRECT_ANSWER_GEM_REWARD, MAX_DAILY_SKIPS, QUESTION_NAVIGATION_LIMIT_ENABLED, energyDay, resourceSnapshot, spendEnergy } from "../domain/learner-resources.js";
 import { getSubjectRoadmapLesson } from "../data/subject-roadmaps.js";
 import { hasFreeLessonPractice, QUESTION_JUMPS_REQUIRE_SUPER } from '../domain/free-practice.js';
 import { readSubscriptionSubjects, subscriptionCovers } from '../domain/subscription-access.js';
@@ -86,7 +86,8 @@ export function createDatabaseProgressStore(database, { questionFeedback, now = 
   const receipt = database.prepare('SELECT digest FROM progress_updates WHERE account_id=? AND update_id=?');
   const remember = database.prepare('INSERT INTO progress_updates(account_id,update_id,digest) VALUES(?,?,?)');
   const readOwner = database.prepare('SELECT subject_id,lesson_id,part_id,record,revision FROM subject_progress WHERE account_id=?');
-  const lookupResources = database.prepare('SELECT hearts,gems,refill_at AS refillAt FROM learner_resources WHERE account_id=?');
+  // Keep the on-disk column addressable by existing Workers and rollbacks.
+  const lookupResources = database.prepare('SELECT hearts AS energy,gems,refill_at AS refillAt FROM learner_resources WHERE account_id=?');
   const saveResources = database.prepare(`INSERT INTO learner_resources(account_id,hearts,gems,refill_at) VALUES(?,?,?,?)
     ON CONFLICT(account_id) DO UPDATE SET hearts=excluded.hearts,gems=excluded.gems,refill_at=excluded.refill_at`);
   const accountType = database.prepare('SELECT * FROM accounts WHERE id=?');
@@ -115,7 +116,7 @@ export function createDatabaseProgressStore(database, { questionFeedback, now = 
   };
   const navigationBalance = accountId => {
     const saved = navigation.get(accountId);
-    const reset = !saved || heartDay(now()) > heartDay(saved.refill_at);
+    const reset = !saved || energyDay(now()) > energyDay(saved.refill_at);
     return { navigationRemaining:MAX_DAILY_SKIPS - (reset ? 0 : saved.used),
       navigationRefillAt:reset ? now() : saved.refill_at };
   };
@@ -201,7 +202,7 @@ export function createDatabaseProgressStore(database, { questionFeedback, now = 
         if (!balance.explanationUnlocks.includes(questionKey)) {
           const price = balance.unlimited || hasFreeLessonPractice(key) ? 0 : EXPLANATION_GEM_COST;
           if (balance.gems < price) throw Object.assign(new Error('Not enough gems.'),{status:402});
-          saveResources.run(accountId,balance.hearts,balance.gems - price,balance.refillAt);
+          saveResources.run(accountId,balance.energy,balance.gems - price,balance.refillAt);
           ensureGemRewards(accountId);
           database.prepare('UPDATE learner_gem_rewards SET balance_version=balance_version+1 WHERE account_id=?').run(accountId);
           unlock.run(accountId,questionKey,now());
@@ -266,9 +267,9 @@ export function createDatabaseProgressStore(database, { questionFeedback, now = 
           if (type === 'answer') {
             const balance = readResources(accountId,value);
             if (!balance.unlimited && !hasFreeLessonPractice(value)) {
-              const spent = spendHeart(balance, now());
+              const spent = spendEnergy(balance, now());
               if (!spent) throw Object.assign(new Error('نفدت طاقة اليوم. تتجدد طاقتك اليومية عند منتصف الليل بتوقيت فلسطين.'), {status:429});
-              saveResources.run(accountId, spent.hearts, spent.gems, spent.refillAt);
+              saveResources.run(accountId, spent.energy, spent.gems, spent.refillAt);
             }
           }
           record=applyProgressUpdate(previous,{type,id,value:{...value,...key,stepIds,date:input.date||localDateKey()}},
@@ -288,7 +289,7 @@ export function createDatabaseProgressStore(database, { questionFeedback, now = 
             .run(count,batches,gems > 0 ? 1 : 0,accountId);
           if (gems > 0) {
             const balance = readResources(accountId);
-            saveResources.run(accountId,balance.hearts,balance.gems + gems,balance.refillAt);
+            saveResources.run(accountId,balance.energy,balance.gems + gems,balance.refillAt);
           }
         }
         records.set(recordKey,record);

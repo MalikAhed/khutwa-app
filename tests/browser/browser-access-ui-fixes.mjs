@@ -53,14 +53,14 @@ try {
    await page.mouse.up();
    await page.goto(`${base}/?subject=ict&lesson=${key.lessonId}&part=${key.partId}`);
    await page.locator('[data-ui-lab-check]').waitFor();
-   assert.equal(await page.locator('.heart-depletion[open]').count(),0,'zero free hearts cannot block a purchased subject');
+   assert.equal(await page.locator('.energy-depletion[open]').count(),0,'zero free energy cannot block a purchased subject');
    await page.goto(`${base}/?subject=physics&lesson=momentum&part=momentum`);
    // Directly exercise the invitation owner with a non-covered subject as well.
    const unpurchased=await page.evaluate(async()=>{
-    const {mountHeartDepletion}=await import('/src/ui/heart-depletion.js');
+    const {mountEnergyDepletion}=await import('/src/ui/energy-depletion.js');
     const controller=new AbortController();
-    const mounted=mountHeartDepletion({ownerId:'test',studyKey:{subjectId:'physics'},signal:controller.signal,resourceStore:{get:(_owner,key)=>({unlimited:key?.subjectId==='ict',hearts:0,gems:200}),subscribe:()=>()=>{}}});
-    const shown=Boolean(document.querySelector('.heart-depletion[open]'));mounted.destroy();return shown;
+    const mounted=mountEnergyDepletion({ownerId:'test',studyKey:{subjectId:'physics'},signal:controller.signal,resourceStore:{get:(_owner,key)=>({unlimited:key?.subjectId==='ict',energy:0,gems:200}),subscribe:()=>()=>{}}});
+    const shown=Boolean(document.querySelector('.energy-depletion[open]'));mounted.destroy();return shown;
    });
    assert.equal(unpurchased,true);
    console.log(`${engine.name()} ${width}px: sign-in wrapping, pressed button colors and purchased-subject paywall checks passed.`);

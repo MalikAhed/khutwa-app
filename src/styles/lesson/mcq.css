@@ -7,40 +7,6 @@
   color: var(--quest-theme-muted-text);
   box-shadow: none;
 }
-.lesson-lives {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  font:
-    700 15px var(--font-ui);
-}
-.lesson-lives svg {
-  width: 27px;
-  height: 27px;
-  overflow: visible;
-  filter: drop-shadow(0 2px 0 rgba(183, 45, 61, 0.18));
-}
-.lesson-heart-shape {
-  fill: #ff4b5c;
-  stroke: none;
-}
-.lesson-heart-shine {
-  fill: #ffb7bf;
-  transform-origin: 24.8px 4.2px;
-  animation: lesson-heart-sparkle 1.8s ease-in-out infinite;
-}
-@keyframes lesson-heart-sparkle {
-  0%,
-  55%,
-  100% {
-    opacity: 0.55;
-    transform: scale(0.75) rotate(0);
-  }
-  68% {
-    opacity: 1;
-    transform: scale(1.28) rotate(18deg);
-  }
-}
 .ui-lab-mcq-open .level-layout-content {
   display:grid;
   grid-template-rows:auto minmax(0,1fr);

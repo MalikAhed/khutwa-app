@@ -1,30 +1,37 @@
 import { referralError, referralId } from './teacher-referral-store.mjs';
 
 export const REFERRAL_CLAIM_PATH = '/api/referrals/claim';
+const REFERRAL_INVITATION_PATH = '/api/referrals/invitation';
+const REFERRAL_CONFIRM_PATH = '/api/referrals/confirm';
 const TEACHERS_PATH = '/api/owner/teachers';
 const TEACHER_ROUTE = /^\/api\/owner\/teachers\/([1-9]\d*)(?:\/(sales|payouts))?$/;
 export const STUDENT_DETAIL_ROUTE = /^\/api\/owner\/students\/([1-9]\d*)$/;
 const SUBSCRIPTION_ROUTE = /^\/api\/owner\/students\/([1-9]\d*)\/subscription$/;
 
 export const isTeacherReferralPath = pathname => pathname === REFERRAL_CLAIM_PATH
+  || pathname === REFERRAL_INVITATION_PATH || pathname === REFERRAL_CONFIRM_PATH
   || pathname === TEACHERS_PATH || pathname.startsWith(`${TEACHERS_PATH}/`) || SUBSCRIPTION_ROUTE.test(pathname);
 
 export async function handleTeacherReferralApi({ url, method, getAccount, readBody, store, subscriptions, sessionToken, crossSite }) {
   const claim = url.pathname === REFERRAL_CLAIM_PATH;
+  const invitation = url.pathname === REFERRAL_INVITATION_PATH;
+  const confirm = url.pathname === REFERRAL_CONFIRM_PATH;
+  const studentRoute = claim || confirm;
   const match = url.pathname.match(TEACHER_ROUTE);
   const collection = url.pathname === TEACHERS_PATH;
   const child = match?.[2];
   const subscription = url.pathname.match(SUBSCRIPTION_ROUTE);
-  const allowed = claim || collection ? ['GET', 'POST'] : child || subscription ? ['POST'] : ['GET', 'PATCH'];
+  const allowed = invitation ? ['GET'] : claim || collection ? ['GET', 'POST'] : confirm || child || subscription ? ['POST'] : ['GET', 'PATCH'];
   try {
     if (crossSite) throw referralError(403, 'Invalid request origin.');
-    if (!claim && !collection && !match && !subscription) throw referralError(404, 'Page not found.');
+    if (!studentRoute && !invitation && !collection && !match && !subscription) throw referralError(404, 'Page not found.');
     if (!allowed.includes(method)) {
       return { status:405, body:{ error:'Method not allowed.' }, headers:{ Allow:allowed.join(', ') } };
     }
+    if (invitation) return { status:200, body:await store.invitation(url.searchParams.get('code')) };
     const account = await getAccount();
     if (!account) throw referralError(401, 'Sign in to continue.');
-    if (account.accountType === 'banned' || (claim ? account.isOwner : !account.isOwner)) {
+    if (account.accountType === 'banned' || (studentRoute ? account.isOwner : !account.isOwner)) {
       throw referralError(403, 'This account cannot perform this action.');
     }
     const accountId = referralId(account.id);
@@ -46,9 +53,15 @@ export async function handleTeacherReferralApi({ url, method, getAccount, readBo
         throw error;
       }
       if (!body || typeof body !== 'object' || Array.isArray(body)) throw referralError(400, 'Enter a valid JSON object.');
-      if (claim) {
+      if (confirm) {
         if (referralId(body.accountId) !== accountId) throw referralError(409, 'The signed-in account changed.');
-        result = await store.claim(accountId, body.code);
+        result = await store.confirm(accountId, body.code, sessionToken);
+      } else if (claim) {
+        if (referralId(body.accountId) !== accountId) throw referralError(409, 'The signed-in account changed.');
+        // A cached client can recover its saved attribution or discard its
+        // automatic claim. Only the confirmation endpoint can create one.
+        result = await store.attribution(accountId);
+        if (result.status !== 'attributed') throw referralError(404, 'Open the invitation again to confirm it.', 'inactive');
       } else if (subscription) {
         const studentId = referralId(subscription[1]);
         if (body.action === 'grant') result = await subscriptions.grant(studentId,accountId,sessionToken,body);

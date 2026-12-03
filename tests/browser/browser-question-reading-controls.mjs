@@ -152,7 +152,7 @@ try {
   await page.evaluate(() => {
     const fixture=document.createElement('aside');fixture.id='close-fixtures';
     fixture.style.cssText='position:fixed;inset:100px 40px auto;z-index:100;display:flex;flex-wrap:wrap;gap:12px;background:white';
-    const owners=[['heart-depletion__layout','heart-depletion__close'],['question-report-heading',''],['math-question-filter-dialog-head','math-question-filter-close'],['roadmap-guide','roadmap-guide-close'],['roadmap-lesson-bubble','roadmap-bubble-close'],['lesson-question-image-viewer','lesson-question-image-close'],['lesson-shell--subject lesson-shell--ui-lab','lesson-back']];
+    const owners=[['energy-depletion__layout','energy-depletion__close'],['question-report-heading',''],['math-question-filter-dialog-head','math-question-filter-close'],['roadmap-guide','roadmap-guide-close'],['roadmap-lesson-bubble','roadmap-bubble-close'],['lesson-question-image-viewer','lesson-question-image-close'],['lesson-shell--subject lesson-shell--ui-lab','lesson-back']];
     fixture.innerHTML=owners.map(([owner,button])=>`<section class="${owner}" style="position:relative;inset:auto;width:100px;height:90px;min-height:0;padding:10px"><button class="${button} app-close" type="button" aria-label="إغلاق">×</button></section>`).join('');
     document.body.append(fixture);
   });

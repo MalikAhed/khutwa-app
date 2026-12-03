@@ -50,7 +50,7 @@ await withBrowserPage(async ({ base, send, evaluate, waitFor }) => {
     })()`);
     await evaluate(`document.querySelector('[data-exam-correct=${correct}]').click();document.querySelector('.lesson-back').click()`);
     if(index===1){
-      await waitFor("document.querySelector('[data-heart-message]') && !document.querySelector('#lesson-content').inert");
+      await waitFor("document.querySelector('[data-answer-blocked-message]') && !document.querySelector('#lesson-content').inert");
       assert.equal(await evaluate("Boolean(document.querySelector('[data-session-gems]'))"),false,'failed confirmation keeps the question open');
       await evaluate("document.querySelector('.lesson-back').click();document.querySelector('.lesson-back').click()");
     }

@@ -24,11 +24,11 @@ try {
    await page.route('**/super-presentation-fixture',route=>route.fulfill({contentType:'text/html',body:`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">${styles}</head><body><button id="opener">افتح سوبر</button></body></html>`}));
    await page.goto(`${base}/super-presentation-fixture`);
    await page.evaluate(async()=>{
-    const {mountHeartDepletion}=await import('/src/ui/heart-depletion.js');
-    const balance={hearts:0,gems:0,unlimited:false,navigationRemaining:0,nextHeartAt:Date.now()+3600000};
+    const {mountEnergyDepletion}=await import('/src/ui/energy-depletion.js');
+    const balance={energy:0,gems:0,unlimited:false,navigationRemaining:0,nextEnergyAt:Date.now()+3600000};
     const store={get:()=>balance,subscribe:()=>()=>{}};
-    const invitation=mountHeartDepletion({resourceStore:store,ownerId:'fixture',learnerName:'ليان أحمد',autoShowEmpty:false,onReturnHome:()=>{document.body.dataset.homeReturns=String(Number(document.body.dataset.homeReturns||0)+1);}});
-    document.querySelector('#opener').addEventListener('click',()=>invitation.show('hearts'));
+    const invitation=mountEnergyDepletion({resourceStore:store,ownerId:'fixture',learnerName:'ليان أحمد',autoShowEmpty:false,onReturnHome:()=>{document.body.dataset.homeReturns=String(Number(document.body.dataset.homeReturns||0)+1);}});
+    document.querySelector('#opener').addEventListener('click',()=>invitation.show('energy'));
     document.querySelector('#opener').addEventListener('show-gems',event=>{balance.gems=event.detail;invitation.show('gems');});
     await document.fonts.ready;
    });
@@ -38,8 +38,8 @@ try {
    assert.equal(await sheet.locator('img').evaluateAll(images=>images.every(img=>img.complete&&img.naturalWidth>0)),true,'Rocky, background and the original app SVGs decode');
    assert.equal(await sheet.locator('.super-invitation__sky .super-invitation__landscape').getAttribute('src'),'assets/illustrations/sky-mobile.webp');
    assert.equal(await sheet.locator('.super-invitation__clouds,.super-invitation__cloud').count(),0,'only the background artwork supplies clouds');
-   assert.equal(await sheet.locator('[data-heart-rocky]').getAttribute('src'),'assets/mascot/rocky-floating-banner.svg');
-   assert.equal(await sheet.locator('.super-invitation__float').count(),0,'the supplied composition owns its hearts and gems');
+   assert.equal(await sheet.locator('[data-energy-rocky]').getAttribute('src'),'assets/mascot/rocky-floating-banner.svg');
+   assert.equal(await sheet.locator('.super-invitation__float').count(),0,'the supplied composition owns its energy and gems');
    if(width===1440||width===390) {
     const artwork=await context.newPage();
     try {
@@ -64,15 +64,15 @@ try {
    assert.equal(await sheet.locator('.super-benefit__infinity').count(),1);
    assert.equal(await sheet.locator('.super-benefit__icon--skips').count(),1);
    assert.equal((await sheet.locator('[data-super-subscribe]').textContent()).trim(),'متابعة الاشتراك');
-   assert.equal(await sheet.locator('[data-heart-status]').isVisible(),false,'secondary marketing copy stays hidden');
-   assert.equal(await sheet.locator('.heart-depletion__content [data-heart-timer-wrap]').count(),0);
-   assert.equal(await sheet.locator('.super-invitation__visual [data-heart-timer-wrap] img').getAttribute('src'),'assets/icons/green_battery_icon_transparent.svg');
-   assert.match((await sheet.locator('[data-heart-timer-wrap]').innerText()).trim(),/تتجدد طاقتك بعد\s*\d{2}:\d{2}:\d{2}$/,'the countdown explains when energy resets');
-   assert.equal(await sheet.locator('[data-heart-resume]').evaluate(node=>getComputedStyle(node).backgroundColor),'rgba(0, 0, 0, 0)');
-   assert.equal(await sheet.locator('[data-heart-resume]').evaluate(node=>getComputedStyle(node).borderTopWidth),'0px');
+   assert.equal(await sheet.locator('[data-energy-status]').isVisible(),false,'secondary marketing copy stays hidden');
+   assert.equal(await sheet.locator('.energy-depletion__content [data-energy-timer-wrap]').count(),0);
+   assert.equal(await sheet.locator('.super-invitation__visual [data-energy-timer-wrap] img').getAttribute('src'),'assets/icons/nav-energy.svg');
+   assert.match((await sheet.locator('[data-energy-timer-wrap]').innerText()).trim(),/تتجدد طاقتك بعد\s*\d{2}:\d{2}:\d{2}$/,'the countdown explains when energy resets');
+   assert.equal(await sheet.locator('[data-energy-resume]').evaluate(node=>getComputedStyle(node).backgroundColor),'rgba(0, 0, 0, 0)');
+   assert.equal(await sheet.locator('[data-energy-resume]').evaluate(node=>getComputedStyle(node).borderTopWidth),'0px');
    const offerStyle=await sheet.evaluate(node=>{
     const recommendation=node.querySelector('.super-plan__recommendation'),saving=node.querySelector('.super-plan__original-price');
-    const tag=getComputedStyle(recommendation),back=getComputedStyle(node.querySelector('[data-heart-resume]'));
+    const tag=getComputedStyle(recommendation),back=getComputedStyle(node.querySelector('[data-energy-resume]'));
     const a=saving.getBoundingClientRect(),b=saving.closest('.super-plan__amount').getBoundingClientRect();
     return {fill:tag.backgroundColor,image:tag.backgroundImage,ink:tag.color,back:back.color,savingTop:a.top,priceBottom:b.bottom,savingInk:getComputedStyle(saving).color,strike:getComputedStyle(saving,'::after').backgroundColor,strikeTop:parseFloat(getComputedStyle(saving,'::after').top),oldHeight:a.height,priceCenterOffset:Math.abs((a.left+a.right-b.left-b.right)/2)};
    });
@@ -84,7 +84,7 @@ try {
    assert.equal(offerStyle.strike,offerStyle.savingInk);
    assert.ok(Math.abs(offerStyle.strikeTop-offerStyle.oldHeight/2)<1,'the strike crosses the number at half its height');
    assert.ok(offerStyle.priceCenterOffset<1,'the old price aligns with the current price');
-   assert.equal(await sheet.locator('[data-heart-timer]').evaluate(node=>getComputedStyle(node).color),'rgb(21, 158, 53)');
+   assert.equal(await sheet.locator('[data-energy-timer]').evaluate(node=>getComputedStyle(node).color),'rgb(21, 158, 53)');
    assert.equal(await sheet.locator('.super-plan__label').last().textContent(),'مواد محددة');
    assert.doesNotMatch(await sheet.locator('.super-plan__label').first().textContent(),/[٩9]/);
    const alignment=await plans.evaluateAll(cards=>cards.map(card=>{const a=card.getBoundingClientRect(),b=card.querySelector('.super-plan__main').getBoundingClientRect();return {height:a.height,offset:Math.abs((a.top+a.bottom-b.top-b.bottom)/2)};}));
@@ -112,12 +112,12 @@ try {
    const checkLayout=async state=>{
     const centers=await sheet.evaluate(node=>{
      const center=element=>{const rect=element.getBoundingClientRect();return (rect.left+rect.right)/2;};
-     return [center(node.querySelector('.super-invitation__rocky')),center(node.querySelector('[data-heart-title]')),center(node.querySelector('.heart-depletion__refill:not([hidden])'))];
+     return [center(node.querySelector('.super-invitation__rocky')),center(node.querySelector('[data-energy-title]')),center(node.querySelector('.energy-depletion__refill:not([hidden])'))];
     });
     assert.ok(centers.every(center=>Math.abs(center-centers[0])<1),`${width}x${height}/${state}: heading and resource pill are centered under Rocky`);
     const geometry=await sheet.evaluate(node=>{
      const bounds=selector=>node.querySelector(selector).getBoundingClientRect().toJSON();
-     return {vertical:node.scrollHeight-node.clientHeight,horizontal:node.scrollWidth-node.clientWidth,visual:bounds('.super-invitation__visual'),panel:bounds('.heart-depletion__content'),back:bounds('[data-heart-resume]'),scene:bounds('.heart-depletion__scene'),rocky:bounds('.super-invitation__rocky')};
+     return {vertical:node.scrollHeight-node.clientHeight,horizontal:node.scrollWidth-node.clientWidth,visual:bounds('.super-invitation__visual'),panel:bounds('.energy-depletion__content'),back:bounds('[data-energy-resume]'),scene:bounds('.energy-depletion__scene'),rocky:bounds('.super-invitation__rocky')};
     });
     assert.ok(geometry.vertical<=1&&geometry.horizontal<=1,`${width}x${height}/${state}: fits without scrolling`);
     assert.ok(geometry.back.bottom<=height,`${width}x${height}/${state}: Back stays in view`);
@@ -201,9 +201,9 @@ try {
    await checkLayout('WhatsApp handoff');
    for(const gems of [7,0]) {
     await page.evaluate(gems=>document.querySelector('#opener').dispatchEvent(new CustomEvent('show-gems',{detail:gems})),gems);
-    assert.equal(await sheet.locator('[data-heart-title]').textContent(),'نفدت الجواهر');
-    assert.equal(await sheet.locator('[data-heart-title]').isVisible(),true);
-    assert.equal(await sheet.locator('[data-heart-timer-wrap]').isVisible(),false);
+    assert.equal(await sheet.locator('[data-energy-title]').textContent(),'نفدت الجواهر');
+    assert.equal(await sheet.locator('[data-energy-title]').isVisible(),true);
+    assert.equal(await sheet.locator('[data-energy-timer-wrap]').isVisible(),false);
     assert.equal(await sheet.locator('[data-gem-balance-wrap]').isVisible(),true);
     assert.equal(await sheet.locator('[data-gem-balance]').textContent(),String(gems));
     await checkLayout(`gems balance ${gems}`);
@@ -212,26 +212,26 @@ try {
     const cdp=await context.newCDPSession(page);
     await cdp.send('Emulation.setSafeAreaInsetsOverride',{insets:{top:47,bottom:34,left:0,right:0}});
     await page.setViewportSize({width,height:740});
-    const safe=await sheet.evaluate(node=>({back:node.querySelector('[data-heart-resume]').getBoundingClientRect().bottom,
+    const safe=await sheet.evaluate(node=>({back:node.querySelector('[data-energy-resume]').getBoundingClientRect().bottom,
       visual:node.querySelector('.super-invitation__visual').getBoundingClientRect().top}));
     assert.ok(safe.back<=740-34,'Back stays above the phone home indicator at a reduced viewport height');
     assert.ok(safe.visual>=47,'the presentation stays below the screen cutout');
     await page.setViewportSize({width,height:420});
     await sheet.evaluate(node=>{node.scrollTop=node.scrollHeight;});
-    assert.ok(await sheet.locator('[data-heart-resume]').evaluate(node=>node.getBoundingClientRect().bottom<=420-34),
+    assert.ok(await sheet.locator('[data-energy-resume]').evaluate(node=>node.getBoundingClientRect().bottom<=420-34),
       'fallback scrolling keeps Back above the home indicator on exceptionally short screens');
    }
    await page.keyboard.press('Escape');
    assert.equal(await page.locator('.super-invitation').count(),0);
    assert.equal(await page.locator('#opener').evaluate(node=>node===document.activeElement),true);
-   for(const mode of ['gems','hearts']) {
-    for(const selector of ['[data-heart-close]','[data-heart-resume]']) {
+   for(const mode of ['gems','energy']) {
+    for(const selector of ['[data-energy-close]','[data-energy-resume]']) {
      const before=await page.locator('body').getAttribute('data-home-returns')||'0';
      if(mode==='gems')await page.evaluate(()=>document.querySelector('#opener').dispatchEvent(new CustomEvent('show-gems',{detail:0})));
      else await page.locator('#opener').click();
      await sheet.locator(selector).click();
      assert.equal(await page.locator('.super-invitation').count(),0,`${mode}: ${selector} closes the paywall`);
-     assert.equal(Number(await page.locator('body').getAttribute('data-home-returns')||0),Number(before)+(mode==='hearts'?1:0),`${mode}: X and the return button share the destination`);
+     assert.equal(Number(await page.locator('body').getAttribute('data-home-returns')||0),Number(before)+(mode==='energy'?1:0),`${mode}: X and the return button share the destination`);
     }
    }
    // Closing during the entrance must not resurrect a delayed illustration/dialog.

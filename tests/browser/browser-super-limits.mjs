@@ -34,7 +34,7 @@ try {
    assert.equal(await page.evaluate(()=>window.explanationOpenCount),0,'insufficient gems never open the explanation behind the paywall');
    assert.equal(await page.locator('.question-explanation-dialog[open]').count(),0);
    assert.equal(await page.locator('[data-live-authored-step]').getAttribute('data-lesson-step'),target);
-   await sheet.locator('[data-heart-resume]').click();await sheet.waitFor({state:'hidden'});
+   await sheet.locator('[data-energy-resume]').click();await sheet.waitFor({state:'hidden'});
    assert.equal(await page.locator('[data-live-authored-step]').getAttribute('data-lesson-step'),target,'Back retains the original question');
    assert.equal(await page.locator('.question-explanation-dialog[open],.super-invitation[open]').count(),0);
    console.log(`${width}px: gem depletion opens one paywall and returns safely to the question.`);

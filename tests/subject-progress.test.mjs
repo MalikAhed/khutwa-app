@@ -93,7 +93,7 @@ test('a later-lesson answer in a stale local store preserves another tabs purcha
   await firstResources.unlockExplanation(ownerId,purchase,{step:{type:'mcq',content:{correctFeedback:'شرح السؤال'}}});
   await second.recordAnswer({...question,stepId:'exam-p69-q3-a2'});
   const restored=createLearnerResources(options);
-  assert.equal(restored.get(ownerId).gems,164);assert.equal(restored.get(ownerId).hearts,5);
+  assert.equal(restored.get(ownerId).gems,164);assert.equal(restored.get(ownerId).energy,5);
   assert.equal(restored.hasExplanation(ownerId,purchase),true);
   await Promise.all([first.close(),second.close()]);
 });

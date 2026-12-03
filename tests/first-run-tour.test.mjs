@@ -25,6 +25,23 @@ test('corrupt or denied tour storage never blocks studying and unknown stages ca
   state.finish();assert.equal(state.active(),false);
 });
 
+test('a tour saved at the original balance stage resumes and stays readable by cached tabs',()=>{
+  const key='tawjihi:rocky-first-run:v1:account:1';
+  const original={version:3,status:'active',stage:'hearts',seen:['free','hearts'],firstSessionPending:true};
+  const saved=new Map([[key,JSON.stringify(original)]]);
+  const storage={getItem:key=>saved.get(key),setItem:(key,value)=>saved.set(key,value)};
+  const options={service:{getLearnerProgressOwner:()=> 'account:1'},storage};
+  const state=createFirstRunTourState(options);
+  assert.deepEqual(state.read(),{...original,stage:'energy',seen:['free','energy']});
+  state.mark('session-leave');
+  assert.deepEqual(JSON.parse(saved.get(key)),{...original,seen:['free','hearts','session-leave']});
+  const restored=createFirstRunTourState(options);
+  assert.equal(restored.read().stage,'energy');
+  assert.deepEqual(restored.read().seen,['free','energy','session-leave']);
+  restored.advance('gems');
+  assert.equal(state.read().stage,'gems');
+});
+
 test('older tours and previously acknowledged farewells never enroll students again',()=>{
   let value={version:1,status:'complete'};
   const state=createFirstRunTourState({service:{getLearnerProgressOwner:()=> 'account:1'},storage:{getItem:()=>JSON.stringify(value)}});

@@ -2,7 +2,20 @@ body.product-flow-active { min-height:100dvh; background:#fff; color:var(--syste
 body.product-flow-active>.topbar-wrap,
 body.product-flow-active>main.page { display:none; }
 #visitor-flow-root { min-height:100dvh; direction:rtl; }
-.visitor-shell [hidden] { display:none!important; }
+.visitor-shell [hidden], .referral-invitation [hidden] { display:none!important; }
+.referral-invitation {
+  grid-column:1/-1;
+  min-width:0;
+  width:min(100%, 560px);
+  margin:0 auto var(--space-3);
+  padding:var(--space-3) var(--space-4);
+  border:1px solid var(--system-border);
+  border-radius:var(--radius-card);
+  background:var(--system-white);
+  color:var(--system-ink);
+}
+.referral-invitation p { margin:0 0 var(--space-2); overflow-wrap:anywhere; }
+.referral-invitation__actions { display:flex; flex-wrap:wrap; gap:var(--space-2); }
 .visitor-shell {
   min-height:100dvh;
   display:flex;

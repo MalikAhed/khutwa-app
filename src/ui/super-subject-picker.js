@@ -1,5 +1,6 @@
 import { getCourseSubjects } from '../data/course.js';
 import { escapeHtml } from '../lib/dom.js';
+import { supportWhatsAppUrl } from '../lib/support-contact.js';
 
 export function superContactUrl(plan, subjects = [], learnerName = '', contact = null) {
   const message = subjects.length
@@ -10,7 +11,7 @@ export function superContactUrl(plan, subjects = [], learnerName = '', contact =
   if (name) lines.push(`اسم الطالب: ${name}`);
   if (contact?.accountId) lines.push(`معرّف الحساب: ${contact.accountId}`);
   if (contact?.referralCode) lines.push(`رمز إحالة المعلّم: ${contact.referralCode}`);
-  return `https://wa.me/972598419620?text=${encodeURIComponent(lines.join('\n'))}`;
+  return supportWhatsAppUrl(lines.join('\n'));
 }
 
 export function superSubjectPickerMarkup(priceIls, selection = undefined) {
@@ -25,14 +26,14 @@ export function superSubjectPickerMarkup(priceIls, selection = undefined) {
     </fieldset>
     <footer class="super-subject-picker__footer"><div class="super-subject-picker__footer-content">
       <p class="super-subject-picker__summary" role="status" aria-live="polite" aria-atomic="true"><span class="super-subject-picker__selection"><span>المواد المختارة</span><bdi class="super-subject-picker__count" data-super-selected-count>0</bdi></span><span>المجموع: <strong><bdi data-super-total>0</bdi> ₪</strong><small> / سنة</small></span></p>
-      <a class="system-action system-action--gold heart-depletion__activate" data-super-picker-continue target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1"><span class="heart-depletion__activate-label">متابعة الاشتراك</span></a>
+      <a class="system-action system-action--gold energy-depletion__activate" data-super-picker-continue target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1"><span class="energy-depletion__activate-label">متابعة الاشتراك</span></a>
     </div></footer>
   </section>`;
 }
 
 export function mountSuperSubjectPicker({ dialog, plan, signal, learnerName = '', selection = undefined, getSubscriptionContact = () => null }) {
   const picker = dialog.querySelector('[data-super-picker]');
-  const layout = dialog.querySelector('.heart-depletion__layout');
+  const layout = dialog.querySelector('.energy-depletion__layout');
   const continueLink = picker.querySelector('[data-super-picker-continue]');
   let offerScroll = 0;
   const update = () => {
@@ -49,7 +50,7 @@ export function mountSuperSubjectPicker({ dialog, plan, signal, learnerName = ''
     picker.hidden = true;
     layout.hidden = false;
     dialog.dataset.step = 'plans';
-    dialog.setAttribute('aria-labelledby', 'heart-depletion-title');
+    dialog.setAttribute('aria-labelledby', 'energy-depletion-title');
     dialog.scrollTop = offerScroll;
     dialog.querySelector('[data-super-choose-subjects]').focus({ preventScroll:true });
   };

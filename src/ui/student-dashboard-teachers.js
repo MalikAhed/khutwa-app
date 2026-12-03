@@ -11,13 +11,13 @@ const endpointMissing = error => [404, 405, 501].includes(error.status);
 const money = amount => currency.format(amount / 100);
 const rate = basisPoints => percent.format(basisPoints / 10000);
 const date = value => Number.isFinite(Date.parse(value)) ? dates.format(new Date(value)) : '—';
-const count = value => numbers.format(value);
+const count = value => Number.isSafeInteger(value) ? numbers.format(value) : '—';
 const teacherPath = id => `${endpoint}/${encodeURIComponent(id)}`;
 const referralLink = code => new URL(`/?${new URLSearchParams({ref:code})}`, window.location.origin).href;
 
 const sections = [
-  {key:'students', label:'Students', countKey:'studentCount', cursor:'nextStudentOffset', query:'studentOffset'},
-  {key:'sales', label:'Sales', countKey:'saleCount', cursor:'nextSaleOffset', query:'saleOffset'},
+  {key:'students', label:'Linked students', countKey:'studentCount', cursor:'nextStudentOffset', query:'studentOffset'},
+  {key:'sales', label:'Paid sales', countKey:'saleCount', cursor:'nextSaleOffset', query:'saleOffset'},
   {key:'payouts', label:'Payouts', cursor:'nextPayoutOffset', query:'payoutOffset'},
 ];
 
@@ -30,11 +30,16 @@ function facts(items, className) {
 }
 
 function workspaceTotals(totals) {
-  return facts([
+  return `${facts([
     ['Teachers', totals ? count(totals.teacherCount) : '—', 'teacher'],
-    ['Referred students', totals ? count(totals.studentCount) : '—', 'users'],
+    ['Linked students', count(totals?.studentCount), 'users'],
+    ['New signups', count(totals?.signupCount), 'teacher'],
+    ['Paid sales', count(totals?.saleCount), 'card'],
     ['Commission owed', totals ? money(totals.owedMinor) : '—', 'card'],
-  ], 'teacher-facts');
+  ], 'teacher-facts teacher-workspace-facts')}
+    ${Number.isSafeInteger(totals?.signupCount)
+      ? '<p class="teacher-hint teacher-signup-hint">New signups count accounts created with a referral link and still linked to that teacher. Tracking starts with the confirmation rollout.</p>'
+      : ''}`;
 }
 
 function statusBadge(active) {
@@ -57,8 +62,9 @@ function empty(title, message, glyph = 'users') {
 }
 
 function teacherDirectory(teachers) {
-  return table(['Teacher', 'Status', 'Rate', 'Students', 'Owed', ''], teachers.map(teacher => [
+  return table(['Teacher', 'Status', 'Rate', 'Linked students', 'New signups', 'Paid sales', 'Owed', ''], teachers.map(teacher => [
     person(teacher.name), statusBadge(teacher.active), rate(teacher.rateBps), count(teacher.studentCount),
+    count(teacher.signupCount), count(teacher.saleCount),
     `<strong>${money(teacher.owedMinor)}</strong>`,
     action('View', 'open', 'soft', `data-id="${esc(teacher.id)}" aria-label="View ${esc(teacher.name)}"`),
   ]), 'Teachers', 'teacher-directory');
@@ -66,7 +72,7 @@ function teacherDirectory(teachers) {
 
 function teacherRecords(data, section, search) {
   if (section === 'students') {
-    if (!data.students.length) return empty(search ? 'No matching students' : 'No referred students yet', search ? 'Try a different username or student ID.' : 'Students will appear here once they open the referral link and sign in.');
+    if (!data.students.length) return empty(search ? 'No matching students' : 'No linked students yet', search ? 'Try a different username or student ID.' : 'Students will appear here once they confirm the referral link while signed in.');
     const rows = data.students.map(student => {
       const name = student.fullName || student.username || 'Deleted student';
       const accountId = `ID ${student.id}`;
@@ -74,11 +80,11 @@ function teacherRecords(data, section, search) {
       return [person(name, caption), date(student.attributedAt),
         student.username ? action('Record sale', 'sale', 'soft', `data-id="${esc(student.id)}" aria-label="Record sale for ${esc(name)}"`) : ''];
     });
-    return table(['Student', 'Referred', ''], rows, 'Referred students');
+    return table(['Student', 'Referred', ''], rows, 'Linked students');
   }
 
   if (section === 'sales') {
-    if (!data.sales.length) return empty('No recorded sales', 'Open the Students tab to record a confirmed subscription payment.', 'card');
+    if (!data.sales.length) return empty('No recorded sales', 'Open the Linked students tab to record a confirmed subscription payment.', 'card');
     return table(['Student', 'Plan', 'Sale', 'Commission', 'Recorded', 'Status'], data.sales.map(sale => [
       `<strong dir="auto">${esc(sale.username || 'Deleted student')}</strong>`,
       `<span dir="auto">${esc(sale.plan)}</span><small dir="auto">${esc(sale.paymentReference)}</small>`, money(sale.amountMinor),
@@ -107,13 +113,13 @@ function dialogMarkup(id, label = '') {
 
 function detailHeader(data) {
   const {teacher} = data;
-  return `<div class="teacher-detail-actions">${statusBadge(teacher.active)}<span>${rate(teacher.rateBps)} commission</span>${action('Edit teacher', 'edit')}</div>
+  return `<div class="teacher-detail-actions">${statusBadge(teacher.active)}<span>${rate(teacher.rateBps)} commission</span><div>${action('Edit teacher', 'edit')}${teacher.active ? action('Remove teacher', 'remove', 'danger') : action('Reactivate teacher', 'reactivate')}</div></div>
     <div class="teacher-share">
       <label><span>Referral link</span><input data-referral-link readonly value="${esc(referralLink(teacher.code))}"></label>
       ${action('Copy link', 'copy')}
       ${teacher.active ? '' : '<p class="teacher-hint">This link is inactive. Existing students and commissions stay on this record.</p>'}
     </div>
-    ${facts([['Sales revenue',money(teacher.grossMinor)],['Commission owed',money(teacher.owedMinor)],['Commission paid',money(teacher.paidMinor)]], 'teacher-facts teacher-detail-facts')}
+    ${facts([['New signups through this link',count(teacher.signupCount)],['Sales revenue',money(teacher.grossMinor)],['Commission owed',money(teacher.owedMinor)],['Commission paid',money(teacher.paidMinor)]], 'teacher-facts teacher-detail-facts')}
     <div class="teacher-record-nav"><div class="teacher-segments" role="group" aria-label="Referral records">
         ${sections.map(item => `<button type="button" data-teacher-action="tab" data-section="${item.key}" aria-pressed="false">${item.label}${item.countKey ? ` <span>${count(teacher[item.countKey])}</span>` : ''}</button>`).join('')}
       </div>${data.payoutThroughSaleId != null && teacher.owedMinor > 0 ? action('Record payout', 'payout', 'primary') : ''}</div>
@@ -121,6 +127,13 @@ function detailHeader(data) {
 }
 
 function formContents(mode, teacher, student) {
+  if (mode === 'remove' || mode === 'reactivate') {
+    const name = `<strong dir="auto">${esc(teacher.name)}</strong>`;
+    return mode === 'remove'
+      ? `<p class="teacher-hint" id="teacher-status-change-description">Remove ${name} from the active roster? Their link will stop accepting new referrals. Existing referrals, sales, commissions, and payouts are kept. You can reactivate the teacher from the inactive roster.</p>`
+      : `<p class="teacher-hint" id="teacher-status-change-description">Return ${name} to the active roster and let their existing link accept new referrals?</p>`;
+  }
+
   if (mode === 'sale') return `<p class="teacher-hint">Record a confirmed subscription payment for <strong dir="auto">${esc(student.fullName || student.username)}</strong>. The teacher’s current rate applies when you save.</p>
     <label>Plan<input name="plan" maxlength="120" placeholder="e.g. Annual, all subjects" required></label>
     <label>Amount received (ILS)<input type="number" inputmode="decimal" name="amount" min="0.01" max="1000000" step="0.01" placeholder="0.00" required></label>
@@ -135,8 +148,7 @@ function formContents(mode, teacher, student) {
       <div class="teacher-rate-input"><input id="teacher-rate" type="text" inputmode="decimal" name="rate" value="${teacher ? teacher.rateBps / 100 : ''}" placeholder="15 or 12.5" aria-describedby="teacher-rate-hint teacher-rate-error" required><span aria-hidden="true">%</span></div>
       <small id="teacher-rate-hint">${teacher ? 'Rate changes apply to future sales.' : 'Enter the agreed percentage for each confirmed payment.'}</small>
       <small id="teacher-rate-error" class="teacher-field-error" role="alert" hidden></small>
-    </div>
-    ${teacher ? `<label>Link status<select name="active"><option value="true" ${teacher.active ? 'selected' : ''}>Active</option><option value="false" ${teacher.active ? '' : 'selected'}>Inactive</option></select><small>Inactive links stop new referrals. Existing referrals and balances are kept.</small></label>` : ''}`;
+    </div>`;
 }
 
 function explainError(error, fallback, conflict = 'The record changed. Refresh the page before trying again.') {
@@ -152,7 +164,13 @@ export function createTeacherWorkspace(root, {request}) {
   root.innerHTML = `<div data-teacher-totals>${workspaceTotals()}</div>
     <section class="teacher-panel" aria-labelledby="teacher-directory-title">
       <div class="teacher-toolbar"><h2 id="teacher-directory-title">Teacher directory</h2><div>${action(icon('refresh'), 'refresh', 'outline', 'aria-label="Refresh teachers" title="Refresh teachers"')}${action(`${icon('plus')}Add teacher`, 'create', 'primary', 'disabled aria-describedby="teacher-directory-status"')}</div></div>
-      <div class="teacher-search-row">${searchForm('search', 'Search teachers', '', 'Teacher name, link, or student ID')}</div>
+      <div class="teacher-search-row">
+        <div class="teacher-segments" role="group" aria-label="Teacher roster">
+          <button type="button" data-teacher-action="filter" data-id="active" aria-pressed="true">Active teachers</button>
+          <button type="button" data-teacher-action="filter" data-id="inactive" aria-pressed="false">Inactive teachers</button>
+        </div>
+        ${searchForm('search', 'Search teachers', '', 'Teacher name, link, or student ID')}
+      </div>
       <p id="teacher-directory-status" class="teacher-status" data-teacher-status role="status"></p><div data-teacher-list></div>
       <div class="teacher-footer">${action('Load more teachers', 'more', 'outline', 'hidden')}</div>
     </section>${dialogMarkup('teacher-details', 'Teacher details')}${dialogMarkup('teacher-editor')}`;
@@ -170,7 +188,7 @@ export function createTeacherWorkspace(root, {request}) {
   const editorStatus = editor.querySelector('[data-teacher-status]');
   const editorBody = editor.querySelector('[data-teacher-body]');
 
-  let search = '', teachers = [], nextOffset = null, listRequest, detailRequest;
+  let search = '', roster = 'active', teachers = [], nextOffset = null, listRequest, detailRequest;
   let teacherId, detailData, section = 'students', studentSearch = '', editing, saving = false;
 
   async function loadList(append = false) {
@@ -183,17 +201,24 @@ export function createTeacherWorkspace(root, {request}) {
     listStatus.removeAttribute('data-unavailable');
     listStatus.textContent = 'Loading teachers…';
     try {
-      const query = new URLSearchParams({search, offset:String(append ? nextOffset : 0)});
-      const data = await request(`${endpoint}?${query}`, {signal:controller.signal});
-      if (controller.signal.aborted) return;
+      let offset = append ? nextOffset : 0;
+      let data, matches;
+      do {
+        const query = new URLSearchParams({search, offset:String(offset)});
+        data = await request(`${endpoint}?${query}`, {signal:controller.signal});
+        if (controller.signal.aborted) return;
+        matches = data.teachers.filter(teacher => teacher.active === (roster === 'active'));
+        offset = data.nextOffset;
+      } while (!matches.length && offset != null);
       addTeacher.disabled = false;
-      teachers = append ? appendRecords(teachers, data.teachers) : data.teachers;
-      nextOffset = data.nextOffset;
+      teachers = append ? appendRecords(teachers, matches) : matches;
+      nextOffset = offset;
       totals.hidden = false;
       totals.innerHTML = workspaceTotals(data.totals);
       list.innerHTML = teachers.length ? teacherDirectory(teachers) : search
         ? empty('No matching teachers', 'Try a teacher name, referral link, or student ID.')
-        : empty('No teachers yet', 'Add a teacher to create their first referral link.');
+        : roster === 'active' ? empty('No active teachers', 'Add a teacher or reactivate one from the inactive roster.')
+          : empty('No inactive teachers', 'Teachers appear here when you remove them from the active roster.');
       listMore.hidden = nextOffset == null;
       listStatus.textContent = '';
     } catch (error) {
@@ -212,6 +237,18 @@ export function createTeacherWorkspace(root, {request}) {
     }
   }
 
+  function selectRoster(value) {
+    if (value === roster) return;
+    roster = value;
+    teachers = [];
+    nextOffset = null;
+    list.replaceChildren();
+    listMore.hidden = true;
+    root.querySelectorAll('[data-teacher-action="filter"]').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.id === roster));
+    });
+  }
+
   function appendRecords(previous, current) {
     return [...new Map([...previous, ...current].map(item => [item.id, item])).values()];
   }
@@ -220,7 +257,7 @@ export function createTeacherWorkspace(root, {request}) {
     const current = sections.find(item => item.key === section);
     detailBody.querySelectorAll('[data-teacher-action="tab"]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.section === section)));
     const searchBox = section === 'students' && (detailData.teacher.studentCount || studentSearch)
-      ? searchForm('student-search', 'Search referred students', studentSearch, 'Username or student ID') : '';
+      ? searchForm('student-search', 'Search linked students', studentSearch, 'Username or student ID') : '';
     detailBody.querySelector('[data-teacher-records]').innerHTML = `${searchBox}${teacherRecords(detailData, section, studentSearch)}`;
     detailBody.querySelector('[data-teacher-action="more-records"]').hidden = detailData[current.cursor] == null;
   }
@@ -281,21 +318,25 @@ export function createTeacherWorkspace(root, {request}) {
     if (saving || (mode !== 'create' && detailRequest)) return;
     editing = {mode, student, teacher:detailData?.teacher, payoutThroughSaleId:detailData?.payoutThroughSaleId,
       requestId:mode === 'create' ? crypto.randomUUID() : null};
-    const labels = {create:'Add teacher', edit:'Edit teacher', sale:'Record sale', payout:'Record payout'};
-    const submit = {create:'Create link', edit:'Save changes', sale:'Record sale', payout:'Record payout'};
+    const statusChange = mode === 'remove' || mode === 'reactivate';
+    const labels = {create:'Add teacher', edit:'Edit teacher', remove:'Remove teacher', reactivate:'Reactivate teacher', sale:'Record sale', payout:'Record payout'};
+    const submit = {create:'Create link', edit:'Save changes'};
     editor.querySelector('h2').textContent = labels[mode];
+    if (statusChange) editor.setAttribute('aria-describedby', 'teacher-status-change-description');
+    else editor.removeAttribute('aria-describedby');
     editorStatus.textContent = '';
     editorBody.innerHTML = `<form class="teacher-edit-form" data-teacher-form="${mode}"><fieldset>
       ${formContents(mode, editing.teacher, student)}
-      <div class="teacher-form-actions">${action('Cancel', 'close')}<button class="button button-primary" type="submit">${submit[mode]}</button></div>
+      <div class="teacher-form-actions">${action('Cancel', 'close')}<button class="button button-${mode === 'remove' ? 'danger' : 'primary'}" type="submit">${submit[mode] ?? labels[mode]}</button></div>
       </fieldset></form>`;
     editor.showModal();
-    editorBody.querySelector('input')?.focus();
+    editorBody.querySelector(statusChange ? '[data-teacher-action="close"]' : 'input')?.focus();
   }
 
   async function save(form, values) {
     if (saving || !editing) return;
     const {mode, student, requestId, teacher, payoutThroughSaleId} = editing;
+    const statusChange = mode === 'remove' || mode === 'reactivate';
     if (Object.values(values).some(value => !value)) {
       editorStatus.textContent = 'Complete all required fields.';
       return;
@@ -315,9 +356,13 @@ export function createTeacherWorkspace(root, {request}) {
       }
       rateBps = Math.round(rate * 100);
     }
+    const editBody = {name:values.name ?? teacher?.name, rateBps:rateBps ?? teacher?.rateBps,
+      active:mode === 'reactivate' || (mode !== 'remove' && teacher?.active), version:teacher?.version};
     const config = {
       create:{url:endpoint, body:{name:values.name, rateBps, requestId}, message:'Teacher added.'},
-      edit:{url:teacherPath(teacher?.id), method:'PATCH', body:{name:values.name, rateBps, active:values.active === 'true', version:teacher?.version}, message:'Teacher updated.'},
+      edit:{url:teacherPath(teacher?.id), method:'PATCH', body:editBody, message:'Teacher updated.'},
+      remove:{url:teacherPath(teacher?.id), method:'PATCH', body:editBody, message:'Teacher removed from the active roster.'},
+      reactivate:{url:teacherPath(teacher?.id), method:'PATCH', body:editBody, message:'Teacher returned to the active roster.'},
       sale:{url:`${teacherPath(teacher?.id)}/sales`, body:{studentId:student?.id, plan:values.plan, amountMinor:Math.round(Number(values.amount) * 100), paymentReference:values.reference}, message:'Sale recorded.'},
       payout:{url:`${teacherPath(teacher?.id)}/payouts`, body:{throughSaleId:payoutThroughSaleId, amountMinor:teacher?.owedMinor, reference:values.reference}, message:'Payout recorded.'},
     }[mode];
@@ -330,9 +375,18 @@ export function createTeacherWorkspace(root, {request}) {
       const result = await request(config.url, {method:config.method, body:config.body});
       editor.close();
       if (root.hidden) return;
+      if (mode === 'create') selectRoster('active');
       void loadList();
       if (mode === 'create') {
         if (await openDetails(result.teacher.id)) detailStatus.textContent = 'Referral link created. Copy it to share with students.';
+      } else if (statusChange) {
+        detailData = {...detailData, teacher:result.teacher};
+        details.querySelector('h2').textContent = result.teacher.name;
+        detailBody.innerHTML = detailHeader(detailData);
+        renderRecords();
+        detailStatus.textContent = result.teacher.active === editBody.active
+          ? config.message : 'Another session changed the teacher’s status.';
+        detailBody.querySelector('[data-teacher-action="edit"]').focus({preventScroll:true});
       } else {
         if (mode === 'sale') section = 'sales';
         if (mode === 'payout') section = 'payouts';
@@ -342,6 +396,8 @@ export function createTeacherWorkspace(root, {request}) {
       const conflict = {
         create:'This request has already been used. Close the form and refresh the directory to check the result.',
         edit:'The teacher was updated in another session. Close this form and reopen the teacher before editing.',
+        remove:'The teacher was updated in another session. Close this form and reopen the teacher before removing them.',
+        reactivate:'The teacher was updated in another session. Close this form and reopen the teacher before reactivating them.',
         sale:'This payment reference is already in use. Check the sales ledger or enter the correct reference.',
         payout:'The balance or reference changed. Close this form and reopen the teacher to review the latest balance.',
       }[mode];
@@ -360,11 +416,15 @@ export function createTeacherWorkspace(root, {request}) {
     if (!button) return;
     const {teacherAction, id} = button.dataset;
     if (teacherAction === 'refresh') void loadList();
+    if (teacherAction === 'filter' && id !== roster) {
+      selectRoster(id);
+      void loadList();
+    }
     if (teacherAction === 'more') void loadList(true);
     if (teacherAction === 'open') openDetails(id);
     if (teacherAction === 'retry') void loadDetails();
     if (teacherAction === 'close' && !saving) button.closest('dialog').close();
-    if (teacherAction === 'create' || teacherAction === 'edit' || teacherAction === 'payout') openEditor(teacherAction);
+    if (['create', 'edit', 'remove', 'reactivate', 'payout'].includes(teacherAction)) openEditor(teacherAction);
     if (teacherAction === 'sale') {
       const student = detailData.students.find(item => String(item.id) === id);
       if (student) openEditor('sale', student);
@@ -410,7 +470,13 @@ export function createTeacherWorkspace(root, {request}) {
     editor.querySelector('#teacher-rate-error').hidden = true;
   });
 
-  details.addEventListener('close', () => { if (!details.open) detailRequest?.abort(); });
+  details.addEventListener('close', () => {
+    if (details.open) return;
+    detailRequest?.abort();
+    if (!root.hidden && document.activeElement === document.body) {
+      find('[data-teacher-action="filter"][aria-pressed="true"]').focus({preventScroll:true});
+    }
+  });
   editor.addEventListener('cancel', event => { if (saving) event.preventDefault(); });
 
   return {

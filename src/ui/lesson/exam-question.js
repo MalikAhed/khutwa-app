@@ -160,7 +160,7 @@ export function renderExamQuestion(container, step, { locale = "ar", onBack, onC
   container.querySelectorAll("[data-exam-correct]").forEach(button => {
     button.addEventListener("click", () => {
       if (!flipped || submitted || retryAnswer || checking || answered) return;
-      container.querySelector("[data-heart-message]")?.remove();
+      container.querySelector("[data-answer-blocked-message]")?.remove();
       container.querySelector("[data-exam-choice-error]").hidden = true;
       assessment = button.dataset.examCorrect === "true";
       onAssess?.({ correct:assessment });
@@ -198,10 +198,10 @@ export function renderExamQuestion(container, step, { locale = "ar", onBack, onC
     flip(!flipped);
   }, { signal });
   const showBlocked = text => {
-    let message = container.querySelector("[data-heart-message]");
+    let message = container.querySelector("[data-answer-blocked-message]");
     if (!message) {
       message = document.createElement("p");
-      message.dataset.heartMessage = "";
+      message.dataset.answerBlockedMessage = "";
       message.setAttribute("role", "status");
       container.querySelector("[data-exam-self-check]").append(message);
     }

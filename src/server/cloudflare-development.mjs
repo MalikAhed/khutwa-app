@@ -3,6 +3,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { hasJsonContentType, readJsonBody, sendJson } from './http.mjs';
 import { renderStudentDashboard } from './student-dashboard.mjs';
+import { ENERGY_RESPONSE_HEADER } from './energy-response.mjs';
 import { DEVICE_COOKIE, readCookie } from './browser-registration.mjs';
 
 const COOKIE = 'khutwa_cloudflare_session';
@@ -82,6 +83,7 @@ export async function createCloudflareDevelopmentBackend({ cachePath,
     if (cookiesToForward.length) headers.set('Cookie', cookiesToForward.join('; '));
     if (request.headers['user-agent']) headers.set('User-Agent', request.headers['user-agent']);
     if (request.headers['x-progress-owner']) headers.set('X-Progress-Owner', request.headers['x-progress-owner']);
+    if (request.headers[ENERGY_RESPONSE_HEADER] === '1') headers.set(ENERGY_RESPONSE_HEADER,'1');
     const hasBody = !['GET', 'HEAD'].includes(request.method)
       && (Number(request.headers['content-length']) > 0 || request.headers['transfer-encoding']);
     if (hasBody && !hasJsonContentType(request)) {

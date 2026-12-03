@@ -1,4 +1,4 @@
-import { browserCookie, browserRegistration, DEVICE_LIMIT, BROWSER_ACCOUNT_LIMIT, digestDeviceToken, readCookie } from "./browser-registration.mjs";
+import { browserCookie, browserRegistration, DEVICE_LIMIT, digestDeviceToken, readCookie } from "./browser-registration.mjs";
 import { createBrowserPolicyStore } from './browser-policy-store.mjs';
 
 function withDeviceCookie(response, token) {
@@ -15,17 +15,13 @@ export function withBrowserRegistration(Authentication) {
       const pathname = new URL(request.url).pathname;
       const device = browserRegistration(Object.fromEntries(request.headers));
       const policy = createBrowserPolicyStore(this.env.ACCOUNTS);
-      let claim;
-      if (request.method === 'POST' && pathname === '/api/auth/register') {
-        const origin = request.headers.get('Origin');
-        if (request.headers.get('Sec-Fetch-Site') === 'cross-site' || origin && new URL(origin).host !== new URL(request.url).host)
-          return Response.json({error:'Invalid request origin.'},{status:403});
-        claim = await policy.beginRegistration(device.tokenHash);
-        if (!claim) return Response.json(BROWSER_ACCOUNT_LIMIT,{status:403});
+      if (request.method === "POST" && pathname === "/api/auth/register") {
+        const origin = request.headers.get("Origin");
+        if (request.headers.get("Sec-Fetch-Site") === "cross-site" || origin && origin !== new URL(request.url).origin) {
+          return Response.json({ error:"Invalid request origin." }, { status:403 });
+        }
       }
       const response = await super.fetch(request);
-      if (claim && response.status >= 400 && response.status < 500)
-        await policy.cancelRegistration(device.tokenHash,claim);
       if (request.method === "GET" && pathname === "/api/auth/session" && response.ok) {
         const account = (await response.clone().json()).account;
         if (account && account.isOwner !== true && !await policy.claimDevice(account.id,device)) return Response.json(DEVICE_LIMIT,{status:403});
@@ -37,7 +33,6 @@ export function withBrowserRegistration(Authentication) {
       if (!result.account?.id || !["created", "signed-in"].includes(result.status)) return response;
       const session = response.headers.getSetCookie().map(cookie => readCookie(cookie, "tawjihi_session")).find(Boolean);
       if (!session) throw new Error("Missing authenticated session cookie.");
-      if (claim) await policy.finishRegistration(device.tokenHash,claim,result.account.id);
       if (result.account.isOwner === true) return withDeviceCookie(response,device.token);
       try {
         const id = Number(result.account.id);

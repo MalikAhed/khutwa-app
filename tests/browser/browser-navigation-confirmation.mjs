@@ -12,7 +12,7 @@ try {
  for(const width of [1440,390]) {
   const context=await browser.newContext({viewport:{width,height:844},reducedMotion:'reduce'});
   try {
-   const registration=await context.request.post(`${base}/api/auth/register`,{data:{username:`navigation-confirmation-${width}`,phone:width===390?'0591234567':'0591234568',password:'Hearts123',curriculum:'gaza',path:'scientific'}});
+   const registration=await context.request.post(`${base}/api/auth/register`,{data:{username:`navigation-confirmation-${width}`,phone:width===390?'0591234567':'0591234568',password:'Energy123',curriculum:'gaza',path:'scientific'}});
    assert.equal(registration.status(),201);
    const {account}=await registration.json();
    const page=await context.newPage();
@@ -23,7 +23,7 @@ try {
    await page.locator('[data-ui-lab-answer][data-correct=true]').click();
    await page.locator('[data-ui-lab-check]').click();
    await page.locator('.level-feedback.is-correct').waitFor();
-   const readState=async()=>await(await context.request.get(`${base}/api/progress`,{headers:{'X-Progress-Owner':`account:${account.id}`}})).json();
+   const readState=async()=>await(await context.request.get(`${base}/api/progress`,{headers:{'X-Khutwa-Energy':'1','X-Progress-Owner':`account:${account.id}`}})).json();
    const moves=[];
    await page.route('**/api/progress',async route=>{
     const request=route.request();
@@ -36,7 +36,7 @@ try {
    assert.equal(moves.length,0,'Continue needs no navigation permission');
    assert.equal(await page.locator('[data-question-skips]').count(),0);
    const state=await readState();
-   assert.equal(state.resources.hearts,9,'only the answer spends a heart');
+   assert.equal(state.resources.energy,7,'starter lesson answers and Continue do not spend energy');
    console.log(`${width}px: rapid Continue clicks move once without any navigation API request.`);
   } finally {await context.close();}
  }

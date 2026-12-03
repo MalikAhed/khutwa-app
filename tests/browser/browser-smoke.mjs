@@ -256,7 +256,7 @@ try {
   await captureScreenshot("subjects-home.png");
   await evaluate("document.querySelector('[data-subject=ict]').click()");
   await waitFor("location.search === '?subject=ict' && Boolean(document.querySelector('.subject-roadmap'))", "the ICT roadmap");
-  // This journey submits an entire lesson. Free heart limits have their own resource journey.
+  // This journey submits an entire lesson. Free energy limits have their own resource journey.
   const subscriberDatabase = new DatabaseSync(databasePath);
   subscriberDatabase.prepare("UPDATE accounts SET account_type='subscribed' WHERE username='smoke-learner'").run();
   subscriberDatabase.close();

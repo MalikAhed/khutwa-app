@@ -1,4 +1,4 @@
-import { mountHeartDepletion } from './heart-depletion.js';
+import { mountEnergyDepletion } from './energy-depletion.js';
 
 // One gate for free connectivity and paid lease/clock checks. Keep all pending work.
 export function mountOfflineAccess({ service, resourceStore, reconnect, getStudyKey = () => undefined, onReturnHome }) {
@@ -23,7 +23,7 @@ export function mountOfflineAccess({ service, resourceStore, reconnect, getStudy
     if (scopeBlocked) dialog.querySelector('[data-offline-access-message]').textContent = 'هذه المادة غير مشمولة باشتراكك. اتصل بالإنترنت لاستخدام الطاقة المجانية، أو عد إلى المواد المشمولة للدراسة دون اتصال.';
     returnHome.hidden = !scopeBlocked || !onReturnHome;
     // Home stays available during an outage. Gate the study attempt before it
-    // loads a subject, without spending or resetting any saved free hearts.
+    // loads a subject, without spending or resetting any saved free energy.
     const offlineUnpurchased = grant.reason === 'valid' && !grant.allowed && service.isOffline?.() && ['free','subscribed'].includes(service.getAccountType())
       && !service.hasSuperAccess?.(key);
     const allowed = offlineUnpurchased && !key?.subjectId ? true : grant.allowed;
@@ -31,7 +31,7 @@ export function mountOfflineAccess({ service, resourceStore, reconnect, getStudy
       if (dialog.open) dialog.close();
       if (!paywall) {
         attemptedKey = key;
-        paywall = mountHeartDepletion({resourceStore,ownerId:service.getLearnerProgressOwner(),learnerName:service.getLearnerDisplayName?.(),studyKey:key,autoShowEmpty:false,
+        paywall = mountEnergyDepletion({resourceStore,ownerId:service.getLearnerProgressOwner(),learnerName:service.getLearnerDisplayName?.(),studyKey:key,autoShowEmpty:false,
           onReturnHome:() => {closePaywall();onReturnHome?.();check();}});
         paywall.show('offline');
       }

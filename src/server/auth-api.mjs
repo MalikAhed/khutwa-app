@@ -1,7 +1,8 @@
 import { duplicateAccountFieldMessage, isAccountIdentifierField, validateAccountField, validateRegistration } from "../domain/account.js";
 import { createAuthRateLimiter } from "./auth-rate-limiter.mjs";
 import { hasJsonContentType, sendJson } from "./http.mjs";
-import { browserCookie, browserRegistration, DEVICE_LIMIT, BROWSER_ACCOUNT_LIMIT } from "./browser-registration.mjs";
+import { browserCookie, browserRegistration, DEVICE_LIMIT } from "./browser-registration.mjs";
+import { REGISTRATION_STATUS_PATH, readRegistrationStatus } from "./registration-status.mjs";
 
 const SESSION_COOKIE = "tawjihi_session";
 const AUTH_ROUTES = new Set(["/api/auth/session", "/api/auth/availability", "/api/auth/register", "/api/auth/sign-in", "/api/auth/sign-out"]);
@@ -47,6 +48,13 @@ export function createAuthApi({ accountStore, readJsonBody, rateLimiter = create
   if (!accountStore || !readJsonBody) throw new TypeError("auth API dependencies are required");
 
   return async function handleAuthApi(request, response, pathname) {
+    if (pathname === REGISTRATION_STATUS_PATH) {
+      const { status, payload, headers } = readRegistrationStatus({
+        method:request.method, crossSite:originPolicy(request),
+      });
+      sendJson(response, status, payload, headers);
+      return;
+    }
     if (!AUTH_ROUTES.has(pathname)) {
       sendJson(response, 404, { error:"Not found" });
       return;
@@ -130,16 +138,8 @@ export function createAuthApi({ accountStore, readJsonBody, rateLimiter = create
         return;
       }
       const device = browserRegistration(request.headers);
-      const claim = await accountStore.browserPolicy.beginRegistration(device.tokenHash);
-      if (!claim) { sendJson(response, 403, BROWSER_ACCOUNT_LIMIT); return; }
-      let result;
-      try { result = await accountStore.createAccount(values); }
-      catch (error) {
-        await accountStore.browserPolicy.cancelRegistration(device.tokenHash, claim);
-        throw error;
-      }
+      const result = await accountStore.createAccount({ ...values, referralCode:body?.referralCode });
       if (result.status === "duplicate") {
-        await accountStore.browserPolicy.cancelRegistration(device.tokenHash, claim);
         sendJson(response, 409, {
           status:"duplicate",
           field:result.field,
@@ -147,7 +147,6 @@ export function createAuthApi({ accountStore, readJsonBody, rateLimiter = create
         });
         return;
       }
-      await accountStore.browserPolicy.finishRegistration(device.tokenHash, claim, result.account.id);
       if (!await accountStore.claimDevice(result.account.id, device)) {
         sendJson(response, 403, DEVICE_LIMIT);
         return;

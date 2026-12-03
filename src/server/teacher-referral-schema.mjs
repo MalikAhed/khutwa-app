@@ -11,6 +11,10 @@ CREATE TABLE IF NOT EXISTS referral_teachers (
   version INTEGER NOT NULL DEFAULT 1,
   created_at TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS referral_registration_sources (
+  student_id INTEGER PRIMARY KEY,
+  teacher_id INTEGER NOT NULL REFERENCES referral_teachers(id)
+);
 CREATE TABLE IF NOT EXISTS teacher_referrals (
   student_id INTEGER PRIMARY KEY,
   teacher_id INTEGER NOT NULL REFERENCES referral_teachers(id),

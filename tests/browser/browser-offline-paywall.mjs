@@ -76,32 +76,32 @@ try {
      console.log(engine.name(),type,'prepared offline invitation');
      disconnected=true;await page.evaluate(()=>dispatchEvent(new Event('offline')));
      if(type==='free') {
-      assert.equal(await page.locator('.heart-depletion[open]').count(),0,'Home remains usable offline');
+      assert.equal(await page.locator('.energy-depletion[open]').count(),0,'Home remains usable offline');
       await page.locator('.subject-card[data-subject=ict]').click();
      } else {
-      assert.equal(await page.locator('.heart-depletion[open]').count(),0);
+      assert.equal(await page.locator('.energy-depletion[open]').count(),0);
       const included=page.locator('[data-question-explain]');assert.equal(await included.locator('.explanation-included').count(),1);
       await included.click();await page.locator('.question-explanation-dialog .markdown-rendered').waitFor();await page.locator('[data-explanation-close]').click();
       await page.locator('[data-question-jump]').nth(2).click();
-      assert.equal(await page.locator('.heart-depletion[open]').count(),0,'paid skipping works offline at zero hearts and gems');
+      assert.equal(await page.locator('.energy-depletion[open]').count(),0,'paid skipping works offline at zero energy and gems');
       await navigate(page,freeStarter);await page.locator('[data-ui-lab-check]').waitFor();
       assert.equal(await page.locator('.explanation-price').count(),0,'unpaid starter explanations are included at zero gems');
       await page.locator('[data-question-explain]').click();await page.locator('.question-explanation-dialog .markdown-rendered').waitFor();await page.locator('[data-explanation-close]').click();
       await page.locator('[data-ui-lab-answer]').first().click();await page.locator('[data-ui-lab-check]').click();
       await page.locator('.level-feedback').waitFor();
-      assert.doesNotMatch(await page.locator('.level-feedback').innerText(),/اتصل بالإنترنت|نفدت قلوب/);
-      assert.equal(await page.locator('.heart-depletion[open]').count(),0,'unpaid starter answers work offline without hearts');
+      assert.doesNotMatch(await page.locator('.level-feedback').innerText(),/اتصل بالإنترنت|نفدت طاقة/);
+      assert.equal(await page.locator('.energy-depletion[open]').count(),0,'unpaid starter answers work offline without energy');
       await navigate(page,unpurchased);
      }
-     const paywall=page.locator('.heart-depletion[data-mode=offline][open]');await paywall.waitFor();
-     assert.match(await paywall.locator('[data-heart-status]').innerText(),/ميزة مدفوعة/);
-     assert.equal(await paywall.locator('[data-heart-status]').isVisible(),true);
+     const paywall=page.locator('.energy-depletion[data-mode=offline][open]');await paywall.waitFor();
+     assert.match(await paywall.locator('[data-energy-status]').innerText(),/ميزة مدفوعة/);
+     assert.equal(await paywall.locator('[data-energy-status]').isVisible(),true);
      assert.equal(await paywall.locator('[data-super-choose-subjects]').isVisible(),false);
-     await page.waitForFunction(()=>[...document.querySelectorAll('.heart-depletion img')].filter(img=>img.getClientRects().length).every(img=>img.complete&&img.naturalWidth>0));
+     await page.waitForFunction(()=>[...document.querySelectorAll('.energy-depletion img')].filter(img=>img.getClientRects().length).every(img=>img.complete&&img.naturalWidth>0));
      await page.screenshot({path:`/tmp/khutwa-offline-paywall-${engine.name()}-${type}.png`});
-     if(type==='free')await page.keyboard.press('Escape');else await paywall.locator('[data-heart-close]').click();
+     if(type==='free')await page.keyboard.press('Escape');else await paywall.locator('[data-energy-close]').click();
      await page.locator('[data-learner-dashboard]').waitFor();
-     assert.equal(await page.locator('.offline-access[open],.heart-depletion[open]').count(),0,'closing the paywall returns to usable Home');
+     assert.equal(await page.locator('.offline-access[open],.energy-depletion[open]').count(),0,'closing the paywall returns to usable Home');
      console.log(`${engine.name()} ${type}: offline paywall artwork/copy/close passed; purchased access and subscriber starter exception preserved.`);
     } finally {disconnected=false;await context.close();}
    }

@@ -95,12 +95,14 @@ export function createVisitorFlow({
   };
 
   const bindCommon = () => {
-    container.querySelectorAll("[data-flow]").forEach((button) =>
+    container.querySelectorAll("[data-flow], [data-flow-home]").forEach((button) =>
       button.addEventListener(
         "click",
         () => {
           leaveCurrentFlow(() =>
-            onNavigate(button.dataset.flow, { historyMode: "push" }),
+            button.hasAttribute("data-flow-home")
+              ? onHome({ historyMode: "replace" })
+              : onNavigate(button.dataset.flow, { historyMode: "push" }),
           );
         },
         { signal: viewController.signal },
@@ -126,8 +128,10 @@ export function createVisitorFlow({
 
   const renderRegister = () => {
     const { signal } = viewController;
-    container.innerHTML = registerMarkup();
+    const signedIn = service.getAccountType() !== "guest";
+    container.innerHTML = registerMarkup({ signedIn });
     const form = container.querySelector("[data-register-form]");
+    const browserLimitNotice = form.querySelector("[data-registration-blocked]");
     const boundMascotSteps = new Set();
     const steps = [...form.querySelectorAll("[data-onboarding-step]")];
     const progress = container.querySelector("[data-onboarding-progress]");
@@ -173,14 +177,13 @@ export function createVisitorFlow({
           segment.classList.toggle("is-complete", index < stepIndex),
         );
       const isFirstStep = stepIndex === 0;
-      backLabel.textContent = isFirstStep ? "الرئيسية" : "السابق";
-      backButton.setAttribute(
-        "aria-label",
-        isFirstStep
-          ? "العودة إلى الصفحة الرئيسية"
-          : "العودة إلى الخطوة السابقة",
-      );
+      const firstStepBackLabel = signedIn ? "تسجيل الدخول" : "الرئيسية";
+      backLabel.textContent = isFirstStep ? firstStepBackLabel : "السابق";
+      backButton.setAttribute("aria-label", isFirstStep
+        ? `العودة إلى ${firstStepBackLabel}`
+        : "العودة إلى الخطوة السابقة");
       setFormError(form);
+      browserLimitNotice.hidden = true;
       targetStep.querySelector(".onboarding-step-fields").append(form.querySelector("[data-auth-error]"));
       const revealTarget = () => {
         stopStepMedia();
@@ -235,6 +238,12 @@ export function createVisitorFlow({
         previousStep.classList.remove(`is-leaving-${direction}`);
         revealTarget();
       });
+    };
+    const showBrowserLimit = () => {
+      browserLimitNotice.textContent = "تعذّر إنشاء حساب جديد على هذا المتصفح حاليًا. يمكنك تسجيل الدخول أو التواصل مع إدارة خطوة للمساعدة في إنشاء حساب.";
+      steps.at(-1).querySelector(".onboarding-step-fields").append(browserLimitNotice);
+      browserLimitNotice.hidden = false;
+      browserLimitNotice.focus();
     };
     const continueFromCurrentStep = async () => {
       if (stepTransitioning || stepRequestPending || !validateStep(stepIndex))
@@ -299,6 +308,7 @@ export function createVisitorFlow({
           stepTransitioning ||
           stepRequestPending ||
           stepIndex === steps.length - 1 ||
+          event.target.closest("button:not([data-step-next])") ||
           event.target.matches('input[type="radio"]')
         )
           return;
@@ -312,7 +322,7 @@ export function createVisitorFlow({
       () => {
         if (stepTransitioning || stepRequestPending) return;
         if (stepIndex === 0)
-          leaveCurrentFlow(() => onNavigate("entry", { historyMode: "push" }));
+          leaveCurrentFlow(() => onNavigate(signedIn ? "sign-in" : "entry", { historyMode: "push" }));
         else showStep(stepIndex - 1);
       },
       { signal: signal },
@@ -337,6 +347,13 @@ export function createVisitorFlow({
       "submit",
       async (event) => {
         event.preventDefault();
+        if (stepRequestPending || form.getAttribute("aria-busy") === "true") return;
+        if (stepIndex !== steps.length - 1) {
+          validateStep(stepIndex);
+          return;
+        }
+        if (stepTransitioning) return;
+        browserLimitNotice.hidden = true;
         setFormError(form);
         const data = readData();
         const invalidIndex = steps.findIndex(
@@ -370,6 +387,10 @@ export function createVisitorFlow({
         }
         backButton.disabled = false;
         setSubmitting(form, false, "");
+        if (result.status === "browser-account-limit") {
+          showBrowserLimit();
+          return;
+        }
         if (result.fieldErrors) {
           const serverErrors = Object.entries(result.fieldErrors);
           serverErrors.forEach(([name, message]) =>
@@ -393,8 +414,9 @@ export function createVisitorFlow({
   };
   const renderSignIn = () => {
     const { signal } = viewController;
-    container.innerHTML = signInMarkup();
+    container.innerHTML = signInMarkup({ signedIn:service.getAccountType() !== "guest" });
     const form = container.querySelector("[data-sign-in-form]");
+    const navigation = container.querySelectorAll("[data-flow], [data-flow-home]");
     const reference = container.ownerDocument.createElement("template");
     reference.innerHTML = registerMarkup();
     alignOnboardingActions(
@@ -438,6 +460,7 @@ export function createVisitorFlow({
           return;
         }
         setSubmitting(form, true, "جارٍ تسجيل الدخول…");
+        navigation.forEach((button) => { button.disabled = true; });
         const result = await service.signIn(data, { signal: signal });
         if (signal.aborted || result.status === "aborted") return;
         if (result.status === "signed-in") {
@@ -445,6 +468,7 @@ export function createVisitorFlow({
           return;
         }
         setSubmitting(form, false, "");
+        navigation.forEach((button) => { button.disabled = false; });
         setFormError(
           form,
           result.error || "الاسم أو كلمة المرور غير صحيحة.",

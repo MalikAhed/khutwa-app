@@ -16,7 +16,7 @@ test('legacy subscriptions retain all subjects; malformed and selected scopes ne
   assert.equal(subscriptionCovers(['mathematics'],{subjectId:'mathematics',lessonId:'matrices'}),false);
 });
 
-test('selected subjects control server heart charges, question jumps and explanation costs without changing progress',()=>{
+test('selected subjects control server energy charges, question jumps and explanation costs without changing progress',()=>{
   const db=new DatabaseSync(':memory:');
   db.exec("CREATE TABLE accounts(id INTEGER PRIMARY KEY,account_type TEXT,subscription_expires_at TEXT,access_disabled INTEGER); INSERT INTO accounts VALUES(1,'subscribed',NULL,0)");
   const store=createDatabaseProgressStore(db);
@@ -27,14 +27,14 @@ test('selected subjects control server heart charges, question jumps and explana
   assert.equal(store.readResources(1,{subjectId:'physics'}).unlimited,true);
   assert.equal(store.readResources(1,key).unlimited,false);
   answer('scope-free-001',ids[0]);
-  assert.equal(store.readResources(1).hearts,6);
+  assert.equal(store.readResources(1).energy,6);
   assert.throws(()=>store.navigate(1,{...key,kind:'jump',id:'scope-jump-001',stepId:ids[1]}),e=>e.code==='super-required');
   const before=store.read(1);
   db.prepare('UPDATE account_subscription_scopes SET subjects=? WHERE account_id=1').run('["ict"]');
   store.navigate(1,{...key,kind:'jump',id:'scope-jump-002',stepId:ids[1]});
   assert.deepEqual(store.read(1),before);
   answer('scope-paid-001',ids[1]);
-  assert.equal(store.readResources(1).hearts,6,'purchased subjects do not consume shared account hearts');
+  assert.equal(store.readResources(1).energy,6,'purchased subjects do not consume shared account energy');
   const gems=store.readResources(1).gems;
   store.unlockExplanation(1,{...key,stepId:ids[2]});
   assert.equal(store.readResources(1).gems,gems);
@@ -72,8 +72,8 @@ test('partial Super uses paid behavior only inside selected subjects and retains
   assert.equal(typeof await resources.checkAnswerAccess(owner,{key:{subjectId:'physics'},onConnectionRequired:()=>{needsConnection=true;}}),'string');
   assert.equal(needsConnection,true);
   resources.spend(owner,'scope-paid',key);
-  resources.confirm(owner,{hearts:7,gems:200,refillAt:Date.now(),gemRevision:0});
-  assert.equal(resources.get(owner).hearts,7,'paid pending answers do not subtract free hearts on confirmation');
+  resources.confirm(owner,{energy:7,gems:200,refillAt:Date.now(),gemRevision:0});
+  assert.equal(resources.get(owner).energy,7,'paid pending answers do not subtract free energy on confirmation');
   const saved=new Map(),storage={getItem:key=>saved.get(key)||null,setItem:(key,value)=>saved.set(key,value)};
   const offline=createOfflineAccess({storage});
   offline.verify({id:'1',username:'scope-student',accountType:'subscribed',subscriptionSubjects:['ict']},Date.now());
@@ -84,11 +84,11 @@ test('partial Super uses paid behavior only inside selected subjects and retains
 test('partial subscribers answer free starter lessons offline without making other subjects Super',async()=>{
  const resources=createLearnerResources({getAccountType:()=> 'subscribed',hasSuperAccess:key=>subscriptionCovers(['ict'],key),apiBase:'/api/progress',fetchImpl:async()=>{throw Error('offline');}});
  const owner='account:starter',key={subjectId:'physics',lessonId:'momentum-impulse'};
- resources.confirm(owner,{hearts:0,gems:0,refillAt:Date.now()});
+ resources.confirm(owner,{energy:0,gems:0,refillAt:Date.now()});
  assert.equal(await resources.checkAnswerAccess(owner,{key}),undefined);
  await resources.navigate(owner,key);
  resources.spend(owner,'offline-starter-answer',key);
- assert.equal(resources.get(owner,key).hearts,0);
+ assert.equal(resources.get(owner,key).energy,0);
  assert.equal(resources.get(owner,key).unlimited,false,'starter access does not grant Super to the entire unpurchased subject');
  assert.equal(typeof await resources.checkAnswerAccess(owner,{key:{subjectId:'physics',lessonId:'electric-current-resistance'}}),'string');
 });

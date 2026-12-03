@@ -47,14 +47,27 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
   assert.match(teacher.code, /^[a-f0-9]{32}$/);
   const { teacher:other } = await post(teachers, { name:'Mr. Gray', rateBps:2500, requestId:crypto.randomUUID() });
   assert.notEqual(teacher.code, other.code);
+  const invitation = code => `/api/referrals/invitation?code=${code}`;
+  assert.deepEqual(await request(null, invitation(teacher.code)), { teacherName:teacher.name });
+  assert.equal((await request(null, invitation('a'.repeat(32)), { status:404 })).status, 'unavailable');
+  assert.equal((await request(null, invitation('invalid'), { status:404 })).status, 'unavailable');
   const teacherRoute = `${teachers}/${teacher.id}`;
-  const expectAttribution = { status:'attributed', code:teacher.code };
-  const claim = (cookie, accountId, code, status) => request(cookie, claims, { method:'POST', data:{ accountId, code }, status });
+  const expectAttribution = { status:'attributed', code:teacher.code, teacherName:teacher.name };
+  const confirm = (cookie, accountId, code, status) => request(cookie, '/api/referrals/confirm', { method:'POST', data:{ accountId, code }, status });
+  const legacyClaim = status => request(studentCookie, claims, {
+    method:'POST', data:{ accountId:student.id, code:teacher.code }, status,
+  });
+  assert.equal((await legacyClaim(404)).status, 'inactive');
   assert.deepEqual(await request(studentCookie, claims), { status:'unattributed' });
+  await confirm(null, student.id, teacher.code, 401);
+  await confirm(ownerCookie, owner.id, teacher.code, 403);
+  await request(studentCookie, '/api/referrals/confirm', { method:'POST', data:{ accountId:student.id, code:teacher.code },
+    origin:'https://other.test', status:403 });
   await request(studentCookie, `${claims}?accountId=${secondStudent.id}`, { status:409 });
-  await claim(studentCookie, secondStudent.id, teacher.code, 409);
-  assert.deepEqual(await claim(studentCookie, student.id, teacher.code), expectAttribution);
-  assert.deepEqual(await claim(studentCookie, student.id, other.code), expectAttribution);
+  await confirm(studentCookie, secondStudent.id, teacher.code, 409);
+  assert.deepEqual(await confirm(studentCookie, student.id, teacher.code), expectAttribution);
+  assert.deepEqual(await confirm(studentCookie, student.id, other.code), expectAttribution);
+  assert.deepEqual(await legacyClaim(200), expectAttribution);
   const update = (data, status) => request(ownerCookie, teacherRoute, { method:'PATCH', data, status });
 
   const receipt = { studentId:student.id, plan:'All subjects', amountMinor:10004, paymentReference:'payment-001' };
@@ -68,8 +81,9 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
   const deactivated = { name:teacher.name, rateBps:2000, active:false, version:teacher.version };
   await update(deactivated);
   await update({ ...deactivated, rateBps:1 }, 409);
-  assert.equal((await claim(secondCookie, secondStudent.id, teacher.code, 404)).status, 'inactive');
-  assert.deepEqual(await claim(studentCookie, student.id, teacher.code), expectAttribution);
+  assert.equal((await request(null, invitation(teacher.code), { status:404 })).status, 'unavailable');
+  assert.equal((await confirm(secondCookie, secondStudent.id, teacher.code, 404)).status, 'unavailable');
+  assert.deepEqual(await confirm(studentCookie, student.id, teacher.code), expectAttribution);
   const originalBalance = await get(teacherRoute);
   const { sale:later } = await post(`${teacherRoute}/sales`, { ...receipt, plan:'One subject', amountMinor:1500, paymentReference:'Grant:manual-second' });
   assert.equal(later.commissionMinor, 300);
@@ -98,7 +112,7 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
   for (const search of [student.id, teacher.code, `https://khutwaa.pages.dev/?ref=${teacher.code}`]) {
     assert.deepEqual((await get(`${teachers}?search=${encodeURIComponent(search)}`)).teachers.map(entry => entry.id), [teacher.id]);
   }
-  assert.deepEqual(totals, { teacherCount:2, studentCount:1, saleCount:2, grossMinor:11504, owedMinor:0, paidMinor:1551 });
+  assert.deepEqual(totals, { teacherCount:2, studentCount:1, signupCount:0, saleCount:2, grossMinor:11504, owedMinor:0, paidMinor:1551 });
 
   const profile = `/api/owner/students/${student.id}`;
   const subscription = `${profile}/subscription`;
@@ -137,7 +151,7 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
   const detach = {action:'remove-referral',teacherId:teacher.id};
   assert.equal((await post(subscription,detach)).teacher,null);
   assert.equal((await post(subscription,detach)).teacher,null);
-  await claim(studentCookie,student.id,other.code,404);
+  assert.equal((await confirm(studentCookie,student.id,other.code,409)).status, 'removed');
   await post(`${teacherRoute}/sales`,{...receipt,paymentReference:'post-removal'},404);
   const detached = await get(teacherRoute);
   assert.equal(detached.teacher.studentCount,0);
@@ -148,11 +162,37 @@ test('teacher attribution, sale receipts and payouts survive retries, conflicts,
   assert.equal(noReferral.amountMinor,10000);
   assert.equal(noReferral.saleId,null);
 
+  const register = (username, phone, code) => request(null, '/api/auth/register', {
+    method:'POST', status:201, data:{ username, phone, password:'Student123', curriculum:'gaza', path:'scientific', referralCode:code },
+  });
+  const { account:fromLink } = await register('invited-student', '0598123456', other.code);
+  const { account:inactiveLink } = await register('inactive-invitation', '0598123457', teacher.code);
+  const invitedCookie = session(fromLink);
+  assert.deepEqual(await request(invitedCookie, claims), { status:'unattributed' });
+  const race = await Promise.all([
+    confirm(invitedCookie, fromLink.id, other.code),
+    confirm(invitedCookie, fromLink.id, other.code),
+  ]);
+  assert.deepEqual(race, Array(2).fill({ status:'attributed', code:other.code, teacherName:other.name }));
+  await update({ ...deactivated, active:true, version:teacher.version + 1 });
+  const concurrent = await Promise.all([
+    confirm(secondCookie, secondStudent.id, other.code),
+    confirm(secondCookie, secondStudent.id, teacher.code),
+  ]);
+  assert.deepEqual(concurrent[0], concurrent[1]);
+  assert.deepEqual(await request(secondCookie, claims), concurrent[0]);
+
   const db = new DatabaseSync(databasePath);
-  try { db.prepare('DELETE FROM accounts WHERE id=?').run(Number(student.id)); }
+  try {
+    const sources = db.prepare('SELECT student_id,teacher_id FROM referral_registration_sources ORDER BY student_id').all()
+      .map(row => [row.student_id, row.teacher_id]);
+    assert.deepEqual(sources, [[Number(fromLink.id), other.id]]);
+    assert.deepEqual(await request(session(inactiveLink), claims), { status:'unattributed' });
+    db.prepare('DELETE FROM accounts WHERE id=?').run(Number(student.id));
+  }
   finally { db.close(); }
   const afterDeletion = await get(teacherRoute);
-  assert.equal(afterDeletion.students.length, 0);
+  assert.ok(afterDeletion.students.every(entry => entry.id !== Number(student.id)));
   assert.equal(afterDeletion.sales[0].username, null);
   assert.equal(afterDeletion.teacher.paidMinor, 1551);
   assert.equal(afterDeletion.sales.length, 3);

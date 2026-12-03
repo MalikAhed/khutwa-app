@@ -50,21 +50,14 @@ try {
     };
     const completeLesson = async () => {
       for (let index = 0; index < lessonActionLimit; index += 1) {
-        await waitFor("document.querySelector('[data-authored-restart],.lesson-daily-streak[open],.heart-depletion[open]') || document.querySelector('[data-template-primary]') && !document.querySelector('.media-pending,.app-loading')");
+        await waitFor("document.querySelector('[data-authored-restart],.lesson-daily-streak[open],.energy-depletion[open]') || document.querySelector('[data-template-primary]') && !document.querySelector('.media-pending,.app-loading')");
         if (await evaluate("Boolean(document.querySelector('.lesson-daily-streak[open]'))")) {
           await waitFor("document.querySelector('.lesson-daily-streak button:not(:disabled)')");
           await evaluate("document.querySelector('.lesson-daily-streak button').click()");
           await waitFor("!document.querySelector('.lesson-daily-streak[open]')");
           continue;
         }
-        if (await evaluate("Boolean(document.querySelector('.heart-depletion[open]'))")) {
-          await waitFor("document.querySelector('.heart-depletion [data-heart-activate]:not(:disabled)')");
-          await evaluate("document.querySelector('[data-heart-activate]').click()");
-          await waitFor("document.querySelector('.heart-depletion[data-state=super]')");
-          await evaluate("document.querySelector('[data-heart-resume]').click()");
-          await waitFor("!document.querySelector('.heart-depletion[open]')");
-          continue;
-        }
+        assert.equal(await evaluate("Boolean(document.querySelector('.energy-depletion[open]'))"),false,'the starter lesson opens without the energy dialog');
         if (await evaluate("Boolean(document.querySelector('[data-authored-restart]'))")) return;
         await evaluate(`(() => {
           const correct=document.querySelector('[data-ui-lab-answer][data-correct=true]');

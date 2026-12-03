@@ -10,7 +10,6 @@ export const DEVICE_SCHEMA = `CREATE TABLE IF NOT EXISTS account_devices (
   UNIQUE(account_id,token_hash)
 );`;
 export const DEVICE_LIMIT = Object.freeze({ status:"device-limit", error:"هذا الحساب مرتبط بمتصفح كمبيوتر ومتصفح هاتف فقط. تسجيل الخروج لا يغيّر الأجهزة المسجّلة. تواصل مع إدارة خطوة إذا فقدت الوصول إلى متصفحك." });
-export const BROWSER_ACCOUNT_LIMIT = Object.freeze({ status:'browser-account-limit', error:'يوجد حساب مسجّل على هذا المتصفح. سجّل الدخول إلى حسابك الحالي. إذا كان المتصفح مشتركًا أو فقدت الوصول إلى حسابك، تواصل مع إدارة خطوة.' });
 
 export const digestDeviceToken = token => createHash("sha256").update(token).digest("hex");
 export function readCookie(header = "", name = DEVICE_COOKIE) {

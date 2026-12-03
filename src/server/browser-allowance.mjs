@@ -2,7 +2,7 @@ import { browserRegistration, browserCookie, DEVICE_LIMIT } from './browser-regi
 import { getSessionToken } from './auth-api.mjs';
 import { hasJsonContentType, sendJson } from './http.mjs';
 import { hasFreeLessonPractice } from '../domain/free-practice.js';
-import { nextHeartReset, MAX_HEARTS } from '../domain/learner-resources.js';
+import { nextEnergyReset, MAX_ENERGY } from '../domain/learner-resources.js';
 
 export function withBrowserAllowance(handler, { accountStore, readJsonBody, originPolicy, secureCookies = false }) {
   return async (request, response, pathname) => {
@@ -23,8 +23,8 @@ export function withBrowserAllowance(handler, { accountStore, readJsonBody, orig
     }
     const balance = async resources => {
       if (resources.unlimited) return resources;
-      const hearts = Math.min(resources.hearts,await policy.remaining(device.tokenHash));
-      return {...resources,hearts,nextHeartAt:hearts < MAX_HEARTS ? nextHeartReset(Date.now()) : null};
+      const energy = Math.min(resources.energy,await policy.remaining(device.tokenHash));
+      return {...resources,energy,nextEnergyAt:energy < MAX_ENERGY ? nextEnergyReset(Date.now()) : null};
     };
     let reservation;
     if (body?.type === 'answer' && typeof body.id === 'string' && body.id.length >= 8 && body.id.length <= 240
@@ -36,7 +36,7 @@ export function withBrowserAllowance(handler, { accountStore, readJsonBody, orig
         sendJson(response,error.status,{error:error.message}); return;
       }
       if (!reservation) {
-        sendJson(response,429,{status:'browser-heart-limit',accountId:account.id,
+        sendJson(response,429,{status:'browser-energy-limit',accountId:account.id,
           error:'نفدت طاقة هذا المتصفح لليوم. تتجدد طاقتك اليومية عند منتصف الليل بتوقيت فلسطين. يمكنك متابعة أول درسين في كل مادة دون استهلاك طاقة.',
           resources:await balance(accountStore.progress.readResources(account.id))});
         return;

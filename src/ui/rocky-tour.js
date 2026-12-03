@@ -25,7 +25,7 @@ const descriptions={
   'rated-subject':{message:'اختر مادة لتجد أسئلتك حسب تقييمك.',selectors:['.subject-card--rated'],gesture:'tap',gestureSelector:'.subject-card--rated [data-rated-subject]'},
   'rated-filter':{message:'اختر مستوى الصعوبة لمراجعة ما تحتاجه.',selectors:['.rated-question-toggle'],gesture:'tap',next:true},
   free:{message:'أول درسين في كل مادة مجانيان، بلا استهلاك طاقة.',selectors:['.subject-map'],next:true},
-  hearts:{message:'بقية الدروس برصيد يومي:',equation:{amount:'1',icon:'assets/icons/green_battery_icon_transparent.svg',label:'طاقة',unit:'سؤال'},selectors:['.app-stat--hearts'],next:true},
+  energy:{message:'لبقية الدروس رصيد طاقة يومي:',equation:{amount:'1',icon:'assets/icons/nav-energy.svg',label:'وحدة طاقة',unit:'سؤال'},selectors:['.app-stat--energy'],next:true},
   gems:{message:'للشرح بعد الدرسين المجانيين:',equation:{amount:'50',icon:'assets/icons/nav-gem.svg',label:'جوهرة',unit:'شرح',after:' ويبقى مفتوحًا لك.'},selectors:['.app-stat--gems'],next:true},
   companion:{message:'سأكون معك في دراستك، خطوة بخطوة.',centered:true,mood:'wave',next:true},
   goodbye:{message:'أراك لاحقًا!',centered:true,mood:'wave',next:true},
@@ -67,8 +67,8 @@ export function createRockyTour({service,storage,onHome,onComplete}) {
     else if(stage==='rewards')go('session-leave');
     else if(stage==='streak')go('rated-open');
     else if(stage==='rated-filter'){go('free');onHome();}
-    else if(stage==='free')go('hearts');
-    else if(stage==='hearts')go('gems');
+    else if(stage==='free')go('energy');
+    else if(stage==='energy')go('gems');
     else if(stage==='gems')go('companion');
     else if(stage==='companion')go('goodbye');
     else if(stage==='goodbye'){

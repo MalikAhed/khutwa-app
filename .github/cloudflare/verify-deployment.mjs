@@ -29,7 +29,7 @@ assert.deepEqual(Buffer.from(await appleIcon.arrayBuffer()), await readFile(path
 const catalog = await fetch(new URL('/content-manifest.json', base)).then(response => response.json());
 assert.deepEqual(catalog, JSON.parse(await readFile(path.join(root, 'content-manifest.json'), 'utf8')),
   'the deployed lesson catalog must match the tested build');
-for (const file of ['src/app/background-loading.js', 'src/styles/learner-dashboard.css', 'src/ui/student-dashboard.js', 'src/ui/student-dashboard-teachers.js', 'src/services/referral-attribution.js', 'src/styles/student-dashboard.css', 'src/services/server-data-reset.js']) {
+for (const file of ['src/app/background-loading.js', 'src/styles/learner-dashboard.css', 'src/ui/student-dashboard.js', 'src/ui/student-dashboard-teachers.js', 'src/services/referral-attribution.js', 'src/ui/referral-invitation.js', 'src/styles/student-dashboard.css', 'src/services/server-data-reset.js']) {
   const response = await fetch(new URL(`/${file}?v=${release.version}`, base));
   assert.equal(response.status, 200, file);
   assert.deepEqual(Buffer.from(await response.arrayBuffer()), await readFile(path.join(root, file)),
@@ -48,6 +48,17 @@ for (const route of ['/api/owner/students?filter=all&offset=0','/api/owner/stude
   assert.equal(response.status,401,`the account backend must protect ${route}`);
   assert.match(response.headers.get('content-type'),/application\/json/);
 }
+
+const registration = await fetchFunction(new URL('/api/auth/registration-status', base));
+assert.equal(registration.status, 200, 'the account backend supports shared-browser registration');
+assert.deepEqual(await registration.json(), { status:'available' });
+const confirmation = await fetchFunction(new URL('/api/referrals/confirm', base), {
+  method:'POST',
+  headers:{ 'Content-Type':'application/json' },
+  body:'{}',
+});
+assert.equal(confirmation.status, 401, 'the referral confirmation API requires a signed-in account');
+assert.match(confirmation.headers.get('content-type'), /application\/json/);
 
 const libraries = path.join(root, 'assets/browser-libraries');
 for (const relative of await readdir(libraries, { recursive:true })) {
