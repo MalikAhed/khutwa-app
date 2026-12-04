@@ -177,6 +177,9 @@ export function createSubjectLearningController({
     });
     document.title = `${subject.name} · ${appTitle}`;
     showContentView();
+    if (rating && nextOpener?.matches('[data-rated-subject]')) {
+      onboardingTour?.lessonEvent({ type:'rated-subject', target:elements.lessonContent.querySelector('.rated-question-toggle') });
+    }
     window.scrollTo({
       top: restoreMap ? mapScrollPosition : 0,
       behavior:"auto",
@@ -392,7 +395,9 @@ export function createSubjectLearningController({
               if (!operation.isCurrent() || ownerId !== productService.getLearnerProgressOwner()) throw new Error('The active learner changed.');
             } : undefined,
             questionFilterIds:rating ? getRatedSubjectQuestions(nextSubjectId,questionFeedback).filter(question => question.lessonId === nextLessonId && question.rating === rating).map(question => question.stepId) : undefined,
-            onLessonEvent:event => onboardingTour?.lessonEvent(event),
+            onLessonEvent:event => {
+              if (operation.isCurrent() && ownerId === productService.getLearnerProgressOwner()) onboardingTour?.lessonEvent(event);
+            },
             deferDailyStreak:outcome => operation.isCurrent() && ownerId === productService.getLearnerProgressOwner() && (onboardingTour?.deferStreak(outcome) || false),
             getQuestionExplanation:resourceStore ? step => {
               const key = sourceKey(step.id);
@@ -419,7 +424,6 @@ export function createSubjectLearningController({
               return {
                 subscribe:questionFeedback?.subscribe,
                 isHidden:() => hiddenInLesson(stepId) || questionFeedback?.isHidden(key) || false,
-                canHide:() => !onboardingTour?.protectQuestionHide(),
                 hide:(options) => questionFeedback?.hide(key,options),
                 getRating:() => questionFeedback?.getRating(key),
                 saveRating:(rating,options) => questionFeedback?.saveRating(key,rating,options),
@@ -429,10 +433,7 @@ export function createSubjectLearningController({
             getCompletionOutcome: outcome,
             subscribeRewards:resourceStore?.subscribe,
             onExitLesson: returnToRoadmap,
-            onFinishLesson: () => {
-              if (onboardingTour?.finishLesson()) return;
-              returnToRoadmap();
-            },
+            onFinishLesson: returnToRoadmap,
             reviewStepId,
             onReviewComplete: returnToRoadmap,
             beforeAnswer:async stepId => {

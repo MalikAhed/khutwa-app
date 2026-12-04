@@ -237,11 +237,7 @@ const questionFeedback = createQuestionFeedback({ service:productService, progre
   apiBase:remoteAccounts ? appConfig.apiBase?.replace(/\/auth$/, "") : null,
   storage:previewStorage || offlineStorage,
 });
-const rockyTour = ROCKY_TOUR_ENABLED ? createRockyTour({ service:productService,
-  storage:offlineStorage,
-  onHome:() => openLearnHome({ historyMode:"replace", startTour:true }),
-  onComplete:() => { pendingAccountRoute = null; },
-}) : null;
+const rockyTour = ROCKY_TOUR_ENABLED ? createRockyTour({ service:productService, storage:offlineStorage }) : null;
 const visitorFlowController = createVisitorFlow({
   container: elements.visitorFlowRoot,
   service: productService,
@@ -253,11 +249,10 @@ const visitorFlowController = createVisitorFlow({
     openLearnHome(options);
   },
   onAccountRegistered:() => rockyTour?.arm(),
-  onAccountCreated:rockyTour ? () => rockyTour.start() : undefined,
 });
 
-function openLearnHome({ historyMode = "push", startTour = false } = {}) {
-  if (pendingAccountRoute && !startTour && productService.getAccountType() !== "guest") {
+function openLearnHome({ historyMode = "push" } = {}) {
+  if (pendingAccountRoute && productService.getAccountType() !== "guest") {
     const route = pendingAccountRoute;
     pendingAccountRoute = null;
     writeRoute(route, "replace");

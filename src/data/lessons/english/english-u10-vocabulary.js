@@ -8,12 +8,17 @@ question: Choose the correct answer. The president is supported by a __________ 
 - [ ] option-1 | combine
 - [x] option-2 | combination
 explanation:
-بعد a نحتاج اسمًا مفردًا، لا الفعل combine. نحذف e من combine ونضيف ation لنشتق الاسم combination بمعنى مزيج أو مجموعة متنوعة؛ من هنا تأتي مجموعة المؤيدين من طبقات مختلفة.
+### المطلوب منك
 
-**المصدر:** صفحة 55 من الكتاب.
+اختر الإجابة الصحيحة. يحظى الرئيس بدعم ____ من الناس من جميع الطبقات الاجتماعية.
 
-**Answer:**
-The president is supported by a combination of people from all social classes.
+### كيف نحلّ؟
+
+لاحظ تركيب \`a ___ of people\`: موقع الفراغ هنا يحتاج إلى اسم. \`Combine\` فعل بمعنى «يجمع أو يمزج»، والاسم \`combination\` يعني «مزيجًا» أو «مجموعة متنوعة». تنوُّع الطبقات الاجتماعية في نهاية الجملة ينسجم مع هذا الاسم.
+
+### الإجابة
+
+The president is supported by a **combination** of people from all social classes.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -31,12 +36,17 @@ Most people tend to study language for a __________ of reasons. (combine)
 final-answer:
 Most people tend to study language for a **combination** of reasons.
 solution:
-a قبل الفراغ و of reasons بعده يطلبان اسمًا. combine فعل، ونحوّله إلى combination بحذف e وإضافة اللاحقة الاسمية ation؛ المعنى مزيج من الأسباب.
+### المطلوب منك
 
-**المصدر:** صفحة 55 من الكتاب.
+اكتب الصيغة الصحيحة من الكلمة بين القوسين. يميل معظم الناس إلى دراسة اللغة بسبب ____ من الأسباب. استخدم \`combine\`.
 
-**Answer:**
-Most people tend to study language for a combination of reasons.
+### كيف نحلّ؟
+
+تدل \`a\` قبل الفراغ و\`of reasons\` بعده على أننا نحتاج إلى اسم بمعنى «مجموعة أسباب». نحذف \`e\` الأخيرة من الفعل \`combine\` ونضيف \`-ation\` فنحصل على \`combination\`. تعلّم التعبير كاملًا: \`a combination of reasons\`.
+
+### الإجابة
+
+Most people tend to study language for a **combination** of reasons.
 
 :::`;
 

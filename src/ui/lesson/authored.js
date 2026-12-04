@@ -33,6 +33,7 @@ import { mountMathQuestionFilter } from "./math-question-filter.js";
 import { selectLessonDemo } from "../../domain/lesson-demo.js";
 import { mountQuestionFeedback } from "../question-feedback.js";
 import { mountQuestionExplanation } from "./question-explanation.js";
+import { mountEnglishReading, prepareEnglishQuestion } from "./english-reading.js";
 
 /** @param {import("../lesson-view.js").LessonOptions} [options] @returns {import("../../app/view-lifecycle.js").Cleanup} */
 export function renderAuthoredInteractiveLesson(
@@ -70,6 +71,7 @@ export function renderAuthoredInteractiveLesson(
     questionFilterIds,
   } = options;
   const shell = container.closest(".lesson-shell") || container;
+  const publishedSteps = authoredSteps;
   const demo = demoMode ? selectLessonDemo(authoredSteps, {
     firstMcq:shell.dataset.subject === "ict",
     preserveTypes:/^(?:adabi|outside-gaza)-/.test(shell.dataset.subject || ""),
@@ -95,6 +97,14 @@ export function renderAuthoredInteractiveLesson(
   };
   const stepIds = new Set(authoredSteps.map((step) => step.id));
   const unfilteredSteps = authoredSteps;
+  const englishQuestions = shell.dataset.subject === "english"
+    ? new Map(authoredSteps.filter(step => step.type !== "markdown").map(step => {
+      const sourceId = demo?.sources.get(step.id)?.stepId;
+      const source = sourceId && sourceId !== step.id ? publishedSteps.find(item => item.id === sourceId) : step;
+      return [step, prepareEnglishQuestion(step, source)];
+    }))
+    : null;
+  const readingPositions = new Map();
   let activeFilterIds;
   const isHidden = step => step.type !== "markdown" && questionFeedbackFor(step.id)?.isHidden?.();
   const hasHiddenQuestions = () => unfilteredSteps.some(isHidden);
@@ -678,9 +688,16 @@ export function renderAuthoredInteractiveLesson(
       destroyStep = () => stepController.abort();
       return;
     }
+    const { step:displayStep, reading } = englishQuestions?.get(step) || { step };
+    const mountPassage = signal => {
+      if (!reading) return;
+      const group = questionSteps.filter(item => englishQuestions.get(item)?.reading?.key === reading.key);
+      return mountEnglishReading(host, reading, { position:group.indexOf(step) + 1, total:group.length, scrollPositions:readingPositions, signal });
+    };
     if (step.type === "exam-question") {
       const examController = new AbortController();
-      const destroyExam = renderExamQuestion(host, step, { locale, onBack:goBack, selfCheck:!demoMode, beforeAnswer:() => beforeAnswer?.(step.id),
+      let revealPassageEvidence;
+      const destroyExam = renderExamQuestion(host, displayStep, { locale, inlineAnswer:Boolean(reading), onBack:goBack, selfCheck:!demoMode, beforeAnswer:() => beforeAnswer?.(step.id),
         registerSessionSave:save => { saveCurrentAssessment = save; },
         onAssess:({ correct }) => {
           void Promise.resolve(questionFeedbackFor(step.id)?.saveRating(correct ? "easy" : "hard", { automatic:true })).catch(() => {});
@@ -691,9 +708,13 @@ export function renderAuthoredInteractiveLesson(
         }, onContinue() {
           if (demoMode) void saveAnswer({ stepId:step.id, correct:null });
           return goNext();
-        }, onReveal:() => onLessonEvent?.({ type:"reveal",step }), onFlip:({revealed}) => onLessonEvent?.({type:"flip",step,revealed}) });
+        }, onReveal:() => {
+          revealPassageEvidence?.(displayStep.content.evidence);
+          onLessonEvent?.({ type:"reveal",step });
+        }, onFlip:({revealed}) => onLessonEvent?.({type:"flip",step,revealed}) });
+      revealPassageEvidence = mountPassage(examController.signal);
       mountQuestionFeedback({ host,shell,onReportOpen:() => onLessonEvent?.({type:"report"}),feedback:questionFeedbackFor(step.id),signal:examController.signal,locale,onHidden:() => hideCurrent(step) });
-      mountQuestionExplanation({host,step,onOpen:() => onLessonEvent?.({type:"explanation",step}),explanation:demoMode ? null : getQuestionExplanation?.(step),locale,signal:examController.signal});
+      mountQuestionExplanation({host,step:displayStep,onOpen:() => onLessonEvent?.({type:"explanation",step}),explanation:demoMode ? null : getQuestionExplanation?.(step),locale,signal:examController.signal});
       const back = host.querySelector("[data-template-back]");
       back.disabled = currentIndex === 0;
       back.hidden = currentIndex === 0;
@@ -704,7 +725,7 @@ export function renderAuthoredInteractiveLesson(
     }
     const questionController = new AbortController();
     const destroyQuestion = renderQuestion(host, {
-      definition: step,
+      definition: displayStep,
       beforeAnswer:() => beforeAnswer?.(step.id),
       onBack: goBack,
       onContinue: goNext,
@@ -717,8 +738,9 @@ export function renderAuthoredInteractiveLesson(
       },
       locale,
     });
+    mountPassage(questionController.signal);
     mountQuestionFeedback({ host,shell,onReportOpen:() => onLessonEvent?.({type:"report"}),feedback:questionFeedbackFor(step.id),signal:questionController.signal,locale,onHidden:() => hideCurrent(step) });
-    mountQuestionExplanation({host,step,onOpen:() => onLessonEvent?.({type:"explanation",step}),explanation:demoMode ? null : getQuestionExplanation?.(step),locale,signal:questionController.signal});
+    mountQuestionExplanation({host,step:displayStep,onOpen:() => onLessonEvent?.({type:"explanation",step}),explanation:demoMode ? null : getQuestionExplanation?.(step),locale,signal:questionController.signal});
     revealWhenReady(host.querySelector(".level-layout-task"), { signal:questionController.signal, animate:!instantEntry });
     destroyStep = () => { questionController.abort(); destroyQuestion(); };
     const stepBackButton = host.querySelector("[data-template-back]");

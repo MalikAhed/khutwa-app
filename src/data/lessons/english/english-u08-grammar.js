@@ -13,12 +13,17 @@ You should do a lot of market research before starting. (Everyone told me that)
 final-answer:
 Everyone told me that **I should do** a lot of market research before starting.
 solution:
-بعد told me that ننقل النصيحة في جملة كاملة، لا مصدر بـ to. المخاطب You يصبح I لأنني أنقل ما قيل لي، و should تبقى should.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+أعد صياغة النصيحة «عليك أن تجري كثيرًا من أبحاث السوق قبل البدء» مستخدمًا البداية \`Everyone told me that\`.
 
-**Answer:**
-Everyone told me that I should do a lot of market research before starting.
+### كيف نحلّ؟
+
+بعد \`that\` نكتب جملة فيها فاعل وفعل، مثل \`She told me that I should wait\`. المتحدث ينقل نصيحة قيلت له هو، فتتغير \`you\` إلى \`I\`. تبقى \`should\` كما هي عند النقل ويتبعها الفعل الأساسي \`do\`.
+
+### الإجابة
+
+Everyone told me that **I should do** a lot of market research before starting.
 
 :::
 
@@ -37,12 +42,17 @@ Don't go near the sea. (He warned him against)
 final-answer:
 He warned him **against going** near the sea.
 solution:
-warn someone against تعني يحذره من فعل شيء؛ بعد against، وهي حرف جر، نستخدم ing: go → going. معنى النهي Don't محفوظ في التحذير فلا نضيف not.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل التحذير «لا تقترب من البحر» مستخدمًا البداية \`He warned him against\`.
 
-**Answer:**
-He warned him against going near the sea.
+### كيف نحلّ؟
+
+في \`warn someone against doing something\` تحدد كلمة \`against\` الفعل الذي يريد المحذِّر من الشخص تجنّبه. يأتي الفعل بعد حرف الجر بصيغة \`-ing\`، فيُصبح \`go\` هنا \`going\`. عبارة \`warned him against\` تحمل معنى النهي الوارد في \`Don't\`.
+
+### الإجابة
+
+He warned him **against going** near the sea.
 
 :::
 
@@ -59,13 +69,17 @@ Don't spend your money buying expensive clothes. (he warned me against)
 final-answer:
 He warned me **against spending** my money buying expensive clothes.
 solution:
-لنقل التحذير نستعمل \`warn + الشخص + against + فعل بصيغة ing\`؛ لأن against حرف جر.
-بعد warned me against نضع spending بدل spend. your تصبح my لأن الناقل هو المخاطب me؛ والتحذير نفسه يحمل معنى الامتناع فلا نكرر النفي.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل التحذير «لا تنفق مالك على شراء ملابس غالية» مستخدمًا \`he warned me against\`.
 
-**Answer:**
-He warned me against spending my money buying expensive clothes.
+### كيف نحلّ؟
+
+نفصل بين الشخص الذي تلقّى التحذير والفعل الذي حُذّر منه. الشخص هنا \`me\`، والفعل هو \`spend\`، فنكتبه \`spending\` بعد حرف الجر \`against\`. وفي الكلام المنقول أقول \`my money\` لأن المال مالي أنا، بينما قال لي المتحدث \`your money\`.
+
+### الإجابة
+
+He warned me **against spending** my money buying expensive clothes.
 
 :::
 
@@ -82,13 +96,17 @@ It's not a good idea to wait too long before deciding. (he warned me against)
 final-answer:
 He warned me **against waiting** too long before deciding.
 solution:
-لنقل التحذير نستعمل \`warn + الشخص + against + فعل بصيغة ing\`؛ لأن against حرف جر.
-الانتظار الطويل هو الفعل غير المستحسن. نحول wait إلى waiting بعد against، ونبقي before deciding لأن before حرف جر يتبعه ing.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل معنى «من غير المستحسن أن تنتظر طويلًا قبل اتخاذ القرار» مستخدمًا \`he warned me against\`.
 
-**Answer:**
-He warned me against waiting too long before deciding.
+### كيف نحلّ؟
+
+عبارة \`It's not a good idea\` تدل على أن الفعل المذكور بعدها شيء ينبغي تجنّبه. الفعل المقصود هنا هو \`wait\`، فنحوّله إلى \`waiting\` بعد \`against\`. ونبقي \`before deciding\` لبيان أن الانتظار الطويل يسبق اتخاذ القرار.
+
+### الإجابة
+
+He warned me **against waiting** too long before deciding.
 
 :::
 
@@ -105,12 +123,17 @@ You’d better revise the material before the exam. (the teacher advised his stu
 final-answer:
 The teacher advised his students **to revise** the material before the exam.
 solution:
-You’d better صيغة نصح، و’d اختصار **had** في هذه العبارة. لنقل النصيحة نستخدم **advised + الشخص الذي تلقّى النصيحة + to + الفعل بصيغته الأساسية**. الشخص هنا **his students**، والفعل **revise**، فنكتب **advised his students to revise** ونحتفظ بالظرف **before the exam**.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل نصيحة «من الأفضل أن تراجع المادة قبل الامتحان» وابدأ بـ \`the teacher advised his students\`.
 
-**Answer:**
-The teacher advised his students to revise the material before the exam.
+### كيف نحلّ؟
+
+عبارة \`You’d better\` تعني «من الأفضل لك أن»، و\`’d\` هنا اختصار \`had\`. عند نقل نصيحة مثبتة نستعمل \`advise + الشخص + to + الفعل الأساسي\`. الطلاب هم من تلقّوا النصيحة، والمطلوب منهم المراجعة، فتأتي \`to revise\` بعد \`his students\`.
+
+### الإجابة
+
+The teacher advised his students **to revise** the material before the exam.
 
 :::
 
@@ -127,12 +150,17 @@ Don’t accept the first offer you get. (His father advised him)
 final-answer:
 His father advised him **not to accept** the first offer he got.
 solution:
-لنقل النهي نستخدم advised + him + not to + accept. المخاطب you يصبح he، وفي النقل الماضي يرجع get إلى got. وتصح أيضًا advised him against accepting.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل نصيحة «لا تقبل أول عرض تحصل عليه» مستخدمًا \`His father advised him\`.
 
-**Answer:**
-His father advised him not to accept the first offer he got.
+### كيف نحلّ؟
+
+عند نقل نصيحة تبدأ بـ \`Don’t\` نستعمل \`advised + الشخص + not to + الفعل الأساسي\`، لذلك نضع \`not to\` قبل \`accept\`. في الجزء \`you get\` كان الأب يخاطب ابنه مباشرة، وعند الحديث عن الابن نقول \`he got\` ليناسب سياق النقل في الماضي.
+
+### الإجابة
+
+His father advised him **not to accept** the first offer he got.
 
 :::
 
@@ -151,13 +179,17 @@ Rewrite the sentences keeping the same meaning.
 final-answer:
 The doctor warned us **against eating** so much junk food.
 solution:
-لنقل التحذير نستعمل \`warn + الشخص + against + فعل بصيغة ing\`؛ لأن against حرف جر.
-بعد warned us against نستخدم eating. نحتفظ بـ so much من الأصل.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل تحذير الطبيب «لا تأكلوا كل هذه الكمية من الطعام غير الصحي» مستخدمًا \`The doctor warned us against\`.
 
-**Answer:**
-The doctor warned us against eating so much junk food.
+### كيف نحلّ؟
+
+نُبقي \`us\` لتوضيح أن التحذير موجّه إلينا، ثم نضع الفعل بعد \`against\` بصيغة \`-ing\`، أي \`eating\`. وتبقى \`so much\` لأن التحذير يتعلّق بكثرة الأكل من هذا النوع من الطعام.
+
+### الإجابة
+
+The doctor warned us **against eating** so much junk food.
 
 :::
 
@@ -176,12 +208,17 @@ You should stop for a rest when you feel exhausted. (the trainer/advised)
 final-answer:
 The trainer advised him **to stop** for a rest when he felt exhausted.
 solution:
-نستخدم \`advised + المفعول + to stop\`؛ ونغير you إلى he و feel إلى felt عند النقل في الماضي. يُستخدم he إذا كان المخاطب ذكرًا مفردًا؛ إذا اختلف المخاطب جاز me أو us أو her مع الضمير المناسب.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل نصيحة «ينبغي أن تتوقف قليلًا لترتاح عندما تشعر بإرهاق شديد» مستخدمًا \`the trainer\` و\`advised\`.
 
-**Answer:**
-The trainer advised him to stop for a rest when he felt exhausted.
+### كيف نحلّ؟
+
+بعد \`advised\` نذكر الشخص الذي تلقّى النصيحة، ثم نكتب \`to\` والفعل الأساسي. يبدأ المطلوب بـ \`stop\`، لذا نكتب \`to stop\` ونحتفظ بسبب التوقف \`for a rest\`. في الإجابة النموذجية المخاطَب شخص واحد مذكّر، لذلك يُستعمل \`him\` ثم \`he felt\` لنقل \`you feel\` ضمن الكلام في الماضي.
+
+### الإجابة
+
+The trainer advised him **to stop** for a rest when he felt exhausted.
 
 :::
 
@@ -199,13 +236,17 @@ My father warned me against ..............
 final-answer:
 My father warned me **against treating** people unkindly.
 solution:
-لنقل التحذير نستعمل \`warn + الشخص + against + فعل بصيغة ing\`؛ لأن against حرف جر.
-النهي عن الإساءة يتحول إلى warned me against + treating؛ treat فعل مجرد يصبح treating بعد حرف الجر against، ولا نضيف not ثانية.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+أعد صياغة «لا تعامل الناس بقسوة» وأكمل الجملة التي تبدأ بـ \`My father warned me against\`.
 
-**Answer:**
-My father warned me against treating people unkindly.
+### كيف نحلّ؟
+
+كلمة \`unkindly\` تصف طريقة المعاملة، أي «من غير لطف». لمعرفة ما يأتي بعد \`against\`، اسأل نفسك عن الفعل الذي حذّر منه الأب. إنه \`treat\`، ونضيف إليه \`-ing\` بعد حرف الجر، ثم نكمل بوصف طريقة المعاملة كما في الجملة الأصلية.
+
+### الإجابة
+
+My father warned me **against treating** people unkindly.
 
 :::
 
@@ -223,13 +264,17 @@ My mother warned me against ..............
 final-answer:
 My mother warned me **against wasting** my time playing football.
 solution:
-لنقل التحذير نستعمل \`warn + الشخص + against + فعل بصيغة ing\`؛ لأن against حرف جر.
-التحذير يحمل معنى shouldn't. بعد against نستخدم wasting، و your time تصبح my time لأن النصيحة موجهة إلى me.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+أكمل \`My mother warned me against\` بحيث تعطي معنى «لا ينبغي أن تضيّع وقتك في لعب كرة القدم».
 
-**Answer:**
-My mother warned me against wasting my time playing football.
+### كيف نحلّ؟
+
+يبيّن \`shouldn't\` أن المقصود تجنّب فعل. في تركيب \`warned me against\` نذكر ذلك الفعل بصيغة \`-ing\`، فنحذف حرف \`e\` من \`waste\` ونكتب \`wasting\`. وعندما أنقل نصيحة أمي، أقول \`my time\` لأن الحديث عن وقتي أنا.
+
+### الإجابة
+
+My mother warned me **against wasting** my time playing football.
 
 :::
 
@@ -247,12 +292,17 @@ Samir advised me ..............
 final-answer:
 Samir advised me **to apply** for this scholarship.
 solution:
-You'd better نصيحة مثبتة؛ نستبدلها بتركيب advised me to apply. apply تبقى مجردة بعد to.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+أكمل \`Samir advised me\` لنقل نصيحة «من الأفضل أن تتقدم لهذه المنحة الدراسية».
 
-**Answer:**
-Samir advised me to apply for this scholarship.
+### كيف نحلّ؟
+
+عبارة \`You'd better\` تشجّع المخاطَب على فعل شيء. لنقل ذلك بعد \`advised me\`، نضع \`to\` قبل الفعل الأساسي \`apply\`. واحتفظ بحرف الجر \`for\`، لأن \`apply for a scholarship\` تعني التقدّم للحصول على منحة.
+
+### الإجابة
+
+Samir advised me **to apply** for this scholarship.
 
 :::
 
@@ -270,13 +320,17 @@ Our teacher advised us ..............
 final-answer:
 Our teacher advised us **to use** a dictionary for correct pronunciation.
 solution:
-لنقل النصيحة المثبتة نستعمل \`advise + الشخص + to + الفعل الأساسي\`.
-المنصوحون us، ولذلك نضعهم بعد advised ثم to use؛ هذا ينقل نصيحة استخدام القاموس.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+أكمل \`Our teacher advised us\` لنقل نصيحة «من الأفضل أن تستخدموا قاموسًا لمعرفة النطق الصحيح».
 
-**Answer:**
-Our teacher advised us to use a dictionary for correct pronunciation.
+### كيف نحلّ؟
+
+كلمة \`us\` في البداية المعطاة تعني «نا» وتوضح أن المعلم قدّم النصيحة لنا. يتبع الشخص في تركيب النصيحة المثبتة \`to + فعل أساسي\`، فتصبح التوصية باستخدام القاموس \`to use a dictionary\`. وجزء \`for correct pronunciation\` يوضّح الغرض من استعمال القاموس.
+
+### الإجابة
+
+Our teacher advised us **to use** a dictionary for correct pronunciation.
 
 :::
 
@@ -298,12 +352,17 @@ My teacher advised me that ..............
 final-answer:
 My teacher advised me that **it was a good idea** to respect my parents' opinions.
 solution:
-وجود that يطلب جملة كاملة. في النقل بعد advised الماضي تتحول is إلى was، و your إلى my لأن الكلام موجه إليّ؛ ويبقى to respect جزءًا من good idea.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+أكمل \`My teacher advised me that\` بحيث تنقل المعنى «من الجيد أن تحترم آراء والديك».
 
-**Answer:**
-My teacher advised me that it was a good idea to respect my parents' opinions.
+### كيف نحلّ؟
+
+بعد \`that\` نحتاج إلى جملة كاملة، فنبقي \`it\` في أولها ونحوّل \`is\` إلى \`was\` عند النقل في الماضي. كان المعلم يخاطبني في جملة \`your parents' opinions\`، لذلك أقول عند النقل \`my parents' opinions\`. ويبقى \`to respect\` لأنه يحدد الفعل الذي تستحسنه النصيحة.
+
+### الإجابة
+
+My teacher advised me that **it was a good idea** to respect my parents' opinions.
 
 :::
 
@@ -321,12 +380,17 @@ My father warned me against ..............
 final-answer:
 My father warned me **against borrowing** others' properties.
 solution:
-You'd better not تنصح بالامتناع. نستعمل warned me against borrowing؛ بعد against يأتي ing، ولا نضع not لأن المعنى السلبي موجود في التحذير.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل معنى «من الأفضل ألّا تستعير ممتلكات الآخرين» وأكمل \`My father warned me against\`.
 
-**Answer:**
-My father warned me against borrowing others' properties.
+### كيف نحلّ؟
+
+عبارة \`You'd better not\` تنصح بتجنّب فعل، وهنا الفعل هو الاستعارة. عند نقلها بصيغة \`warned me against\` تأتي صيغة \`-ing\` بعد حرف الجر، فيصبح \`borrow\` مثل \`borrowing\`. ويعبر التحذير نفسه عن معنى الامتناع.
+
+### الإجابة
+
+My father warned me **against borrowing** others' properties.
 
 :::
 
@@ -344,12 +408,17 @@ The teacher told me that ..............
 final-answer:
 The teacher told me that **it wasn't a good idea** to depend on others.
 solution:
-بعد told me that ننقل الحكم في جملة؛ is not تصبح was not عند الرجوع زمنًا إلى الماضي، مع الاحتفاظ بالنفي وبـ to depend.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+أكمل \`The teacher told me that\` لنقل قول المعلم «ليس من الجيد الاعتماد على الآخرين».
 
-**Answer:**
-The teacher told me that it wasn't a good idea to depend on others.
+### كيف نحلّ؟
+
+اختصار \`It's not\` هنا يعني \`It is not\`. بعد \`told me that\` ننقلها بجملة كاملة ونحوّل \`is not\` إلى \`wasn't\` في نموذج الكلام المنقول في الماضي. وتظل عبارة \`to depend on others\` توضّح الفعل الذي علّق عليه المعلم.
+
+### الإجابة
+
+The teacher told me that **it wasn't a good idea** to depend on others.
 
 :::
 
@@ -370,12 +439,17 @@ Stay inside to avoid catching COVID19. (He advised me)
 final-answer:
 He advised me **to stay** inside to avoid catching COVID19.
 solution:
-الأمر الإيجابي Stay ينقل بصيغة advised me to stay. to avoid تبين الغرض، وبعد avoid نستعمل catching لأنها تأتي مع ing.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل النصيحة «ابقَ في الداخل لتتجنّب الإصابة بكوفيد-19» مستخدمًا \`He advised me\`.
 
-**Answer:**
-He advised me to stay inside to avoid catching COVID19.
+### كيف نحلّ؟
+
+نحوّل فعل الطلب \`Stay\` إلى \`to stay\` بعد \`advised me\` لأن النصيحة تحث على البقاء. أما \`to avoid\` فيشرح سبب البقاء في الداخل. وبعد \`avoid\` عندما يأتي فعل، نستخدم صيغة \`-ing\` كما في \`avoid catching\`.
+
+### الإجابة
+
+He advised me **to stay** inside to avoid catching COVID19.
 
 :::
 
@@ -394,13 +468,17 @@ Don't waste your time chatting and texting. (My mother warned me against)
 final-answer:
 My mother warned me **against wasting** my time chatting and texting.
 solution:
-لنقل التحذير نستعمل \`warn + الشخص + against + فعل بصيغة ing\`؛ لأن against حرف جر.
-بعد against نحول waste إلى wasting بحذف e ثم إضافة ing. your تتحول إلى my؛ chatting و texting تصفان طريقة إضاعة الوقت وتبقيان.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل التحذير «لا تضيّع وقتك في الدردشة وإرسال الرسائل» مستخدمًا \`My mother warned me against\`.
 
-**Answer:**
-My mother warned me against wasting my time chatting and texting.
+### كيف نحلّ؟
+
+الفعل الذي نعيد صياغته هنا هو \`waste\`، أي «يضيّع». بعد \`against\` نحذف حرف \`e\` الأخير منه ونضيف \`-ing\` لنحصل على \`wasting\`. وعند النقل تصبح \`your time\` هي \`my time\`، وتبقى \`chatting and texting\` لتبيّن كيف يُضيَّع الوقت.
+
+### الإجابة
+
+My mother warned me **against wasting** my time chatting and texting.
 
 :::
 
@@ -417,12 +495,17 @@ It’s not a good idea to wait too long before making up your mind. (My parents 
 final-answer:
 My parents warned me that **it was not a good idea** to wait too long before making up my mind.
 solution:
-that تتبعها جملة كاملة. It's not تصبح it was not في النقل الماضي، و your mind تصبح my mind لأن التحذير موجه إلى me.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل معنى «ليس من الجيد أن تنتظر طويلًا قبل أن تحسم قرارك» مستخدمًا \`My parents warned me that\`.
 
-**Answer:**
-My parents warned me that it was not a good idea to wait too long before making up my mind.
+### كيف نحلّ؟
+
+وجود \`that\` يعني أن التكملة جملة بفاعل وفعل. نبدأ بـ \`it\` ونغيّر \`is not\` إلى \`was not\` في صيغة النقل في الماضي. والعبارة \`make up your mind\` تعني «تحسم قرارك»، فأقول \`making up my mind\` لأن والديّ كانا يخاطبانني.
+
+### الإجابة
+
+My parents warned me that **it was not a good idea** to wait too long before making up my mind.
 
 :::
 
@@ -439,13 +522,17 @@ Rewrite the sentences keeping the same meaning.
 final-answer:
 The teacher warned the students **against talking** when others were talking.
 solution:
-لنقل التحذير نستعمل \`warn + الشخص + against + فعل بصيغة ing\`؛ لأن against حرف جر.
-بعد warned the students against يأتي talking بدل talk. وفي النقل إلى الماضي تتغير are talking إلى were talking؛ التحذير يغني عن Don't.
+### المطلوب منك
 
-**المصدر:** صفحة 45 من الكتاب.
+انقل تحذير المعلم «لا تتكلموا عندما يتكلم الآخرون» مستخدمًا \`The teacher warned the students against\`.
 
-**Answer:**
-The teacher warned the students against talking when others were talking.
+### كيف نحلّ؟
+
+حدّد الفعل الذي طلب المعلم من الطلاب تجنّبه، وهو \`talk\`. نكتب \`talking\` بعد \`against\`، ثم ننقل الجزء الذي يوضح متى يسري التحذير. في الإجابة يتحول \`others are talking\` إلى \`others were talking\` مع بقاء \`talking\` في صيغة الاستمرار.
+
+### الإجابة
+
+The teacher warned the students **against talking** when others were talking.
 
 :::
 
@@ -464,13 +551,17 @@ Jamal took his car to the mechanic and paid him to repair it. (causative structu
 final-answer:
 Jamal took his car to the mechanic and paid to **have it repaired**.
 solution:
-التركيب السببي \`have + الشيء + التصريف الثالث\` يصف خدمة ينفذها غير صاحب الشيء.
+### المطلوب منك
 
-نحافظ على paid لأن الأصل يذكر الدفع. بعد paid to نستخدم have مجردة، ثم it للسيارة، ثم repaired. ولا نحول الدفع وحده إلى ادعاء أن الإصلاح اكتمل بالفعل.
+أعد كتابة الجملة بالتركيب السببي جملة «أخذ جمال سيارته إلى الميكانيكي ودفع له ليصلحها».
 
-**الإجابة:** Jamal took his car to the mechanic and paid to have it repaired.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 46 من الكتاب.
+نستخدم \`have + الشيء + التصريف الثالث للفعل\` عندما نرتب خدمة يؤدّيها شخص آخر. المقصود بـ \`it\` سيارة جمال، والتصريف الثالث من \`repair\` هو \`repaired\`. ونحتفظ بـ \`paid to\` لأن الجملة تتحدث عن دفع المال مقابل خدمة إصلاح السيارة.
+
+### الإجابة
+
+Jamal took his car to the mechanic and paid to **have it repaired**.
 
 :::
 
@@ -487,12 +578,17 @@ We had better ask someone to check the accounts every month. (causative structur
 final-answer:
 We had better **get the accounts checked** every month.
 solution:
-عندما نطلب فحص الحسابات من غيرنا نستخدم get + accounts + checked، أي التصريف الثالث من check. بعد had better يأتي الفعل مجردًا: get أو have، ولا نكتب got.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+أعد صياغة «من الأفضل أن نطلب من شخص أن يراجع الحسابات كل شهر» باستخدام التركيب السببي.
 
-**Answer:**
-We had better get the accounts checked every month.
+### كيف نحلّ؟
+
+في تركيب \`get + الشيء + التصريف الثالث\` يكون الشيء المذكور هو الذي تُجرى عليه الخدمة. نضع \`the accounts\` بعد \`get\` لأنها ما سيُراجَع، و\`checked\` بعدها للدلالة على المراجعة. تأتي \`get\` بصيغتها الأساسية بعد \`had better\`، وتبقى \`every month\` لتحديد التكرار.
+
+### الإجابة
+
+We had better **get the accounts checked** every month.
 
 :::
 
@@ -509,15 +605,17 @@ He took his washing machine to the electrician and asked him to fix it. (causati
 final-answer:
 He took his washing machine to the electrician and asked to **have it fixed**.
 solution:
-التركيب السببي \`have/get + الشيء + التصريف الثالث\` يبين أن شخصاً آخر ينفذ العمل.
+### المطلوب منك
 
-الأصل يقول إنه طلب الإصلاح، ولا يؤكد أن الإصلاح انتهى. لذلك نبقي asked، ثم نضيف \`to have + الشيء + التصريف الثالث\` للخدمة المطلوبة.
+أعد كتابة الجملة بالتركيب السببي جملة «أخذ غسّالته إلى الكهربائي وطلب منه أن يصلحها».
 
-it يعود على الغسالة، و fix يصبح fixed.
+### كيف نحلّ؟
 
-**الإجابة:** He took his washing machine to the electrician and asked to have it fixed.
+نحتفظ بـ \`asked\` لأنه طلب خدمة، ثم نستعمل \`to have + الشيء + التصريف الثالث\` لنسمّي الخدمة. يعود \`it\` على الغسالة المذكورة، و\`fixed\` هو التصريف الثالث من \`fix\`. يفيد التركيب هنا أنه طلب إصلاح الغسالة عند الكهربائي.
 
-**المصدر:** صفحة 46 من الكتاب.
+### الإجابة
+
+He took his washing machine to the electrician and asked to **have it fixed**.
 
 :::
 
@@ -537,12 +635,17 @@ Don't forget to **arrange for a professional to clean the jacket** before the we
 final-answer:
 Don't forget to **get the jacket cleaned** before the wedding.
 solution:
-لترتيب تنظيف السترة لدى شخص آخر نضع get + the jacket + cleaned. بعد forget to نحتاج get المجردة؛ cleaned تصريف ثالث يبين العمل الواقع على السترة.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+أعد صياغة الجزء المحدد بالتركيب السببي. لا تنسَ أن ترتّب مع شخص مختص لتنظيف السترة قبل حفل الزفاف.
 
-**Answer:**
-Don't forget to get the jacket cleaned before the wedding.
+### كيف نحلّ؟
+
+عندما تكون هناك خدمة يقوم بها مختص، يمكن التعبير عنها بصيغة \`get + الشيء + التصريف الثالث\`. السترة هي التي ستُنظَّف، لذلك نضع \`the jacket\` بين \`get\` و\`cleaned\`. جزء \`Don't forget to\` يبقى لأنه طلب تذكُّر ترتيب الخدمة، و\`before the wedding\` يوضح الموعد.
+
+### الإجابة
+
+Don't forget to **get the jacket cleaned** before the wedding.
 
 :::
 
@@ -560,12 +663,17 @@ She took her bracelet to the jeweler’s so that **he could mend it**.
 final-answer:
 She took her bracelet to the jeweler’s so that she could **have it mended**.
 solution:
-في السببي تصبح هي من ترتب الخدمة، لا الصائغ الذي ينفذها؛ لذلك he يصبح she. بعد could نضع have مجردة، ثم it للسوار، ثم mended التصريف الثالث من mend.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+أعد صياغة الجزء المحدد بالتركيب السببي جملة «أخذت سوارها إلى محل الصائغ ليتمكن الصائغ من إصلاحه».
 
-**Answer:**
-She took her bracelet to the jeweler’s so that she could have it mended.
+### كيف نحلّ؟
+
+في الصياغة السببية نذكر من يرتّب الخدمة، وهي صاحبة السوار، لذلك تصبح بداية الغرض \`so that she could\`. بعد \`could\` يأتي الفعل الأساسي \`have\`، ثم \`it\` للسوار و\`mended\`، وهو التصريف الثالث للفعل \`mend\` بمعنى «يصلح».
+
+### الإجابة
+
+She took her bracelet to the jeweler’s so that she could **have it mended**.
 
 :::
 
@@ -583,12 +691,17 @@ She'd better **ask the jeweler to repair her necklace**.
 final-answer:
 She'd better **have her necklace repaired** by the jeweler.
 solution:
-She'd better = She had better، ويتبعها have مجردة. نضع القلادة مفعولًا ثم repaired؛ by the jeweler تحفظ هوية من يصلحها. get صحيحة بدل have أيضًا.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+أعد صياغة الجزء المحدد بالتركيب السببي. من الأفضل أن تطلب من الصائغ إصلاح قلادتها.
 
-**Answer:**
-She'd better have her necklace repaired by the jeweler.
+### كيف نحلّ؟
+
+اختصار \`She'd better\` يعني \`She had better\` ويليه الفعل بصيغته الأساسية. لنقل طلب خدمة الإصلاح نضع \`have\`، ثم الشيء المطلوب إصلاحه \`her necklace\`، ثم التصريف الثالث \`repaired\`. وتوضح \`by the jeweler\` من يقوم بالعمل.
+
+### الإجابة
+
+She'd better **have her necklace repaired** by the jeweler.
 
 :::
 
@@ -606,15 +719,17 @@ Huda didn't make the curtains herself so she **asked someone to make them**.
 final-answer:
 Huda didn't make the curtains herself, so she asked to **have them made**.
 solution:
-التركيب السببي \`have/get + الشيء + التصريف الثالث\` يبين أن شخصاً آخر ينفذ العمل.
+### المطلوب منك
 
-نبقي asked لأن الأصل يذكر طلب صنع الستائر. وبعده to have ثم them للستائر ثم made، وهو التصريف الثالث من make.
+أعد صياغة الجزء المحدد بالتركيب السببي. لم تصنع هدى الستائر بنفسها، فطلبت من شخص أن يصنعها.
 
-هكذا نستخدم التركيب السببي للخدمة المطلوبة دون الجزم بموعد اكتمالها.
+### كيف نحلّ؟
 
-**الإجابة:** Huda didn't make the curtains herself, so she asked to have them made.
+بعد \`asked to\` نستخدم \`have + الشيء + التصريف الثالث\` للتعبير عن الخدمة التي طلبتها هدى. نضع \`them\` لأن \`curtains\` جمع، ونستعمل \`made\` لأن تصاريف \`make\` هي \`make, made, made\`.
 
-**المصدر:** صفحة 46 من الكتاب.
+### الإجابة
+
+Huda didn't make the curtains herself, so she asked to **have them made**.
 
 :::
 
@@ -634,15 +749,17 @@ Kamal has just **asked someone to repair the central heating** in his house.
 final-answer:
 Kamal has just asked to **have the central heating repaired** in his house.
 solution:
-has just asked تعني أن طلب الإصلاح صدر للتو، لا أن الإصلاح اكتمل. نحافظ عليها لهذا السبب.
+### المطلوب منك
 
-الخدمة المطلوبة تصاغ to have + the central heating + repaired؛ الشيء يتلقى الإصلاح من شخص آخر.
+أعد صياغة الجزء المحدد بالتركيب السببي. طلب كمال للتو من شخص أن يصلح التدفئة المركزية في بيته.
 
-has just had the heating repaired كانت ستفيد اكتمال الإصلاح، وهو أمر لم يذكره الأصل.
+### كيف نحلّ؟
 
-**الإجابة:** Kamal has just asked to have the central heating repaired in his house.
+تخبرنا \`has just asked\` بأن طلب الخدمة حدث قبل وقت قصير، فنُبقيها في مكانها. وبعدها نذكر الخدمة بصيغة \`to have + الشيء + التصريف الثالث\`. الشيء هو \`the central heating\`، والعمل المطلوب هو الإصلاح، فنستعمل \`repaired\`.
 
-**المصدر:** صفحة 46 من الكتاب.
+### الإجابة
+
+Kamal has just asked to **have the central heating repaired** in his house.
 
 :::
 
@@ -660,15 +777,17 @@ Ahmed took his motorbike to the mechanic and **paid him to mend it**.
 final-answer:
 Ahmed took his motorbike to the mechanic and paid to **have it mended**.
 solution:
-التركيب السببي \`have/get + الشيء + التصريف الثالث\` يبين أن شخصاً آخر ينفذ العمل.
+### المطلوب منك
 
-نحافظ على paid لأن الأصل يذكر دفع أجرة الإصلاح. بعد to نستخدم have، ثم it للدراجة، ثم mended التصريف الثالث من mend.
+أعد صياغة الجزء المحدد بالتركيب السببي جملة «أخذ أحمد درّاجته النارية إلى الميكانيكي ودفع له ليصلحها».
 
-هذا يحدد الخدمة التي دُفع ثمنها دون إضافة حكم على وقت اكتمال الإصلاح.
+### كيف نحلّ؟
 
-**الإجابة:** Ahmed took his motorbike to the mechanic and paid to have it mended.
+تخبرنا \`paid\` أن أحمد دفع مقابل الخدمة، وبعدها نستخدم \`to have\` لنذكر الخدمة التي دفع ثمنها. يحل \`it\` محل \`his motorbike\`، ثم يأتي \`mended\` وهو التصريف الثالث من \`mend\`. بهذا الترتيب نفهم أن الميكانيكي هو من سيقوم بالإصلاح.
 
-**المصدر:** صفحة 46 من الكتاب.
+### الإجابة
+
+Ahmed took his motorbike to the mechanic and paid to **have it mended**.
 
 :::
 
@@ -692,17 +811,17 @@ Salma can’t make a wedding dress, so she **asks a designer in Paris to make it
 final-answer:
 Salma can’t make a wedding dress, so she asks to **have it made** for her by a designer in Paris.
 solution:
-التركيب السببي \`have/get + الشيء + التصريف الثالث\` يبين أن شخصاً آخر ينفذ العمل.
+### المطلوب منك
 
-الأصل يذكر طلب سلمى من المصمم، لذلك نبقي asks في المضارع.
+أعد صياغة الجزء المحدد بالتركيب السببي. لا تستطيع سلمى صنع فستان زفاف، لذلك تطلب من مصمم في باريس أن يصنعه لها.
 
-بعد to نضع have ثم it للثوب ثم made، التصريف الثالث من make.
+### كيف نحلّ؟
 
-نحتفظ بالمستفيد for her وبالمنفذ by a designer in Paris؛ وضع for her قبل عبارة المنفذ يجعل ترتيب الجملة أوضح.
+تأتي \`asks\` في المضارع في الجملة الأصلية، فنحتفظ بها ونتبعها بـ \`to have it made\` للتعبير عن الخدمة المطلوبة. يعود \`it\` على فستان الزفاف، و\`made\` هو التصريف الثالث من \`make\`. توضح \`for her\` لمن يُصنع الفستان، وتوضح \`by a designer in Paris\` من يصنعه.
 
-**الإجابة:** Salma can’t make a wedding dress, so she asks to have it made for her by a designer in Paris.
+### الإجابة
 
-**المصدر:** صفحة 46 من الكتاب.
+Salma can’t make a wedding dress, so she asks to **have it made** for her by a designer in Paris.
 
 :::
 
@@ -720,15 +839,17 @@ He didn’t fix his car himself; he **asked someone at the garage to fix it**.
 final-answer:
 He didn’t fix his car himself; he asked to **have it fixed** by someone at the garage.
 solution:
-التركيب السببي \`have/get + الشيء + التصريف الثالث\` يبين أن شخصاً آخر ينفذ العمل.
+### المطلوب منك
 
-نبقي asked لأن الجملة تثبت طلب خدمة الإصلاح، ولا تحدد اكتمالها.
+أعد صياغة الجزء المحدد بالتركيب السببي. لم يصلح سيارته بنفسه، بل طلب من شخص في ورشة السيارات أن يصلحها.
 
-بعد asked to نستخدم have ثم it للسيارة ثم fixed. و by someone at the garage تحفظ من طُلب منه العمل.
+### كيف نحلّ؟
 
-**الإجابة:** He didn’t fix his car himself; he asked to have it fixed by someone at the garage.
+يحدّد \`asked\` أن صاحب السيارة طلب الإصلاح. للتعبير عن هذا الطلب نقول \`asked to have\`، ثم نضع \`it\` للسيارة و\`fixed\` للعمل المطلوب. ويمكن ذكر من سيقوم بالإصلاح بعد \`by\`، كما في \`by someone at the garage\`.
 
-**المصدر:** صفحة 46 من الكتاب.
+### الإجابة
+
+He didn’t fix his car himself; he asked to **have it fixed** by someone at the garage.
 
 :::
 
@@ -746,12 +867,17 @@ I have an idea for a product, but I’m not sure how to **arrange for someone to
 final-answer:
 I have an idea for a product, but I’m not sure how to **have it made**.
 solution:
-arrange for someone تعني ترتيب قيام غيره بالعمل. بعد how to نستخدم have مجردة، ثم it للمنتج ثم made، التصريف الثالث من make.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+أعد صياغة الجزء المحدد بالتركيب السببي. لدي فكرة لمنتج، لكنني لا أعرف تمامًا كيف أرتّب مع شخص ليصنعه.
 
-**Answer:**
-I have an idea for a product, but I’m not sure how to have it made.
+### كيف نحلّ؟
+
+تأتي \`how to\` عندما نتحدث عن الطريقة التي نفعل بها شيئًا، مثل \`how to start\`. هنا الطريقة المطلوبة هي ترتيب صنع المنتج لدى شخص آخر، فنستخدم \`have + الشيء + التصريف الثالث\`. لذلك نضع \`it\` للمنتج، ثم \`made\` من الفعل \`make\`.
+
+### الإجابة
+
+I have an idea for a product, but I’m not sure how to **have it made**.
 
 :::
 
@@ -769,12 +895,17 @@ If you want to wear earrings, you should **ask a professional to pierce your ear
 final-answer:
 If you want to wear earrings, you should **have your ears pierced**.
 solution:
-المقصود إجراء ثقب الأذنين على يد شخص يقدم الخدمة. بعد should نكتب have مجردة، ثم your ears، ثم pierced التصريف الثالث من pierce؛ لا تعني أنك تثقبهما بنفسك.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+أعد صياغة الجزء المحدد بالتركيب السببي. إذا أردت ارتداء الأقراط، فعليك أن تطلب من مختص أن يثقب أذنيك.
 
-**Answer:**
-If you want to wear earrings, you should have your ears pierced.
+### كيف نحلّ؟
+
+يتبع \`should\` الفعل بصيغته الأساسية، لذلك نبدأ بـ \`have\`. في التركيب السببي نضع الجزء الذي سيقع عليه العمل، وهو \`your ears\`، ثم نضع التصريف الثالث للفعل \`pierce\`، أي \`pierced\`. يدل التعبير على ترتيب خدمة ثقب الأذنين لدى شخص آخر.
+
+### الإجابة
+
+If you want to wear earrings, you should **have your ears pierced**.
 
 :::
 
@@ -791,12 +922,17 @@ We'd better ask someone to **check the letter** before we send it.
 final-answer:
 We'd better **have the letter checked** before we send it.
 solution:
-حدوث الفحص بواسطة آخر يصاغ have + the letter + checked. بعد had better نستخدم have المجردة؛ و get the letter checked بديل صحيح.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+أعد الصياغة بالتركيب السببي. من الأفضل أن نطلب من شخص مراجعة الرسالة قبل أن نرسلها.
 
-**Answer:**
-We'd better have the letter checked before we send it.
+### كيف نحلّ؟
+
+الرسالة هي الشيء الذي يحتاج إلى مراجعة، فنضع \`the letter\` بين \`have\` والتصريف الثالث \`checked\`. يأتي \`have\` بعد \`We'd better\` بصيغته الأساسية. وتبقى عبارة \`before we send it\` لإظهار أن المراجعة تسبق الإرسال.
+
+### الإجابة
+
+We'd better **have the letter checked** before we send it.
 
 :::
 
@@ -814,14 +950,17 @@ You'd better **ask a garage to service the car**; the engine is starting to make
 final-answer:
 You'd better **have the car serviced**; the engine is starting to make strange noises.
 solution:
-التركيب السببي \`have/get + الشيء + التصريف الثالث\` يبين أن شخصاً آخر ينفذ العمل.
+### المطلوب منك
 
-الأصوات الغريبة تستدعي ترتيب صيانة السيارة. بعد had better نضع have، ثم the car، ثم serviced التصريف الثالث من service.
+أعد الصياغة بالتركيب السببي. من الأفضل أن تطلب من ورشة صيانة السيارة، فقد بدأ المحرك يُصدر أصواتًا غريبة.
 
-**المصدر:** صفحة 46 من الكتاب.
+### كيف نحلّ؟
 
-**Answer:**
-You'd better have the car serviced; the engine is starting to make strange noises.
+يأتي \`have\` بعد \`You'd better\` للدلالة على ترتيب الخدمة. نضع \`the car\` لأنها الشيء الذي سيخضع للصيانة، ثم \`serviced\` وهو التصريف الثالث من \`service\` بمعنى «يجري صيانة». يوضّح الجزء عن صوت المحرك سبب النصيحة.
+
+### الإجابة
+
+You'd better **have the car serviced**; the engine is starting to make strange noises.
 
 :::
 
@@ -838,12 +977,17 @@ You must **ask the manager to sign the cover of your book** in the conference.
 final-answer:
 You must **have the cover of your book signed** by the manager in the conference.
 solution:
-الشخص يرتب توقيع المدير: \`have + الشيء الذي يوقّع + signed\`. بعد must الفعل مجرد؛ by the manager تحفظ منفذ التوقيع، و signed تصريف ثالث من sign.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+أعد الصياغة بالتركيب السببي. يجب أن تطلب من المدير توقيع غلاف كتابك في المؤتمر.
 
-**Answer:**
-You must have the cover of your book signed by the manager in the conference.
+### كيف نحلّ؟
+
+بعد \`must\` يأتي الفعل الأساسي \`have\` من غير \`to\`. نضع الشيء الذي سيُوقَّع بعده، وهو \`the cover of your book\`، ثم نكتب التصريف الثالث \`signed\`. ونحتفظ بـ \`by the manager\` لتحديد من سيوقّع، وبـ \`in the conference\` لتحديد المناسبة.
+
+### الإجابة
+
+You must **have the cover of your book signed** by the manager in the conference.
 
 :::
 
@@ -861,12 +1005,17 @@ He needs to **arrange for someone to fix his radio** because it is very valuable
 final-answer:
 He needs to **have his radio fixed** because it is very valuable.
 solution:
-نحوّل إصلاح الراديو إلى ترتيب إصلاحه: have + his radio + fixed. بعد needs to تبقى have مجردة، و fixed تصريف ثالث؛ ويجوز get بدل have.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+أعد الصياغة بالتركيب السببي. يحتاج إلى ترتيب إصلاح جهاز الراديو لدى شخص ما لأنه ثمين جدًا.
 
-**Answer:**
-He needs to have his radio fixed because it is very valuable.
+### كيف نحلّ؟
+
+التعبير \`needs to\` يبيّن أن إصلاح الجهاز خدمة يحتاج إلى ترتيبها. نكتب بعده \`have\`، ثم \`his radio\` لأنه الجهاز الذي سيُصلَح، ثم التصريف الثالث \`fixed\`. وتبقى \`because it is very valuable\` لذكر سبب إصلاحه.
+
+### الإجابة
+
+He needs to **have his radio fixed** because it is very valuable.
 
 :::
 
@@ -883,13 +1032,17 @@ I pay someone **to wash my car** every week.
 final-answer:
 I pay to **have my car washed** every week.
 solution:
-التركيب have + my car + washed يبين أن شخصاً آخر يغسل السيارة.
+### المطلوب منك
 
-نبقي I pay لأن الأصل يذكر الدفع، و every week عادة في المضارع. بعد pay to تأتي have بصيغتها الأساسية، و wash تصريفه الثالث washed.
+أعد الصياغة بالتركيب السببي. أدفع لشخص ليغسل سيارتي كل أسبوع.
 
-**الإجابة:** I pay to have my car washed every week.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 46 من الكتاب.
+الجملة تتعلق بعمل يتكرر ويتلقى شخص آخر أجرًا لأدائه، لذلك نُبقي \`I pay\` و\`every week\`. بعد \`pay to\` نكتب \`have my car washed\`، وفي هذا الترتيب تأتي السيارة قبل \`washed\` لأنها الشيء الذي يُغسَل.
+
+### الإجابة
+
+I pay to **have my car washed** every week.
 
 :::
 
@@ -906,12 +1059,17 @@ We'd better ask someone **to paint the room** before we clean it.
 final-answer:
 We’d better **have the room painted** before we clean it.
 solution:
-نرتب أن يدهن شخص آخر الغرفة؛ لذلك have + the room + painted. بعد had better نستخدم have المجردة، و painted تصريف ثالث، ونبقي ترتيب before.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+أعد الصياغة بالتركيب السببي. من الأفضل أن نطلب من أحد أن يدهن الغرفة قبل أن ننظّفها.
 
-**Answer:**
-We’d better have the room painted before we clean it.
+### كيف نحلّ؟
+
+نستخدم \`have + الشيء + التصريف الثالث\` لذكر الخدمة التي نرتبها. الخدمة هنا هي الدهان، فنكتب \`the room\` ثم \`painted\` بعد \`have\`. وتبقى \`before we clean it\` لأننا نحن من سينظف الغرفة بعد الدهان.
+
+### الإجابة
+
+We’d better **have the room painted** before we clean it.
 
 :::
 
@@ -935,12 +1093,17 @@ I don’t like (my photograph) before being ready.
 final-answer:
 I don’t like to **have my photograph taken** before being ready.
 solution:
-المصور يلتقط الصورة للشخص؛ فنستخدم have + my photograph + taken. taken هو التصريف الثالث من take: take → took → taken. بعد like تصح to have أو having، لذلك I don’t like having my photograph taken بديل صحيح.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+اختر من \`sign, paint, take\` وأكمل بالتركيب السببي. الجملة عن شيء يتعلق بصورتي الشخصية ولا أحب حدوثه قبل أن أكون جاهزًا.
 
-**Answer:**
-I don’t like to have my photograph taken before being ready.
+### كيف نحلّ؟
+
+نقول \`take a photograph\` بمعنى «يلتقط صورة»، وهذا يحدّد الفعل المناسب من الصندوق. ولأن شخصًا آخر يلتقط الصورة لي، نضع \`my photograph\` بين \`have\` والتصريف الثالث \`taken\` من \`take\`. بعد \`don't like\` يمكن أن نبدأ التكملة بـ \`to have\` كما في الإجابة أو بـ \`having\`.
+
+### الإجابة
+
+I don’t like to **have my photograph taken** before being ready.
 
 :::
 
@@ -958,12 +1121,17 @@ Don’t forget (the report) before the manager leaves the office.
 final-answer:
 Don’t forget to **have the report signed** before the manager leaves the office.
 solution:
-الأفعال المتاحة sign و paint و take؛ التقرير يناسبه sign. بعد forget to نضع have ثم the report ثم signed، التصريف الثالث؛ أي ترتيب توقيع التقرير من غيرنا.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+اختر من \`sign, paint, take\` وأكمل بالتركيب السببي. الجملة تذكّرك بإجراء شيء يتعلق بالتقرير قبل أن يغادر المدير المكتب.
 
-**Answer:**
-Don’t forget to have the report signed before the manager leaves the office.
+### كيف نحلّ؟
+
+نختار أولًا الفعل الذي يلائم \`the report\`، وتعبير \`sign a report\` يعني توقيع تقرير. بعد \`Don’t forget to\` تأتي \`have\`، ثم نضع التقرير وبعده التصريف الثالث \`signed\`. يوضّح الجزء الأخير الوقت المحدد لإتمام الخدمة.
+
+### الإجابة
+
+Don’t forget to **have the report signed** before the manager leaves the office.
 
 :::
 
@@ -981,12 +1149,17 @@ You have no time, so you (your hair) before the party.
 final-answer:
 You have no time, so you **should have your hair cut** before the party.
 solution:
-الفعل المناسب للشعر من القائمة هو cut. نضيف should للنصيحة ثم have + your hair + cut؛ التصريف الثالث من cut هو cut نفسه. يدل التركيب على ترتيب القص لدى شخص آخر.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+اختر من \`sign, repair, cut\` وأكمل باستعمال \`have\` والتركيب السببي. الجملة تقول إن وقتك ضيق وتتعلّق بشعرك قبل الحفلة.
 
-**Answer:**
-You have no time, so you should have your hair cut before the party.
+### كيف نحلّ؟
+
+من الأفعال المعطاة، \`cut\` هو الذي يُستعمل مع \`hair\` بمعنى قص الشعر. تصاريفه الثلاثة كلها \`cut\`، فنكتبه بهذه الصيغة بعد \`have your hair\`. وتضيف الإجابة \`should\` لتقديم نصيحة بترتيب قص الشعر قبل الحفلة.
+
+### الإجابة
+
+You have no time, so you **should have your hair cut** before the party.
 
 :::
 
@@ -1005,12 +1178,17 @@ The dentist took out one of my teeth only yesterday.
 final-answer:
 I **had one of my teeth taken out** only yesterday by the dentist.
 solution:
-الطبيب نفذ الخلع والمتكلم تلقى الخدمة؛ لذا I ثم had للماضي المحدد بـ yesterday، ثم one of my teeth، ثم taken out. taken هو التصريف الثالث من take، ونبقي by the dentist.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+استخدم التركيب السببي لإعادة صياغة «خلع طبيب الأسنان إحدى أسناني بالأمس فقط».
 
-**Answer:**
-I had one of my teeth taken out only yesterday by the dentist.
+### كيف نحلّ؟
+
+في الصياغة الجديدة نبدأ بالمُتكلّم الذي تلقّى الخدمة، وهو \`I\`. كلمة \`yesterday\` تدل على الماضي، لذلك نكتب \`had\` ثم \`one of my teeth\` للسن التي خلعها الطبيب. التصريف الثالث من \`take\` هو \`taken\`، ونحتفظ بـ \`out\` لأن \`take out\` هنا يعني «يخلع».
+
+### الإجابة
+
+I **had one of my teeth taken out** only yesterday by the dentist.
 
 :::
 
@@ -1027,12 +1205,17 @@ He knew how to get his goods notice.
 final-answer:
 He knew how to get his goods **noticed**.
 solution:
-بعد \`get + الشيء\` نستخدم التصريف الثالث للدلالة على الفعل الواقع عليه. البضائع يلاحظها الناس، لذا notice → noticed؛ ويبقى get مجردًا بعد how to.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+صحّح الخطأ في الجملة الإنجليزية التي تعني أنه عرف كيف يجعل الناس يلاحظون بضاعته.
 
-**Answer:**
-He knew how to get his goods noticed.
+### كيف نحلّ؟
+
+بعد \`how to\` تكون \`get\` بصيغتها الأساسية. في التركيب \`get + الشيء + التصريف الثالث\` تتلقى البضاعة الفعل، لأن الناس هم من يلاحظونها. لذلك نكتب \`noticed\` بعد \`his goods\`، ونضيف إلى \`notice\` حرف \`d\` فقط لأنه ينتهي بـ \`e\`.
+
+### الإجابة
+
+He knew how to get his goods **noticed**.
 
 :::
 
@@ -1049,12 +1232,17 @@ She didn't get her teeth check.
 final-answer:
 She didn't get her teeth **checked**.
 solution:
-الأسنان تتلقى الفحص؛ بعد get + her teeth نحتاج checked، التصريف الثالث من check. didn't يتبعه get مجردًا؛ لا نحوله إلى got.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+صحّح الخطأ في الجملة الإنجليزية التي تعني أنها لم تُجرِ فحصًا لأسنانها.
 
-**Answer:**
-She didn't get her teeth checked.
+### كيف نحلّ؟
+
+بعد \`didn't\` يبقى الفعل الأول \`get\` بصيغته الأساسية. ثم نقرأ المجموعة \`get her teeth ...\` بوصفها تركيبًا سببيًا، فالأسنان هي التي تُفحَص. لهذا نضع بعد \`her teeth\` التصريف الثالث \`checked\` من \`check\`.
+
+### الإجابة
+
+She didn't get her teeth **checked**.
 
 :::
 
@@ -1071,12 +1259,17 @@ The secretary must get the letter sign by the manager.
 final-answer:
 The secretary must get the letter **signed** by the manager.
 solution:
-المدير يوقع الرسالة؛ لذا نضع التصريف الثالث signed بعد المفعول the letter. must تتبعها get المجردة، و by the manager تبين منفذ الفعل.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+صحّح الخطأ في الجملة الإنجليزية التي تعني أن على السكرتيرة ترتيب توقيع الرسالة لدى المدير.
 
-**Answer:**
-The secretary must get the letter signed by the manager.
+### كيف نحلّ؟
+
+يأتي \`get\` بصيغته الأساسية بعد \`must\`، ثم تأتي \`the letter\` لأنها ما سيُوقّع. بعد هذا الشيء يحتاج التركيب السببي إلى التصريف الثالث \`signed\` من \`sign\`. وتحدّد \`by the manager\` الشخص الذي سيوقّع الرسالة.
+
+### الإجابة
+
+The secretary must get the letter **signed** by the manager.
 
 :::
 
@@ -1093,12 +1286,17 @@ You need to have your watch repair. It's stopped working.
 final-answer:
 You need to have your watch **repaired**. It's stopped working.
 solution:
-الساعة تتلقى الإصلاح من آخر؛ الصيغة have + your watch + repaired. repair فعل منتظم، فتصريفه الثالث repaired، و have تبقى بعد need to.
+### المطلوب منك
 
-**المصدر:** صفحة 46 من الكتاب.
+صحّح الخطأ في الجملة الإنجليزية التي تفيد بأن عليك ترتيب إصلاح ساعتك لأنها توقفت عن العمل.
 
-**Answer:**
-You need to have your watch repaired. It's stopped working.
+### كيف نحلّ؟
+
+تدل \`need to have\` هنا على الحاجة إلى ترتيب خدمة إصلاح. وفي صيغة \`have + الشيء + التصريف الثالث\` نضع \`your watch\` أولًا ثم \`repaired\`، فالفعل \`repair\` منتظم ويأخذ \`-ed\`. وجملة \`It's stopped working\` تبيّن سبب الحاجة إلى هذه الخدمة.
+
+### الإجابة
+
+You need to have your watch **repaired**. It's stopped working.
 
 :::`;
 

@@ -15,23 +15,17 @@ It’s a good idea to have a **second choice** plan in case the first one doesn�
 final-answer:
 It’s a good idea to have a **reserve** plan in case the first one doesn’t work.
 solution:
-**الإجابة:** It’s a good idea to have a reserve plan in case the first one doesn’t work.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+استبدل العبارة الغليظة بكلمة من الصندوق. من الجيد أن تكون لديك خطة بديلة في حال لم تنجح الخطة الأولى.
 
-> Unfortunately, he didn’t get on well with the manager, and was soon playing in the reserve team.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 53 للنص، وص 54 للتمرين المقتبس.
+العبارة \`in case\` تعني «في حال»، وتخبرك لماذا نُعِدّ الخطة الثانية قبل أن نحتاج إليها. نقول \`a reserve plan\` لخطة نحتفظ بها ونلجأ إليها إذا لم تنجح الأولى، كما نقول \`a reserve team\` عن الفريق الاحتياطي.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 9 second choice (paragraph 4)
-
-**المصدر:** صفحة 54 من الكتاب.
-
-
+It’s a good idea to have a **reserve** plan in case the first one doesn’t work.
 
 :::
 
@@ -50,23 +44,17 @@ They agreed to employ him for a **test** period to see if he was suitable.
 final-answer:
 They agreed to employ him for a **trial** period to see if he was suitable.
 solution:
-**الإجابة:** They agreed to employ him for a trial period to see if he was suitable.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+استبدل الكلمة الغليظة بكلمة من الصندوق. وافقوا على توظيفه لفترة اختبار ليروا إن كان مناسبًا.
 
-> At first Giuliano thought the offer of a trial for the world-famous Manchester club was a joke.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 53 من الكتاب.
+اقرأ آخر الجملة: \`to see if he was suitable\` تعني «ليروا إن كان مناسبًا». عندما يجرّب صاحب العمل موظفًا مدةً قبل اتخاذ القرار، نسمي هذه المدة \`a trial period\`، أي فترة تجريبية.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 6 test (paragraph 3)
-
-**المصدر:** صفحة 54 من الكتاب.
-
-
+They agreed to employ him for a **trial** period to see if he was suitable.
 
 :::
 
@@ -85,23 +73,17 @@ The idea of speaking in front of hundreds of people fills me with **great fear**
 final-answer:
 The idea of speaking in front of hundreds of people fills me with **terror**.
 solution:
-**الإجابة:** The idea of speaking in front of hundreds of people fills me with terror.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+استبدل العبارة الغليظة بكلمة من الصندوق. فكرة التحدث أمام مئات الناس تملؤني بخوف شديد.
 
-> He still remembers the mixture of excitement and terror he felt.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 53 للنص، وص 54 للتمرين المقتبس.
+في \`fills me with …\` يأتي بعد \`with\` اسم الشعور الذي يملؤني. كلمة \`terror\` اسم يعني «رعب»، أي خوف شديد، لذلك تؤدي معنى \`great fear\` في هذا الموقف.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 7 great fear (paragraph 3)
-
-**المصدر:** صفحة 54 من الكتاب.
-
-
+The idea of speaking in front of hundreds of people fills me with **terror**.
 
 :::
 
@@ -120,23 +102,17 @@ I can’t choose between them. There’s no way of **deciding which is acceptabl
 final-answer:
 I can’t choose between them. There’s no way of **judging**.
 solution:
-**الإجابة:** I can’t choose between them. There’s no way of judging.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+استبدل العبارة الغليظة بكلمة من الصندوق. لا أستطيع الاختيار بينهما، فلا سبيل لتحديد أيهما مقبول.
 
-> More importantly, it breaks one of my two personal rules for judging serious sports because it puts artificial limits on what can be done.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 55 للنص، وص 56 للتمرين المقتبس.
+الفعل \`judge\` يعني هنا «يقيّم» أو «يحكم على الشيء» حتى يقرر إن كان مقبولًا. بعد \`a way of\` نكتب الفعل بصيغة \`-ing\`، لذلك تصبح العبارة \`no way of judging\`، أي لا وسيلة للتقييم.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 4 I can’t choose between them. There’s no way of deciding which is acceptable.
-
-**المصدر:** صفحة 56 من الكتاب.
-
-
+I can’t choose between them. There’s no way of **judging**.
 
 :::
 
@@ -157,23 +133,17 @@ When he read the team list, he saw that he had been **left out**.
 final-answer:
 When he read the team list, he saw that he had been **dropped**.
 solution:
-**الإجابة:** When he read the team list, he saw that he had been dropped.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+استبدل العبارة الغليظة بكلمة من الصندوق. عندما قرأ قائمة الفريق، رأى أنهم قد استبعدوه.
 
-> Although some think it is only popular in the USA, it actually has a large following in South America and Asia too. The main reason for leaving it out, according to some, is a combination of geography and politics: there is little interest in the sport in Europe, and European members are in a majority on the IOC.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 55 للنص، وص 56 للتمرين المقتبس.
+عبارة \`the team list\` تحدد المقصود: اسمه غير موجود بين اللاعبين المختارين. نقول \`drop a player\` بمعنى «يستبعد لاعبًا»، وفي تركيب \`he had been dropped\` نستخدم \`dropped\` لأن الاستبعاد وقع عليه.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 2 When he read the team list, he saw that he had been left out.
-
-**المصدر:** صفحة 56 من الكتاب.
-
-
+When he read the team list, he saw that he had been **dropped**.
 
 :::
 
@@ -192,23 +162,17 @@ I was really **very angry** by the rude comments in his article.
 final-answer:
 I was really **infuriated** by the rude comments in his article.
 solution:
-**الإجابة:** I was really infuriated by the rude comments in his article.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+استبدل العبارة الغليظة بكلمة من الصندوق. غضبتُ غضبًا شديدًا بسبب التعليقات الوقحة في مقاله.
 
-> but those who are infuriated by it often forget what players have to do to get to the top, and the risks involved.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 53 للنص، وص 54 للتمرين المقتبس.
+عبارة \`by the rude comments\` تشير إلى سبب الغضب. كلمة \`infuriated\` تصف شخصًا أغضبه شيء إلى درجة شديدة، مثل \`I was infuriated by the noise\` أي أغضبتني الضوضاء بشدة.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 2 made very angry (paragraph 2)
-
-**المصدر:** صفحة 54 من الكتاب.
-
-
+I was really **infuriated** by the rude comments in his article.
 
 :::
 
@@ -227,23 +191,17 @@ I find it absolutely **very surprising** that you didn’t like it.
 final-answer:
 I find it absolutely **astonishing** that you didn’t like it.
 solution:
-**الإجابة:** I find it absolutely astonishing that you didn’t like it.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+استبدل العبارة الغليظة بكلمة من الصندوق. أجد من المستغرب جدًا أنه لم يعجبك.
 
-> The figures are astonishing.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 53 للنص، وص 54 للتمرين المقتبس.
+كلمة \`astonishing\` تعني «مذهل» أو «يثير دهشة كبيرة»، وهي تصف هنا حقيقة أنه لم يعجبك. لأنها صفة قوية تحمل معنى \`very surprising\`، تأتي معها \`absolutely\` طبيعيًا: \`absolutely astonishing\`.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 1 very surprising (paragraph 1)
-
-**المصدر:** صفحة 54 من الكتاب.
-
-
+I find it absolutely **astonishing** that you didn’t like it.
 
 :::
 
@@ -261,23 +219,17 @@ What are the .............. for being accepted on the course? (the reasons and q
 final-answer:
 What are the **criteria** for being accepted on the course?
 solution:
-**الإجابة:** What are the criteria for being accepted on the course?
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر من الصندوق كلمة تعني الأسباب والمؤهلات المطلوبة. ما ______ للقبول في الدورة؟
 
-> There are various criteria that the IOC bases its decisions on, but the most important is probably international popularity. Sports tend to get included if they have a tradition and are played and watched by enough people in enough countries.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 55 للنص، وص 56 للتمرين المقتبس.
+السؤال يبدأ بـ \`What are\`، فالفراغ يناسبه اسم جمع. كلمة \`criteria\` تعني المعايير التي يُبنى عليها القرار، مثل العلامة أو المؤهل المطلوب للقبول، ومفردها \`criterion\`.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 1 What are the reasons or qualifications for being accepted on the course?
-
-**المصدر:** صفحة 56 من الكتاب.
-
-
+What are the **criteria** for being accepted on the course?
 
 :::
 
@@ -295,23 +247,17 @@ We need to look at the facts and reach a decision that is .............. (not ba
 final-answer:
 We need to look at the facts and reach a decision that is **objective**.
 solution:
-**الإجابة:** We need to look at the facts and reach a decision that is objective.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر من الصندوق كلمة تكمل المعنى بين القوسين. نحتاج إلى النظر في الحقائق واتخاذ قرار ______ (لا يقوم على الآراء الشخصية).
 
-> My other rule is that the scoring has to be objective and measurable, not a matter of opinion.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 55 للنص، وص 56 للتمرين المقتبس.
+كلمة \`facts\` تعني الحقائق، وهي الدليل على معنى الصفة المطلوبة بعد \`is\`. نقول \`an objective decision\` عن قرار يعتمد على ما نستطيع التحقق منه، مثل الأرقام، بدل تفضيل شخصي.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 5 We need to look at the facts and reach a decision that is not based on personal opinions.
-
-**المصدر:** صفحة 56 من الكتاب.
-
-
+We need to look at the facts and reach a decision that is **objective**.
 
 :::
 
@@ -329,23 +275,17 @@ This plan isn’t perfect yet, but it’s a very .............. one. (having fut
 final-answer:
 This plan isn’t perfect yet, but it’s a very **promising** one.
 solution:
-**الإجابة:** This plan isn’t perfect yet, but it’s a very promising one.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر من الصندوق كلمة تكمل المعنى بين القوسين. هذه الخطة ليست مثالية بعد، لكنها ______ جدًا (لها فرص جيدة في المستقبل).
 
-> one of Manchester United’s many scouts, who was searching the lower levels of football for promising young players.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 53 للنص، وص 54 للتمرين المقتبس.
+كلمة \`yet\` تعني «بعد»، ووجود \`but\` ينقلنا من نقص الخطة الآن إلى احتمال نجاحها. كلمة \`promising\` تعني «واعد»، و\`one\` هنا تشير إلى \`plan\` حتى لا نكرر الاسم: \`a promising one\`.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 5 having future possibilities (paragraph 3)
-
-**المصدر:** صفحة 54 من الكتاب.
-
-
+This plan isn’t perfect yet, but it’s a very **promising** one.
 
 :::
 
@@ -363,23 +303,17 @@ We .............. quite well, but we’re not really close friends. (have a good
 final-answer:
 We **get on** quite well, but we’re not really close friends.
 solution:
-**الإجابة:** We get on quite well, but we’re not really close friends.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر من الصندوق ما يعني «تربطنا علاقة جيدة». نحن ______ إلى حدٍّ ما، لكننا لسنا صديقين مقرّبين حقًا.
 
-> Unfortunately, he didn’t get on well with the manager, and was soon playing in the reserve team.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 53 للنص، وص 54 للتمرين المقتبس.
+نستخدم \`get on well\` حين يتعامل شخصان بانسجام. يمكن قول \`We get on well\` إذا كان الشخصان معروفين، ونقول \`I get on well with my neighbour\` لتسمية الطرف الآخر. عبارة \`not really close friends\` تدل على أن الانسجام لا يتطلب صداقة وثيقة.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 8 have a good relationship (paragraph 4)
-
-**المصدر:** صفحة 54 من الكتاب.
-
-
+We **get on** quite well, but we’re not really close friends.
 
 :::
 
@@ -397,23 +331,17 @@ I was .............. by the rude comments in his article. (made me very angry)
 final-answer:
 I was **infuriated** by the rude comments in his article.
 solution:
-**الإجابة:** I was infuriated by the rude comments in his article.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر من الصندوق كلمة تعني «جعلني غاضبًا جدًا». شعرتُ بـ______ بسبب التعليقات الوقحة في مقاله.
 
-> but those who are infuriated by it often forget what players have to do to get to the top, and the risks involved.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 53 للنص، وص 54 للتمرين المقتبس.
+بعد \`I was\` نحتاج كلمة تصف حالة المتكلم، و\`by the rude comments\` يذكر السبب. \`Infuriated\` تعني أن شيئًا أغضب الشخص بشدة؛ نقول \`The comments infuriated me\` بالمعنى نفسه.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 2 made very angry (paragraph 2)
-
-**المصدر:** صفحة 54 من الكتاب.
-
-
+I was **infuriated** by the rude comments in his article.
 
 :::
 
@@ -431,12 +359,17 @@ When she found that the French course was too difficult, she decided to ........
 final-answer:
 When she found that the French course was too difficult, she decided to **drop** it.
 solution:
-drop a course تعني يترك المقرر. بعد decided to يأتي الفعل المجرد drop؛ صعوبة الدورة سبب تركها.
+### المطلوب منك
 
-**المصدر:** صفحة 56 من الكتاب.
+أكمل الجملة بكلمة من الصندوق. عندما وجدت أن دورة اللغة الفرنسية صعبة جدًا، قررت أن ______ها.
 
-**Answer:**
-When she found that the French course was too difficult, she decided to drop it.
+### كيف نحلّ؟
+
+فعل \`drop\` قد يعني «يُسقط»، لكن مع اسم مقرر مثل \`the French course\` يعني «ينسحب من المقرر». كلمة \`it\` تعود على الدورة، وبعد \`decided to\` نضع الفعل في صورته الأساسية: \`decided to drop it\`.
+
+### الإجابة
+
+When she found that the French course was too difficult, she decided to **drop** it.
 
 :::
 
@@ -454,12 +387,17 @@ There are various .............. for acceptance in specific studies at universit
 final-answer:
 There are various **criteria** for acceptance in specific studies at university.
 solution:
-various و are يدلان على الجمع؛ نستخدم criteria بمعنى معايير قبول، ومفردها criterion.
+### المطلوب منك
 
-**المصدر:** صفحة 56 من الكتاب.
+أكمل الجملة بكلمة من الصندوق. هناك ______ متنوعة للقبول في تخصصات معينة في الجامعة.
 
-**Answer:**
-There are various criteria for acceptance in specific studies at university.
+### كيف نحلّ؟
+
+عبارة \`for acceptance\` تعني «للقبول»، فابحث عن كلمة تصف الأسس التي تتخذ الجامعة قرارها بناءً عليها. \`Criteria\` تعني «معايير»، مثل العلامات، وهي جمع يناسب \`There are various\`.
+
+### الإجابة
+
+There are various **criteria** for acceptance in specific studies at university.
 
 :::
 
@@ -477,12 +415,17 @@ The pilot avoided a .............. when he succeeded in preventing the plane fro
 final-answer:
 The pilot avoided a **tragedy** when he succeeded in preventing the plane from crashing.
 solution:
-tragedy مأساة أو كارثة؛ منع التحطم يعني تجنب كارثة. وجود a يتطلب المفرد tragedy لا الجمع tragedies.
+### المطلوب منك
 
-**المصدر:** صفحة 54 من الكتاب.
+أكمل الجملة بكلمة من الصندوق. تجنّب الطيار ______ عندما نجح في منع تحطّم الطائرة.
 
-**Answer:**
-The pilot avoided a tragedy when he succeeded in preventing the plane from crashing.
+### كيف نحلّ؟
+
+عبارة \`preventing the plane from crashing\` تعني «منع الطائرة من التحطّم»؛ تخيّل ما كان سيحدث لو لم ينجح الطيار. كلمة \`tragedy\` اسم لحادث مؤلم جدًا، ومع \`a\` تعني «مأساة واحدة».
+
+### الإجابة
+
+The pilot avoided a **tragedy** when he succeeded in preventing the plane from crashing.
 
 :::
 
@@ -500,12 +443,17 @@ A man should be fair and .............. when judging his son’s work.
 final-answer:
 A man should be fair and **objective** when judging his son’s work.
 solution:
-objective تعني يحكم بحسب الأدلة دون تحيز شخصي؛ حتى عند تقييم عمل ابنه يجب ألا تغلب العاطفة على الحكم.
+### المطلوب منك
 
-**المصدر:** صفحة 56 من الكتاب.
+أكمل الجملة بكلمة من الصندوق. ينبغي للرجل أن يكون منصفًا و______ عند تقييم عمل ابنه.
 
-**Answer:**
-A man should be fair and objective when judging his son’s work.
+### كيف نحلّ؟
+
+تربط \`and\` صفتين هنا، الأولى \`fair\` أي منصف، والثانية تصف أسلوب التقييم. يكون الأب \`objective\` حين يقيس أداء ابنه بجودة العمل ومعايير واضحة، كما يفعل مع أي شخص آخر.
+
+### الإجابة
+
+A man should be fair and **objective** when judging his son’s work.
 
 :::
 
@@ -523,12 +471,17 @@ What really .............. me was the fact that he'd lied.
 final-answer:
 What really **infuriated** me was the fact that he'd lied.
 solution:
-الكذب هو ما أثار الغضب الشديد؛ نستخدم الفعل infuriated في الماضي، ويتلقى me أثر الغضب.
+### المطلوب منك
 
-**المصدر:** صفحة 54 من الكتاب.
+أكمل الجملة بكلمة من الصندوق. أكثر ما ______ني أنه كان قد كذب.
 
-**Answer:**
-What really infuriated me was the fact that he'd lied.
+### كيف نحلّ؟
+
+انظر إلى \`me\` بعد الفراغ وإلى \`was\` في الجملة؛ نحتاج فعلًا في الماضي يوضح أثر الكذب على المتكلم. الفعل \`infuriate\` يعني «يغضب بشدة»، وصيغة الماضي \`infuriated me\` تعني «أغضبني بشدة».
+
+### الإجابة
+
+What really **infuriated** me was the fact that he'd lied.
 
 :::
 
@@ -546,12 +499,17 @@ That player is really .............. . I can't believe he scored 5 goals in one 
 final-answer:
 That player is really **astonishing**. I can't believe he scored 5 goals in one match.
 solution:
-astonishing تعني مدهشًا جدًا؛ إحراز خمسة أهداف هو ما يثير الدهشة، فنصف اللاعب بما يسببه من إعجاب.
+### المطلوب منك
 
-**المصدر:** صفحة 54 من الكتاب.
+أكمل الجملة بكلمة من الصندوق. هذا اللاعب ______ حقًا. لا أصدق أنه سجّل خمسة أهداف في مباراة واحدة.
 
-**Answer:**
-That player is really astonishing. I can't believe he scored 5 goals in one match.
+### كيف نحلّ؟
+
+قول المتكلم \`I can't believe\` يدل هنا على شدة دهشته من خمسة أهداف في مباراة واحدة. \`Astonishing\` صفة لمن أو لما يثير الدهشة، و\`astonished\` تصف من شعر بها، مثل \`I was astonished\`.
+
+### الإجابة
+
+That player is really **astonishing**. I can't believe he scored 5 goals in one match.
 
 :::
 
@@ -569,12 +527,17 @@ The system was introduced on a .............. basis for one month.
 final-answer:
 The system was introduced on a **trial** basis for one month.
 solution:
-on a trial basis تعني على سبيل التجربة؛ الشهر المحدد يتيح اختبار النظام قبل اعتماده النهائي.
+### المطلوب منك
 
-**المصدر:** صفحة 54 من الكتاب.
+أكمل الجملة بكلمة من الصندوق. طُبِّق النظام لمدة شهر على أساس ______.
 
-**Answer:**
-The system was introduced on a trial basis for one month.
+### كيف نحلّ؟
+
+توضح \`for one month\` مدة محددة نختبر فيها النظام. عبارة \`on a trial basis\` تعني «على أساس تجريبي»، أي تشغيل الشيء مدةً لمعرفة إن كان يصلح للاعتماد.
+
+### الإجابة
+
+The system was introduced on a **trial** basis for one month.
 
 :::
 
@@ -592,12 +555,17 @@ They let me have the computer set on .............. for thirty days.
 final-answer:
 They let me have the computer set on **trial** for thirty days.
 solution:
-on trial تعني قيد التجربة؛ الثلاثون يومًا فترة لاختبار الجهاز، لا محاكمة في هذا السياق.
+### المطلوب منك
 
-**المصدر:** صفحة 54 من الكتاب.
+أكمل الجملة بكلمة من الصندوق. سمحوا لي بأخذ جهاز الحاسوب ______ لمدة ثلاثين يومًا.
 
-**Answer:**
-They let me have the computer set on trial for thirty days.
+### كيف نحلّ؟
+
+كلمتا \`on trial\` تعنيان هنا «على سبيل التجربة»؛ يستطيع الشخص استخدام الجهاز ثلاثين يومًا قبل أن يقرر بشأنه. احفظ التركيب دون أداة تنكير: \`The computer is on trial\` في سياق تجربة الجهاز.
+
+### الإجابة
+
+They let me have the computer set on **trial** for thirty days.
 
 :::
 
@@ -615,23 +583,17 @@ There are **reasons and qualifications** for being accepted on this course.
 final-answer:
 There are **criteria** for being accepted on this course.
 solution:
-**الإجابة:** There are criteria for being accepted on this course.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+استبدل العبارة الغليظة بكلمة من الصندوق. هناك أسباب ومؤهلات مطلوبة للقبول في هذه الدورة.
 
-> There are various criteria that the IOC bases its decisions on, but the most important is probably international popularity. Sports tend to get included if they have a tradition and are played and watched by enough people in enough countries.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 55 للنص، وص 56 للتمرين المقتبس.
+في قرار القبول، يمكن أن تكون شهادة سابقة أو درجة معينة من الأمور المطلوبة. \`Criteria\` تسمّي هذه المعايير مجتمعةً، لذا تلائم \`There are\`، وعبارة \`criteria for being accepted\` تعني «معايير القبول».
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 1 What are the reasons or qualifications for being accepted on the course?
-
-**المصدر:** صفحة 56 من الكتاب.
-
-
+There are **criteria** for being accepted on this course.
 
 :::
 
@@ -650,15 +612,17 @@ It’s .............. when people keep spelling your name wrongly, isn’t it?
 final-answer:
 It’s **infuriating** when people keep spelling your name wrongly, isn’t it?
 solution:
-المطلوب وصف شيء يسبب الغضب للناس، وليس وصف شخص يشعر بالغضب.
+### المطلوب منك
 
-صفة infuriating تعني «مثير للغضب»، فتصف تكرار كتابة الاسم خطأ. أما infuriated فتصف الشخص الذي أغضبه الموقف.
+أكمل بكلمة تعني «يجعل الناس يغضبون بشدة». عندما يكرر الناس كتابة اسمك بصورة خاطئة، يكون الأمر ______، أليس كذلك؟
 
-**الجملة:** It’s infuriating when people keep spelling your name wrongly, isn’t it?
+### كيف نحلّ؟
 
-astonishing تعني مدهش، و amateur غير محترف، و criteria معايير، و judging إصدار حكم؛ فلا تؤدي المعنى المطلوب.
+\`Keep spelling\` تعني الاستمرار في كتابة الحروف بهذه الطريقة، فالتكرار هو سبب الشعور هنا. الصفة \`infuriating\` تصف الموقف الذي يسبب غضبًا شديدًا، ويمكن أن نقول عن الشخص المتأثر \`I am infuriated\`.
 
-**المصدر:** صفحة 53 من الكتاب.
+### الإجابة
+
+It’s **infuriating** when people keep spelling your name wrongly, isn’t it?
 
 :::
 
@@ -680,15 +644,17 @@ We are always **deciding which is acceptable** when we compare the two proposals
 final-answer:
 We are always **judging** when we compare the two proposals.
 solution:
-العبارة deciding which is acceptable تعني إصدار حكم بشأن ما يمكن قبوله.
+### المطلوب منك
 
-الكلمة المناسبة من الصندوق هي judging، وتأتي بعد are للمحافظة على تركيب الجملة.
+استبدل العبارة الغليظة بكلمة من الصندوق. نحدّد دائمًا ما هو مقبول عندما نقارن الاقتراحين.
 
-**الجملة:** We are always judging when we compare the two proposals.
+### كيف نحلّ؟
 
-الكلمات الأخرى لا تعني عملية الحكم: criteria معايير، و amateur غير محترف، و infuriating مثير للغضب، و astonishing مدهش.
+تعني \`compare\` «يقارن»، ثم نقيّم كل اقتراح لنحدد هل هو مقبول. مع \`We are always\` تأتي صيغة \`-ing\` من الفعل \`judge\`، ونحذف حرف \`e\` الأخير قبل الإضافة فنكتب \`judging\`.
 
-**المصدر:** صفحة 56 من الكتاب.
+### الإجابة
+
+We are always **judging** when we compare the two proposals.
 
 :::
 
@@ -708,12 +674,17 @@ I can’t choose between them. There is no way of ..............
 final-answer:
 I can’t choose between them. There is no way of **judging**.
 solution:
-بعد of نستخدم judging بصيغة ing؛ والمعنى عدم وجود وسيلة للحكم بين الخيارين واختيار المقبول.
+### المطلوب منك
 
-**المصدر:** صفحة 56 من الكتاب.
+أكمل الجملة بكلمة من الصندوق. لا أستطيع الاختيار بينهما، ولا توجد طريقة لـ______.
 
-**Answer:**
-I can’t choose between them. There is no way of judging.
+### كيف نحلّ؟
+
+الاختيار بين شيئين يتطلب تقييمهما؛ لهذا تُستخدم كلمة \`judge\` بمعنى «يقيّم» في هذا السياق. بعد \`way of\` نكتب الفعل بصيغة \`-ing\`، كما في \`a way of comparing\`.
+
+### الإجابة
+
+I can’t choose between them. There is no way of **judging**.
 
 :::
 
@@ -731,12 +702,17 @@ He isn't a clear choice, but I wouldn't .............. the young player.
 final-answer:
 He isn't a clear choice, but I wouldn't **rule out** the young player.
 solution:
-rule out تعني يستبعد. wouldn't rule out تعني لا يستبعد اللاعب رغم أنه ليس الاختيار الواضح؛ وبعد would يأتي rule مجردًا.
+### المطلوب منك
 
-**المصدر:** صفحة 56 من الكتاب.
+أكمل الجملة بعبارة من الصندوق. هو ليس الخيار الواضح، لكنني لن ______ اللاعب الشاب.
 
-**Answer:**
-He isn't a clear choice, but I wouldn't rule out the young player.
+### كيف نحلّ؟
+
+كلمة \`but\` تشير إلى أن اللاعب قد يظل خيارًا رغم أنه ليس الاختيار الواضح. \`Rule out\` تعني «يستبعد من الخيارات»، ومع \`wouldn't\` يظل اللاعب قيد النظر: \`I wouldn't rule out the young player\`.
+
+### الإجابة
+
+He isn't a clear choice, but I wouldn't **rule out** the young player.
 
 :::
 
@@ -754,12 +730,17 @@ Try to get .............. judgment or assessment. I hope you won't be affected b
 final-answer:
 Try to get **objective** judgment or assessment. I hope you won't be affected by others.
 solution:
-objective تعني موضوعيًا مستقلًا عن الآراء الشخصية؛ الرجاء ألا يتأثر بالآخرين يوضح سبب اختيارها.
+### المطلوب منك
 
-**المصدر:** صفحة 56 من الكتاب.
+أكمل الجملة بكلمة من الصندوق. حاول أن تحصل على حكم أو تقييم ______. آمل ألّا تتأثر بالآخرين.
 
-**Answer:**
-Try to get objective judgment or assessment. I hope you won't be affected by others.
+### كيف نحلّ؟
+
+كلمتا \`judgment\` و\`assessment\` تعنيان هنا الحكم والتقييم. عندما يبنى التقييم على حقائق ومعايير واضحة، نصفه بـ \`objective\`، وهذا ينسجم مع طلب مقاومة تأثير الآخرين.
+
+### الإجابة
+
+Try to get **objective** judgment or assessment. I hope you won't be affected by others.
 
 :::
 
@@ -777,12 +758,17 @@ I have appointed a secretary for a .............. period to see how she does the
 final-answer:
 I have appointed a secretary for a **trial** period to see how she does the job.
 solution:
-trial period فترة تجريبية؛ الهدف المذكور to see how يفسر أنها لاختبار ملاءمة الموظفة للعمل.
+### المطلوب منك
 
-**المصدر:** صفحة 54 من الكتاب.
+أكمل الجملة بكلمة من الصندوق. عيّنت سكرتيرة لفترة ______ لأرى كيف تؤدي عملها.
 
-**Answer:**
-I have appointed a secretary for a trial period to see how she does the job.
+### كيف نحلّ؟
+
+توضح \`to see how she does the job\` أن الغرض من المدة هو اختبار أدائها. كلمة \`trial\` تعني «تجربة»، وورودها قبل \`period\` يعطينا العبارة \`a trial period\`، أي فترة تجريبية.
+
+### الإجابة
+
+I have appointed a secretary for a **trial** period to see how she does the job.
 
 :::
 
@@ -800,12 +786,17 @@ What are the .............. for being accepted on the course?
 final-answer:
 What are the **criteria** for being accepted on the course?
 solution:
-criteria هي معايير القبول. هي جمع؛ لذلك تتفق مع are، وليس criterion المفرد.
+### المطلوب منك
 
-**المصدر:** صفحة 56 من الكتاب.
+أكمل السؤال بكلمة من الصندوق. ما ______ المطلوبة للقبول في الدورة؟
 
-**Answer:**
-What are the criteria for being accepted on the course?
+### كيف نحلّ؟
+
+عبارة \`being accepted\` تعني أن يقبلوا الشخص في الدورة. السؤال \`What are the …?\` يطلب الأشياء التي يشتَرطونها أو ينظرون إليها قبل القبول، وتسمى مجتمعةً \`criteria\`، مثل مؤهل سابق أو درجة معينة.
+
+### الإجابة
+
+What are the **criteria** for being accepted on the course?
 
 :::
 
@@ -823,12 +814,17 @@ She found it difficult to .............. her friends, possibly because of the di
 final-answer:
 She found it difficult to **get on with** her friends, possibly because of the difference in their ages.
 solution:
-get on with someone تعني تكون على علاقة طيبة معه؛ اختلاف الأعمار قد يصعب التفاهم. بعد difficult to يأتي get مجردًا، وتربط with الأصدقاء بالتعبير.
+### المطلوب منك
 
-**المصدر:** صفحة 54 من الكتاب.
+أكمل الجملة بعبارة من الصندوق. وجدت صعوبة في أن ______ مع أصدقائها، وقد يكون السبب اختلاف أعمارهم.
 
-**Answer:**
-She found it difficult to get on with her friends, possibly because of the difference in their ages.
+### كيف نحلّ؟
+
+ذكر الأصدقاء واختلاف الأعمار يعطيك قرينة على أن المطلوب شيء يصف العلاقة بينهم. نقول \`get on with someone\` بمعنى «ينسجم مع شخص»، وتربط \`with\` العبارة بالطرف الآخر: \`her friends\`.
+
+### الإجابة
+
+She found it difficult to **get on with** her friends, possibly because of the difference in their ages.
 
 :::
 
@@ -846,12 +842,17 @@ He is angry because he thinks he is .............. for the work he does.
 final-answer:
 He is angry because he thinks he is **underpaid** for the work he does.
 solution:
-under- تضيف معنى أقل من اللازم؛ underpaid تعني أجره أقل مما يستحق. غضبه من أجره هو قرينة الاختيار، و paid التصريف الثالث من pay.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. هو غاضب لأنه يعتقد أنه ______ مقابل العمل الذي يؤديه.
 
-**Answer:**
-He is angry because he thinks he is underpaid for the work he does.
+### كيف نحلّ؟
+
+كلمة \`paid\` تعني أنه يتقاضى أجرًا، و\`under-\` تعني أن المقدار دون المستوى المناسب. غضبه من أجره يرشدنا إلى \`underpaid\`، أي يتقاضى أقل مما يستحق مقابل عمله.
+
+### الإجابة
+
+He is angry because he thinks he is **underpaid** for the work he does.
 
 :::
 
@@ -869,12 +870,17 @@ Don't buy tickets from strangers outside the stadium. They often .............. 
 final-answer:
 Don't buy tickets from strangers outside the stadium. They often **overcharge** you.
 solution:
-over- تعني أكثر من اللازم؛ overcharge يطلب سعرًا مبالغًا فيه. الفاعل they جمع، فيبقى الفعل دون s.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. لا تشترِ التذاكر من غرباء خارج الملعب؛ فهم غالبًا ______ منك.
 
-**Answer:**
-Don't buy tickets from strangers outside the stadium. They often overcharge you.
+### كيف نحلّ؟
+
+الفعل \`charge\` يعني «يطلب ثمنًا»، وكلمة \`over-\` تدل هنا على تجاوز السعر المناسب. التحذير من الشراء يشير إلى \`overcharge\`، أي يطلبون منك ثمنًا مبالغًا فيه.
+
+### الإجابة
+
+Don't buy tickets from strangers outside the stadium. They often **overcharge** you.
 
 :::
 
@@ -892,12 +898,17 @@ They should be neither proud nor .............. and hopeless about their success
 final-answer:
 They should be neither proud nor **underconfident** and hopeless about their success.
 solution:
-under- تفيد النقص؛ underconfident تعني ضعيف الثقة. اقترانها بـ hopeless يدل على الطرف السلبي في مقابلة الغرور proud.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. ينبغي ألّا يكونوا مغرورين، ولا ______ وفاقدي الأمل في نجاحهم.
 
-**Answer:**
-They should be neither proud nor underconfident and hopeless about their success.
+### كيف نحلّ؟
+
+العبارة \`neither … nor …\` تعني «لا هذا ولا ذاك». كلمة \`confident\` تعني واثقًا، و\`hopeless about their success\` تشير إلى ضعف الثقة بإمكان نجاحهم، لذلك نختار \`underconfident\`.
+
+### الإجابة
+
+They should be neither proud nor **underconfident** and hopeless about their success.
 
 :::
 
@@ -916,11 +927,17 @@ If you .............. the meat, it may still be raw inside.
 final-answer:
 If you **undercook** the meat, it may still be raw inside.
 solution:
-under- تعني أقل من القدر المطلوب؛ undercook تعني عدم طهو الطعام بالقدر الكافي. بقاء اللحم نيئًا من الداخل يحدد معنى النقص، ولا يعتمد الجواب على مدة طهو واحدة تصلح لجميع أنواع اللحم.
+### المطلوب منك
 
-الإجابة: If you undercook the meat, it may still be raw inside.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. إذا ______ اللحم، فقد يبقى نيئًا من الداخل.
 
-**المصدر:** صفحة 58 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`raw\` تعني نيئًا، أي أن الطبخ لم يكتمل. نضيف \`under-\` إلى \`cook\` للحصول على \`undercook\`، وتعني «يطبخ أقل من اللازم».
+
+### الإجابة
+
+If you **undercook** the meat, it may still be raw inside.
 
 :::
 
@@ -938,12 +955,17 @@ Many firms were illegally .............. workers. That's why they think of going
 final-answer:
 Many firms were illegally **underpaying** workers. That's why they think of going on strike.
 solution:
-underpay تعني يدفع أقل من المستحق. were تحتاج صيغة ing للماضي المستمر: underpaying؛ احتجاج العمال يلائم نقص الأجر.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. كانت شركات كثيرة ______ للعمال بصورة تخالف القانون. لهذا يفكر العمال في الإضراب.
 
-**Answer:**
-Many firms were illegally underpaying workers. That's why they think of going on strike.
+### كيف نحلّ؟
+
+كلمة \`paying\` تعني «دفع الأجر»، وكون العمال يفكرون في الإضراب يرشدنا إلى أن أجرهم أقل من المطلوب. نكتب \`underpaying\` بعد \`were\` لأن التركيب \`were + -ing\` يصف ما كانت تفعله الشركات في الماضي.
+
+### الإجابة
+
+Many firms were illegally **underpaying** workers. That's why they think of going on strike.
 
 :::
 
@@ -963,12 +985,17 @@ Being .............. by their employer, most workers decided to leave the compan
 final-answer:
 Being **underrated** by their employer, most workers decided to leave the company.
 solution:
-underrated تعني مقدَّرين بأقل من قيمتهم أو قدراتهم؛ نقص تقدير صاحب العمل يفسر الرحيل. بعد Being في المبني للمجهول نستخدم rated، التصريف الثالث، مع under-.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. قرر معظم العمال مغادرة الشركة لأن صاحب العمل كان ______.
 
-**Answer:**
-Being underrated by their employer, most workers decided to leave the company.
+### كيف نحلّ؟
+
+الفعل \`rate\` يعني هنا «يقيّم»؛ ومع \`under-\` يصبح المعنى إعطاء العامل تقييمًا أقل مما يستحق. في \`Being underrated by their employer\` تدل \`by their employer\` على الشخص الذي قام بالتقييم.
+
+### الإجابة
+
+Being **underrated** by their employer, most workers decided to leave the company.
 
 :::
 
@@ -986,12 +1013,17 @@ When people .............., they may get very tired.
 final-answer:
 When people **overwork**, they may get very tired.
 solution:
-over- تفيد الإفراط؛ overwork يعني يعملون أكثر مما ينبغي، وهو سبب التعب المذكور. people جمع، فلا نضيف s.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. عندما ______ الناس، قد يشعرون بتعب شديد.
 
-**Answer:**
-When people overwork, they may get very tired.
+### كيف نحلّ؟
+
+التعب الشديد نتيجة محتملة للعمل بوقت أو مجهود يتجاوز القدر المناسب. نضم \`over-\` إلى \`work\` لنحصل على الفعل \`overwork\`، أي «يعمل أكثر من اللازم».
+
+### الإجابة
+
+When people **overwork**, they may get very tired.
 
 :::
 
@@ -1009,12 +1041,17 @@ The gift shop in Paris usually .............. tourists. They raise the prices a 
 final-answer:
 The gift shop in Paris usually **overcharges** tourists. They raise the prices a lot.
 solution:
-overcharge تعني يتقاضى سعرًا زائدًا، و raise the prices هي القرينة. الفاعل shop مفرد، فنضيف s: overcharges. المدينة تسبقها in، و tourists جمع يدل على السياح عموماً.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. متجر الهدايا في باريس عادةً ______ من السياح. فهم يرفعون الأسعار كثيرًا.
 
-**Answer:**
-The gift shop in Paris usually overcharges tourists. They raise the prices a lot.
+### كيف نحلّ؟
+
+قولهم \`raise the prices a lot\` يدل على أن المتجر يطلب مبلغًا أعلى من المناسب، وهذا هو معنى \`overcharge\`. الفاعل \`The gift shop\` مفرد، فنضيف \`-s\` إلى الفعل في المضارع البسيط: \`overcharges\`.
+
+### الإجابة
+
+The gift shop in Paris usually **overcharges** tourists. They raise the prices a lot.
 
 :::
 
@@ -1032,12 +1069,17 @@ People may become infected after eating tough and .............. meat.
 final-answer:
 People may become infected after eating tough and **undercooked** meat.
 solution:
-under- تعني دون القدر الكافي؛ undercooked لحم لم يطه جيدًا. بعد eating نحتاج وصفًا للاسم meat، فيأتي التصريف الثالث cooked مع السابقة under-.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. قد يصاب الناس بعدوى بعد تناول لحم قاسٍ و______.
 
-**Answer:**
-People may become infected after eating tough and undercooked meat.
+### كيف نحلّ؟
+
+تشير \`become infected\` إلى احتمال الإصابة بعدوى في هذا السياق. كلمة \`cooked\` تصف اللحم المطهو، ونضيف إليها \`under-\` لبيان أن طهيه لم يكتمل: \`undercooked meat\`.
+
+### الإجابة
+
+People may become infected after eating tough and **undercooked** meat.
 
 :::
 
@@ -1055,12 +1097,17 @@ When you .............. more than 12 hours, you look exhausted.
 final-answer:
 When you **overwork** more than 12 hours, you look exhausted.
 solution:
-overwork يعني تفرط في العمل؛ ذكر أكثر من 12 ساعة والإرهاق يحدد معنى الزيادة. مع you يبقى الفعل المجرد overwork في المضارع.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. عندما ______ أكثر من 12 ساعة، يبدو عليك الإرهاق.
 
-**Answer:**
-When you overwork more than 12 hours, you look exhausted.
+### كيف نحلّ؟
+
+كلمة \`exhausted\` تعني «مرهق جدًا»، و\`more than 12 hours\` تبيّن طول العمل. نضيف \`over-\` إلى \`work\` ليصبح \`overwork\`، أي يعمل أكثر من اللازم. وفي جملة من إنشائك يمكنك القول \`If you work for more than 12 hours, you may feel exhausted\`.
+
+### الإجابة
+
+When you **overwork** more than 12 hours, you look exhausted.
 
 :::
 
@@ -1079,11 +1126,17 @@ Ali earns less than the usual salary for his work. Even though he is ...........
 final-answer:
 Ali earns less than the usual salary for his work. Even though he is **underpaid** at his job, he loves it.
 solution:
-under- تعني أقل من اللازم؛ و underpaid تعني أن الأجر أقل من المعتاد أو مما يستحقه العمل. ذكر الراتب المنخفض في الجملة الأولى يحدد هذا المعنى، ثم Even though تربط قلة الأجر بحب علي لعمله رغم ذلك.
+### المطلوب منك
 
-الإجابة: Ali earns less than the usual salary for his work. Even though he is underpaid at his job, he loves it.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. يتقاضى علي أقل من الراتب المعتاد مقابل عمله. وعلى الرغم من أنه ______ في وظيفته، فإنه يحبها.
 
-**المصدر:** صفحة 58 من الكتاب.
+### كيف نحلّ؟
+
+الجزء الأول \`earns less than the usual salary\` يذكر أن عليًا يتقاضى أقل من الراتب المعتاد. يمكن اختصار هذا المعنى بكلمة \`underpaid\` بعد \`he is\`، وتربط \`even though\` بين انخفاض الراتب وحبه لعمله.
+
+### الإجابة
+
+Ali earns less than the usual salary for his work. Even though he is **underpaid** at his job, he loves it.
 
 :::
 
@@ -1101,12 +1154,17 @@ Don't be ..............; you are capable of doing more than you realize.
 final-answer:
 Don't be **underconfident**; you are capable of doing more than you realize.
 solution:
-underconfident تعني أقل ثقة بنفسك مما ينبغي؛ تذكيره بقدرته الأكبر يدل على أن المشكلة نقص الثقة لا زيادتها.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. لا تكن ______؛ يمكنك أن تفعل أكثر مما تظن.
 
-**Answer:**
-Don't be underconfident; you are capable of doing more than you realize.
+### كيف نحلّ؟
+
+عبارة \`capable of doing more than you realize\` تشجّع الشخص وتقول إنه يقدّر قدرته بأقل من حقيقتها. في \`underconfident\` تدل \`under-\` على نقص الثقة بالنفس، و\`Don't be\` يأتي بعدها وصف للشخص.
+
+### الإجابة
+
+Don't be **underconfident**; you are capable of doing more than you realize.
 
 :::
 
@@ -1124,12 +1182,17 @@ The company .............. its workers because of the financial problems it face
 final-answer:
 The company **underpays** its workers because of the financial problems it faces.
 solution:
-المشاكل المالية تفسر دفع أجور أقل من المستحق: underpay. company مفرد في المضارع، فنضيف s: underpays.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. الشركة ______ لعمالها بسبب المشكلات المالية التي تواجهها.
 
-**Answer:**
-The company underpays its workers because of the financial problems it faces.
+### كيف نحلّ؟
+
+المشكلات المالية قرينة على أن الشركة تدفع أقل من الأجر الذي يستحقه العمال. نضيف \`under-\` إلى \`pays\` فنكتب \`underpays\`، وتبقى \`-s\` لأن \`the company\` فاعل مفرد.
+
+### الإجابة
+
+The company **underpays** its workers because of the financial problems it faces.
 
 :::
 
@@ -1147,12 +1210,17 @@ Some small shops often try to .............. tourists while shopping.
 final-answer:
 Some small shops often try to **overcharge** tourists while shopping.
 solution:
-overcharge تعني تطلب سعرًا أكبر من المناسب. بعد try to نستخدم الفعل المجرد دون s؛ tourists هم من يدفعون السعر الزائد.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. تحاول بعض المتاجر الصغيرة غالبًا أن ______ من السياح أثناء تسوّقهم.
 
-**Answer:**
-Some small shops often try to overcharge tourists while shopping.
+### كيف نحلّ؟
+
+مع المتجر والسياح، يدل \`charge\` على طلب ثمن السلعة. إضافة \`over-\` تعني أخذ أكثر من المبلغ المناسب، وبعد \`try to\` نضع الفعل بصيغته الأساسية: \`try to overcharge\`.
+
+### الإجابة
+
+Some small shops often try to **overcharge** tourists while shopping.
 
 :::
 
@@ -1170,12 +1238,17 @@ Don't be .............. . You never know when something goes wrong.
 final-answer:
 Don't be **overconfident**. You never know when something goes wrong.
 solution:
-التحذير من احتمال الفشل يدعو لتجنب الثقة المفرطة؛ over- تضيف معنى أكثر من اللازم إلى confident.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. لا تكن ______. لا تعرف متى قد يحدث خطأ.
 
-**Answer:**
-Don't be overconfident. You never know when something goes wrong.
+### كيف نحلّ؟
+
+الجملة الثانية تحذّر من أن الأمور قد لا تسير كما نتوقع، فتشير إلى زيادة الثقة. كلمة \`confident\` تعني واثقًا، ومع \`over-\` تصبح \`overconfident\` أي واثقًا أكثر من اللازم.
+
+### الإجابة
+
+Don't be **overconfident**. You never know when something goes wrong.
 
 :::
 
@@ -1193,12 +1266,17 @@ I don't think there are people as good as you say; they are ..............
 final-answer:
 I don't think there are people as good as you say; they are **overrated**.
 solution:
-overrated تعني أن تقييمهم أعلى من حقيقتهم؛ قول المتكلم إنهم ليسوا بالجودة المزعومة يحدد المبالغة في التقدير.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. لا أظن أنهم بالجودة التي تقولها، فهم ______.
 
-**Answer:**
-I don't think there are people as good as you say; they are overrated.
+### كيف نحلّ؟
+
+الفعل \`rate\` يعني «يقيّم». يرى المتكلم أن التقدير المعطى لهؤلاء الأشخاص أعلى من مستواهم، لذلك يستخدم \`overrated\`، أي أن الناس يقدّرونهم بأعلى مما يستحقون في رأيه.
+
+### الإجابة
+
+I don't think there are people as good as you say; they are **overrated**.
 
 :::
 
@@ -1216,12 +1294,17 @@ He's angry because he receives little money for the huge work he does, so he is 
 final-answer:
 He's angry because he receives little money for the huge work he does, so he is **underpaid**.
 solution:
-قلة المال مقارنة بحجم العمل تشير إلى أجر دون المستحق. نركب under- + paid؛ paid التصريف الثالث من pay بعد is.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. هو غاضب لأنه يتلقى مالًا قليلًا مقابل العمل الكثير الذي يؤديه، لذا فهو ______.
 
-**Answer:**
-He's angry because he receives little money for the huge work he does, so he is underpaid.
+### كيف نحلّ؟
+
+قارن بين \`little money\`، أي مال قليل، وكمية العمل التي يؤديها الرجل. اختصار الوصف هو \`he is underpaid\`، ومعناه أن الأجر الذي يتقاضاه أقل مما يستحق مقابل عمله.
+
+### الإجابة
+
+He's angry because he receives little money for the huge work he does, so he is **underpaid**.
 
 :::
 
@@ -1239,12 +1322,17 @@ Eating .............. meat may hurt your stomach.
 final-answer:
 Eating **undercooked** meat may hurt your stomach.
 solution:
-under- تفيد النقص؛ undercooked تصف اللحم غير المطهو كفاية، وهو المعنى الذي يلائم التحذير في الجملة.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. قد يؤلمك بطنك إذا أكلت لحمًا ______.
 
-**Answer:**
-Eating undercooked meat may hurt your stomach.
+### كيف نحلّ؟
+
+يحتاج الفراغ قبل \`meat\` إلى صفة تصف حالة اللحم. تذكّر أن \`undercooked\` تعني أن الطعام لم يُطْهَ بما يكفي، فتناسب التحذير الذي يبدأ بـ \`Eating … meat may\`.
+
+### الإجابة
+
+Eating **undercooked** meat may hurt your stomach.
 
 :::
 
@@ -1263,13 +1351,17 @@ When people .............. in the factory last year, they often felt very tired.
 final-answer:
 When people **overworked** in the factory last year, they often felt very tired.
 solution:
-over- تفيد الإفراط. الكلمة المعطاة worked هي الماضي من work، فتكون overworked بمعنى أفرطوا في العمل.
+### المطلوب منك
 
-last year و felt يحددان زمنًا ماضيًا، ولذلك نستخدم overworked هنا، لا صيغة المضارع overwork ولا المبني للمجهول are overworked.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. عندما ______ الناس في المصنع العام الماضي، كانوا غالبًا يشعرون بتعب شديد.
 
-الإجابة: When people overworked in the factory last year, they often felt very tired.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 58 من الكتاب.
+عبارة \`last year\` تدل على الماضي، ولهذا نحتفظ بالنهاية \`-ed\` في \`worked\`. ويشير التعب الشديد إلى زيادة العمل، فتأتي \`over-\` في \`overworked\` وتعني «عملوا أكثر من اللازم».
+
+### الإجابة
+
+When people **overworked** in the factory last year, they often felt very tired.
 
 :::
 
@@ -1287,12 +1379,17 @@ The factory workers are .............. even though they work for long hours.
 final-answer:
 The factory workers are **underpaid** even though they work for long hours.
 solution:
-even though تقابل كثرة ساعات العمل بقلة الأجر؛ لذلك underpaid. are تتبعها paid تصريفًا ثالثًا مع under-.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+أكمل الجملة بكلمة من الصندوق بعد إضافة \`under-\` أو \`over-\`. عمال المصنع ______ رغم أنهم يعملون لساعات طويلة.
 
-**Answer:**
-The factory workers are underpaid even though they work for long hours.
+### كيف نحلّ؟
+
+مع \`even though\` نتوقع فرقًا بين طول ساعات العمل وما يحصل عليه العمال مقابلها. الوصف في \`the workers are underpaid\` يفيد أن الأجر أقل مما يستحقونه، والبادئة \`under-\` تشير إلى هذا النقص.
+
+### الإجابة
+
+The factory workers are **underpaid** even though they work for long hours.
 
 :::
 
@@ -1305,12 +1402,17 @@ question: Choose the correct answer: Avoid eating ____ chicken with soft pink fl
 - [ ] option-1 | overcooked
 - [x] option-2 | undercooked
 explanation:
-التحذير يصف دجاجًا لم ينضج بالقدر الكافي؛ under- تعني نقصًا، فنختار undercooked بدل overcooked التي تعني طهيًا زائدًا.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+اختر الوصف المناسب. تجنّب أكل الدجاج ______ ذي اللحم الطري الوردي، فقد تمرض.
 
-**Answer:**
-Avoid eating undercooked chicken with soft pink flesh. You may get sick.
+### كيف نحلّ؟
+
+السؤال يقارن بين كلمتين مبنيتين من \`cooked\`. البادئة \`under-\` تعني أقل من اللازم، فتدل \`undercooked\` على أن الطهي لم يكتمل، بينما \`overcooked\` تعني أن الطهي زاد عن اللازم. تحذير السؤال يصف الحالة الأولى.
+
+### الإجابة
+
+undercooked
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1324,12 +1426,17 @@ question: Choose the correct answer: If you consider him a miracle man, you’re
 - [ ] option-1 | overpaying
 - [x] option-2 | overrating
 explanation:
-وصفه بمعجزة مبالغة في تقييمه، لا في أجره. نختار overrate، وبعد you're نحتاج ing: overrating بحذف e.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+اختر الإجابة الصحيحة. إذا كنت تراه رجلًا قادرًا على صنع المعجزات، فأنت ____ بشأنه.
 
-**Answer:**
-If you consider him a miracle man, you’re overrating him.
+### كيف نحلّ؟
+
+يتعلق الوصف برأيك في الرجل وقدراته، ولذلك نبحث عن الفعل الذي يعني المبالغة في التقييم. في \`overrate\` تعني \`rate\` «يقيّم»، بينما تعني \`pay\` في \`overpay\` «يدفع مالًا». بعد \`you’re\` نستخدم صيغة \`-ing\`، ونحذف \`e\` الأخيرة من \`overrate\` فنكتب \`overrating\`.
+
+### الإجابة
+
+If you consider him a miracle man, you’re **overrating** him. أنت تبالغ في تقدير قدراته.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1343,12 +1450,17 @@ question: Choose the correct answer: Don’t ____ the danger of such a raft trip
 - [x] option-1 | underrate
 - [ ] option-2 | overrate
 explanation:
-العاصفة تدعو لعدم التقليل من الخطر. under- تعني تقديرًا أقل من الحقيقة؛ وبعد Don't نستخدم underrate مجردة.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+اختر الإجابة الصحيحة. لا ____ خطر القيام برحلة كهذه على طوّافة في هذا النهر. الجو عاصف جدًا.
 
-**Answer:**
-Don’t underrate the danger of such a raft trip on this river. It’s too stormy.
+### كيف نحلّ؟
+
+العاصفة تجعل الخطر أكبر، والتحذير يطلب منك ألّا تقدّره بأقل مما هو عليه. تضيف \`under-\` معنى «أقل من اللازم» إلى \`rate\`، فيصبح الفعل \`underrate\`. بعد \`Don’t\` نستعمل الفعل في صورته الأساسية.
+
+### الإجابة
+
+Don’t **underrate** the danger of such a raft trip on this river. It’s too stormy. لا تقلّل من تقدير الخطر.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1362,15 +1474,17 @@ question: The players believe victory is certain and are far more confident than
 - [x] option-1 | over
 - [ ] option-2 | under
 explanation:
-المعطى أن الثقة تزيد عن الحد المناسب، والمطلوب بادئة تعني «أكثر من اللازم».
+### المطلوب منك
 
-over- تضيف معنى الزيادة المفرطة، فنركب over + confident = overconfident.
+يعتقد اللاعبون أن الفوز مؤكد، وثقتهم أكبر بكثير مما ينبغي. أكمل البادئة في وصفهم: \`____confident\`.
 
-أما under- فتضيف معنى النقص، وهو عكس الوصف في السؤال.
+### كيف نحلّ؟
 
-**الإجابة:** They are overconfident.
+كلمة \`confident\` تعني «واثق»، وعبارة \`far more confident than they should be\` تصف ثقة تجاوزت الحد المناسب. نضيف \`over-\` للدلالة على الزيادة ونوصلها بالكلمة، فنكتب \`overconfident\`.
 
-**المصدر:** صفحة 58 من الكتاب.
+### الإجابة
+
+They are **overconfident**. ثقتهم زائدة عن الحد.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1387,12 +1501,17 @@ question: Choose the correct prefix. The coach gives his own players higher rati
 - [x] option-1 | over
 - [ ] option-2 | under
 explanation:
-overrate تعني يبالغ في التقدير. يذكر السؤال أن المدرب يمنح لاعبيه تقييمًا أعلى مما يستحقه أداؤهم؛ وهذا يحدد السابقة over- الدالة على الزيادة. نصل over بالفعل rate كلمة واحدة.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+اختر البادئة الصحيحة. يمنح المدرب لاعبي فريقه تقييمات أعلى مما يستحقه أداؤهم. يميل إلى أن \`____rate\` هؤلاء اللاعبين.
 
-**Answer:**
-The coach gives his own players higher ratings than their performances deserve. He tends to overrate them.
+### كيف نحلّ؟
+
+انتبه إلى \`higher ratings than their performances deserve\`، أي تقييمات أعلى مما يستحقه الأداء. البادئة \`over-\` تعطي هذا المعنى عندما تضاف إلى الفعل \`rate\`. لذلك تُكتب الكلمة \`overrate\` متصلة.
+
+### الإجابة
+
+The coach gives his own players higher ratings than their performances deserve. He tends to **overrate** them.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1406,12 +1525,17 @@ question: Choose the correct answer: He was ____ and seemed to know what he want
 - [x] option-1 | overconfident
 - [ ] option-2 | overwork
 explanation:
-بعد was نحتاج وصفًا للشخص؛ overconfident صفة تعني مفرط الثقة، أما overwork فعل أو اسم عمل زائد فلا يصف الشخص هنا.
+### المطلوب منك
 
-**المصدر:** صفحة 58 من الكتاب.
+اختر الإجابة الصحيحة. كان ____، وبدا أنه يعرف ما يريد.
 
-**Answer:**
-He was overconfident and seemed to know what he wanted.
+### كيف نحلّ؟
+
+الفراغ بعد \`was\` يطلب هنا صفة تصف الشخص. \`Overconfident\` صفة بمعنى «مفرط الثقة بنفسه»، و\`overwork\` تُستعمل فعلًا بمعنى «يعمل أكثر من اللازم» أو اسمًا للعمل المفرط. الجزء \`seemed to know what he wanted\` يعني «بدا أنه يعرف ما يريد»، وتساعدك صيغة الكلمة على حسم الاختيار.
+
+### الإجابة
+
+He was **overconfident** and seemed to know what he wanted.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1426,13 +1550,17 @@ question: Choose the correct answer. Last year, people ____ these goods by givin
 - [x] option-1 | overrated
 - [ ] option-2 | underrated
 explanation:
-over- تعني أعلى من الحد المناسب. قيّم الناس هذه السلع بأكثر مما تستحقه؛ لذلك نختار overrated، أي بالغوا في تقييمها.
+### المطلوب منك
 
-Last year تحدد الماضي، فنستعمل overrated. أما underrated فتعني قيّموها بأقل من قيمتها، وهو عكس المعطى.
+اختر الإجابة الصحيحة. العام الماضي، ____ الناس هذه البضائع عندما أعطوها قيمة أعلى مما تستحقه فعلًا.
 
-الإجابة: Last year, people overrated these goods by giving them a higher value than they really deserved.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 58 من الكتاب.
+تعني \`higher value\` «قيمة أعلى»، فتشير إلى المبالغة في التقييم. نختار \`overrate\` لأن البادئة \`over-\` تدل على الزيادة، ثم نضيف \`-d\` لأن الفعل ينتهي بـ \`e\` و\`Last year\` تحدد الماضي.
+
+### الإجابة
+
+Last year, people **overrated** these goods by giving them a higher value than they really deserved.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::`;

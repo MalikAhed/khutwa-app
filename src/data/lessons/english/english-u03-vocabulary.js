@@ -16,23 +16,17 @@ She has a lot of **things that she knows** about this subject because she has st
 final-answer:
 She has a lot of **knowledge** about this subject because she has studied it for years.
 solution:
-**الإجابة:** She has a lot of knowledge about this subject because she has studied it for years.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+لأنها درست هذا الموضوع سنوات، لديها الكثير من **الأشياء التي تعرفها** عنه. استبدل العبارة البارزة بكلمة من الصندوق.
 
-> People often think experiences like this are evidence of something mysterious happening, some kind of hidden plan outside our knowledge.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 21 للنص، وص 22 للتمرين المقتبس.
+كلمة \`knowledge\` تعني المعرفة، أي مجموع ما يعرفه الشخص عن شيء ما. هي اسم لا يُعدّ عادةً، فنقول \`a lot of knowledge\` للتعبير عن معرفة كثيرة. وتشير عبارة الدراسة لسنوات إلى تراكم هذه المعرفة.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 2 She has a lot of things that she knows about this subject because she’s studied it for years.
-
-**المصدر:** صفحة 22 من الكتاب.
-
-
+She has a lot of **knowledge** about this subject because she has studied it for years.
 
 :::
 
@@ -52,15 +46,17 @@ Most of the problems were due to human **mistakes**.
 final-answer:
 Most of the problems were due to human **errors**.
 solution:
-**الإجابة:** Most of the problems were due to human errors.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+كانت معظم المشكلات بسبب **أخطاء** بشرية. استبدل الكلمة البارزة بمرادف من الصندوق.
 
-> WORDS AND PHRASES FROM STORIES MEANINGS 1 kept in touch 2 mentioned 3 patting 4 error 5 straight 6 colleague 7 bald 8 stranger a without hair b immediately c said something about d stayed in contact e someone you don’t know f hitting gently g mistake h someone you work with
+### كيف نحلّ؟
 
-**المصدر:** صفحة 20 من الكتاب.
+كلمة \`error\` تعني خطأ، وجمعها \`errors\` يطابق جمع \`mistakes\` في السؤال. وفي تركيب \`human errors\` كلمة \`human\` تصف الأخطاء بأنها ناتجة عن أشخاص، وعبارة \`due to\` تعني «بسبب».
 
+### الإجابة
 
+Most of the problems were due to human **errors**.
 
 :::
 
@@ -80,23 +76,17 @@ Many parents feel **unwilling** to talk openly with their children.
 final-answer:
 Many parents feel **reluctant** to talk openly with their children.
 solution:
-**الإجابة:** Many parents feel reluctant to talk openly with their children.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+كثير من الآباء **لا يرغبون** في التحدث بصراحة مع أبنائهم. استبدل العبارة البارزة بكلمة من الصندوق.
 
-> The scientific explanation is less exciting, and perhaps that’s why some people are reluctant to accept it.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 21 للنص، وص 22 للتمرين المقتبس.
+كلمة \`reluctant\` صفة تعني «متردّد أو غير راغب». بعد \`feel\` نضع الصفة لتصف شعور الآباء، ثم نذكر الفعل الذي يترددون في القيام به بصيغة \`to + verb\`، وهنا الفعل هو \`talk\`.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 3 Most people are not willing to answer questions about their age.
-
-**المصدر:** صفحة 22 من الكتاب.
-
-
+Many parents feel **reluctant** to talk openly with their children.
 
 :::
 
@@ -116,11 +106,17 @@ We discussed two ideas for our project. **The second one mentioned** is the most
 final-answer:
 We discussed two ideas for our project. **The latter** is the most applicable.
 solution:
-the latter تعني الثاني من شيئين سبق ذكرهما. حدد السؤال فكرتين، ثم أشار إلى الثانية؛ لذلك نستبدل العبارة بـ The latter.
+### المطلوب منك
 
-الإجابة: We discussed two ideas for our project. The latter is the most applicable.
+ناقشنا فكرتين للمشروع. **الفكرة الثانية التي ذكرناها** هي الأكثر قابلية للتطبيق. استبدل العبارة البارزة بتعبير من الصندوق.
 
-**المصدر:** صفحة 22 من الكتاب.
+### كيف نحلّ؟
+
+عند ذكر شيئين بالترتيب تعني \`the latter\` الثاني منهما، وتعني \`the former\` الأول. هنا تشير العبارة إلى الفكرة الثانية من الفكرتين؛ لذلك يكفي وضع \`The latter\` في بداية الجملة بدل إعادة وصف الفكرة.
+
+### الإجابة
+
+We discussed two ideas for our project. **The latter** is the most applicable.
 
 :::
 
@@ -140,15 +136,17 @@ While walking down town I **by chance met** an old friend and stopped to talk.
 final-answer:
 While walking down town, I **ran into** an old friend and stopped to talk.
 solution:
-**الإجابة:** While walking down town, I ran into an old friend and stopped to talk.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أثناء سيري في وسط المدينة **التقيت مصادفةً** بصديق قديم وتوقفت لأتحدث معه. استبدل العبارة البارزة بتعبير من الصندوق.
 
-> you’re on holiday in another country and you run into a person you know from home, even though neither of you knew that the other was going there too.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+عندما تقابل شخصًا بغير ترتيب مسبق يمكنك قول \`run into someone\`. القصة هنا في الماضي، كما يظهر في \`met\` و\`stopped\`، فاستعمل صيغة الماضي \`ran into\` وضع الشخص بعدها.
 
+### الإجابة
 
+While walking down town, I **ran into** an old friend and stopped to talk.
 
 :::
 
@@ -168,15 +166,17 @@ She **gave** me **a place to stay** in her house for a night because I’d misse
 final-answer:
 She **put me up** in her house for a night because I’d missed the last bus and there were no night buses running.
 solution:
-put someone up تعني توفير مكان يقيم فيه الشخص. وهي مناسبة هنا لأن المتحدثة وفرت له مبيتاً بعد فوات الحافلة.
+### المطلوب منك
 
-عند استعمال ضمير المفعول me نضعه بين جزأي الفعل: put me up. ونستبدل offered me to stay بهذه العبارة كاملة.
+لقد **وفّرت** لي **مكانًا أقيم فيه** في بيتها ليلة واحدة، فقد فاتتني الحافلة الأخيرة ولم تكن هناك حافلات ليلية. استبدل الجزأين البارزين بتعبير من الصندوق.
 
-**الإجابة:** She put me up in her house for a night because I’d missed the last bus and there were no night buses running.
+### كيف نحلّ؟
 
-**شاهد الاستعمال من الكتاب:** “They put us up in a hotel”.
+عندما تستضيف شخصًا للمبيت يمكنك استعمال \`put someone up\`. في هذا التعبير يأتي الضمير \`me\` بين \`put\` و\`up\`، فيصبح \`put me up\`. وفوات الحافلة يوضح سبب حاجته إلى المبيت.
 
-**المصدر:** الصفحات 19، 20 من الكتاب.
+### الإجابة
+
+She **put me up** in her house for a night because I’d missed the last bus and there were no night buses running.
 
 ![شاهد الإقامة](assets/lessons/curriculum-evidence/04c032bf2ace095ea195.webp)
 
@@ -199,15 +199,17 @@ The report ………… nothing about the problem. (said something about)
 final-answer:
 The report **mentioned** nothing about the problem.
 solution:
-**الإجابة:** The report mentioned nothing about the problem.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+لم ………… التقرير أي شيء عن المشكلة. املأ الفراغ بكلمة تعني «أشار إلى شيء» في الماضي.
 
-> WORDS AND PHRASES FROM STORIES MEANINGS 1 kept in touch 2 mentioned 3 patting 4 error 5 straight 6 colleague 7 bald 8 stranger a without hair b immediately c said something about d stayed in contact e someone you don’t know f hitting gently g mistake h someone you work with
+### كيف نحلّ؟
 
-**المصدر:** صفحة 20 من الكتاب.
+الفعل \`mention\` يعني «يذكر أمرًا أو يشير إليه»، وصيغته في الماضي \`mentioned\`. يأتي الشيء المذكور بعد الفعل مباشرةً، وهنا كلمة \`nothing\` تعني «لا شيء»، فالتقرير لم يتطرق إلى المشكلة.
 
+### الإجابة
 
+The report **mentioned** nothing about the problem.
 
 :::
 
@@ -226,15 +228,17 @@ He felt a million hands ………… him on the back and congratulating him on t
 final-answer:
 He felt a million hands **patting** him on the back and congratulating him on the job.
 solution:
-**الإجابة:** He felt a million hands patting him on the back and congratulating him on the job.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+شعر بأن أيديًا كثيرةً ………… على ظهره وتهنئه على عمله. اختر كلمة تعني «الضرب برفق».
 
-> WORDS AND PHRASES FROM STORIES MEANINGS 1 kept in touch 2 mentioned 3 patting 4 error 5 straight 6 colleague 7 bald 8 stranger a without hair b immediately c said something about d stayed in contact e someone you don’t know f hitting gently g mistake h someone you work with
+### كيف نحلّ؟
 
-**المصدر:** صفحة 20 من الكتاب.
+كلمة \`pat\` تعني «يربّت»، أي يلمس بضربات خفيفة، مثل \`pat someone on the back\`. نكتب \`patting\` بتضعيف حرف \`t\` عند إضافة \`-ing\`، وتنسجم هذه الصيغة مع \`congratulating\` الذي يصف فعلًا يجري معها.
 
+### الإجابة
 
+He felt a million hands **patting** him on the back and congratulating him on the job.
 
 :::
 
@@ -253,15 +257,17 @@ He left his job after an argument with his ………… . (someone you work with
 final-answer:
 He left his job after an argument with his **colleague**.
 solution:
-**الإجابة:** He left his job after an argument with his colleague.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ترك عمله بعد مشادّة مع ………… له. اختر كلمة تعني «شخصًا تعمل معه».
 
-> WORDS AND PHRASES FROM STORIES MEANINGS 1 kept in touch 2 mentioned 3 patting 4 error 5 straight 6 colleague 7 bald 8 stranger a without hair b immediately c said something about d stayed in contact e someone you don’t know f hitting gently g mistake h someone you work with
+### كيف نحلّ؟
 
-**المصدر:** صفحة 20 من الكتاب.
+كلمة \`colleague\` اسم لشخص يعمل معك. يأتي الاسم بعد \`his\` للدلالة على العلاقة، فعبارة \`his colleague\` تعني «زميله في العمل».
 
+### الإجابة
 
+He left his job after an argument with his **colleague**.
 
 :::
 
@@ -280,23 +286,17 @@ The doctor seemed ………… to tell the family about the patient’s serious 
 final-answer:
 The doctor seemed **reluctant** to tell the family about the patient’s serious diseases.
 solution:
-**الإجابة:** The doctor seemed reluctant to tell the family about the patient’s serious diseases.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+بدا الطبيب ………… في إخبار العائلة بأمراض المريض الخطيرة. اختر كلمة تعني «غير راغب».
 
-> The scientific explanation is less exciting, and perhaps that’s why some people are reluctant to accept it.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 21 للنص، وص 22 للتمرين المقتبس.
+الفعل \`seemed\` يعني «بدا» وتأتي بعده صفة تصف الفاعل. كلمة \`reluctant\` تعني «متردّد أو غير راغب»، ثم توضّح عبارة \`to tell\` ما تردّد الطبيب في فعله.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 3 Most people are not willing to answer questions about their age.
-
-**المصدر:** صفحة 22 من الكتاب.
-
-
+The doctor seemed **reluctant** to tell the family about the patient’s serious diseases.
 
 :::
 
@@ -315,17 +315,17 @@ I felt tired when I got home, so I went ………… to bed. (immediately)
 final-answer:
 I felt tired when I got home, so I went **straight** to bed.
 solution:
-straight تعني مباشرة أو فوراً، فتقابل immediately. تتابع الجملة حدثين ماضيين: الوصول إلى البيت ثم الذهاب إلى السرير؛ لذلك نستخدم went.
+### المطلوب منك
 
-**الإجابة:** I felt tired when I got home, so I went straight to bed.
+شعرت بالتعب عندما وصلت إلى البيت، فذهبت ………… إلى السرير. اختر كلمة تعني «فورًا».
 
-**شاهد تمرين المطابقة في الكتاب:**
-> straight
-> immediately
+### كيف نحلّ؟
 
-ترد الكلمة والمعنى في عمودين منفصلين؛ وهذه المقابلة نتيجة حل التمرين.
+في عبارة \`go straight to bed\` تعني \`straight\` أن الشخص ذهب إلى السرير مباشرةً، من دون أن يفعل شيئًا آخر أولًا. وتوضح عبارة \`I felt tired\` السبب في عدم تأجيل الذهاب إلى السرير.
 
-**المصدر:** صفحة 20 من الكتاب.
+### الإجابة
+
+I felt tired when I got home, so I went **straight** to bed.
 
 ![تمرين المفردات](assets/lessons/curriculum-evidence/af8a53ad1a6db8d85e20.webp)
 
@@ -346,15 +346,17 @@ He looks older than he is because he’s almost completely ………… . (witho
 final-answer:
 He looks older than he is because he’s almost completely **bald**.
 solution:
-**الإجابة:** He looks older than he is because he’s almost completely bald.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+يبدو أكبر من عمره لأن رأسه ………… بالكامل تقريبًا. املأ الفراغ بصفة تعني «بلا شعر».
 
-> WORDS AND PHRASES FROM STORIES MEANINGS 1 kept in touch 2 mentioned 3 patting 4 error 5 straight 6 colleague 7 bald 8 stranger a without hair b immediately c said something about d stayed in contact e someone you don’t know f hitting gently g mistake h someone you work with
+### كيف نحلّ؟
 
-**المصدر:** صفحة 20 من الكتاب.
+كلمة \`bald\` تصف الشخص الذي ليس على رأسه شعر أو فقد جزءًا منه. تحدّد \`completely\` الدرجة، وتخففها \`almost\`، فيعني التركيب \`almost completely bald\` أن معظم شعر رأسه قد سقط.
 
+### الإجابة
 
+He looks older than he is because he’s almost completely **bald**.
 
 :::
 
@@ -373,12 +375,17 @@ While I was ………… my friend’s back, he got nervous and started to shout
 final-answer:
 While I was **patting** my friend’s back, he got nervous and started to shout.
 solution:
-المعنى التربيت الخفيف باليد. بعد was نستخدم ing، فنكتب patting مع مضاعفة t. التعبير الطبيعي pat my friend’s back دون on بعد الفعل.
+### المطلوب منك
 
-**الإجابة:**
-While I was patting my friend’s back, he got nervous and started to shout.
+بينما كنت ………… ظهر صديقي، توتّر وبدأ يصرخ. اختر الكلمة التي تكمل الجملة من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+تأتي صيغة \`-ing\` بعد \`was\` عندما نصف فعلًا كان جاريًا وقت حدوث شيء آخر. كلمة \`patting\` تعني «أربّت» أو «ألمس برفق»، فعبارة \`I was patting my friend’s back\` تصف ما كان يفعله المتحدث عندما توتّر صديقه.
+
+### الإجابة
+
+While I was **patting** my friend’s back, he got nervous and started to shout.
 
 :::
 
@@ -397,12 +404,17 @@ In her speech, she ………… nothing about her previous job experience.
 final-answer:
 In her speech, she **mentioned** nothing about her previous job experience.
 solution:
-المعنى أنها لم تذكر شيئاً عن خبرتها السابقة. الفعل mention يعني يذكر أو يشير إلى، وصيغته الماضية mentioned.
+### المطلوب منك
 
-**الإجابة:**
-In her speech, she mentioned nothing about her previous job experience.
+في خطابها، ………… أي شيء عن خبرتها في العمل السابق. اختر الكلمة التي تكمل الجملة من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`In her speech\` تعني «في خطابها»، والفراغ يحتاج إلى فعل يعبّر عما قالته في ذلك الخطاب. الماضي من \`mention\` هو \`mentioned\`، وتركيب \`mentioned nothing about\` يعني أنها لم تذكر شيئًا عن الموضوع.
+
+### الإجابة
+
+In her speech, she **mentioned** nothing about her previous job experience.
 
 :::
 
@@ -421,12 +433,17 @@ Most women are ………… to answer questions about their weight and age.
 final-answer:
 Most women are **reluctant** to answer questions about their weight and age.
 solution:
-المطلوب صفة بمعنى غير راغبات أو مترددات في الإجابة. نستخدم reluctant بعد are، ويتبعها to answer كما في تركيب الكتاب.
+### المطلوب منك
 
-**الإجابة:**
-Most women are reluctant to answer questions about their weight and age.
+معظم النساء ………… في الإجابة عن أسئلة حول وزنهنّ وأعمارهنّ. اختر الكلمة التي تكمل الجملة من الصندوق.
 
-**المصدر:** صفحة 22 من الكتاب.
+### كيف نحلّ؟
+
+تأتي الصفة \`reluctant\` بعد \`are\` لتصف من يتردّد في فعل شيء، ثم يأتي \`to answer\` لتحديد الفعل. في هذه الجملة تدلّ الأسئلة عن الوزن والعمر على موضوع الإجابة التي يترددن فيها.
+
+### الإجابة
+
+Most women are **reluctant** to answer questions about their weight and age.
 
 :::
 
@@ -445,12 +462,17 @@ It’s my belief that ………… is power.
 final-answer:
 **knowledge**
 solution:
-**Answer:** knowledge
+### المطلوب منك
 
-knowledge تعني «المعرفة».
-المعنى: المعرفة قوة؛ لذلك هي الكلمة المناسبة.
+أؤمن بأن ………… قوة. اختر الكلمة التي تكمل الجملة من الصندوق.
 
-**المصدر:** صفحة 22 من الكتاب.
+### كيف نحلّ؟
+
+المثل \`Knowledge is power\` يعني أن ما نتعلّمه ونفهمه يساعدنا على اتخاذ القرارات والعمل. كلمة \`knowledge\` اسم يعني «المعرفة»، ونستخدم معها \`is\` لأنها اسم غير معدود.
+
+### الإجابة
+
+**knowledge**
 
 :::
 
@@ -469,12 +491,17 @@ It’s not a ………… that none of the directors are women.
 final-answer:
 **coincidence**
 solution:
-**Answer:** coincidence
+### المطلوب منك
 
-coincidence تعني «مصادفة».
-الجملة تنفي أن يكون غياب النساء عن جميع مناصب المديرين مجرد مصادفة.
+كون جميع المديرين من الرجال ليس ………… . اختر الكلمة التي تكمل الجملة من الصندوق.
 
-**المصدر:** الصفحات 19، 21 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`coincidence\` تعني «مصادفة»، وتصف شيئًا حدث من غير ترتيب أو لم نتوقع أن يتزامن مع شيء آخر. تظهر \`a\` قبل الفراغ لأن الكلمة اسم مفرد معدود، وعبارة \`not a coincidence\` تعني أن المتحدث يرى أن للأمر سببًا.
+
+### الإجابة
+
+**coincidence**
 
 :::
 
@@ -493,12 +520,17 @@ Two agreements were signed in 1990 and 1998, but only ………… one was consi
 final-answer:
 **the latter**
 solution:
-**Answer:** the latter
+### المطلوب منك
 
-the latter تعني «الثاني أو الأخير من شيئين مذكورين».
-ذُكرت اتفاقيتا 1990 و1998؛ المقصود هنا اتفاقية 1998.
+وُقّعت اتفاقيتان، واحدة عام 1990 والأخرى عام 1998، لكن واحدة منهما فقط اعتُبرت سارية. اختر ما يملأ الفراغ في العبارة الإنجليزية.
 
-**المصدر:** صفحة 22 من الكتاب.
+### كيف نحلّ؟
+
+التعبير \`the latter\` يعني الثاني من شيئين ذُكرا بالترتيب. ذكرت الجملة اتفاقية عام 1990 أولًا ثم اتفاقية عام 1998، لذا تشير عبارة \`the latter one\` إلى اتفاقية عام 1998.
+
+### الإجابة
+
+**the latter**
 
 :::
 
@@ -517,15 +549,17 @@ The accident was caused by a human ………… .
 final-answer:
 **error**
 solution:
-**الإجابة:** error
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+وقع الحادث بسبب ………… بشري. اختر الكلمة التي تكمل الجملة من الصندوق.
 
-> Error has the same meaning as mistake.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 23 من الكتاب.
+كلمة \`error\` اسم يعني «خطأ»، وعبارة \`human error\` تعني خطأ ارتكبه شخص. تشير \`caused by\` إلى سبب الحادث، وتدلّ \`a\` في \`a human error\` على أن المقصود خطأ واحد.
 
+### الإجابة
 
+**error**
 
 :::
 
@@ -544,12 +578,17 @@ I am ………… to spend all that money on such a small project.
 final-answer:
 **reluctant**
 solution:
-**Answer:** reluctant
+### المطلوب منك
 
-reluctant تعني «مترددًا أو غير راغب».
-إنفاق كل هذا المال على مشروع صغير يفسر عدم الرغبة.
+أنا ………… في إنفاق كل ذلك المال على مشروع صغير كهذا. اختر الكلمة التي تكمل الجملة من الصندوق.
 
-**المصدر:** صفحة 22 من الكتاب.
+### كيف نحلّ؟
+
+بعد \`I am\` نضع صفة تصف شعور المتحدث. تعني \`reluctant\` «متردّد أو غير راغب»، وتوضح \`to spend\` ما يتردّد المتحدث في فعله. ويبيّن وصف المشروع بأنه صغير سبب تردّده في إنفاق ذلك المبلغ.
+
+### الإجابة
+
+**reluctant**
 
 :::
 
@@ -568,13 +607,17 @@ I had two options, history and geography so I chose the ………… .
 final-answer:
 **latter**
 solution:
-**Answer:** latter
+### المطلوب منك
 
-latter تعني «الثاني من اثنين».
-الترتيب history ثم geography؛ لذلك المقصود geography.
-أداة التعريف the موجودة قبل الفراغ فلا نكررها.
+كان أمامي خياران، التاريخ والجغرافيا، فاخترت ………… . اختر الكلمة التي تكمل الجملة من الصندوق.
 
-**المصدر:** صفحة 22 من الكتاب.
+### كيف نحلّ؟
+
+نستخدم \`the latter\` للإشارة إلى ثاني شيئين بحسب ترتيب ذكرهما. جاءت الجغرافيا بعد التاريخ في الجملة، فهي المقصودة. توجد \`the\` قبل الفراغ أصلًا، لذلك نكتب كلمة \`latter\` وحدها فيه.
+
+### الإجابة
+
+**latter**
 
 :::
 
@@ -593,12 +636,17 @@ Nabil is not my friend. He’s a ………… at the company.
 final-answer:
 **colleague**
 solution:
-**Answer:** colleague
+### المطلوب منك
 
-colleague تعني «زميل عمل».
-وجود at the company يحدد علاقة العمل بينهما، ولو لم يكونا صديقين.
+نبيل ليس صديقي. إنه ………… في الشركة. اختر الكلمة التي تكمل الجملة من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+العبارة \`at the company\` تدلّ على مكان العمل. كلمة \`colleague\` تعني «زميل في العمل»، و\`a colleague\` تعني فردًا واحدًا ممن يعملون مع المتحدث.
+
+### الإجابة
+
+**colleague**
 
 :::
 
@@ -617,12 +665,17 @@ Tom trained his dog to bark at ………… .
 final-answer:
 **strangers**
 solution:
-**Answer:** strangers
+### المطلوب منك
 
-strangers تعني «أشخاصًا لا نعرفهم».
-المقصود أن الكلب ينبح على الغرباء.
+درّب توم كلبه على النباح على ………… . اختر الكلمة التي تكمل الجملة من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`stranger\` تعني شخصًا لا تعرفه، وجمعها \`strangers\`. عبارة \`bark at\` تعني «ينبح على»، وما بعدها يبيّن على من ينبح الكلب؛ والمقصود هنا أشخاص لا يعرفهم.
+
+### الإجابة
+
+**strangers**
 
 :::
 
@@ -641,13 +694,17 @@ While I was tidying up my room yesterday, I ………… an old photo of me as a
 final-answer:
 **came across**
 solution:
-**Answer:** came across
+### المطلوب منك
 
-come across تعني «يعثر على شيء مصادفة».
-العثور على صورة قديمة أثناء الترتيب يناسب هذا المعنى.
-الحدث وقع yesterday؛ وماضي come هو came، فنكتب came across.
+بينما كنت أرتّب غرفتي أمس، ………… صورة قديمة لي عندما كنت رضيعًا. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+يصف \`come across\` العثور على شيء بالمصادفة، كما قد يحدث أثناء ترتيب الغرفة. وجود \`yesterday\` يضع الحدث في الماضي، فتصبح \`come\` كلمة \`came\` ويبقى \`across\` كما هو.
+
+### الإجابة
+
+**came across**
 
 :::
 
@@ -666,15 +723,17 @@ He ran so fast that I couldn’t ………… him.
 final-answer:
 **catch up with**
 solution:
-**Answer:** catch up with
+### المطلوب منك
 
-catch up with تعني هنا «يلحق بشخص».
-سرعة الجري جعلت اللحاق به صعبًا.
-بعد couldn’t نستخدم الفعل بصيغته الأساسية: catch.
+ركض بسرعة كبيرة، فلم أستطع أن ………… به. اختر التعبير المناسب من الصندوق.
 
-في الكتاب يُستعمل catch up أيضًا لتبادل الأخبار؛ أما هذه الجملة فتستخدم المعنى الشائع «اللحاق أثناء الحركة».
+### كيف نحلّ؟
 
-**المصدر:** صفحة 20 من الكتاب.
+عندما يتقدّم عليك شخص ثم تتحرك حتى تصل إليه، نستعمل \`catch up with\`. تقول الجملة إنه ركض سريعًا، فلم يتمكن المتحدث من الوصول إليه. وبعد \`couldn’t\` نستخدم صيغة الفعل الأصلية \`catch\` من دون \`to\`.
+
+### الإجابة
+
+**catch up with**
 
 :::
 
@@ -693,13 +752,17 @@ I knew that everything would ………… fine in the end.
 final-answer:
 **turn out**
 solution:
-**Answer:** turn out
+### المطلوب منك
 
-turn out تعني «يتبين أو يؤول الأمر إلى نتيجة».
-النتيجة المنتظرة أن تسير الأمور بخير في النهاية.
-بعد would يأتي الفعل الأساسي: turn out.
+كنت أعرف أن كل شيء سوف ………… على ما يرام في النهاية. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+نستعمل \`turn out\` للحديث عن النتيجة التي ينتهي إليها أمر ما، مثل \`Things turned out well\`. في الجملة تصف \`fine\` النتيجة بأنها جيدة، ووجود \`would\` قبل الفراغ يتطلّب صيغة \`turn\` الأصلية.
+
+### الإجابة
+
+**turn out**
 
 :::
 
@@ -719,13 +782,18 @@ final-answer:
 1. **put**
 2. **up**
 solution:
-**Answer:** put / up
+### المطلوب منك
 
-put someone up تعني «يستضيف شخصًا للمبيت».
-الإقامة في شقتي أيام الزيارة هي الدليل.
-الضمير him يأتي بين put و up، والماضي من put هو put.
+كان يزور المدينة لبضعة أيام، فـ………… في شقتي. املأ الفراغين في الجملة الإنجليزية بوضع جزأي الفعل المركّب حول الضمير \`him\`.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+تعني عبارة \`put someone up\` توفير مكان يقيم فيه شخص مؤقتًا. تشير زيارته لبضعة أيام وذكر الشقة إلى المبيت فيها. يقع ضمير المفعول \`him\` بين الجزأين، فنكتب \`put\` قبله و\`up\` بعده.
+
+### الإجابة
+
+1. **put**
+2. **up**
 
 :::
 
@@ -745,13 +813,18 @@ final-answer:
 1. **put**
 2. **up**
 solution:
-**Answer:** put / up
+### المطلوب منك
 
-put someone up تعني «يوفر لشخص مكانًا للمبيت».
-الزيارة لبضعة أيام تفسر استضافته في الشقة.
-نضع him بين جزأي الفعل: put him up.
+كان يزور المدينة لبضعة أيام، فـ………… في شقتي. أَكمِل الجملة الإنجليزية بوضع جزأي الفعل المركّب حول الضمير \`him\`.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`flat\` تعني شقة، وهي مكان الإقامة المؤقتة في هذا المثال. للتعبير عن استضافته نستخدم \`put him up\`، حيث يأتي \`him\` بين جزأي الفعل. وتبقى كتابة \`put\` كما هي في الماضي.
+
+### الإجابة
+
+1. **put**
+2. **up**
 
 :::
 
@@ -770,13 +843,17 @@ We hadn’t seen each other for years, so having a meal together was a good chan
 final-answer:
 **catch up**
 solution:
-**Answer:** catch up
+### المطلوب منك
 
-catch up with each other تعني هنا «يتبادل الأخبار بعد غياب».
-عبارة hadn’t seen each other for years تحدد هذا المعنى.
-بعد to نكتب الصيغة الأساسية catch up.
+لم نرَ بعضنا منذ سنوات، فكان تناول وجبة معًا فرصة جيدة لِنَـ………… مع بعضنا. اختر التعبير الذي يملأ الفراغ.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+من معاني \`catch up with someone\` تبادل الأخبار مع شخص بعد فترة لم تلتقيا فيها. عبارة \`for years\` تبيّن طول انقطاع اللقاء، و\`with each other\` موجودة أصلًا بعد الفراغ، لذا نكتب \`catch up\` فقط.
+
+### الإجابة
+
+**catch up**
 
 :::
 
@@ -795,12 +872,17 @@ I was surprised when I ………… an old friend of mine yesterday.
 final-answer:
 **ran into**
 solution:
-**Answer:** ran into
+### المطلوب منك
 
-run into تعني «يلتقي شخصًا مصادفة».
-المفاجأة و yesterday تدلان على لقاء حدث في الماضي؛ ماضي run هو ran.
+تفاجأت عندما ………… صديقًا قديمًا لي أمس. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+التعبير \`run into someone\` يعني أن تقابله بالمصادفة. تعطيك \`was surprised\` إشارة إلى أن اللقاء لم يكن متوقّعًا، وتضع كلمة \`yesterday\` الحدث في الماضي، لذلك تصبح \`run\` كلمة \`ran\`.
+
+### الإجابة
+
+**ran into**
 
 :::
 
@@ -819,13 +901,17 @@ I thought the party was going to be boring, but it ………… to be the most u
 final-answer:
 **turned out**
 solution:
-**Answer:** turned out
+### المطلوب منك
 
-turn out تعني «يتبين في النهاية».
-توقع المتكلم حفلة مملة، لكن النتيجة كانت أمسية لا تُنسى.
-السرد ماضٍ؛ لذلك turned out.
+ظننت أن الحفلة ستكون مملّة، لكن ………… أنها كانت أمسية لن أنساها ما حييت. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+يساعدك الجزء الذي بعد \`but\` على معرفة النتيجة التي ظهرت بعد الحفلة. نستعمل \`turn out to be\` بمعنى «يتبيّن أنه»، ونكتب \`turned out\` لأن المتحدث يروي ما حدث في الماضي.
+
+### الإجابة
+
+**turned out**
 
 :::
 
@@ -844,13 +930,17 @@ We ………… our cousin in our flat when he came to visit Nablus.
 final-answer:
 **put up**
 solution:
-**Answer:** put up
+### المطلوب منك
 
-put up تعني هنا «استضاف للمبيت».
-وجود our cousin و in our flat يوضح المقصود.
-الماضي من put لا يتغير؛ لذلك put up.
+………… قريبنا في شقتنا عندما جاء لزيارة نابلس. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 28 من الكتاب.
+### كيف نحلّ؟
+
+التعبير \`put up\` هنا يعني استضافة زائر للمبيت. حين نذكر الضيف باسم مثل \`our cousin\` يمكن أن نضعه بعد التعبير، كما في \`put up our cousin\`. وجود \`came to visit\` يوضّح أن الجملة تحكي عن زيارة في الماضي.
+
+### الإجابة
+
+**put up**
 
 :::
 
@@ -871,12 +961,17 @@ I ………… this book in our school library. It’s wonderful.
 final-answer:
 **came across**
 solution:
-**Answer:** came across
+### المطلوب منك
 
-come across تعني «يعثر مصادفة».
-المتكلم يحكي العثور على الكتاب في مكتبة المدرسة؛ الماضي came across.
+………… هذا الكتاب في مكتبة مدرستنا. إنه رائع. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** الصفحات 21، 28 من الكتاب.
+### كيف نحلّ؟
+
+نقول \`come across a book\` عندما نعثر على كتاب بالمصادفة أثناء وجودنا في مكان مثل المكتبة. يتكلّم المتحدث عن العثور عليه في وقت مضى، لذا نستعمل صيغة الماضي \`came across\`.
+
+### الإجابة
+
+**came across**
 
 :::
 
@@ -897,13 +992,17 @@ I didn’t recognize her at first but it ………… that we’d been at school
 final-answer:
 **turned out**
 solution:
-**Answer:** turned out
+### المطلوب منك
 
-turn out تعني «يتضح أو يتبين».
-ما اتضح لاحقًا هو أنهما كانا في المدرسة معًا.
-نتبع السرد الماضي: turned out.
+لم أعرفها في البداية، لكن ………… أننا كنا في المدرسة معًا. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+تستخدم جملة \`it turned out that …\` لتقديم حقيقة عرفناها في النهاية. هنا لم يتعرّف المتحدث إليها أولًا، ثم اكتشف أن لهما ماضيًا مشتركًا في المدرسة؛ وتأتي الحقيقة بعد \`that\`.
+
+### الإجابة
+
+**turned out**
 
 :::
 
@@ -922,12 +1021,17 @@ I ………… my cousin yesterday at the market.
 final-answer:
 **ran into**
 solution:
-**Answer:** ran into
+### المطلوب منك
 
-run into تعني «يصادف شخصًا».
-yesterday تحدد الماضي؛ فنحوّل run إلى ran ونبقي into.
+أمس في السوق، ………… أحد أقاربي. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+في سياق لقاء شخص، تعني \`run into\` أن تلتقي به مصادفة. يبيّن \`at the market\` مكان اللقاء، ويبيّن \`yesterday\` أنه في الماضي، فنستعمل \`ran into\`.
+
+### الإجابة
+
+**ran into**
 
 :::
 
@@ -947,13 +1051,18 @@ final-answer:
 1. **put**
 2. **up**
 solution:
-**Answer:** put / up
+### المطلوب منك
 
-put someone up تعني «يستضيفه للمبيت».
-الإقامة في عطلة نهاية الأسبوع هي المقصودة.
-بعد agreed to نستخدم put بصيغته الأساسية، والضمير me بين put و up.
+وافقت سالي على أن ………… لعطلة نهاية الأسبوع. املأ الفراغين في الجملة الإنجليزية بوضع جزأي الفعل المركّب حول الضمير \`me\`.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+تشير مدة \`for the weekend\` إلى الإقامة عند شخص. عند الاستضافة نقول \`put someone up\`، ومع ضمير \`me\` يكون ترتيب الكلمات \`put me up\`. وبعد \`agreed to\` نستخدم الفعل في صيغته الأصلية \`put\`.
+
+### الإجابة
+
+1. **put**
+2. **up**
 
 :::
 
@@ -972,13 +1081,17 @@ They have ………… trouble while designing the new machine.
 final-answer:
 **come across**
 solution:
-**Answer:** come across
+### المطلوب منك
 
-come across تعني «يصادف أو يواجه».
-المقصود مواجهة مشكلة أثناء التصميم.
-بعد have نحتاج التصريف الثالث: come، فنكتب have come across.
+أثناء تصميم الآلة الجديدة، ………… مشكلةً. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+يشير \`trouble\` إلى مشكلة ظهرت أثناء تصميم الآلة. بعد \`have\` نستخدم التصريف الثالث، وهو \`come\` في عبارة \`have come across\`. هذا هو الخيار الموافق للمفتاح هنا، والتعبير الشائع لمواجهة مشكلة هو \`have run into trouble\`.
+
+### الإجابة
+
+**come across**
 
 :::
 
@@ -1000,13 +1113,17 @@ He couldn’t ………… his new classmates in their schoolwork, although they
 final-answer:
 He couldn’t **catch up with** his new classmates in their schoolwork, although they tried to help him.
 solution:
-catch up with تعني هنا اللحاق بمستوى الآخرين في العمل الدراسي. عبارة in their schoolwork تحدد هذا المعنى، ولا تسأل عن الانسجام الاجتماعي معهم.
+### المطلوب منك
 
-بعد couldn’t يأتي المصدر catch دون تغيير.
+لم يتمكن من ………… زملاء صفه الجدد في العمل المدرسي رغم محاولتهم مساعدته. اختر التعبير المناسب من الصندوق.
 
-الإجابة: He couldn’t catch up with his new classmates in their schoolwork, although they tried to help him.
+### كيف نحلّ؟
 
-مرجع بناء العبارة: A funny thing happened — phrasal verbs؛ معنى اللحاق بالمستوى هو استعمال العبارة في سياق السؤال.
+تُستخدم \`catch up with\` عندما يتأخّر شخص في دراسته ثم يحاول الوصول إلى مستوى الآخرين. تدلّ عبارة \`in their schoolwork\` على أن المقصود تقدّمه في العمل المدرسي، وبعد \`couldn’t\` نستخدم الصيغة الأصلية \`catch\`.
+
+### الإجابة
+
+He couldn’t **catch up with** his new classmates in their schoolwork, although they tried to help him.
 
 :::
 
@@ -1025,12 +1142,17 @@ Guess who I ………… in the town today.
 final-answer:
 **ran into**
 solution:
-**Answer:** ran into
+### المطلوب منك
 
-run into تعني «يلتقي مصادفة».
-المتكلم يسأل عن شخص صادفه في المدينة اليوم؛ لذلك ran into في السرد الماضي.
+خمّن من ………… في المدينة اليوم. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+يقال \`run into someone\` عند اللقاء بشخص من دون ترتيب. وافتتاح الكلام بـ\`Guess who\` يشير إلى أن المتحدث متحمّس لإخبارك عن اللقاء. ومع أن اليوم ما زال جاريًا، فاللقاء حدث وانتهى، لذا نستخدم الماضي \`ran into\`.
+
+### الإجابة
+
+**ran into**
 
 :::
 
@@ -1052,13 +1174,18 @@ final-answer:
 1. **put**
 2. **up**
 solution:
-**Answer:** put / up
+### المطلوب منك
 
-put someone up تعني «يوفر له مكانًا للإقامة».
-زيارة العم أيامًا قليلة مع الإقامة في الشقة تستدعي put him up.
-ماضي put هو put نفسه.
+كان عمّي يزور البلاد لبضعة أيام، فـ………… في شقتي. املأ الفراغين في الجملة الإنجليزية بوضع جزأي الفعل المركّب حول الضمير \`him\`.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+الفعل المركّب \`put up\` هنا يعني استقبال شخص في مكان ليقيم فيه. مدة الزيارة القصيرة وذكر الشقة يدلان على الإقامة المؤقتة. نكتب \`put him up\` بحيث يأتي \`him\` بين الكلمتين، وتبقى \`put\` كما هي في الماضي.
+
+### الإجابة
+
+1. **put**
+2. **up**
 
 :::
 
@@ -1077,12 +1204,17 @@ Having a meal together is a good chance to ………… with each other.
 final-answer:
 **catch up**
 solution:
-**Answer:** catch up
+### المطلوب منك
 
-catch up with each other تعني «يتبادل الأخبار».
-الوجبة فرصة للحديث عن أخبار كل شخص؛ بعد to نكتب catch up.
+تناول وجبة معًا فرصة جيدة لِنَـ………… مع بعضنا. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+عندما يجتمع أشخاص ويتبادلون ما فاتهم من أخبار، يمكنهم قول \`catch up with each other\`. تركّز الجملة على الحديث الذي تتيحه الوجبة، وتوفّر الجملة أصلًا \`with each other\`، فاملأ الفراغ بـ\`catch up\`.
+
+### الإجابة
+
+**catch up**
 
 :::
 
@@ -1101,12 +1233,17 @@ I didn’t realize who she was at first, but it ………… that we’d been at
 final-answer:
 **turned out**
 solution:
-**Answer:** turned out
+### المطلوب منك
 
-turned out تعني «اتضح».
-عدم التعرف إليها أولًا قابله اكتشاف أنهما درسا معًا؛ لذلك النتيجة الماضية turned out.
+لم أدرك من تكون في البداية، لكن ………… أننا كنا في المدرسة معًا. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`at first\` تشير إلى ما كان معروفًا في البداية، ثم تكشف \`it turned out that …\` ما عرفه المتحدث لاحقًا. ما بعد \`that\` هو الحقيقة التي اكتشفها، وهي أنهما كانا في المدرسة معًا.
+
+### الإجابة
+
+**turned out**
 
 :::
 
@@ -1125,12 +1262,17 @@ While searching for his passport, he ………… his photo when he was six year
 final-answer:
 **came across**
 solution:
-**Answer:** came across
+### المطلوب منك
 
-come across تعني «يعثر على شيء مصادفة».
-كان يبحث عن جواز السفر، لكنه وجد صورة قديمة؛ الماضي came across.
+بينما كان يبحث عن جواز سفره، ………… صورةً له وهو في السادسة من عمره. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+كان يبحث عن الجواز تحديدًا، لكن الشيء الذي وجده كان صورة. نصف هذا العثور غير المقصود بعبارة \`come across\`، ونكتب \`came across\` في قصة جرت في الماضي.
+
+### الإجابة
+
+**came across**
 
 :::
 
@@ -1149,12 +1291,17 @@ The house they had offered us ………… to be a tiny apartment.
 final-answer:
 **turned out**
 solution:
-**Answer:** turned out
+### المطلوب منك
 
-turn out تعني «يتبين في النهاية».
-المنزل المعروض اتضح أنه شقة صغيرة؛ النتيجة في الماضي turned out.
+البيت الذي عرضوه علينا ………… أنه شقة صغيرة جدًا. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+عندما نعرف حقيقة شيء لاحقًا، يمكن أن نقول \`turn out to be\`. هنا الشيء الذي قُدّم على أنه بيت اتّضح أنه شقة صغيرة جدًا. صيغة الماضي \`turned out\` تتبعها \`to be\` الموجودة في الجملة.
+
+### الإجابة
+
+**turned out**
 
 :::
 
@@ -1173,13 +1320,17 @@ We were ………… at a small hotel for a night after long travel.
 final-answer:
 **put up**
 solution:
-**Answer:** put up
+### المطلوب منك
 
-put someone up تعني «يوفر له إقامة».
-في المبني للمجهول نستخدم \`was/were + التصريف الثالث\`.
-وجود were قبل الفراغ يعني أن الإقامة وُفرت لنا؛ والتصريف الثالث put up.
+بعد سفر طويل، ………… في فندق صغير ليلة واحدة. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`put someone up\` توفير مكان للمبيت. تبدأ الجملة بـ\`We were\` لتخبرنا بما حصل لنا؛ وفي هذا المبني للمجهول يأتي التصريف الثالث بعد \`were\`، والتصريف الثالث من \`put\` يُكتب \`put\` أيضًا.
+
+### الإجابة
+
+**put up**
 
 :::
 
@@ -1198,12 +1349,17 @@ Let’s go to the coffee shop. I need to ………… with you all.
 final-answer:
 **catch up**
 solution:
-**Answer:** catch up
+### المطلوب منك
 
-catch up تعني هنا «يتبادل آخر الأخبار».
-دعوة الجميع إلى المقهى هدفها الحديث معهم؛ بعد need to نكتب catch up.
+هيا نذهب إلى المقهى. أحتاج إلى أن ………… معكم جميعًا. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+يتيح اللقاء في المقهى للمجموعة تبادل الأخبار، وهو معنى \`catch up\` في هذا السياق. يأتي الفعل بصيغته الأصلية بعد \`I need to\`، وعبارة \`with you all\` في نهاية الجملة تحدد مع من يريد المتحدث تبادل الأخبار.
+
+### الإجابة
+
+**catch up**
 
 :::
 
@@ -1222,12 +1378,17 @@ Who did you ………… on the way home yesterday?
 final-answer:
 **run into**
 solution:
-**Answer:** run into
+### المطلوب منك
 
-run into تعني «يقابل مصادفة».
-في سؤال الماضي did تحمل علامة الزمن، فيبقى الفعل بعدها أساسيًا: run into، لا ran into.
+مَن ………… في طريق عودتك إلى البيت أمس؟ اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+التعبير \`run into\` يعني لقاء شخص بالمصادفة. كلمة \`yesterday\` تدل على الماضي، وفي السؤال تحمل \`did\` دلالة الماضي أصلًا؛ لذلك يأتي بعدها الفعل \`run\` بصيغته الأصلية.
+
+### الإجابة
+
+**run into**
 
 :::
 
@@ -1246,13 +1407,17 @@ After missing a term through illness, he had to work hard to ………… with t
 final-answer:
 **catch up**
 solution:
-**Answer:** catch up
+### المطلوب منك
 
-catch up with تعني «يلحق بمستوى الآخرين».
-الغياب فصلًا بسبب المرض سبب للتأخر الدراسي، والعمل الجاد يعوضه.
-with موجودة بعد الفراغ؛ لذلك نكتب catch up فقط.
+بعد أن غاب فصلًا دراسيًا بسبب المرض، كان عليه أن يعمل بجدّ حتى ………… بالآخرين. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+تدلّ عبارة \`missing a term\` على أن الطالب فاته فصل دراسي. عندما يعمل حتى يلحق بزملائه في مستواهم الدراسي نقول \`catch up with the others\`. الجملة تحتوي على \`with the others\` بالفعل، لذا اختر \`catch up\` للفراغ.
+
+### الإجابة
+
+**catch up**
 
 :::
 
@@ -1271,12 +1436,17 @@ After all that media attention, the whole event ………… to be false.
 final-answer:
 **turned out**
 solution:
-**Answer:** turned out
+### المطلوب منك
 
-turn out تعني «يتبين بعد ذلك».
-الاهتمام الإعلامي تبعته نتيجة أن الحدث زائف؛ لذلك turned out.
+بعد كل ذلك الاهتمام الإعلامي، ………… أن الحادثة كلها كانت غير حقيقية. اختر التعبير المناسب من الصندوق.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+نقول \`it turned out to be false\` عندما يكشف ما عرفناه لاحقًا أن أمرًا ما غير حقيقي. وفي الجملة جاء هذا الاكتشاف بعد الاهتمام الإعلامي، فالمطلوب هو الماضي \`turned out\` ثم تأتي \`to be false\` لتوضح ما اتّضح.
+
+### الإجابة
+
+**turned out**
 
 :::
 
@@ -1296,12 +1466,18 @@ final-answer:
 1. **put**
 2. **up**
 solution:
-**Answer:** put / up
+### المطلوب منك
 
-put someone up تعني «يستضيفه للإقامة».
-زيارة الأقارب وفرت سبب الاستضافة؛ نضع المفعول بين الجزأين: put our relatives up.
+………… أقاربَنا في بيتنا عندما جاؤوا لزيارة فلسطين. املأ الفراغين في الجملة الإنجليزية بوضع جزأي الفعل المركّب حول \`our relatives\`.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+نستخدم \`put someone up\` عند استضافة شخص للمبيت. مع الاسم \`our relatives\` يمكن وضعه بين جزأي التعبير، وهما مكانا الفراغين هنا، فنكتب \`put our relatives up\`. يوضح \`in our house\` مكان المبيت.
+
+### الإجابة
+
+1. **put**
+2. **up**
 
 :::
 
@@ -1320,12 +1496,17 @@ I was surprised to ………… Noha when I was in the park.
 final-answer:
 **run into**
 solution:
-**Answer:** run into
+### المطلوب منك
 
-run into تعني «يلتقي مصادفة».
-المفاجأة برؤية نهى في الحديقة هي الدليل؛ بعد to نكتب run into.
+اختر التعبير الفعلي المناسب من الصندوق: فوجئت عندما ………… نهى وأنا في الحديقة.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+ابدأ بما يأتي بعد الفراغ: \`Noha\` اسم شخص، وكلمة \`surprised\` تدل على لقاء غير متوقّع. التعبير \`run into someone\` يعني أن تقابل شخصًا بالصدفة، كما في \`I ran into my cousin at the market.\` بعد \`surprised to\` نكتب الفعل بصيغته الأساسية \`run into\`.
+
+### الإجابة
+
+**run into** — قابلتُ نهى بالصدفة.
 
 :::
 
@@ -1344,13 +1525,17 @@ If students ………… unfamiliar words, they can use the dictionary to check 
 final-answer:
 **come across**
 solution:
-**Answer:** come across
+### المطلوب منك
 
-come across تعني «يصادف شيئًا».
-عندما يصادف الطلاب كلمات غير مألوفة، يستعينون بالقاموس.
-الفاعل students جمع، والجملة شرط عام؛ فنستخدم come across.
+اختر التعبير الفعلي المناسب من الصندوق: إذا ………… الطلاب كلمات غير مألوفة، فيمكنهم استخدام القاموس لمعرفة معانيها.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+ركّز على \`unfamiliar words\`، أي كلمات لا يعرفها الطلاب. نستخدم \`come across something\` عندما نجد شيئًا مصادفة، مثل كلمة جديدة أثناء القراءة، ثم نبحث عن معناها. مع \`students\` في هذا الشرط العام نكتب الفعل في المضارع بصيغته الأساسية \`come across\`.
+
+### الإجابة
+
+**come across** — يصادفون كلمات غير مألوفة.
 
 :::
 
@@ -1369,13 +1554,17 @@ While he was away, he ………… with his family by email.
 final-answer:
 **kept in touch**
 solution:
-**Answer:** kept in touch
+### المطلوب منك
 
-keep in touch تعني «يبقى على اتصال».
-by email تحدد وسيلة التواصل أثناء الغياب.
-السرد ماضٍ؛ ماضي keep هو kept، فنكتب kept in touch.
+اختر التعبير الفعلي المناسب من الصندوق: أثناء غيابه، ………… مع أسرته عبر البريد الإلكتروني.
 
-**المصدر:** صفحة 20 من الكتاب.
+### كيف نحلّ؟
+
+تخبرنا عبارة \`by email\` كيف كان يتواصل وهو بعيد. احفظ التعبير كاملًا \`keep in touch with someone\`، أي أن تبقى على تواصل مع شخص. تشير \`he was away\` إلى وقت ماضٍ، وماضي \`keep\` هو \`kept\`.
+
+### الإجابة
+
+**kept in touch** — بقي على تواصل مع أسرته.
 
 :::
 
@@ -1394,15 +1583,17 @@ Children often ………… in order to get attention.
 final-answer:
 Children often **misbehave** in order to get attention.
 solution:
-**Answer:** misbehave
+### المطلوب منك
 
-**Completed sentence:** Children often misbehave in order to get attention.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: كثيرًا ما ………… الأطفال لجذب الانتباه.
 
-البادئة mis- تضيف معنى السوء أو الخطأ إلى الفعل.
-behave تعني يتصرف؛ misbehave تعني يسيء التصرف.
-الرغبة في جذب الانتباه هنا تفسر السلوك السيئ.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+البادئة حروف نضيفها إلى أول الكلمة لتغيير معناها. الفعل \`behave\` يعني يتصرّف، وإضافة \`mis-\` إليه تعطي \`misbehave\` أي يسيء التصرّف. توضح عبارة \`in order to get attention\` هدف هذا السلوك: أن يلتفت إليهم الآخرون.
+
+### الإجابة
+
+Children often **misbehave** in order to get attention.
 
 :::
 
@@ -1421,15 +1612,17 @@ Never give your password to anyone, not even a ………… or a friend.
 final-answer:
 Never give your password to anyone, not even a **co-worker** or a friend.
 solution:
-**Answer:** co-worker
+### المطلوب منك
 
-**Completed sentence:** Never give your password to anyone, not even a co-worker or a friend.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: لا تعطِ كلمة مرورك لأي شخص، حتى لو كان ………… أو صديقًا.
 
-البادئة co- تضيف معنى المشاركة أو العمل معًا.
-worker عامل، و co-worker زميل في العمل.
-الجملة تمنع مشاركة كلمة المرور حتى مع زميل العمل.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تحتاج الجملة اسم شخص قبل \`or a friend\`. كلمة \`worker\` تعني عاملًا، وتضيف إليها \`co-\` معنى العمل مع شخص آخر، فيصبح \`co-worker\` زميلًا في العمل. تُكتب هذه الكلمة في التمرين بشرطة بين الجزأين.
+
+### الإجابة
+
+Never give your password to anyone, not even a **co-worker** or a friend.
 
 :::
 
@@ -1448,15 +1641,17 @@ Don’t let his friendly manner ………… you into trusting him.
 final-answer:
 Don’t let his friendly manner **mislead** you into trusting him.
 solution:
-**Answer:** mislead
+### المطلوب منك
 
-**Completed sentence:** Don’t let his friendly manner mislead you into trusting him.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: لا تدع أسلوبه الودود ………… فتثق به.
 
-mis- تضيف معنى الخطأ: mislead تعني «يضلل أو يخدع».
-التحذير من الثقة بسبب المظهر الودود يستدعي هذا الفعل.
-بعد let ثم المفعول his friendly manner نستخدم الفعل الأساسي mislead.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+يعني \`lead\` أن يقود شخصًا، وتضيف \`mis-\` معنى الخطأ، فيكون \`mislead\` إعطاء شخص انطباعًا خاطئًا. الجملة تحذّر من أن يوحي أسلوبه الودود بأنه جدير بالثقة. نتّبع ترتيب \`let + شيء أو شخص + فعل أساسي\`، لذلك يأتي \`mislead\` بلا \`to\` بعد \`his friendly manner\`.
+
+### الإجابة
+
+Don’t let his friendly manner **mislead** you into trusting him.
 
 :::
 
@@ -1475,15 +1670,17 @@ We want to thank you for your ………… and continuous support.
 final-answer:
 We want to thank you for your **co-operation** and continuous support.
 solution:
-**Answer:** co-operation
+### المطلوب منك
 
-**Completed sentence:** We want to thank you for your co-operation and continuous support.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: نريد أن نشكركم على ………… ودعمكم المستمر.
 
-co- تدل على العمل معًا.
-co-operation اسم بمعنى «التعاون»؛ نشكرهم على تعاونهم ودعمهم المستمر.
-بعد your نحتاج الاسم، لا الفعل co-operate.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+في \`thank you for your … and continuous support\` نشكر شخصًا على أمرين، وكلمة \`support\` اسم معناه الدعم. نحتاج اسمًا آخر بعد \`your\`، فنضيف \`co-\` التي تفيد المشاركة إلى \`operation\` ونكتب \`co-operation\`، أي التعاون. أما \`co-operate\` فهو فعل بمعنى يتعاون.
+
+### الإجابة
+
+We want to thank you for your **co-operation** and continuous support.
 
 :::
 
@@ -1502,15 +1699,17 @@ Her voice wasn’t clear. I was certain I had ………… what she said.
 final-answer:
 Her voice wasn’t clear. I was certain I had **misheard** what she said.
 solution:
-**Answer:** misheard
+### المطلوب منك
 
-**Completed sentence:** Her voice wasn’t clear. I was certain I had misheard what she said.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: لم يكن صوتها واضحًا. كنت متأكّدًا أنني ………… ما قالته.
 
-mis- تضيف معنى الخطأ؛ mishear تعني «يسمع على نحو خاطئ».
-عدم وضوح الصوت هو الدليل.
-بعد had نستخدم التصريف الثالث؛ hear → heard، لذلك misheard.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+الجملة الأولى تشرح لماذا وقع الخطأ: صوتها لم يكن واضحًا. نضيف \`mis-\` إلى \`hear\` لنحصل على \`mishear\`، أي يسمع شيئًا على نحو خاطئ. الصيغة التي تأتي بعد \`had\` هي التصريف الثالث، فنقول \`had misheard\` كما نقول \`had heard\`.
+
+### الإجابة
+
+Her voice wasn’t clear. I was certain I had **misheard** what she said.
 
 :::
 
@@ -1529,14 +1728,17 @@ Both their names are on the front of the book because they are the ………… 
 final-answer:
 Both their names are on the front of the book because they are the **co-writers**.
 solution:
-**Answer:** co-writers
+### المطلوب منك
 
-**Completed sentence:** Both their names are on the front of the book because they are the co-writers.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: يظهر اسماهما معًا على غلاف الكتاب لأنهما ………… .
 
-co- تدل على المشاركة، و writer كاتب.
-ظهور الاسمين على الكتاب يدل على اشتراكهما في تأليفه؛ لذلك الجمع co-writers.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تفيد \`both their names\` أن الحديث عن اسمين، ويشير \`the book\` إلى نوع العمل. كلمة \`writers\` تعني كتّابًا، والبادئة \`co-\` تدل على أنهما اشتركا في كتابة الكتاب نفسه. لهذا نكتب \`co-writers\` ونحتفظ بـ \`s\` للجمع.
+
+### الإجابة
+
+Both their names are on the front of the book because they are the **co-writers**.
 
 :::
 
@@ -1555,15 +1757,17 @@ The teacher usually gets annoyed when students ………… in the class.
 final-answer:
 The teacher usually gets annoyed when students **misbehave** in the class.
 solution:
-**Answer:** misbehave
+### المطلوب منك
 
-**Completed sentence:** The teacher usually gets annoyed when students misbehave in the class.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: ينزعج المعلم عادةً عندما ………… الطلاب في الصف.
 
-mis- تضيف معنى السوء إلى behave.
-misbehave تعني «يسيء التصرف»، وهو سبب انزعاج المعلم في الصف.
-الفاعل students جمع؛ فنستخدم misbehave دون s.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+اسأل ما الذي يسبّب انزعاج المعلم في الصف. تعني \`gets annoyed\` ينزعج، وإضافة \`mis-\` إلى \`behave\` تعطي السلوك السيئ الذي يفسّر الانزعاج. يخبرنا \`usually\` أن هذا يحدث عادةً، فنكتب في المضارع مع الجمع \`students misbehave\`.
+
+### الإجابة
+
+The teacher usually gets annoyed when students **misbehave** in the class.
 
 :::
 
@@ -1582,14 +1786,17 @@ There are many ………… advertisements on TV.
 final-answer:
 There are many **misleading** advertisements on TV.
 solution:
-**Answer:** misleading
+### المطلوب منك
 
-**Completed sentence:** There are many misleading advertisements on TV.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: هناك إعلانات ………… كثيرة على التلفزيون.
 
-mis- تضيف معنى الخطأ؛ misleading تعني «مضلل».
-نحتاج صفة قبل advertisements تصف إعلانات تعطي فكرة خاطئة؛ لذلك misleading.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24، 28 من الكتاب.
+يأتي الفراغ قبل \`advertisements\` ليصف الإعلانات. نضيف \`mis-\` إلى \`leading\` فنحصل على الصفة \`misleading\`، أي تعطي المشاهد فكرة خاطئة. مثال ذلك إعلان يوحي بأن المنتج مجاني بينما توجد رسوم يجب دفعها.
+
+### الإجابة
+
+There are many **misleading** advertisements on TV.
 
 :::
 
@@ -1608,14 +1815,17 @@ Word bank: operation - use - leading - writers - behave
 final-answer:
 **Co-operation** between schools is the most important thing we need in this critical stage.
 solution:
-**Answer:** Co-operation
+### المطلوب منك
 
-**Completed sentence:** Co-operation between schools is the most important thing we need in this critical stage.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: ………… بين المدارس هو أهم ما نحتاج إليه في هذه المرحلة الحرجة.
 
-co- تدل على المشاركة؛ co-operation اسم يعني «التعاون».
-المقصود تعاون المدارس، والاسم هو مبتدأ الجملة الإنجليزية؛ نبدأه بحرف كبير: Co-operation.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24، 28 من الكتاب.
+تدل عبارة \`between schools\` على علاقة تجمع أكثر من مدرسة. البادئة \`co-\` تضيف معنى المشاركة إلى \`operation\`، فنحصل على اسم \`co-operation\` أي التعاون. تبدأ الجملة بهذا الاسم، فنكتب أوله بحرف كبير: \`Co-operation\`.
+
+### الإجابة
+
+**Co-operation** between schools is the most important thing we need in this critical stage.
 
 :::
 
@@ -1634,17 +1844,17 @@ Some people ………… modern technology by breaking the privacy of others.
 final-answer:
 Some people **misuse** modern technology by breaking the privacy of others.
 solution:
-**Answer:** misuse
+### المطلوب منك
 
-**Completed sentence:** Some people misuse modern technology by breaking the privacy of others.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: بعض الناس ………… التكنولوجيا الحديثة بانتهاك خصوصية الآخرين.
 
-mis- تضيف معنى الاستخدام الخاطئ؛ misuse تعني «يسيء استعمال».
-انتهاك خصوصية الآخرين صورة من سوء استعمال التقنية.
-الفاعل Some people جمع؛ فنستخدم misuse.
+### كيف نحلّ؟
 
+تشرح عبارة \`by breaking the privacy of others\` الطريقة التي يتصرفون بها. انتهاك الخصوصية استعمال خاطئ للتكنولوجيا، لذلك نضيف \`mis-\` إلى \`use\` ونكتب \`misuse\`. يأتي الفعل قبل الشيء المستعمَل في \`misuse modern technology\`.
 
+### الإجابة
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+Some people **misuse** modern technology by breaking the privacy of others.
 
 :::
 
@@ -1663,14 +1873,17 @@ Mr. Walid is the ………… of the university.
 final-answer:
 Mr. Walid is the **co-founder** of the university.
 solution:
-**Answer:** co-founder
+### المطلوب منك
 
-**Completed sentence:** Mr. Walid is the co-founder of the university.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: الأستاذ وليد هو ………… الجامعة.
 
-co- تدل على المشاركة، و founder مؤسس.
-co-founder تعني «شريك في التأسيس»؛ أي أن وليد شارك في تأسيس الجامعة.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 23 من الكتاب.
+يشير \`founder\` إلى الشخص الذي أسّس جامعة أو شركة أو مؤسسة أخرى. بإضافة \`co-\` يصبح المعنى أنه شارك غيره في التأسيس. نقرأ \`the co-founder of the university\` بمعنى الشريك في تأسيس الجامعة.
+
+### الإجابة
+
+Mr. Walid is the **co-founder** of the university.
 
 :::
 
@@ -1689,15 +1902,17 @@ The teacher gets angry with the students who ………… in class.
 final-answer:
 The teacher gets angry with the students who **misbehave** in class.
 solution:
-**Answer:** misbehave
+### المطلوب منك
 
-**Completed sentence:** The teacher gets angry with the students who misbehave in class.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: يغضب المعلم من الطلاب الذين ………… في الصف.
 
-mis- تضيف معنى السوء: behave → misbehave.
-المعلم يغضب ممن يسيئون التصرف في الصف.
-who تعود على students الجمع؛ فنستخدم misbehave.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تعود \`who\` على \`the students\` وتبدأ وصفًا للطلاب الذين يغضب منهم المعلم. نستخدم \`mis-\` مع \`behave\` ليعني الفعل أنهم يسيئون التصرّف. يأتي الفعل من دون \`s\` هنا لأن المقصود مجموعة من الطلاب.
+
+### الإجابة
+
+The teacher gets angry with the students who **misbehave** in class.
 
 :::
 
@@ -1716,14 +1931,17 @@ Because of the size of the task, ………… was important.
 final-answer:
 Because of the size of the task, **co-operation** was important.
 solution:
-**Answer:** co-operation
+### المطلوب منك
 
-**Completed sentence:** Because of the size of the task, co-operation was important.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: نظرًا إلى حجم المهمة، كان ………… مهمًّا.
 
-co- تدل على العمل معًا، و co-operation تعني «التعاون».
-حجم المهمة الكبير جعل التعاون مهمًا؛ المطلوب اسم يؤدي وظيفة فاعل الجملة الإنجليزية، لا فعل.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تعطي \`Because of the size of the task\` سببًا: المهمة كبيرة. نسأل ما الشيء الذي كان مهمًّا، فنحتاج اسمًا قبل \`was important\`. يدل \`co-operation\` على العمل معًا، مثل أن يتقاسم عدة أشخاص أجزاء المهمة.
+
+### الإجابة
+
+Because of the size of the task, **co-operation** was important.
 
 :::
 
@@ -1742,15 +1960,17 @@ The soldier didn’t follow the orders. He must have ………… the leader’s
 final-answer:
 The soldier didn’t follow the orders. He must have **misheard** the leader’s words.
 solution:
-**Answer:** misheard
+### المطلوب منك
 
-**Completed sentence:** The soldier didn’t follow the orders. He must have misheard the leader’s words.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: لم ينفّذ الجندي الأوامر. لا بدّ أنه ………… كلام القائد.
 
-mis- تضيف معنى الخطأ؛ mishear يعني «يسيء السمع».
-عدم تنفيذ الأوامر يفسره أنه سمع كلمات القائد خطأ.
-بعد must have نستخدم التصريف الثالث misheard.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تعبّر \`must have\` هنا عن تفسير يرجّحه المتكلّم لما حصل في الماضي. تشير \`the leader’s words\` إلى كلام ربما سمعه الجندي خطأ، فنأخذ \`heard\` ونضيف \`mis-\`. الناتج \`misheard\` هو التصريف الثالث الذي نحتاجه بعد \`must have\`.
+
+### الإجابة
+
+The soldier didn’t follow the orders. He must have **misheard** the leader’s words.
 
 :::
 
@@ -1769,16 +1989,17 @@ It was a ………… that they were both in Paris on the same day.
 final-answer:
 It was a **coincidence** that they were both in Paris on the same day.
 solution:
-**Answer:** coincidence
+### المطلوب منك
 
-**Completed sentence:** It was a coincidence that they were both in Paris on the same day.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: كان وجودهما معًا في باريس في اليوم نفسه ………… .
 
-coincidence تعني «مصادفة».
-وجود الشخصين في باريس في اليوم نفسه دون ترتيب سابق هو المقصود.
+### كيف نحلّ؟
 
-في تمرين السوابق هنا نصل co- بـ incidence لتكوين coincidence؛ وتكتب كلمة واحدة، ومعناها مصادفة.
+تدل \`both in Paris on the same day\` على توافق غير متوقّع في المكان والوقت. اسم هذا التوافق هو \`coincidence\` أي مصادفة، ونقول مثلًا \`What a coincidence!\` عندما نلتقي شخصًا في مكان بعيد من غير ترتيب. في هذا التمرين تكتب الكلمة كاملة من دون شرطة.
 
-**المصدر:** الصفحات 19، 21 من الكتاب.
+### الإجابة
+
+It was a **coincidence** that they were both in Paris on the same day.
 
 :::
 
@@ -1797,14 +2018,17 @@ Her brother is a ………… of a medical firm.
 final-answer:
 Her brother is a **co-founder** of a medical firm.
 solution:
-**Answer:** co-founder
+### المطلوب منك
 
-**Completed sentence:** Her brother is a co-founder of a medical firm.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: أخوها ………… شركة طبية.
 
-co- تعني المشاركة؛ founder مؤسس.
-co-founder تعني «شريكًا في تأسيس الشركة الطبية».
+### كيف نحلّ؟
 
-**المصدر:** صفحة 23 من الكتاب.
+يحتاج الفراغ اسم شخص بعد \`a\`. كلمة \`founder\` تعني مؤسّسًا، ومع \`co-\` نحصل على \`co-founder\`، أي شخص شارك غيره في تأسيس الشركة. لاحظ أن \`firm\` هنا تعني شركة، وعبارة \`of a medical firm\` تحدّد الشركة المقصودة.
+
+### الإجابة
+
+Her brother is a **co-founder** of a medical firm.
 
 :::
 
@@ -1823,15 +2047,17 @@ It seemed a strange question; I wondered if I had ………… .
 final-answer:
 It seemed a strange question; I wondered if I had **misheard**.
 solution:
-**Answer:** misheard
+### المطلوب منك
 
-**Completed sentence:** It seemed a strange question; I wondered if I had misheard.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: بدا السؤال غريبًا، فتساءلت إن كنت قد ………… .
 
-mis- تعني الخطأ؛ mishear يعني أن يسمع الشخص الكلام خطأ.
-غرابة السؤال جعلته يشك في سمعه.
-بعد had يلزم التصريف الثالث misheard.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تشير عبارة \`I wondered if\` إلى أن المتكلّم يتساءل عمّا إذا كان قد وقع خطأ. قد يكون السؤال بدا غريبًا لأنه لم يسمعه كما قيل، ومن \`mis-\` و\`heard\` نحصل على \`misheard\`. في \`I had misheard\` نفهم أن المقصود هو سماع السؤال، حتى إذا لم يُذكر مرة أخرى بعد الفعل.
+
+### الإجابة
+
+It seemed a strange question; I wondered if I had **misheard**.
 
 :::
 
@@ -1850,16 +2076,17 @@ The medical lab must have made a ………… . This can’t be right.
 final-answer:
 The medical lab must have made a **mistake**. This can’t be right.
 solution:
-**Answer:** mistake
+### المطلوب منك
 
-**Completed sentence:** The medical lab must have made a mistake. This can’t be right.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: لا بدّ أن المختبر الطبي ارتكب ………… . لا يمكن أن يكون هذا صحيحًا.
 
-mistake تعني «خطأ»، وهي مرادف error في الكتاب.
-الجملة This can’t be right تنفي صحة نتيجة المختبر، فتدل على وقوع خطأ.
+### كيف نحلّ؟
 
-لتكوين الكلمة من take في هذا التمرين نصل السابقة mis- بها: mis + take → mistake، فتكتب كلمة واحدة. وقوعها بعد a يبين أنها اسم هنا.
+تدل \`This can’t be right\` على أن المتكلّم لا يصدّق صحة النتيجة. نستخدم التعبير الشائع \`make a mistake\` بمعنى يرتكب خطأ، وهنا جاء الفعل بصيغة \`made\`. في تمرين السوابق نكتب \`mis\` و\`take\` متصلتين لتصبحا الاسم \`mistake\` بعد \`a\`.
 
-**المصدر:** صفحة 23 من الكتاب.
+### الإجابة
+
+The medical lab must have made a **mistake**. This can’t be right.
 
 :::
 
@@ -1878,15 +2105,17 @@ Let’s all ………… to get the work done quickly and perfectly.
 final-answer:
 Let’s all **co-operate** to get the work done quickly and perfectly.
 solution:
-**Answer:** co-operate
+### المطلوب منك
 
-**Completed sentence:** Let’s all co-operate to get the work done quickly and perfectly.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: هيا جميعًا ………… حتى ننجز العمل بسرعة وإتقان.
 
-co- تضيف معنى العمل معًا؛ co-operate فعل يعني «يتعاون».
-بعد Let’s نستخدم الفعل الأساسي.
-إنجاز العمل بسرعة وإتقان هنا يحتاج تعاون الجميع.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 23 من الكتاب.
+تبدأ \`Let’s\` اقتراحًا لفعل شيء معًا، مثل \`Let’s work\`. تخبرنا \`all\` أن الجميع سيشاركون، لذا نضيف \`co-\` إلى \`operate\` فنحصل على الفعل \`co-operate\`، أي يتعاون. يأتي هذا الفعل بصيغته الأساسية في \`Let’s all co-operate\`.
+
+### الإجابة
+
+Let’s all **co-operate** to get the work done quickly and perfectly.
 
 :::
 
@@ -1905,15 +2134,17 @@ Information in adverts isn’t usually untrue, but it can ………… people an
 final-answer:
 Information in adverts isn’t usually untrue, but it can **mislead** people and give them the wrong idea.
 solution:
-**Answer:** mislead
+### المطلوب منك
 
-**Completed sentence:** Information in adverts isn’t usually untrue, but it can mislead people and give them the wrong idea.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: المعلومات في الإعلانات ليست كاذبة عادةً، لكنها قد ………… الناس وتعطيهم فكرة خاطئة.
 
-mis- تضيف معنى الخطأ؛ mislead تعني «يضلل».
-إعطاء الناس فكرة خاطئة يحدد معنى الفعل.
-بعد can نستخدم الصيغة الأساسية mislead.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تشرح \`give them the wrong idea\` معنى الفعل المطلوب: يعطي الناس انطباعًا غير صحيح. مع البادئة \`mis-\` يصبح \`lead\` هو \`mislead\`، أي يضلّل. يمكن أن يذكر الإعلان حقيقة ويترك تفاصيل مهمة، فيعطي هذا الانطباع، ونكتب الصيغة الأساسية بعد \`can\`.
+
+### الإجابة
+
+Information in adverts isn’t usually untrue, but it can **mislead** people and give them the wrong idea.
 
 :::
 
@@ -1932,14 +2163,17 @@ This success couldn’t have been achieved without your ………… .
 final-answer:
 This success couldn’t have been achieved without your **co-operation**.
 solution:
-**Answer:** co-operation
+### المطلوب منك
 
-**Completed sentence:** This success couldn’t have been achieved without your co-operation.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: ما كان من الممكن تحقيق هذا النجاح لولا …………كم.
 
-co- تدل على العمل معًا؛ co-operation اسم يعني «التعاون».
-بعد your نحتاج اسمًا، والمعنى أن النجاح احتاج تعاون المخاطب.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تفيد \`without your …\` أن المتكلّم يذكر شيئًا قدّمه المخاطَب وأسهم في النجاح. يعبّر الاسم \`co-operation\` عن العمل المشترك، وفي تركيب \`your co-operation\` يصبح معناه تعاونكم. تساعدك \`your\` على اختيار صيغة الاسم هنا.
+
+### الإجابة
+
+This success couldn’t have been achieved without your **co-operation**.
 
 :::
 
@@ -1962,15 +2196,17 @@ Oh, I must have ………… you. I thought we were going to meet at 11:00.
 final-answer:
 Oh, I must have **misunderstood** you. I thought we were going to meet at 11:00.
 solution:
-**Answer:** misunderstood
+### المطلوب منك
 
-**Completed sentence:** Oh, I must have misunderstood you. I thought we were going to meet at 11:00.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: آه، لا بدّ أنني ………… كلامك. ظننت أننا سنلتقي الساعة الحادية عشرة.
 
-mis- تضيف معنى الخطأ؛ misunderstand تعني «يفهم خطأ».
-اختلاف فهم موعد اللقاء دليل سوء الفهم.
-بعد must have نستخدم التصريف الثالث؛ understand → understood، لذلك misunderstood.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 28 من الكتاب.
+يبيّن قول المتكلّم \`I thought we were going to meet at 11:00\` أنه فهم الموعد على نحو مختلف. نضيف \`mis-\` إلى \`understand\` فتصبح \`misunderstand\` بمعنى يفهم خطأ. بعد \`must have\` نستخدم التصريف الثالث \`misunderstood\`، مثل \`understood\` من دون البادئة.
+
+### الإجابة
+
+Oh, I must have **misunderstood** you. I thought we were going to meet at 11:00.
 
 :::
 
@@ -1989,15 +2225,17 @@ Students always get in trouble when they ………… in class.
 final-answer:
 Students always get in trouble when they **misbehave** in class.
 solution:
-**Answer:** misbehave
+### المطلوب منك
 
-**Completed sentence:** Students always get in trouble when they misbehave in class.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: يقع الطلاب دائمًا في مشكلة عندما ………… في الصف.
 
-mis- تضيف معنى السوء: misbehave تعني «يسيء التصرف».
-وقوع الطلاب في المشكلات بالصف نتيجة هذا السلوك.
-مع they نستخدم الفعل دون s.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تصف \`get in trouble\` النتيجة، أي الوقوع في مشكلة. تبحث الجملة عن سلوك يؤدّي إلى هذه النتيجة، لذا نضيف \`mis-\` إلى \`behave\` للحصول على \`misbehave\`. وتعود \`they\` على الطلاب، فنقول \`they misbehave\` من دون \`s\`.
+
+### الإجابة
+
+Students always get in trouble when they **misbehave** in class.
 
 :::
 
@@ -2016,16 +2254,17 @@ There’s very little ………… between the two neighboring countries.
 final-answer:
 There’s very little **co-operation** between the two neighboring countries.
 solution:
-**Answer:** co-operation
+### المطلوب منك
 
-**Completed sentence:** There’s very little co-operation between the two neighboring countries.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: ليس هناك إلا قدر ضئيل جدًا من ………… بين البلدين المتجاورين.
 
-co- تضيف معنى المشاركة؛ co-operation اسم يعني «التعاون».
-الجملة تتحدث عن قلة التعاون بين الدولتين المتجاورتين.
+### كيف نحلّ؟
 
-co-operation اسم غير معدود هنا؛ لذلك نقول very little co-operation دون a.
+تعبّر \`very little\` عن كمية قليلة من شيء، مثل \`very little water\`. في \`between the two neighboring countries\` نبحث عن اسم يصف عمل البلدين معًا. كلمة \`co-operation\` تعني التعاون، وهو هنا اسم لا نعدّه بالأرقام، ولذلك تلائمه \`very little\`.
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+### الإجابة
+
+There’s very little **co-operation** between the two neighboring countries.
 
 :::
 
@@ -2045,15 +2284,17 @@ The children sometimes ………… their toys by using them roughly, and end up
 final-answer:
 The children sometimes **misuse** their toys by using them roughly, and end up breaking them.
 solution:
-**Answer:** misuse
+### المطلوب منك
 
-**Completed sentence:** The children sometimes misuse their toys by using them roughly, and end up breaking them.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: أحيانًا ………… الأطفال ألعابهم إذ يتعاملون معها بخشونة، فينتهي بهم الأمر إلى كسرها.
 
-mis- تضيف معنى السوء؛ misuse تعني «يسيء استعمال».
-استعمال الألعاب بخشونة قد يؤدي إلى كسرها، وهو مثال على سوء الاستعمال.
-الفاعل children جمع؛ لذلك يأتي الفعلان misuse و end دون s.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+عبارة \`using them roughly\` تشرح كيف يستعمل الأطفال الألعاب. هذا استعمال على نحو خاطئ، فنضيف \`mis-\` إلى \`use\` ونكتب \`misuse\`. تأتي \`their toys\` بعده لتوضّح ما الذي أُسيء استعماله.
+
+### الإجابة
+
+The children sometimes **misuse** their toys by using them roughly, and end up breaking them.
 
 :::
 
@@ -2072,14 +2313,17 @@ The ………… succeeded in landing the plane safely.
 final-answer:
 The **co-pilot** succeeded in landing the plane safely.
 solution:
-**Answer:** co-pilot
+### المطلوب منك
 
-**Completed sentence:** The co-pilot succeeded in landing the plane safely.
+أضف البادئة المناسبة إلى كلمة من الصندوق وأكمل: نجح ………… في الهبوط بالطائرة بسلام.
 
-co- تعني المشاركة؛ co-pilot هو «مساعد الطيار أو الطيار المشارك».
-الهبوط بالطائرة بأمان يحدد هذه المهنة.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تشير \`landing the plane\` إلى مهمة من مهام قيادة الطائرة، فابدأ بالكلمة \`pilot\` أي طيّار. تضيف \`co-\` معنى المشاركة في هذه المهمة. الاسم \`co-pilot\` يعني مساعد الطيّار، ويأتي هنا قبل الفعل \`succeeded\`.
+
+### الإجابة
+
+The **co-pilot** succeeded in landing the plane safely.
 
 :::
 
@@ -2092,15 +2336,17 @@ question: Choose the correct answer. ………… of any chemical can cause seri
 - [x] option-1 | Misuse
 - [ ] option-2 | Mislead
 explanation:
-**Answer:** Misuse
+### المطلوب منك
 
-**Completed sentence:** Misuse of any chemical can cause serious environmental problems.
+اختر الإجابة الصحيحة: قد يسبّب ………… أي مادة كيميائية مشكلات بيئية خطيرة.
 
-mis- تضيف معنى السوء؛ misuse اسم يعني «سوء الاستعمال».
-الفراغ هو فاعل can cause؛ نحتاج اسمًا يربط استعمال المواد الكيميائية بالأضرار البيئية.
-Mislead فعل يعني يضلل ولا يناسب هذا التركيب.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+اسأل ما الشيء الذي يمكن أن يسبّب المشكلات، فتجد أن الفراغ يحتاج اسمًا قبل \`of any chemical\`. تُستعمل \`misuse\` هنا اسمًا يعني سوء الاستعمال، في حين أن \`mislead\` فعل معناه يضلّل. تبدأ الجملة بالاسم، لذلك يظهر بحرف كبير: \`Misuse\`.
+
+### الإجابة
+
+**Misuse** of any chemical can cause serious environmental problems.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2114,15 +2360,17 @@ question: Choose the correct answer. I am not saying what he did was good; don�
 - [x] option-1 | misunderstand
 - [ ] option-2 | misbehave
 explanation:
-**Answer:** misunderstand
+### المطلوب منك
 
-**Completed sentence:** I am not saying what he did was good; don’t misunderstand me.
+اختر الإجابة الصحيحة: لا أقول إن ما فعله كان جيدًا، فلا ………… كلامي.
 
-mis- تعني الخطأ؛ misunderstand تعني «يفهم خطأ».
-المتكلم يوضح أنه لا يمدح ما حدث ويطلب ألا يُفهم كلامه خطأ.
-بعد don’t نستخدم الفعل الأساسي misunderstand.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 23 من الكتاب.
+يوضّح المتكلّم ما يقصده في الجزء الأول من الجملة، ثم يطلب من السامع ألّا يفهمه بطريقة خاطئة. \`misunderstand\` يعني يفهم خطأ، بينما \`misbehave\` يصف التصرّف السيئ. بعد \`don’t\` في الطلب نكتب الفعل بصيغته الأساسية: \`don’t misunderstand me\`.
+
+### الإجابة
+
+I am not saying what he did was good; don’t **misunderstand** me.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2137,14 +2385,17 @@ question: Choose the correct answer. They wrote the book together, so they are i
 - [ ] option-1 | co-workers
 - [x] option-2 | co-writers
 explanation:
-**Answer:** co-writers
+### المطلوب منك
 
-**Completed sentence:** They wrote the book together, so they are its co-writers.
+اختر الإجابة الصحيحة: كتبا الكتاب معًا، ولذلك فهما ………… .
 
-co- تدل على المشاركة؛ co-writers هم «المؤلفون المشاركون».
-يذكر السؤال أنهما كتبا الكتاب معًا، لذلك co-writers هي الكلمة المحددة لهذا النوع من المشاركة. أما co-workers فتعني زملاء عمل دون تحديد التأليف.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 24 من الكتاب.
+تدل \`co-\` في الخيارين على المشاركة، فابحث عن نوع المشاركة في \`wrote the book together\`. الاختيار الذي فيه \`writers\` يشير إلى من شاركوا في الكتابة، أما \`workers\` فيشير عمومًا إلى من يعملون معًا. ومع \`they\` نستخدم صيغة الجمع \`co-writers\`.
+
+### الإجابة
+
+They wrote the book together, so they are its **co-writers**.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2158,11 +2409,17 @@ question: Choose the correct answer. ………… are strange, unexpected events
 - [x] option-1 | Coincidences
 - [ ] option-2 | Misunderstandings
 explanation:
-Coincidences هي المصادفات: أحداث أو صلات غير متوقعة بين أشياء تبدو غير مترابطة. ليست الكلمة اسمًا للقصص التي تُروى عنها؛ بل للأحداث أو الصلات نفسها.
+### المطلوب منك
 
-الإجابة: Coincidences.
+اختر الإجابة الصحيحة: ………… أحداث غريبة وغير متوقّعة، أو صلات بين أمور تبدو غير مرتبطة.
 
-**المصدر:** صفحة 22 من الكتاب.
+### كيف نحلّ؟
+
+ما بعد \`are\` تعريف للمفردة المطلوبة. تخيّل أن تسافر إلى مدينة أخرى فتلتقي صديقًا بالمصادفة: هذا حدث غير متوقّع، وهو مثال على \`a coincidence\`. أما \`a misunderstanding\` فهو خطأ في فهم شيء، والكلمة المطلوبة هنا جمع: \`Coincidences\`.
+
+### الإجابة
+
+**Coincidences** — المصادفات.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2176,17 +2433,17 @@ question: Choose the correct answer. I am always getting in trouble for ……�
 - [x] option-1 | misbehaving
 - [ ] option-2 | misusing
 explanation:
-**Answer:** misbehaving
+### المطلوب منك
 
-**Completed sentence:** I am always getting in trouble for misbehaving at school.
+اختر الإجابة الصحيحة: أقع دائمًا في المشكلات بسبب ………… في المدرسة.
 
-mis- تضيف معنى السوء؛ misbehave يعني «يسيء التصرف».
-بعد حرف الجر for نستخدم صيغة الفعل المنتهية بـ ing: misbehaving.
-السلوك السيئ في المدرسة يفسر الوقوع في المشكلات.
+### كيف نحلّ؟
 
-مع I نكوّن المضارع المستمر من am ثم getting؛ لذلك صُححت الجملة بإضافة am.
+يشرح الجزء بعد \`for\` سبب الوقوع في المشكلات. فعل \`misbehave\` يعني يسيء التصرّف، أما \`misuse\` فيرتبط بشيء يُستعمل على نحو خاطئ. بعد حرف الجر \`for\` نضع الفعل بصيغة \`-ing\`، فنحذف \`e\` الأخيرة ونكتب \`misbehaving\`.
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+### الإجابة
+
+I am always getting in trouble for **misbehaving** at school.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2200,15 +2457,17 @@ question: Choose the correct answer. He was accused of ………… the public m
 - [x] option-1 | misusing
 - [ ] option-2 | misbehaving
 explanation:
-**Answer:** misusing
+### المطلوب منك
 
-**Completed sentence:** He was accused of misusing the public money.
+اختر الإجابة الصحيحة: اتُّهم بـ………… المال العام.
 
-mis- تضيف معنى السوء؛ misuse تعني «يسيء استعمال».
-المفعول public money هو الشيء الذي أُسيء استعماله.
-بعد حرف الجر of نستخدم ing؛ نحذف e من misuse ثم نضيف ing: misusing.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+يأتي بعد الفراغ شيء يمكن استعماله، وهو \`the public money\` أي المال العام. لهذا نختار من \`misuse\`، أي يستعمل بطريقة خاطئة. يتبع \`accused of\` فعل بصيغة \`-ing\` هنا، فتتحول \`misuse\` إلى \`misusing\` بحذف \`e\` الأخيرة.
+
+### الإجابة
+
+He was accused of **misusing** the public money.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2222,15 +2481,17 @@ question: Choose the correct answer. I am sure it was only by accident that he o
 - [ ] option-1 | misuse
 - [x] option-2 | misheard
 explanation:
-**Answer:** misheard
+### المطلوب منك
 
-**Completed sentence:** I am sure it was only by accident that he obviously misheard my reply.
+اختر الإجابة الصحيحة: أنا متأكّد أن ما حدث كان من غير قصد عندما ………… ردّي.
 
-mis- تعني الخطأ؛ mishear تعني «يسمع خطأ».
-الرد سُمِع على نحو غير صحيح في الماضي؛ فنستخدم misheard، وهي ماضي mishear.
-misuse فعل أساسي بمعنى يسيء الاستعمال ولا يناسب الرد المسموع.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تعني \`by accident\` من غير قصد، و\`my reply\` هو الردّ الذي سمعه الشخص. الفعل \`mishear\` يصف سماع الرد بصورة خاطئة، أما \`misuse\` فمعناه استعمال شيء بصورة خاطئة. تشير \`it was\` إلى حدث ماضٍ، فنختار \`misheard\`.
+
+### الإجابة
+
+I am sure it was only by accident that he obviously **misheard** my reply.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2244,15 +2505,17 @@ question: Choose the correct answer. Fortunately, there was enough oxygen for th
 - [x] option-1 | co-pilot
 - [ ] option-2 | co-author
 explanation:
-البادئة co- تضيف معنى المشاركة أو العمل مع شخص آخر.
+### المطلوب منك
 
-السياق عن قيادة طائرة والهبوط بها؛ فالشريك في هذه المهمة هو co-pilot، أي مساعد الطيار.
+اختر الإجابة الصحيحة: لحسن الحظ، كان هناك ما يكفي من الأكسجين للطيّار و………… كي يهبطا بالطائرة بأمان.
 
-أما co-author فهو شخص يشارك في تأليف كتاب أو عمل مكتوب.
+### كيف نحلّ؟
 
-**الجملة:** Fortunately, there was enough oxygen for the pilot and co-pilot to make a safe landing.
+ابدأ بكلمتي \`pilot\` و\`landing\`، فهما تدلان على قيادة طائرة والهبوط بها. \`co-\` تعني المشاركة، والشخص الذي يشارك الطيّار في قيادة الطائرة هو \`co-pilot\`. كلمة \`co-author\` تدل على مشاركة من نوع آخر، وهي تأليف نص أو كتاب.
 
-**المصدر:** صفحة 23 من الكتاب.
+### الإجابة
+
+Fortunately, there was enough oxygen for the pilot and **co-pilot** to make a safe landing.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2266,14 +2529,17 @@ question: Choose the correct answer. Dr Samuel Holiday was one of the ………�
 - [ ] option-1 | co-founders
 - [x] option-2 | co-writers
 explanation:
-**Answer:** co-writers
+### المطلوب منك
 
-**Completed sentence:** Dr Samuel Holiday was one of the co-writers who wrote the report.
+اختر الإجابة الصحيحة: كان الدكتور صموئيل هوليداي واحدًا من ………… الذين كتبوا التقرير.
 
-co- تعني المشاركة، و writers كتّاب.
-عبارة who wrote the report تدل على من شاركوا في كتابة التقرير؛ لذلك co-writers.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تعني \`one of the\` واحدًا من مجموعة، لذلك نبحث عن اسم جمع. يصف \`who wrote the report\` هذه المجموعة بأنها كتبت التقرير، فيوجّهنا إلى \`writers\` أي كتّاب. ومع معنى المشاركة في \`co-\` تكون الإجابة \`co-writers\`.
+
+### الإجابة
+
+Dr Samuel Holiday was one of the **co-writers** who wrote the report.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2287,14 +2553,17 @@ question: Choose the correct answer. He couldn’t fly without a ………… .
 - [x] option-1 | co-pilot
 - [ ] option-2 | co-writer
 explanation:
-**Answer:** co-pilot
+### المطلوب منك
 
-**Completed sentence:** He couldn’t fly without a co-pilot.
+اختر الإجابة الصحيحة: لم يكن يستطيع الطيران من دون ………… .
 
-co- تدل على المشاركة؛ co-pilot هو الطيار المشارك.
-السياق عن الطيران، لذلك يناسبه co-pilot لا co-writer.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+يرشدنا الفعل \`fly\` إلى مهنة لها علاقة بالطيران. كلا الخيارين يدل على المشاركة بسبب \`co-\`، لكن \`pilot\` طيّار و\`writer\` كاتب. يأتي هنا \`a co-pilot\` بمعنى مساعد طيّار واحد.
+
+### الإجابة
+
+He couldn’t fly without a **co-pilot**.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2308,15 +2577,17 @@ question: Choose the correct answer. I’m sure I didn’t say that! You must ha
 - [x] option-1 | misheard
 - [ ] option-2 | misused
 explanation:
-**Answer:** misheard
+### المطلوب منك
 
-**Completed sentence:** I’m sure I didn’t say that! You must have misheard me.
+اختر الإجابة الصحيحة: أنا متأكّد أنني لم أقل ذلك! لا بدّ أنك ………… كلامي.
 
-mis- تضيف معنى الخطأ؛ mishear تعني «يسمع خطأ».
-إنكار المتكلم أنه قال ذلك يدل على سوء سماع المخاطب.
-بعد must have نحتاج التصريف الثالث misheard.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+في \`I didn’t say that\` ينفي المتكلّم أنه قال الكلام الذي نُقل عنه، ثم يرجّح أن السامع سمعه خطأ. الفعل المناسب هو \`mishear\`، وتصريفه الثالث \`misheard\` يأتي بعد \`must have\`. يشير \`misused\` إلى استعمال شيء على نحو خاطئ.
+
+### الإجابة
+
+I’m sure I didn’t say that! You must have **misheard** me.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2330,13 +2601,17 @@ question: Choose the correct answer. If you ………… behave in the class, yo
 - [ ] option-1 | co
 - [x] option-2 | mis
 explanation:
-**Answer:** If you misbehave in the class, you’ll certainly be punished.
+### المطلوب منك
 
-mis- تضيف معنى السوء إلى behave، فتتكون كلمة misbehave «يسيء التصرف».
-العقاب نتيجة السلوك السيئ هو الدليل.
-نختار البادئة mis؛ وعند الكتابة تُلصق بالفعل دون مسافة.
+اختر البادئة المناسبة لإضافتها إلى \`behave\`: إذا ………… في الصف، فستُعاقَب بالتأكيد.
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+### كيف نحلّ؟
+
+تدل \`you’ll certainly be punished\` على أن التصرّف سيؤدّي إلى عقاب. البادئة \`mis-\` تضيف هنا معنى السوء إلى \`behave\` الذي يعني يتصرّف. اكتب الجزأين كلمة واحدة: \`misbehave\`.
+
+### الإجابة
+
+**mis** → If you **misbehave** in the class, you’ll certainly be punished.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2350,14 +2625,17 @@ question: Choose the correct answer. The manual explains what to do if a ……�
 - [x] option-1 | co-worker
 - [ ] option-2 | coincidence
 explanation:
-**Answer:** co-worker
+### المطلوب منك
 
-**Completed sentence:** The manual explains what to do if a co-worker is injured and in need of medical attention.
+اختر الإجابة الصحيحة: يوضّح الدليل ما يجب فعله إذا أُصيب ………… واحتاج إلى رعاية طبية.
 
-co- تدل على المشاركة في العمل؛ co-worker يعني «زميل عمل».
-المصاب الذي يحتاج عناية طبية شخص، فيناسبه co-worker، أما coincidence فتعني مصادفة.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تخبرنا \`is injured\` و\`in need of medical attention\` أن الفراغ يشير إلى شخص أصيب. \`co-worker\` هو شخص يعمل معك، أما \`coincidence\` فتعني مصادفة. وهنا تشير \`a\` إلى زميل واحد.
+
+### الإجابة
+
+The manual explains what to do if a **co-worker** is injured and in need of medical attention.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2371,15 +2649,17 @@ question: Choose the correct answer. Living under the rule of law is an importan
 - [ ] option-1 | misheard
 - [x] option-2 | misuse
 explanation:
-**Answer:** misuse
+### المطلوب منك
 
-**Completed sentence:** Living under the rule of law is an important safeguard against misuse of power.
+اختر الإجابة الصحيحة: العيش في ظل سيادة القانون حماية مهمّة من ………… السلطة.
 
-mis- تضيف معنى السوء؛ misuse اسم يعني «سوء الاستعمال».
-بعد against نحتاج اسمًا؛ misuse of power تعني إساءة استعمال السلطة.
-misheard صيغة فعل ماضٍ ولا تناسب هذا الموضع.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تعني \`a safeguard against\` حماية من شيء، وما بعد \`against\` هنا عبارة اسمية. في \`misuse of power\` تكون \`misuse\` اسمًا بمعنى إساءة استعمال، و\`power\` تعني السلطة. أما \`misheard\` فهو صيغة لفعل يتعلّق بسماع الكلام خطأ.
+
+### الإجابة
+
+Living under the rule of law is an important safeguard against **misuse** of power.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2393,15 +2673,17 @@ question: Choose the correct answer. The idea of international ………… betw
 - [ ] option-1 | coincidence
 - [x] option-2 | cooperation
 explanation:
-**Answer:** cooperation
+### المطلوب منك
 
-**Completed sentence:** The idea of international cooperation between people must succeed.
+اختر الإجابة الصحيحة: يجب أن تنجح فكرة ………… الدولي بين الناس.
 
-co- تدل على المشاركة؛ cooperation اسم بمعنى «التعاون».
-التعاون الدولي بين الناس هو المعنى المطلوب.
-تُكتب الكلمة أيضًا co-operation في الكتاب.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+ترشدنا \`between people\` إلى مشاركة بين الناس، و\`international\` تعني دولي. كلمة \`cooperation\` اسم يدل على العمل معًا، وتُكتب أيضًا \`co-operation\`. أما \`coincidence\` فتصف توافقًا حدث بالصدفة.
+
+### الإجابة
+
+The idea of international **cooperation** between people must succeed.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2415,15 +2697,17 @@ question: Choose the correct answer. Some of these children never seem to find t
 - [x] option-1 | misbehave
 - [ ] option-2 | misuse
 explanation:
-**Answer:** misbehave
+### المطلوب منك
 
-**Completed sentence:** Some of these children never seem to find their place in the social order, and they try to misbehave in order to draw attention to themselves.
+اختر الإجابة الصحيحة: يبدو أن بعض هؤلاء الأطفال لا يجدون مكانًا لهم بين الناس، فيحاولون أن ………… كي يلفتوا الانتباه إليهم.
 
-mis- تضيف معنى السوء؛ misbehave يعني «يسيء التصرف».
-الجملة تربط جذب الانتباه بالسلوك السيئ.
-بعد try to نحتاج الفعل الأساسي misbehave؛ أما misuse فيحتاج شيئًا يُساء استعماله.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+تعني \`draw attention to themselves\` أن يجعلوا الآخرين ينتبهون إليهم. في هذا السياق يحاول الأطفال لفت الانتباه بسلوكهم، لذا يناسب الجملة \`misbehave\` أي يسيء التصرّف. بعد \`try to\` نضع الفعل بصيغته الأساسية، وفعل \`misuse\` يُستعمل عادةً مع شيء يُساء استخدامه.
+
+### الإجابة
+
+Some of these children never seem to find their place in the social order, and they try to **misbehave** in order to draw attention to themselves.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -2438,13 +2722,17 @@ question: Choose the correct answer. She wrote the novel with another author, so
 - [x] option-1 | co-writer
 - [ ] option-2 | co-worker
 explanation:
-co- تفيد المشاركة؛ و co-writer هو كاتب شارك غيره في كتابة العمل نفسه. يذكر السؤال أنها كتبت الرواية مع مؤلف آخر؛ لذلك هي co-writer.
+### المطلوب منك
 
-أما co-worker فهو زميل عمل، ولا يعني بمجرده المشاركة في تأليف الرواية.
+اختر الإجابة الصحيحة: كتبت الرواية مع مؤلّف آخر، فهي ………… الرواية. وكانت أيضًا محرّرة في مجلّة معروفة.
 
-الإجابة: She wrote the novel with another author, so she is its co-writer.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 23 من الكتاب.
+تحدّد \`its\` الرواية التي نتحدّث عنها، و\`wrote the novel with another author\` توضّح دورها في كتابتها. كلمة \`co-writer\` تعني مؤلّفًا شارك في كتابة العمل، بينما \`co-worker\` تعني زميلًا في العمل عمومًا. معلومة عملها في المجلة تصف عملًا آخر.
+
+### الإجابة
+
+She wrote the novel with another author, so she is its **co-writer**. She was also the editor of a well-known magazine.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::`;

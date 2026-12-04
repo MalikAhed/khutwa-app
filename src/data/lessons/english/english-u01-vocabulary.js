@@ -14,23 +14,17 @@ Word bank: participate — zone — set — factor
 final-answer:
 **factor**
 solution:
-**الإجابة:** “Factor” means a part of the reason.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر من الصندوق كلمة تعني «جزءًا من السبب».
 
-> In fact, many studies have shown that an important factor in helping people feel positive about themselves is the feeling that they are developing and making progress in their lives.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 4 للنص، وص 5 للتمرين المقتبس.
+قد يحدث الشيء لأكثر من سبب، وكل أمر يساهم في حدوثه يمكن أن نسميه \`a factor\`، أي عاملًا. مثلًا في \`Stress may be a factor\` يعني أن الضغط النفسي قد يفسر بعض التعب.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 4 I’m not sure why she feels tired, but I think stress may be a part of the reason.
-
-**المصدر:** صفحة 5 من الكتاب.
-
-
+**factor** — عامل أو سبب من بين عدة أسباب
 
 :::
 
@@ -48,15 +42,17 @@ Word bank: participate — zone — set — factor
 final-answer:
 **zone**
 solution:
-**الإجابة:** “Zone” means an area.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+اختر من الصندوق كلمة تعني «منطقة».
 
-> Your comfort zone is, as the name suggests, the area where you feel comfortable. We all have one, whether we know it or not: it’s the set of routines and known abilities that make us feel safe because we’re confident that we can manage and are unlikely to be challenged by anything unexpected or worrying.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 4 من الكتاب.
+كلمة \`area\` تشير إلى مساحة أو منطقة، و\`zone\` اسم لمنطقة لها صفة أو استخدام معيّن. مثلًا تعني \`a quiet zone\` منطقة هادئة، وتعني \`comfort zone\` منطقة الراحة بمعناها المجازي.
 
+### الإجابة
 
+**zone** — منطقة
 
 :::
 
@@ -74,23 +70,17 @@ Word bank: participate — zone — set — factor
 final-answer:
 **set**
 solution:
-**الإجابة:** “Set” means a complete group.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر من الصندوق كلمة تعني «مجموعة كاملة».
 
-> Your comfort zone is, as the name suggests, the area where you feel comfortable. We all have one, whether we know it or not: it’s the set of routines and known abilities that make us feel safe because we’re confident that we can manage and are unlikely to be challenged by anything unexpected or worrying.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 4 للنص، وص 5 للتمرين المقتبس.
+ابحث عن اسم يصف أشياء ننظر إليها كوحدة واحدة. تقول مثلًا \`a set of cards\` أي مجموعة من البطاقات، فتدل \`set\` على المجموعة كلها.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 1 I only need one more card to make a complete group.
-
-**المصدر:** صفحة 5 من الكتاب.
-
-
+**set** — مجموعة
 
 :::
 
@@ -108,21 +98,17 @@ Word bank: participate — zone — set — factor
 final-answer:
 **participate**
 solution:
-**الإجابة:** “Participate” means take part in an activity.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر من الصندوق كلمة تعني «يسهم في نشاط أو يكون له دور فيه».
 
-> They’re a great way to meet like-minded people and expand your interests or participate more fully in a field you already know.
+### كيف نحلّ؟
 
+العبارة \`take part in\` تصف شخصًا يقوم بدور في نشاط. يؤدي الفعل \`participate\` المعنى نفسه، وإذا ذكرنا اسم النشاط بعده نستخدم \`in\`، كما في \`I participate in the school club\`.
 
+### الإجابة
 
-**الشاهد من الكتاب 2:**
-
-> 1 not compulsory 2 with similar attitudes 3 take part (in) 4 area of interest 5 able to be seen
-
-**المصدر:** صفحة 3 من الكتاب.
-
-
+**participate** — يشارك، وتأتي \`in\` قبل اسم النشاط
 
 :::
 
@@ -141,21 +127,17 @@ This part of the form is **not compulsory**. You don’t have to fill it. …
 final-answer:
 This part of the form is **optional**. You don’t have to fill it.
 solution:
-**الإجابة:** This part of the form is optional. You don’t have to fill it.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+هذا الجزء من الاستمارة **غير إلزامي**. لا يلزمك تعبئته. استبدل العبارة المميزة بكلمة من الصندوق.
 
-> Clubs and societies are more than just an optional extra – they’re a vital part of college life.
+### كيف نحلّ؟
 
+اقرأ الجملة الثانية لتعرف المطلوب من الشخص: \`You don’t have to fill it\` تعني أنه يستطيع ترك هذا الجزء فارغًا. نستخدم الصفة \`optional\` بعد \`is\` عندما يكون فعل الشيء متروكًا لاختيار الشخص.
 
+### الإجابة
 
-**الشاهد من الكتاب 2:**
-
-> 1 not compulsory 2 with similar attitudes 3 take part (in) 4 area of interest 5 able to be seen
-
-**المصدر:** صفحة 3 من الكتاب.
-
-
+This part of the form is **optional**. You don’t have to fill it. — هذا الجزء اختياري.
 
 :::
 
@@ -174,23 +156,17 @@ Najy Al Ali was **good at making artistic things**. He drew many symbolic sketch
 final-answer:
 Najy Al Ali was **creative**. He drew many symbolic sketches.
 solution:
-**الإجابة:** Najy Al Ali was creative. He drew many symbolic sketches.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+كان ناجي العلي **بارعًا في صنع أعمال فنية**. رسم كثيرًا من الرسومات الرمزية. استبدل العبارة المميزة بكلمة من الصندوق.
 
-> You won’t reach your full potential if you only do what you know you are able to do. We all want to improve ourselves, for example by learning something new, becoming more creative or getting fit.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 4 للنص، وص 5 للتمرين المقتبس.
+الرسومات الرمزية تعطيك مثالًا على قدرته على التعبير بأفكار فنية. اختر صفة تصف هذه القدرة، وهي \`creative\`، وضعها بعد \`was\` لتقول إنه كان مبدعًا.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 6 He’s very good at making artistic things. Apart from writing poetry and songs, he paints wonderful pictures.
-
-**المصدر:** صفحة 5 من الكتاب.
-
-
+Najy Al Ali was **creative**. He drew many symbolic sketches. — كان ناجي العلي مبدعًا.
 
 :::
 
@@ -209,23 +185,17 @@ I’m sure he isn’t ill. I think it’s just an **untrue reason** for not work
 final-answer:
 I’m sure he isn’t ill. I think it’s just an **excuse** for not working hard.
 solution:
-**الإجابة:** I’m sure he isn’t ill. I think it’s just an excuse for not working hard.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+أنا متأكد أنه ليس مريضًا. أظن أنه يقدم **سببًا غير حقيقي** لعدم العمل بجد. استبدل العبارة المميزة بكلمة من الصندوق.
 
-> Many people think ‘This is the way I am and I’ll never change’, using this as an excuse for not trying something new.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 4 للنص، وص 5 للتمرين المقتبس.
+المتكلم يشكّ في ادعاء المرض ويرى أنه مجرد تبرير لعدم العمل بجد. في هذا السياق تعني \`excuse\` عذرًا أو حجة، وتناسبها أداة \`an\` لأنها تبدأ بصوت متحرك. ويمكنك استعمال النمط \`an excuse for\` قبل وصف الفعل.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 8 I’m sure he isn’t really ill. I think it’s just an untrue reason for not working hard.
-
-**المصدر:** صفحة 5 من الكتاب.
-
-
+I’m sure he isn’t ill. I think it’s just an **excuse** for not working hard. — يراه مجرد حجة.
 
 :::
 
@@ -244,23 +214,17 @@ I’m not sure why she feels tired but I think stress may be a **part of the rea
 final-answer:
 I’m not sure why she feels tired, but I think stress may be a **factor**.
 solution:
-**الإجابة:** I’m not sure why she feels tired, but I think stress may be a factor.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+لست متأكدًا لماذا تشعر بالتعب، لكنني أظن أن الضغط النفسي قد يكون **جزءًا من السبب**. استبدل العبارة المميزة بكلمة من الصندوق.
 
-> In fact, many studies have shown that an important factor in helping people feel positive about themselves is the feeling that they are developing and making progress in their lives.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 4 للنص، وص 5 للتمرين المقتبس.
+تدل \`may be\` على الاحتمال، والمتكلم يرى أن الضغط النفسي ربما ساهم في تعبها. الاسم \`factor\` يعني عاملًا يؤثر في النتيجة، لذلك نضعه بعد \`a\` مكان العبارة المميزة.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 4 I’m not sure why she feels tired, but I think stress may be a part of the reason.
-
-**المصدر:** صفحة 5 من الكتاب.
-
-
+I’m not sure why she feels tired, but I think stress may be a **factor**. — قد يكون الضغط النفسي عاملًا في شعورها بالتعب.
 
 :::
 
@@ -279,15 +243,17 @@ We shall create a two-year **basic** course in education and training. …
 final-answer:
 We shall create a two-year **foundation** course in education and training.
 solution:
-التركيب foundation course يعني دورة تأسيسية أو تمهيدية. في هذا التركيب يحدد الاسم foundation نوع الدورة، ولا نضع بدله صفة creative أو optional لأنهما لا تعنيان basic هنا.
+### المطلوب منك
 
-نستبدل basic course بالتركيب الكامل foundation course، ونبقي باقي الجملة.
+سننشئ دورة **أساسية** مدتها سنتان في مجال التعليم والتدريب. استبدل الكلمة المميزة بكلمة من الصندوق.
 
-**الإجابة:** We shall create a two-year foundation course in education and training.
+### كيف نحلّ؟
 
-**الاستعمال المدرسي:** يعرض الكتاب كلمتي foundation و course ضمن تمرين تكوين تراكيب ثابتة، ثم الجملة: “You may need a ______ before going to university.” هذا شاهد على التركيب واستعماله قبل الجامعة، وليس اقتباساً لتعريف basic حرفياً.
+قد يكون \`foundation\` أساس مبنى، ويأتي أيضًا قبل \`course\` لوصف دورة تعطي المتعلم الأساسيات قبل الدراسة المتقدمة. اقرأ الكلمتين معًا لتتذكر التعبير \`foundation course\`.
 
-**المصدر:** صفحة 11 من الكتاب.
+### الإجابة
+
+We shall create a two-year **foundation** course in education and training. — دورة تأسيسية.
 
 ![تمرين تركيب foundation course](assets/lessons/curriculum-evidence/4055e547e9633485a9f0.webp)
 
@@ -307,18 +273,17 @@ The law required a detailed analysis of the … impact on the environment of the
 final-answer:
 The law required a detailed analysis of the **potential** impact on the environment of the proposed project.
 solution:
-نحتاج صفة قبل impact تصف أثراً محتملاً في المستقبل. كلمة potential تؤدي هذا المعنى؛ ويستعملها الكتاب بالطريقة نفسها قبل customers، أي الزبائن المحتملين.
+### المطلوب منك
 
-نضع potential قبل impact، ونبقي باقي الجملة.
+اشترط القانون تحليلًا مفصلًا للأثر … للمشروع المقترح على البيئة. اختر كلمة تشير إلى إمكانية حدوثه مستقبلًا.
 
-**الإجابة:** The law required a detailed analysis of the potential impact on the environment of the proposed project.
+### كيف نحلّ؟
 
-**شاهد الاستعمال من الكتاب:**
-> Work out who your potential customers are
+لاحظ أن الفراغ قبل \`impact\`، وهو اسم يعني «أثر». كلمة \`potential\` تصف هنا أثرًا يمكن أن يحدث في المستقبل، كما في \`a potential problem\` أي مشكلة محتملة.
 
-هذا شاهد على استعمال potential صفةً قبل اسم، وليس تعريفاً مطبوعاً للجملة الجديدة.
+### الإجابة
 
-**المصدر:** صفحة 43 من الكتاب.
+The law required a detailed analysis of the **potential** impact on the environment of the proposed project. — الأثر المحتمل.
 
 ![استعمال potential قبل الاسم](assets/lessons/curriculum-evidence/7be8cfe2a7c4c46199ae.webp)
 
@@ -338,23 +303,17 @@ I know a lot about the subject, so I’m quite … that I’ll succeed. (sure)
 final-answer:
 I know a lot about the subject, so I’m quite **confident** that I’ll succeed.
 solution:
-**الإجابة:** I know a lot about the subject, so I’m quite confident that I’ll succeed.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+أعرف الكثير عن الموضوع، لذلك أنا … تمامًا من أنني سأنجح. اختر كلمة بمعنى \`sure\`.
 
-> Your comfort zone is, as the name suggests, the area where you feel comfortable. We all have one, whether we know it or not: it’s the set of routines and known abilities that make us feel safe because we’re confident that we can manage and are unlikely to be challenged by anything unexpected or worrying.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 4 للنص، وص 5 للتمرين المقتبس.
+في الجملة تعطي معرفة المتكلم بالموضوع سببًا لثقته بالنجاح. استخدم \`confident\` بمعنى «واثق»، واتبعها بـ\`that\` ثم الجملة التي توضح ما يثق به، مثل \`I’m confident that I’ll succeed\`.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 3 I know a lot about the subject, so I’m quite sure that I’ll succeed.
-
-**المصدر:** صفحة 5 من الكتاب.
-
-
+I know a lot about the subject, so I’m quite **confident** that I’ll succeed. — أنا واثق إلى حد كبير من أنني سأنجح.
 
 :::
 
@@ -372,23 +331,17 @@ Muna is always … . (coming up with new ideas)
 final-answer:
 Muna is always **creative**.
 solution:
-**الإجابة:** Muna is always creative.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+منى دائمًا … . اختر كلمة تصف شخصًا يأتي بأفكار جديدة.
 
-> You won’t reach your full potential if you only do what you know you are able to do. We all want to improve ourselves, for example by learning something new, becoming more creative or getting fit.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 4 للنص، وص 5 للتمرين المقتبس.
+العبارة \`come up with new ideas\` تعني ابتكار أفكار جديدة. نلخص هذا الوصف بكلمة \`creative\`، وهي صفة تصلح بعد \`is always\` لوصف منى.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 6 He’s very good at making artistic things. Apart from writing poetry and songs, he paints wonderful pictures.
-
-**المصدر:** صفحة 5 من الكتاب.
-
-
+Muna is always **creative**. — منى مبدعة دائمًا.
 
 :::
 
@@ -406,21 +359,17 @@ He joined a local activists’ group, hoping to meet … people. (with similar a
 final-answer:
 He joined a local activists’ group, hoping to meet **like-minded** people.
 solution:
-**الإجابة:** He joined a local activists’ group, hoping to meet like-minded people.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+انضم إلى مجموعة محلية من الناشطين على أمل أن يلتقي أشخاصًا … . اختر كلمة تعني أن لديهم مواقف متشابهة.
 
-> They’re a great way to meet like-minded people and expand your interests or participate more fully in a field you already know.
+### كيف نحلّ؟
 
+في \`like-minded\` تحمل \`like\` معنى «متشابه»، وتشير \`minded\` إلى طريقة التفكير. عندما تسبق الكلمة \`people\` تصف أناسًا يشتركون في بعض الآراء أو المواقف، وهو ما يأمل أن يجده في المجموعة.
 
+### الإجابة
 
-**الشاهد من الكتاب 2:**
-
-> 1 not compulsory 2 with similar attitudes 3 take part (in) 4 area of interest 5 able to be seen
-
-**المصدر:** صفحة 3 من الكتاب.
-
-
+He joined a local activists’ group, hoping to meet **like-minded** people. — أشخاص متقاربون في التفكير.
 
 :::
 
@@ -438,21 +387,17 @@ Geography is … for sixth grade students. (not compulsory)
 final-answer:
 Geography is **optional** for sixth grade students.
 solution:
-**الإجابة:** Geography is optional for sixth grade students.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+الجغرافيا مادة … لطلاب الصف السادس. املأ الفراغ بكلمة تعني «غير إلزامية».
 
-> Clubs and societies are more than just an optional extra – they’re a vital part of college life.
+### كيف نحلّ؟
 
+إذا كانت مادة \`compulsory\` فإن الطلاب ملزمون بدراستها. يطلب السؤال معنى \`not compulsory\`، فنختار الصفة \`optional\` بعد \`is\` للتعبير عن أن للطلاب حرية الاختيار.
 
+### الإجابة
 
-**الشاهد من الكتاب 2:**
-
-> 1 not compulsory 2 with similar attitudes 3 take part (in) 4 area of interest 5 able to be seen
-
-**المصدر:** صفحة 3 من الكتاب.
-
-
+Geography is **optional** for sixth grade students. — الجغرافيا مادة اختيارية في الجملة.
 
 :::
 
@@ -471,21 +416,17 @@ I hope everyone will **take part** in this fruitful discussion. …
 final-answer:
 I hope everyone will **participate** in this fruitful discussion.
 solution:
-**الإجابة:** I hope everyone will participate in this fruitful discussion.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+آمل أن **يأخذ الجميع دورًا** في هذا النقاش المثمر. استبدل العبارة المميزة بكلمة من الصندوق.
 
-> They’re a great way to meet like-minded people and expand your interests or participate more fully in a field you already know.
+### كيف نحلّ؟
 
+يعني \`take part in a discussion\` أن تشارك فيه، مثل أن تطرح رأيك أو تجيب عن سؤال. استخدم الفعل \`participate\` بصيغته الأساسية بعد \`will\`، وأبقِ \`in\` قبل اسم النشاط.
 
+### الإجابة
 
-**الشاهد من الكتاب 2:**
-
-> 1 not compulsory 2 with similar attitudes 3 take part (in) 4 area of interest 5 able to be seen
-
-**المصدر:** صفحة 3 من الكتاب.
-
-
+I hope everyone will **participate** in this fruitful discussion. — آمل أن يشارك الجميع في هذا النقاش المثمر.
 
 :::
 
@@ -506,18 +447,17 @@ Feeling unsafe is a major **part of reason** to leave the country and travel abr
 final-answer:
 Feeling unsafe is a major **factor** in deciding to leave the country and travel abroad.
 solution:
-factor تعني عاملاً يسهم في نتيجة. نستخدم معها هنا in ثم اسم الفعل، كما في تركيب factor in helping في الكتاب.
+### المطلوب منك
 
-بعد استبدال part of reason بـ factor، نكتب in deciding to leave حتى تصبح الجملة كاملة وسليمة.
+الشعور بعدم الأمان **جزء مهم من السبب** في مغادرة البلد والسفر إلى الخارج. استبدل العبارة المميزة بكلمة من الصندوق.
 
-**الإجابة:** Feeling unsafe is a major factor in deciding to leave the country and travel abroad.
+### كيف نحلّ؟
 
-**شاهد التركيب من الكتاب:**
-> an important factor in helping people feel positive about themselves
+تدل \`major\` على الأهمية، وكلمة \`factor\` تشير إلى أمر يؤثر في القرار. هنا يؤثر الشعور بعدم الأمان في قرار المغادرة. لاحظ التعبير في الإجابة \`a major factor in deciding\`، أي عامل رئيسي في اتخاذ القرار.
 
-**المصدر:** صفحة 4 من الكتاب.
+### الإجابة
 
-
+Feeling unsafe is a major **factor** in deciding to leave the country and travel abroad. — عامل رئيسي في قرار المغادرة والسفر.
 
 :::
 
@@ -536,21 +476,17 @@ There’re lots of good paintings **able to be seen** at the museum. …
 final-answer:
 There’re lots of good paintings **on show** at the museum.
 solution:
-**الإجابة:** There’re lots of good paintings on show at the museum.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+في المتحف لوحات جميلة كثيرة **يمكن رؤيتها**. استبدل العبارة المميزة بكلمة أو عبارة من الصندوق.
 
-> Up to a hundred societies will be on show, from sports and outdoor activities to volunteer organisations and cultural or political groups.
+### كيف نحلّ؟
 
+يشرح المكان \`at the museum\` سبب إمكان رؤية اللوحات: المتحف يعرضها للزوار. نستخدم \`on show\` بعد اسم الشيء المعروض، مثل \`paintings on show\` أي لوحات معروضة.
 
+### الإجابة
 
-**الشاهد من الكتاب 2:**
-
-> 1 not compulsory 2 with similar attitudes 3 take part (in) 4 area of interest 5 able to be seen
-
-**المصدر:** صفحة 3 من الكتاب.
-
-
+There’re lots of good paintings **on show** at the museum. — في المتحف لوحات جميلة كثيرة معروضة.
 
 :::
 
@@ -569,23 +505,17 @@ Whenever I ask him why his essay’s late, he just comes out with the same old *
 final-answer:
 Whenever I ask him why his essay’s late, he just comes out with the same old **excuse**.
 solution:
-**الإجابة:** Whenever I ask him why his essay’s late, he just comes out with the same old excuse.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+كلما سألته لماذا تأخر في تسليم موضوعه، قدّم **السبب غير الحقيقي** المعتاد نفسه. استبدل العبارة المميزة بكلمة من الصندوق.
 
-> Many people think ‘This is the way I am and I’ll never change’, using this as an excuse for not trying something new.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 4 للنص، وص 5 للتمرين المقتبس.
+تشير \`whenever\` إلى أن السؤال والجواب يتكرران، وتدل \`the same old\` على أن المتكلم سمع التبرير من قبل. هنا يناسب العذر الذي يقدمه الشخص لتأخره اسم \`excuse\`.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 8 I’m sure he isn’t really ill. I think it’s just an untrue reason for not working hard.
-
-**المصدر:** صفحة 5 من الكتاب.
-
-
+Whenever I ask him why his essay’s late, he just comes out with the same old **excuse**. — يقدّم العذر المعتاد نفسه.
 
 :::
 
@@ -604,23 +534,17 @@ Within certain limits, his imagination and invention are as active as those of t
 final-answer:
 Within certain limits, his imagination and invention are as active as those of the most **creative** poets.
 solution:
-**الإجابة:** Within certain limits, his imagination and invention are as active as those of the most creative poets.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+في حدود معيّنة، يعمل خياله وقدرته على الابتكار بنشاط يضاهي نشاطهما لدى أكثر الشعراء **اتصافًا بالخيال**. استبدل الكلمة المميزة بكلمة من الصندوق.
 
-> You won’t reach your full potential if you only do what you know you are able to do. We all want to improve ourselves, for example by learning something new, becoming more creative or getting fit.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 4 للنص، وص 5 للتمرين المقتبس.
+الكلمتان \`imagination\` و\`invention\` تدلان على الخيال والابتكار، ولذلك تناسبهما الصفة \`creative\` بمعنى «مبدع». أبقِ \`most\` قبل الصفة في \`the most creative poets\` للتعبير عن أعلى درجة، أي أكثر الشعراء إبداعًا.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 6 He’s very good at making artistic things. Apart from writing poetry and songs, he paints wonderful pictures.
-
-**المصدر:** صفحة 5 من الكتاب.
-
-
+Within certain limits, his imagination and invention are as active as those of the most **creative** poets. — أكثر الشعراء إبداعًا.
 
 :::
 
@@ -638,12 +562,17 @@ I have never known him to miss a meeting. I’m sure he’ll have an … .
 final-answer:
 I have never known him to miss a meeting. I’m sure he’ll have an **excuse**.
 solution:
-الاسم المطلوب بعد an هو excuse: لا يغيب عادة، لذا يتوقع المتكلم أن يقدم عذراً لغيابه.
+### المطلوب منك
 
-**الإجابة:**
-I have never known him to miss a meeting. I’m sure he’ll have an excuse.
+لم أعرف عنه أنه تغيّب عن اجتماع من قبل. أنا متأكد أنه سيكون لديه … . أكمل من الصندوق.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+لأنه يحضر الاجتماعات عادة، يتوقع المتكلم أن لديه ما يبرر غيابه هذه المرة. يطابق ذلك الاسم \`excuse\` في العبارة \`have an excuse\`، أي لديه عذر. وجود \`an\` قبل الفراغ يدعم الاختيار لأن الكلمة تبدأ بصوت متحرك.
+
+### الإجابة
+
+I have never known him to miss a meeting. I’m sure he’ll have an **excuse**. — سيكون لديه عذر.
 
 :::
 
@@ -661,12 +590,17 @@ She rarely … in any of the classroom discussions.
 final-answer:
 She rarely **participates** in any of the classroom discussions.
 solution:
-المعنى أنها نادراً ما تشارك. rarely تشير إلى عادة فنستخدم المضارع البسيط؛ ومع she نضيف s إلى participate.
+### المطلوب منك
 
-**الإجابة:**
-She rarely participates in any of the classroom discussions.
+هي نادرًا ما … في أيٍّ من نقاشات الصف. أكمل من الصندوق.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+الفراغ يحتاج إلى فعل يدل على القيام بدور في النقاش. استخدم \`participates in\` بمعنى «تشارك في»، ومع \`she\` في المضارع البسيط يضاف \`s\` إلى الفعل. وتوضح \`rarely\` أن ذلك يحدث نادرًا.
+
+### الإجابة
+
+She rarely **participates** in any of the classroom discussions. — نادرًا ما تشارك في نقاشات الصف.
 
 :::
 
@@ -684,12 +618,17 @@ Safety is an important … in car design.
 final-answer:
 Safety is an important **factor** in car design.
 solution:
-السلامة عامل يؤثر في تصميم السيارة، لذا يناسب المعنى الاسم factor، أي عنصر يسهم في القرار أو النتيجة.
+### المطلوب منك
 
-**الإجابة:**
-Safety is an important factor in car design.
+السلامة … مهم في تصميم السيارات. أكمل من الصندوق.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+يسأل السياق عن أمر يؤثر في قرارات تصميم السيارة. نستخدم \`factor\` بمعنى «عامل»، فعبارة \`an important factor\` تصف السلامة بصفتها أمرًا مهمًا يأخذه المصمم في الحسبان.
+
+### الإجابة
+
+Safety is an important **factor** in car design. — السلامة عامل مهم في تصميم السيارات.
 
 :::
 
@@ -707,12 +646,17 @@ We were … at the airport for twelve hours because of bad weather.
 final-answer:
 We were **stuck** at the airport for twelve hours because of bad weather.
 solution:
-بسبب الطقس لم يتمكنوا من المغادرة؛ فنستخدم stuck بمعنى عالقين، وتأتي بعد were لوصف حالتهم.
+### المطلوب منك
 
-**الإجابة:**
-We were stuck at the airport for twelve hours because of bad weather.
+كنا … في المطار اثنتي عشرة ساعة بسبب سوء الطقس. أكمل من الصندوق.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+مدّة الانتظار وسوء الطقس يوحيان بأن المسافرين لم يستطيعوا متابعة رحلتهم. يصف \`stuck\` هذه الحالة بعد \`were\`، وعبارة \`stuck at the airport\` تعني أنهم علقوا في المطار.
+
+### الإجابة
+
+We were **stuck** at the airport for twelve hours because of bad weather. — علقنا في المطار.
 
 :::
 
@@ -730,12 +674,17 @@ Attendance is … for those who aren’t working on the project.
 final-answer:
 Attendance is **optional** for those who aren’t working on the project.
 solution:
-الحضور هنا غير إلزامي لمن لا يعملون في المشروع؛ لذلك نستخدم optional، وهي عكس compulsory.
+### المطلوب منك
 
-**الإجابة:**
-Attendance is optional for those who aren’t working on the project.
+الحضور … لمن لا يعملون في المشروع. أكمل من الصندوق.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`Attendance\` تعني الحضور، والفراغ بعد \`is\` يحتاج إلى صفة توضح هل هو واجب أم متروك للاختيار. تناسب \`optional\` الأشخاص الذين لا يعملون في المشروع، إذ يستطيعون اختيار الحضور.
+
+### الإجابة
+
+Attendance is **optional** for those who aren’t working on the project. — الحضور اختياري لهم.
 
 :::
 
@@ -753,12 +702,17 @@ Ali’s … of study is law. He likes it very much.
 final-answer:
 Ali’s **field** of study is law. He likes it very much.
 solution:
-الاسم field يعني مجال التخصص أو الاهتمام؛ و field of study تعني مجال الدراسة، وهو القانون هنا.
+### المطلوب منك
 
-**الإجابة:**
-Ali’s field of study is law. He likes it very much.
+القانون هو … الذي يدرسه علي. وهو يحبه كثيرًا. أكمل من الصندوق.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+القانون اسم اختصاص دراسي، لذلك نحتاج إلى كلمة تحمل معنى «مجال». احفظ التعبير \`field of study\` معًا، ويمكنك استعماله في \`My field of study is science\` لتقول إن مجال دراستك هو العلوم.
+
+### الإجابة
+
+Ali’s **field** of study is law. He likes it very much. — مجال دراسة علي هو القانون.
 
 :::
 
@@ -776,12 +730,17 @@ Her book is full of … ways to decorate your home.
 final-answer:
 Her book is full of **creative** ways to decorate your home.
 solution:
-طرق التزيين المبتكرة توصف بالصفة creative؛ وتأتي قبل الاسم ways لتبيّن نوع هذه الطرق.
+### المطلوب منك
 
-**الإجابة:**
-Her book is full of creative ways to decorate your home.
+كتابها مليء بطرق … لتزيين منزلك. أكمل من الصندوق.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+الفراغ قبل \`ways\`، أي طرق، لذلك تحتاج إلى صفة تصف هذه الطرق. تناسب \`creative\` أفكار التزيين الجديدة والمبتكرة، فنقول \`creative ways to decorate\`.
+
+### الإجابة
+
+Her book is full of **creative** ways to decorate your home. — طرق مبتكرة لتزيين منزلك.
 
 :::
 
@@ -799,12 +758,17 @@ She has a master’s degree in a special … of biochemistry.
 final-answer:
 She has a master’s degree in a special **field** of biochemistry.
 solution:
-المطلوب اسم يدل على مجال متخصص داخل الكيمياء الحيوية؛ وهذا معنى field في مفردات الوحدة.
+### المطلوب منك
 
-**الإجابة:**
-She has a master’s degree in a special field of biochemistry.
+لديها شهادة ماجستير في … خاص من الكيمياء الحيوية. أكمل من الصندوق.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+يشير \`biochemistry\` إلى الكيمياء الحيوية، والحديث عن شهادة ماجستير يساعدك على فهم أن المقصود مجال علمي. هنا تعني \`field\` مجالًا أو فرعًا من العلم، كما في \`a field of research\` أي مجال بحث.
+
+### الإجابة
+
+She has a master’s degree in a special **field** of biochemistry. — في مجال خاص من الكيمياء الحيوية.
 
 :::
 
@@ -822,12 +786,17 @@ The price includes hotels and meals, but entertainment is … .
 final-answer:
 The price includes hotels and meals, but entertainment is **optional**.
 solution:
-يقابل السعر الشامل للفنادق والوجبات نشاطٌ يمكن اختياره؛ لذا الصفة optional هي المناسبة للترفيه.
+### المطلوب منك
 
-**الإجابة:**
-The price includes hotels and meals, but entertainment is optional.
+يشمل السعر الفنادق والوجبات، لكن الترفيه … . أكمل من الصندوق.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+تضع \`but\` الترفيه في وضع مختلف عن الفنادق والوجبات المذكورة قبلها. تصف \`optional\` الترفيه هنا بأنه شيء يختار المسافر إن كان يريده. وجود \`is\` قبل الفراغ يناسب هذه الصفة.
+
+### الإجابة
+
+The price includes hotels and meals, but entertainment is **optional**. — الترفيه اختياري.
 
 :::
 
@@ -845,12 +814,17 @@ As a child he was very much an outsider, he never … in the games other childre
 final-answer:
 As a child he was very much an outsider; he never **participated** in the games other children played.
 solution:
-الحديث عن طفولته وألعاب كان الأطفال يلعبونها في الماضي، فنستخدم participated، وهو الماضي من participate، ومعناه شارك.
+### المطلوب منك
 
-**الإجابة:**
-As a child he was very much an outsider; he never participated in the games other children played.
+عندما كان طفلًا، كان بعيدًا عن مجموعة الأطفال، ولم … قط في الألعاب التي كانوا يلعبونها. أكمل من الصندوق.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+تخبرك \`As a child\` أن الجملة عن الماضي، وتؤكد \`never\` أنه لم يفعل ذلك قط. استخدم \`participated\`، وهي صيغة الماضي من \`participate\`، مع \`in the games\` للتعبير عن المشاركة في الألعاب.
+
+### الإجابة
+
+As a child he was very much an outsider; he never **participated** in the games other children played. — لم يشارك قط في ألعابهم.
 
 :::
 
@@ -869,12 +843,17 @@ There’s going to be a variety of paintings and handicrafts on … to suit ever
 final-answer:
 There’s going to be a variety of paintings and handicrafts on **show** to suit every pocket.
 solution:
-حرف الجر on موجود قبل الفراغ؛ نضيف show لإكمال التعبير on show، أي معروضة.
+### المطلوب منك
 
-**الإجابة:**
-There’s going to be a variety of paintings and handicrafts on show to suit every pocket.
+سيكون هناك تشكيلة من اللوحات والمشغولات اليدوية … بأسعار تناسب مختلف الميزانيات. أكمل التعبير \`on …\` من الصندوق.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+توجد \`on\` بالفعل في الجملة. أضف \`show\` لتكوين \`on show\`، وهو تعبير يعني أن الأشياء معروضة بحيث يستطيع الناس رؤيتها. وعبارة \`to suit every pocket\` تشير إلى تفاوت الأسعار بما يناسب ميزانيات مختلفة.
+
+### الإجابة
+
+There’s going to be a variety of paintings and handicrafts on **show** to suit every pocket. — ستكون اللوحات والمشغولات معروضة.
 
 :::
 
@@ -892,12 +871,17 @@ All students should attend a … in English in the first year of university.
 final-answer:
 All students should attend a **foundation course** in English in the first year of university.
 solution:
-المقرر الذي يبني أساساً للدراسة يسمى foundation course؛ وهو التركيب الوارد في اختبار الوحدة، ويناسب السنة الجامعية الأولى هنا.
+### المطلوب منك
 
-**الإجابة:**
-All students should attend a foundation course in English in the first year of university.
+ينبغي لكل الطلاب أن يحضروا … في اللغة الإنجليزية في السنة الجامعية الأولى. أكمل من الصندوق.
 
-**المصدر:** صفحة 11 من الكتاب.
+### كيف نحلّ؟
+
+يأتي \`attend\` هنا بمعنى يحضر، لذا ابحث في الصندوق عما يمكن للطالب حضوره. تعني \`foundation course\` دورة تعطي الطالب أساسيات المادة، وتبيّن عبارة \`in English\` المادة التي تدرسها الدورة.
+
+### الإجابة
+
+All students should attend a **foundation course** in English in the first year of university. — دورة تأسيسية في اللغة الإنجليزية.
 
 :::
 
@@ -915,22 +899,17 @@ They quickly find that they are spending time with … people and they learn a l
 final-answer:
 They quickly find that they are spending time with **like-minded** people and they learn a lot from each other.
 solution:
-توافق الأفكار والاهتمامات يفسر استفادتهم بعضهم من بعض؛ لذلك like-minded تعني متشابهين في التفكير.
+### المطلوب منك
 
-**الإجابة:**
-They quickly find that they are spending time with like-minded people and they learn a lot from each other.
+سرعان ما يلاحظون أنهم يقضون وقتًا مع أشخاص …، وأنهم يتعلمون كثيرًا بعضهم من بعض. أكمل من الصندوق.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
 
-**الشاهد من الكتاب:**
+نحتاج إلى صفة قبل \`people\` تصف ما يشترك فيه هؤلاء الأشخاص. كلمة \`like-minded\` تصف مَن يتقاربون في أفكارهم أو اهتماماتهم، ما ينسجم مع قضاء الوقت والتعلم معًا في هذه الجملة.
 
-> They’re a great way to meet like-minded people
+### الإجابة
 
-ويطلب التمرين كلمة بمعنى:
-
-> with similar attitudes
-
-
+They quickly find that they are spending time with **like-minded** people and they learn a lot from each other. — أشخاص متقاربون في التفكير.
 
 ![تعريف التمرين](assets/lessons/curriculum-evidence/b784f5e6d6a4f527c886.webp)
 
@@ -945,12 +924,17 @@ question: Choose the correct answer: Joining a club is a good way to meet … pe
 - [x] option-1 | like-minded
 - [ ] option-2 | opened-minded
 explanation:
-العبارة who have the same interests تشرح المعنى المطلوب مباشرة: أشخاص متشابهون في الاهتمامات، أي like-minded.
+### المطلوب منك
 
-**الإجابة:**
-Joining a club is a good way to meet like-minded people who have the same interests.
+الانضمام إلى نادٍ طريقة جيدة للتعرّف إلى أشخاص … لديهم الاهتمامات نفسها. اختر الكلمة المناسبة.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+اقرأ ما بعد \`people\` أولًا. عبارة \`who have the same interests\` تخبرك أن الأشخاص يتشاركون الاهتمامات. هذه هي فكرة \`like-minded\`، وهي صفة تُكتب بشرطة وصل وتوضع قبل \`people\`.
+
+### الإجابة
+
+**like-minded** — متقاربون في التفكير أو الاهتمامات.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -964,12 +948,17 @@ question: Choose the correct answer: Most students usually have to complete a on
 - [x] option-1 | foundation course
 - [ ] option-2 | foundation base
 explanation:
-نبحث عن تركيب بمعنى مقرر تأسيسي يسبق الدراسة المتقدمة. يستخدم الكتاب foundation course، لذا course هي الكلمة المرتبطة بـ foundation.
+### المطلوب منك
 
-**الإجابة:**
-Most students usually have to complete a one-year foundation course first.
+يحتاج معظم الطلاب عادةً إلى إكمال … مدته سنة واحدة أولًا. اختر العبارة المناسبة.
 
-**المصدر:** صفحة 11 من الكتاب.
+### كيف نحلّ؟
+
+يشير الفعل \`complete\` والمدّة \`one year\` هنا إلى برنامج دراسي يمكن للطلاب إتمامه. تعني \`course\` دورة، وتوضح \`foundation\` أنها لتعلّم الأساسيات. لهذا تناسب \`foundation course\` سياق الدراسة.
+
+### الإجابة
+
+**foundation course** — دورة تأسيسية.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -983,12 +972,17 @@ question: Choose the correct answer: Those … people usually behave similarly.
 - [x] option-1 | like-minded
 - [ ] option-2 | like-eyed
 explanation:
-تشابه التصرفات يناسب وصف الأشخاص بتشابه الأفكار والميول؛ والصفة الصحيحة في مفردات الوحدة like-minded.
+### المطلوب منك
 
-**الإجابة:**
-Those like-minded people usually behave similarly.
+أولئك الأشخاص الذين يتصفون بـ… يتصرفون عادةً بطريقة متشابهة. اختر الكلمة المناسبة.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`similarly\` «بطريقة متشابهة». في هذا السؤال يوصف الأشخاص بتقارب طريقة تفكيرهم، فكلمة \`mind\` ترتبط بالعقل والتفكير. استخدم الصفة \`like-minded\` قبل \`people\`.
+
+### الإجابة
+
+**like-minded** — متشابهون في طريقة التفكير.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1007,12 +1001,17 @@ People often get … in their comfort zone, especially if they are afraid of fai
 final-answer:
 People often get **stuck** in their comfort zone, especially if they are afraid of failing.
 solution:
-get stuck تعني يصبح عالقاً أو غير قادر على التقدم. الخوف من الفشل يفسر بقاء الناس في المألوف كما في القطعة.
+### المطلوب منك
 
-**الإجابة:**
-People often get stuck in their comfort zone, especially if they are afraid of failing.
+غالبًا ما يظل الناس … في منطقة راحتهم، خصوصًا إذا كانوا يخشون الفشل. أكمل من الصندوق.
 
-**المصدر:** صفحة 4 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`comfort zone\` الأشياء والأنشطة المألوفة التي يشعر الشخص بالأمان فيها. الخوف من الفشل قد يجعله يجد صعوبة في الخروج منها وتجربة شيء جديد. يعبّر \`get stuck\` هنا عن البقاء في نفس الوضع وصعوبة تغييره.
+
+### الإجابة
+
+People often get **stuck** in their comfort zone, especially if they are afraid of failing. — يعلقون في منطقة راحتهم.
 
 :::
 
@@ -1030,12 +1029,17 @@ I need to think of a good … for being late.
 final-answer:
 I need to think of a good **excuse** for being late.
 solution:
-يحتاج المتحدث إلى عذر يبرر التأخر؛ لذا نستخدم excuse، ويأتي بعده for لتحديد ما نبرره.
+### المطلوب منك
 
-**الإجابة:**
-I need to think of a good excuse for being late.
+أحتاج إلى التفكير في … جيد يفسّر تأخري. أكمل من الصندوق.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+بعد \`a good\` نحتاج إلى اسم مفرد، وتخبرك عبارة \`for being late\` أنه شيء يقدمه الشخص لتبرير تأخره. كلمة \`excuse\` تعني عذرًا، فنقول \`an excuse for being late\` أي عذر للتأخر.
+
+### الإجابة
+
+I need to think of a good **excuse** for being late. — أحتاج إلى عذر جيد لتأخري.
 
 :::
 
@@ -1053,12 +1057,17 @@ I have … in three events so far.
 final-answer:
 I have **participated** in three events so far.
 solution:
-المعنى المشاركة في فعاليات. بعد have نحتاج التصريف الثالث؛ والفعل منتظم، فيكون participate → participated.
+### المطلوب منك
 
-**الإجابة:**
-I have participated in three events so far.
+لقد … في ثلاث فعاليات حتى الآن. أكمل من الصندوق.
 
-**المصدر:** صفحة 7 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`so far\` «حتى الآن»، و\`have\` يليها هنا التصريف الثالث للفعل. التصريف المطلوب من \`participate\` هو \`participated\`، وتوصل \`in\` الفعل بالفعاليات التي شارك فيها المتكلم.
+
+### الإجابة
+
+I have **participated** in three events so far. — شاركت في ثلاث فعاليات حتى الآن.
 
 :::
 
@@ -1076,12 +1085,17 @@ The boy has great … as a pianist.
 final-answer:
 The boy has great **potential** as a pianist.
 solution:
-potential هنا اسم غير معدود يعني إمكانات مستقبلية، لذا تأتي great potential دون a. كلمة الفراغ الأصلية صحيحة، لكن الجملة المعطاة تحتوي a غير المناسبة لهذا المعنى.
+### المطلوب منك
 
-**الإجابة:**
-The boy has great potential as a pianist.
+لدى الصبي … كبيرة في العزف على البيانو. أكمل من الصندوق.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+تخبرنا عبارة \`as a pianist\` أن الحديث عن قدرته في العزف على البيانو. تعني \`potential\` إمكانات يستطيع الشخص تطويرها مستقبلًا، فنقول \`great potential\` عندما نرى أنه يستطيع أن يصبح بارعًا.
+
+### الإجابة
+
+The boy has great **potential** as a pianist. — لديه إمكانات كبيرة في العزف على البيانو.
 
 :::
 
@@ -1099,12 +1113,17 @@ He's very … . He paints wonderful pictures.
 final-answer:
 He’s very **creative**. He paints wonderful pictures.
 solution:
-رسم صور رائعة دليل على القدرة الفنية والإبداع؛ لذلك creative هي الصفة المناسبة بعد very.
+### المطلوب منك
 
-**الإجابة:**
-He’s very creative. He paints wonderful pictures.
+هو … جدًا. يرسم لوحات رائعة. أكمل من الصندوق.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+تقدّم الجملة الثانية دليلًا على الصفة المطلوبة، فهو يرسم لوحات رائعة. كلمة \`creative\` تصف مَن يبتكر أو يعبّر عن أفكاره بطريقة فنية، ويمكن وضعها بعد \`very\` في \`very creative\`.
+
+### الإجابة
+
+He’s very **creative**. He paints wonderful pictures. — هو مبدع جدًا.
 
 :::
 
@@ -1122,12 +1141,17 @@ Doing the same … is not always an advantage. It can make you get bored.
 final-answer:
 Doing the same **routine** is not always an advantage. It can make you get bored.
 solution:
-الأشياء التي نكررها يومياً هي routine، أي روتين. تكرار الشيء نفسه يفسر الملل في الجملة التالية.
+### المطلوب منك
 
-**الإجابة:**
-Doing the same routine is not always an advantage. It can make you get bored.
+القيام بالأشياء وفق … واحد ليس دائمًا مفيدًا، فقد يجعلك تشعر بالملل. أكمل من الصندوق.
 
-**المصدر:** صفحة 11 من الكتاب.
+### كيف نحلّ؟
+
+تدل \`the same\` على أن الشخص يكرر ما يفعله، والملل نتيجة ممكنة لهذا التكرار. الاسم \`routine\` يعني نمطًا معتادًا من الأعمال، كما في \`my morning routine\` أي ما أفعله عادةً في الصباح.
+
+### الإجابة
+
+Doing the same **routine** is not always an advantage. It can make you get bored. — تكرار الروتين نفسه قد يسبب الملل.
 
 :::
 
@@ -1145,12 +1169,17 @@ I have done well in the exam. I'm … I will get high marks.
 final-answer:
 I have done well in the exam. I’m **confident** I will get high marks.
 solution:
-الأداء الجيد يمنح المتكلم ثقة بالحصول على درجات عالية؛ لذلك الصفة confident بمعنى واثق هي المناسبة.
+### المطلوب منك
 
-**الإجابة:**
-I have done well in the exam. I’m confident I will get high marks.
+أدّيت جيدًا في الامتحان. أنا … من أنني سأحصل على علامات عالية. أكمل من الصندوق.
 
-**المصدر:** صفحة 11 من الكتاب.
+### كيف نحلّ؟
+
+أداء المتكلم الجيد يجعله يتوقع علامات عالية بثقة. نستخدم \`confident\` بعد \`I’m\`، ثم نذكر ما يثق به. ويمكن إضافة \`that\` قبل \`I will get high marks\`، كما يمكن حذفها مثلما ورد في السؤال.
+
+### الإجابة
+
+I have done well in the exam. I’m **confident** I will get high marks. — أنا واثق من أنني سأحصل على علامات عالية.
 
 :::
 
@@ -1168,12 +1197,17 @@ She could answer the first … of questions in a very short time.
 final-answer:
 She could answer the first **set** of questions in a very short time.
 solution:
-set of questions تعني مجموعة أسئلة. المطلوب مجموعة مترابطة، وليس سؤالاً مفرداً أو سبباً.
+### المطلوب منك
 
-**الإجابة:**
-She could answer the first set of questions in a very short time.
+استطاعت أن تجيب عن أول … من الأسئلة في وقت قصير جدًا. أكمل من الصندوق.
 
-**المصدر:** صفحة 11 من الكتاب.
+### كيف نحلّ؟
+
+تأتي \`of questions\` بعد الفراغ، ولذلك نبحث عن اسم يشير إلى مجموعة تُعامل كوحدة واحدة. عبارة \`a set of questions\` تعني مجموعة من الأسئلة، وتحدد \`first\` أنها المجموعة الأولى.
+
+### الإجابة
+
+She could answer the first **set** of questions in a very short time. — أول مجموعة من الأسئلة.
 
 :::
 
@@ -1191,12 +1225,17 @@ Luckily, I live in a shared house with … people.
 final-answer:
 Luckily, I live in a shared house with **like-minded** people.
 solution:
-السكن المشترك أسهل مع أشخاص تتقارب اهتماماتهم وأفكارهم؛ وهذا ما تصفه like-minded.
+### المطلوب منك
 
-**الإجابة:**
-Luckily, I live in a shared house with like-minded people.
+لحسن الحظ، أعيش في منزل مشترك مع أشخاص … . أكمل من الصندوق.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+تعطي \`Luckily\` انطباعًا إيجابيًا عن تجربة السكن المشترك. نبحث عن صفة قبل \`people\` تصف توافق الساكنين. تعني \`like-minded\` أن لديهم أفكارًا أو اهتمامات متقاربة، وهو الوصف المناسب هنا.
+
+### الإجابة
+
+Luckily, I live in a shared house with **like-minded** people. — أعيش مع أشخاص يتقاربون معي في التفكير.
 
 :::
 
@@ -1214,12 +1253,17 @@ Unfortunately, his English isn't good enough to … in academic discussions.
 final-answer:
 Unfortunately, his English isn’t good enough to **participate** in academic discussions.
 solution:
-المعنى أن مستواه لا يكفي للمشاركة في النقاشات. بعد to نستخدم المصدر participate، ويتبعه in.
+### المطلوب منك
 
-**الإجابة:**
-Unfortunately, his English isn’t good enough to participate in academic discussions.
+للأسف، مستواه في الإنجليزية ليس كافيًا لكي … في النقاشات الأكاديمية. أكمل من الصندوق.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+النمط \`good enough to\` يتبعه فعل في صيغته الأساسية، والعبارة \`in academic discussions\` تحدد النشاط. الفعل المناسب هو \`participate\`، و\`participate in discussions\` تعني أن يشارك في النقاشات.
+
+### الإجابة
+
+Unfortunately, his English isn’t good enough to **participate** in academic discussions. — مستواه لا يكفي للمشاركة في النقاشات الأكاديمية.
 
 :::
 
@@ -1237,12 +1281,17 @@ She isn't a great singer, but she has great … .
 final-answer:
 She isn’t a great singer, but she has great **potential**.
 solution:
-مع أنها ليست مغنية بارعة الآن، فالجملة تقابل الحاضر بقدرتها المستقبلية؛ لذلك potential تعني إمكانات قابلة للتطور.
+### المطلوب منك
 
-**الإجابة:**
-She isn’t a great singer, but she has great potential.
+هي ليست مغنية بارعة، لكن لديها … كبيرة. أكمل من الصندوق.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+تربط \`but\` بين مستواها الحالي وإمكانية أن يتحسن غناؤها. عبارة \`has great potential\` تعني أن لديها قدرات يمكن أن تتطور، ولذلك يناسبها الاسم \`potential\`.
+
+### الإجابة
+
+She isn’t a great singer, but she has great **potential**. — لديها إمكانات كبيرة يمكن تطويرها.
 
 :::
 
@@ -1260,12 +1309,17 @@ All people who are … are considered outstanding such as poets and musicians.
 final-answer:
 All people who are **creative** are considered outstanding, such as poets and musicians.
 solution:
-الأمثلة، الشعراء والموسيقيون، تشير في هذا التدريب إلى الإبداع الفني؛ فنستخدم creative لوصف هؤلاء الأشخاص.
+### المطلوب منك
 
-**الإجابة:**
-All people who are creative are considered outstanding, such as poets and musicians.
+تعدّ الجملة الأشخاص الذين يتصفون بـ… متميزين، وتذكر الشعراء والموسيقيين أمثلة. أكمل الوصف من الصندوق.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+انتبه إلى المثالين بعد \`such as\`، وهما الشعراء والموسيقيون. الصفة التي تربطهما في هذا التمرين هي \`creative\`، لأن كتابة الشعر وتأليف الموسيقى يستفيدان من ابتكار الأفكار. وتأتي الصفة بعد \`are\` في \`people who are creative\`.
+
+### الإجابة
+
+All people who are **creative** are considered outstanding, such as poets and musicians. — الكلمة المطلوبة تعني «مبدعون».
 
 :::
 
@@ -1283,12 +1337,17 @@ We need to establish a new … of priorities.
 final-answer:
 We need to establish a new **set** of priorities.
 solution:
-التعبير set of priorities يعني مجموعة أولويات؛ فالمطلوب تنظيم أولويات متعددة في مجموعة واحدة.
+### المطلوب منك
 
-**الإجابة:**
-We need to establish a new set of priorities.
+نحتاج إلى وضع … جديدة من الأولويات. أكمل من الصندوق.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+الأولويات \`priorities\` أمور نقرر ما الذي نهتم به أولًا. كلمة \`set\` تجمع أكثر من أولوية في وحدة واحدة، فنقول \`a new set of priorities\` أي مجموعة جديدة من الأولويات.
+
+### الإجابة
+
+We need to establish a new **set** of priorities. — نحتاج إلى وضع مجموعة جديدة من الأولويات.
 
 :::
 
@@ -1306,12 +1365,17 @@ She doesn't know much about this subject as it isn't really her … .
 final-answer:
 She doesn’t know much about this subject as it isn’t really her **field**.
 solution:
-ضعف معرفتها بالموضوع يفسره أنه خارج مجال تخصصها؛ field تعني المجال أو حقل الاهتمام.
+### المطلوب منك
 
-**الإجابة:**
-She doesn’t know much about this subject as it isn’t really her field.
+هي لا تعرف الكثير عن هذا الموضوع، لأنه ليس من … الذي تعرفه جيدًا. أكمل من الصندوق.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+توضح الجملة سبب قلة معرفتها بالموضوع، فهي تدرس أو تعمل عادةً في اختصاص مختلف. كلمة \`field\` تعني هنا مجالًا دراسيًا أو مهنيًا، و\`her field\` تعني مجال اختصاصها.
+
+### الإجابة
+
+She doesn’t know much about this subject as it isn’t really her **field**. — الموضوع خارج مجال اختصاصها.
 
 :::
 
@@ -1329,12 +1393,17 @@ His unhappiness at home was a major … in his decision to go abroad.
 final-answer:
 His unhappiness at home was a major **factor** in his decision to go abroad.
 solution:
-التعاسة في المنزل أسهمت في قرار السفر؛ لذا نسميها factor، أي عاملاً من العوامل المؤثرة في القرار.
+### المطلوب منك
 
-**الإجابة:**
-His unhappiness at home was a major factor in his decision to go abroad.
+كان شعوره بالتعاسة في المنزل … رئيسيًا في قراره السفر إلى الخارج. أكمل من الصندوق.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+لدينا قرار بالسفر وأمر أثّر فيه، وهو شعوره بالتعاسة في المنزل. نعبّر عن ذلك بـ\`a major factor in a decision\`، أي عامل مهم في اتخاذ القرار.
+
+### الإجابة
+
+His unhappiness at home was a major **factor** in his decision to go abroad. — كانت تعاسته في المنزل عاملًا رئيسيًا في قرار السفر.
 
 :::
 
@@ -1352,12 +1421,17 @@ He always finds a good … for not helping with homework.
 final-answer:
 He always finds a good **excuse** for not helping with homework.
 solution:
-هو يقدم تبريراً لعدم المساعدة؛ وهذا معنى excuse. التركيب excuse for يتبعه اسم الفعل، وهنا not helping.
+### المطلوب منك
 
-**الإجابة:**
-He always finds a good excuse for not helping with homework.
+أكمل الجملة: يجد دائمًا ____ جيدًا لعدم المساعدة في الواجب.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`for not helping\` تكشف أن الكلمة شيء يقوله ليبرّر عدم المساعدة. \`Excuse\` اسم يعني عذرًا أو تبريرًا. نستخدم \`an excuse for being late\` إذا كان عذرًا يقدَّم للتأخر.
+
+### الإجابة
+
+\`He always finds a good excuse for not helping with homework.\` يجد دائمًا عذرًا لعدم المساعدة في الواجب.
 
 :::
 
@@ -1375,12 +1449,17 @@ She has great … to be a successful teacher in the future.
 final-answer:
 She has great **potential** to be a successful teacher in the future.
 solution:
-عبارة in the future توجّهنا إلى إمكانات لم تتحقق كاملة بعد؛ لذلك الاسم potential هو المناسب.
+### المطلوب منك
 
-**الإجابة:**
-She has great potential to be a successful teacher in the future.
+أكمل الجملة: لديها ____ كبير لأن تصبح معلّمة ناجحة في المستقبل.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+\`Potential\` تعني قابلية أو إمكانات يمكن أن تتطور، لا نجاحًا تحقق بالفعل. وفي الجملة \`to be a successful teacher in the future\` نعرف أنها تتحدث عمّا يمكن أن تصبح عليه يومًا ما.
+
+### الإجابة
+
+\`She has great potential to be a successful teacher in the future.\` لديها إمكانات كبيرة لتصبح معلّمة ناجحة في المستقبل.
 
 :::
 
@@ -1398,12 +1477,17 @@ The driver was … in his car after the accident and couldn't get out.
 final-answer:
 The driver was **stuck** in his car after the accident and couldn’t get out.
 solution:
-عدم قدرته على الخروج يشرح stuck: كان عالقاً في السيارة بعد الحادث.
+### المطلوب منك
 
-**الإجابة:**
-The driver was stuck in his car after the accident and couldn’t get out.
+أكمل الجملة: كان السائق ____ في سيارته بعد الحادث ولم يتمكّن من الخروج.
 
-**المصدر:** صفحة 11 من الكتاب.
+### كيف نحلّ؟
+
+تفسّر عبارة \`couldn't get out\` الفراغ: لم يستطع الخروج بسبب الحادث. كلمة \`stuck\` تصف شيئًا أو شخصًا لا يستطيع الحركة أو الخروج. تُستخدم بعد \`be\`، مثل \`The door is stuck.\`
+
+### الإجابة
+
+\`The driver was stuck in his car after the accident and couldn’t get out.\` علق السائق داخل سيارته بعد الحادث ولم يستطع الخروج.
 
 :::
 
@@ -1421,12 +1505,17 @@ She has one of the most … minds in business.
 final-answer:
 She has one of the most **creative** minds in business.
 solution:
-الصفة تصف عقلاً يبتكر أفكاراً وحلولاً جديدة؛ لذا نستخدم creative مع minds.
+### المطلوب منك
 
-**الإجابة:**
-She has one of the most creative minds in business.
+أكمل الجملة بصفة تصف عقلها في مجال الأعمال.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+الموضع قبل \`minds\` يحتاج إلى صفة. كلمة \`creative\` تعني مبدعًا أو قادرًا على ابتكار أفكار جديدة. ينفع تذكّر صلة الكلمة بالفعل \`create\` الذي يعني يبتكر أو ينشئ.
+
+### الإجابة
+
+\`She has one of the most creative minds in business.\` تتمتع بأحد أكثر العقول إبداعًا في مجال الأعمال.
 
 :::
 
@@ -1444,12 +1533,17 @@ Suha convinced a group of … friends to join her trekking in the Himalayas.
 final-answer:
 Suha convinced a group of **like-minded** friends to join her trekking in the Himalayas.
 solution:
-الأصدقاء الذين يشاركونها الاهتمام بالرحلات يمكن وصفهم بـ like-minded، أي متشابهين في الميول.
+### المطلوب منك
 
-**الإجابة:**
-Suha convinced a group of like-minded friends to join her trekking in the Himalayas.
+أكمل بصفة للأصدقاء الذين أقنعتهم سهى بمرافقتها في رحلة سير في جبال الهملايا.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`trekking\` رحلة مشي طويلة. يبحث السياق عن صفة تصف أصدقاء يشاركون سهى الاهتمام، و\`like-minded\` تعني متشابهين في التفكير أو لهم اهتمامات متقاربة. نضع الصفة قبل \`friends\`.
+
+### الإجابة
+
+\`Suha convinced a group of like-minded friends to join her trekking in the Himalayas.\` أقنعت سهى مجموعة من الأصدقاء الذين يشاركونها الاهتمام بمرافقتها في الرحلة.
 
 :::
 
@@ -1467,12 +1561,17 @@ Psychology isn't really my …, you’d better ask Samir.
 final-answer:
 Psychology isn’t really my **field**; you’d better ask Samir.
 solution:
-يحول المتكلم السؤال إلى شخص آخر لأن علم النفس ليس مجال تخصصه؛ وهذا معنى field.
+### المطلوب منك
 
-**الإجابة:**
-Psychology isn’t really my field; you’d better ask Samir.
+أكمل الجملة: علم النفس ليس من ____، ومن الأفضل أن تسأل سميرًا.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`field\` تعني حقلًا حرفيًا، لكنها هنا تعني مجال الدراسة أو التخصّص. الإشارة إلى \`Psychology\` ثم اقتراح سؤال شخص آخر تدلّ على اختصاص لا يملكه المتحدث.
+
+### الإجابة
+
+\`Psychology isn’t really my field; you’d better ask Samir.\` علم النفس ليس تخصصي فعلًا؛ يُفضَّل أن تسأل سميرًا.
 
 :::
 
@@ -1490,12 +1589,17 @@ My grandfather gets upset if we change his … .
 final-answer:
 My grandfather gets upset if we change his **routine**.
 solution:
-المقصود عاداته وأعماله المتكررة التي اعتادها؛ و routine تعني ذلك النظام اليومي المألوف.
+### المطلوب منك
 
-**الإجابة:**
-My grandfather gets upset if we change his routine.
+أكمل بما يتضايق جدّي إذا غيّرناه.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`gets upset\` يتضايق. يفيد \`routine\` نمطًا معتادًا من الأفعال اليومية، مثل توقيت الاستيقاظ والفطور. إذا غيّرنا هذا النمط، يتغير ما اعتاده الجد.
+
+### الإجابة
+
+\`My grandfather gets upset if we change his routine.\` يتضايق جدّي إذا غيّرنا نمطه المعتاد.
 
 :::
 
@@ -1513,12 +1617,17 @@ Luckily, my students were able to … in all the activities done in the class.
 final-answer:
 Luckily, my students were able to **participate** in all the activities done in the class.
 solution:
-المعنى المشاركة في الأنشطة. يأتي المصدر participate بعد were able to، ويليه in.
+### المطلوب منك
 
-**الإجابة:**
-Luckily, my students were able to participate in all the activities done in the class.
+أكمل بما استطاع الطلاب فعله في كل الأنشطة الصفّية.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`were able to\` تعني «تمكنوا من»، ويأتي بعدها فعل بصورته الأساسية. \`Participate\` تعني يشارك، وتأتي عادةً مع \`in\` قبل النشاط. لذا نقول \`participate in activities\`.
+
+### الإجابة
+
+\`Luckily, my students were able to participate in all the activities done in the class.\` لحسن الحظ تمكن طلابي من المشاركة في جميع أنشطة الحصّة.
 
 :::
 
@@ -1536,12 +1645,17 @@ This drawer is …, I can’t open it.
 final-answer:
 This drawer is **stuck**; I can’t open it.
 solution:
-عدم إمكان فتح الدرج يحدد معنى stuck هنا: عالق ولا يتحرك.
+### المطلوب منك
 
-**الإجابة:**
-This drawer is stuck; I can’t open it.
+أكمل وصف الدرج الذي لا أستطيع فتحه.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`drawer\` درجًا. إذا لم يتحرك الدرج ولا يمكن فتحه، نستخدم \`stuck\` بمعنى عالق. كلمة \`stuck\` تصلح للأشياء أيضًا كما تصلح للشخص الذي لا يستطيع الخروج من مكان.
+
+### الإجابة
+
+\`This drawer is stuck; I can’t open it.\` هذا الدرج عالق، ولا أستطيع فتحه.
 
 :::
 
@@ -1559,12 +1673,17 @@ The rise in crimes is mainly due to social and economic … .
 final-answer:
 The rise in crimes is mainly due to social and economic **factors**.
 solution:
-هناك أسباب اجتماعية واقتصادية متعددة؛ لذا نستخدم جمع factor، وهو factors، بمعنى عوامل.
+### المطلوب منك
 
-**الإجابة:**
-The rise in crimes is mainly due to social and economic factors.
+أكمل الكلمة بعد «اجتماعية واقتصادية» في جملة عن أسباب ارتفاع الجرائم.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`due to\` «بسبب». بعد الصفات \`social and economic\` نحتاج إلى اسم يصف الأسباب المؤثرة، وكلمة \`factors\` تعني عوامل. العامل شيء يسهم في ظهور النتيجة، وليس بالضرورة سببها الوحيد.
+
+### الإجابة
+
+\`The rise in crimes is mainly due to social and economic factors.\` يرجع ارتفاع الجرائم أساسًا إلى عوامل اجتماعية واقتصادية.
 
 :::
 
@@ -1582,12 +1701,17 @@ Ahmed has a degree in engineering, but he couldn’t find a job in his … .
 final-answer:
 Ahmed has a degree in engineering, but he couldn’t find a job in his **field**.
 solution:
-المقصود مجال التخصص الذي يحمل فيه شهادة، أي الهندسة؛ لذلك field هي الكلمة المناسبة.
+### المطلوب منك
 
-**الإجابة:**
-Ahmed has a degree in engineering, but he couldn’t find a job in his field.
+أكمل الجملة: أحمد يحمل شهادة في الهندسة، لكنه لم يجد وظيفة في ____ الخاص به.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`degree\` شهادة جامعية. تربط الجملة بين دراسة الهندسة والبحث عن عمل من نوعها. \`Field\` هنا هو تخصص العمل أو الدراسة، كما في \`the field of engineering\`.
+
+### الإجابة
+
+\`Ahmed has a degree in engineering, but he couldn’t find a job in his field.\` يحمل أحمد شهادة في الهندسة لكنه لم يجد وظيفة في تخصصه.
 
 :::
 
@@ -1605,12 +1729,17 @@ Everyone in the class is expected to … actively in these discussions.
 final-answer:
 Everyone in the class is expected to **participate** actively in these discussions.
 solution:
-المطلوب المشاركة الفاعلة. بعد to نستخدم المصدر participate، ونحافظ على in قبل discussions.
+### المطلوب منك
 
-**الإجابة:**
-Everyone in the class is expected to participate actively in these discussions.
+أكمل بما يُتوقّع من كل طالب أن يفعله بنشاط في هذه النقاشات.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`is expected to\` «من المتوقّع أن»، وبعدها نحتاج إلى فعل. أما \`actively\` فتعني بنشاط. \`Participate in a discussion\` تعني يشارك في نقاش بقول رأي أو طرح سؤال، لا أن يكتفي بالحضور.
+
+### الإجابة
+
+\`Everyone in the class is expected to participate actively in these discussions.\` يُتوقّع من الجميع المشاركة بنشاط في هذه النقاشات.
 
 :::
 
@@ -1628,12 +1757,17 @@ People tend to talk mostly to … people who communicate in the same way.
 final-answer:
 People tend to talk mostly to **like-minded** people who communicate in the same way.
 solution:
-الجملة تصف أشخاصاً تتقارب طرق تفكيرهم وتواصلهم، وهذا هو معنى like-minded في الوحدة.
+### المطلوب منك
 
-**الإجابة:**
-People tend to talk mostly to like-minded people who communicate in the same way.
+أكمل الصفة التي تصف الأشخاص الذين يميل غيرهم إلى الحديث معهم بالطريقة نفسها.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+الموضع قبل \`people\` يحتاج إلى صفة. \`Like-minded\` تعني متقاربين في طريقة التفكير أو الاهتمامات. عبارة \`communicate in the same way\` تدعم فكرة التشابه، لا الإبداع أو الثقة فقط.
+
+### الإجابة
+
+\`People tend to talk mostly to like-minded people who communicate in the same way.\` يميل الناس إلى الحديث غالبًا مع من يشبهونهم في التفكير والتواصل.
 
 :::
 
@@ -1651,12 +1785,17 @@ The manager didn't accept my … for being late.
 final-answer:
 The manager didn’t accept my **excuse** for being late.
 solution:
-المدير رفض العذر المقدم للتأخر؛ لذلك نضع excuse، وهو الاسم الذي يأتي مع for being late.
+### المطلوب منك
 
-**الإجابة:**
-The manager didn’t accept my excuse for being late.
+أكمل ما لم يقبله المدير منّي بشأن وصولي متأخرًا.
 
-**المصدر:** صفحة 11 من الكتاب.
+### كيف نحلّ؟
+
+تدل \`for being late\` على سبب أو شرح للتأخر. \`Excuse\` هو عذر يقدّمه الشخص لعدم فعل ما كان متوقعًا منه. قولنا \`accept my excuse\` يعني «قبل عذري».
+
+### الإجابة
+
+\`The manager didn’t accept my excuse for being late.\` لم يقبل المدير عذري عن التأخر.
 
 :::
 
@@ -1669,12 +1808,17 @@ question: Choose the correct option: There are a lot of products … show and I 
 - [x] option-1 | on
 - [ ] option-2 | in
 explanation:
-التعبير الثابت الذي يعني معروضة هو on show؛ لذا نختار on.
+### المطلوب منك
 
-**الإجابة:**
-There are a lot of products on show and I didn’t know which one to buy.
+اختر حرف الجر في عبارة «كانت منتجات كثيرة معروضة ولم أعرف أيها أشتري».
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+في الإنجليزية تأتي بعض العبارات بحرف جر ثابت. نقول \`on show\` لما هو معروض ليسهل على الناس رؤيته. كلمة \`show\` هنا ليست فعلًا، بل جزء من هذا التعبير.
+
+### الإجابة
+
+\`on\` — \`There are a lot of products on show.\` توجد منتجات كثيرة معروضة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1688,12 +1832,17 @@ question: Choose the correct option: There are several reasons for the problem b
 - [x] option-1 | factor
 - [ ] option-2 | excuse
 explanation:
-الجملة تتحدث عن سبب يسهم في المشكلة؛ factor عامل مؤثر، أما excuse فهو عذر يقدمه شخص للتبرير.
+### المطلوب منك
 
-**الإجابة:**
-There are several reasons for the problem, but one factor is the economic situation.
+اختر الكلمة التي تصف الوضع الاقتصادي بوصفه أحد أسباب المشكلة.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+تأتي \`one\` قبل اسم مفرد. \`Factor\` يعني عاملًا يسهم في وقوع مشكلة أو نتيجة، أما \`excuse\` فيعني عذرًا يقدّمه شخص لتبرير تصرفه. يتحدث السؤال عن سبب عام، لا تبرير لسلوك شخص.
+
+### الإجابة
+
+\`factor\` — عامل.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1707,12 +1856,17 @@ question: Choose the correct option: I can’t answer this question because it�
 - [x] option-1 | field
 - [ ] option-2 | routines
 explanation:
-outside my field تعني خارج مجال معرفتي أو تخصصي؛ وهذا يفسر عدم القدرة على الإجابة.
+### المطلوب منك
 
-**الإجابة:**
-I can’t answer this question because it’s outside my field.
+اختر الكلمة التي توضّح أن هذا السؤال خارج ما أعرفه أو أتخصص فيه.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`outside my\` «خارج ما يخصّني» وهنا يشرح المتحدث لماذا لا يستطيع الإجابة. \`Field\` هو مجال المعرفة أو العمل، أما \`routines\` فهي العادات المتكررة. لذلك يرتبط عجزه عن الإجابة بمجال تخصصه.
+
+### الإجابة
+
+\`field\` — مجال التخصّص.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1726,12 +1880,17 @@ question: Choose the correct option: Do you want to participate … this competi
 - [x] option-1 | in
 - [ ] option-2 | on
 explanation:
-الفعل participate يرتبط بحرف الجر in عندما نحدد النشاط؛ لذا نقول participate in a competition.
+### المطلوب منك
 
-**الإجابة:**
-Do you want to participate in this competition?
+اختر حرف الجر الذي يأتي مع \`participate\` في سؤال عن الاشتراك في مسابقة.
 
-**المصدر:** صفحة 3 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`participate\` «يشارك». عند ذكر النشاط الذي يشارك فيه الشخص، نستعمل الحرف \`in\`، مثل \`participate in a race\`. استخدام \`on\` لا يكوّن هذا التعبير.
+
+### الإجابة
+
+\`in\` — \`Do you want to participate in this competition?\` هل تريد المشاركة في هذه المسابقة؟
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1745,12 +1904,17 @@ question: Choose the correct option: … people can do things ordinary people ca
 - [ ] option-1 | Like-minded
 - [x] option-2 | Creative
 explanation:
-الوصف المقصود في التدريب هو القدرة على ابتكار أعمال وأفكار مميزة؛ لذلك نختار Creative.
+### المطلوب منك
 
-**الإجابة:**
-Creative people can do things ordinary people can’t do in life.
+اختر الصفة التي تناسب أشخاصًا يستطيعون ابتكار أشياء لا يفعلها الناس عادة.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`creative\` مبدعًا، وتناسب القدرة على ابتكار أفكار وطرق جديدة. أما \`like-minded\` فتعني متشابهين في طريقة التفكير، وهي تصف علاقة أشخاص ببعضهم. الجملة تركز على نوع القدرة.
+
+### الإجابة
+
+\`Creative\` — مبدعون.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1764,12 +1928,17 @@ question: Choose the correct option: Suzan feels … that she can pass the exam.
 - [ ] option-1 | creative
 - [x] option-2 | confident
 explanation:
-عبارة that she can pass تدل على ثقتها بقدرتها على النجاح؛ confident تعني واثقة، وهي المناسبة بعد feels.
+### المطلوب منك
 
-**الإجابة:**
-Suzan feels confident that she can pass the exam.
+اختر الصفة التي تصف شعور سوزان تجاه قدرتها على اجتياز الامتحان.
 
-**المصدر:** صفحة 5 من الكتاب.
+### كيف نحلّ؟
+
+يمكن أن تأتي صفة بعد \`feels\`، والجزء \`that she can pass\` يبيّن مضمون شعورها. تعني \`confident\` واثقة من القدرة، بينما \`creative\` مبدعة. الثقة هي التي تتعلق بإمكانية النجاح في الامتحان.
+
+### الإجابة
+
+\`confident\` — واثقة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::`;

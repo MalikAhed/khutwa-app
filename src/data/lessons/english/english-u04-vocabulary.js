@@ -16,13 +16,17 @@ Your comments are rather **distant** from the subject we are discussing.
 final-answer:
 Your comments are rather **remote** from the subject we are discussing.
 solution:
-**الإجابة:** Your comments are rather remote from the subject we are discussing.
+### المطلوب منك
 
-remote تدل في درس الكتاب على البعد وصعوبة الوصول. وهنا تستعمل مجازياً: التعليقات بعيدة عن موضوع النقاش، لا أن مكانها بعيد.
+استبدل الكلمة المكتوبة بالخط العريض بكلمة من القائمة. تعليقاتك **بعيدة** نوعًا ما عن الموضوع الذي نناقشه.
 
-هذا تطبيق للمعنى على الجملة، وليس تعريفاً حرفياً مقتبساً لعبارة remote comments.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+تدل عبارة \`distant from the subject\` على أن التعليقات بعيدة عن موضوع الحديث. ابحث في القائمة عن كلمة يمكن أن تعني «بعيدًا»، وهي \`remote\`. قد تصف الكلمة أيضًا بُعد المكان، مثل \`a remote village\` أي «قرية نائية».
+
+### الإجابة
+
+Your comments are rather **remote** from the subject we are discussing.
 
 :::
 
@@ -41,17 +45,17 @@ Unlike the rest of us, Dave had no ………… of snakes. (What you feel when y
 final-answer:
 **fear**
 solution:
-**الإجابة:** fear
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل بكلمة من القائمة تدل على الشعور الذي ينتابك عندما تخاف. على خلافنا جميعًا، لم يكن لدى ديف … من الأفاعي.
 
-> __________ is what you feel when you are afraid.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 39 من الكتاب.
+الفراغ بعد \`no\` وقبل \`of snakes\` يحتاج إلى اسم. كلمة \`afraid\` صفة بمعنى «خائف»، والاسم الذي يعبّر عن هذا الشعور هو \`fear\`. عبارة \`fear of snakes\` تعني «الخوف من الأفاعي».
 
+### الإجابة
 
-
-الفراغ في البند6 يطلب كلمة من النص. ويرد في النص “a fear of something they don’t understand”.
+**fear**
 
 ![الكلمة في نص القراءة](assets/lessons/curriculum-evidence/fa531d8b5464b274dc08.webp)
 
@@ -72,15 +76,17 @@ She lives in a ………… house far away from the center of the town. (difficu
 final-answer:
 **remote**
 solution:
-**الإجابة:** remote
+### المطلوب منك
 
-**مدخل الكلمة والمعنى في عمودي جدول المطابقة:**
+أكمل بكلمة من القائمة معناها «يصعب الوصول إليه». تسكن في بيت … بعيد عن وسط البلدة.
 
-> remote; difficult to get to
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+الفراغ يقع قبل \`house\`، لذلك نحتاج إلى صفة تصف البيت. عبارة \`far away from the center\` تدل على بُعد المكان عن وسط البلدة. الصفة المناسبة هي \`remote\`، أي «ناءٍ».
 
+### الإجابة
 
+**remote**
 
 :::
 
@@ -99,13 +105,17 @@ Flowers ………… widely in size and shape.
 final-answer:
 **vary**
 solution:
-**Answer:** vary
+### المطلوب منك
 
-vary تعني «تختلف أو تتنوع».
-الاختلاف في أحجام الأزهار وأشكالها هو الدليل.
-Flowers جمع، لذلك vary دون s.
+أكمل بكلمة من القائمة. الأزهار … كثيرًا في الحجم والشكل.
 
-**المصدر:** صفحة 39 من الكتاب.
+### كيف نحلّ؟
+
+قد تكون زهرة كبيرة وأخرى صغيرة، وقد يختلف شكلهما أيضًا. الفعل الذي يعبّر عن هذا التنوع هو \`vary\` أي «تختلف». نكتب \`flowers vary\` لأن \`flowers\` جمع، وتعني \`widely\` أن الاختلاف كبير.
+
+### الإجابة
+
+**vary**
 
 :::
 
@@ -124,13 +134,17 @@ The company has used a number of methods to ………… its employees to work h
 final-answer:
 **motivate**
 solution:
-**Answer:** motivate
+### المطلوب منك
 
-motivate تعني «يحفز».
-تشجيع الموظفين ليعملوا بجد أكبر يناسب معنى التحفيز.
-بعد to يأتي الفعل الأساسي motivate.
+أكمل بكلمة من القائمة. استخدمت الشركة عدة طرق لكي … موظّفيها على العمل بجدّ أكبر.
 
-**المصدر:** صفحة 41 من الكتاب.
+### كيف نحلّ؟
+
+بعد \`to\` الأولى نحتاج إلى فعل يوضح هدف الشركة. الفعل \`motivate\` يعني «يحفّز»، ويأتي في التركيب \`motivate someone to do something\` لتحفيز شخص على القيام بشيء. هنا الأشخاص هم الموظفون، والفعل المطلوب منهم هو العمل بجدّ أكبر.
+
+### الإجابة
+
+**motivate**
 
 :::
 
@@ -149,11 +163,17 @@ She’s Italian by birth but now she is an American ………… .
 final-answer:
 **citizen**
 solution:
-**الإجابة:** citizen
+### المطلوب منك
 
-**مدخل الكتاب:** citizens يقابله “people who live in a country” في جدول المطابقة. في هذه الجملة تُختار المفرد citizen بعد an American.
+أكمل بكلمة من القائمة. وُلدت إيطالية، لكنها الآن … أمريكية.
 
-**المصدر:** صفحة 41 من الكتاب.
+### كيف نحلّ؟
+
+العبارة \`by birth\` تعني «بالولادة»، و\`but now\` تنتقل إلى وضعها الحالي. كلمة \`citizen\` تعني «مواطنة» هنا وتشير إلى صفة قانونية. نختار المفرد في \`an American citizen\` لأن الجملة تتحدث عن شخص واحد.
+
+### الإجابة
+
+**citizen**
 
 ![جدول المفردات](assets/lessons/curriculum-evidence/9b4fcac28f6a11664280.webp)
 
@@ -174,13 +194,17 @@ Prices ………… widely from shop to shop. Some are expensive, others are che
 final-answer:
 **vary**
 solution:
-**Answer:** vary
+### المطلوب منك
 
-vary تعني «تختلف».
-Some are expensive, others are cheap تشرح اختلاف الأسعار من متجر إلى آخر.
-Prices جمع؛ لذلك vary.
+أكمل بكلمة من القائمة. الأسعار … كثيرًا من متجر إلى آخر. بعضها مرتفع وبعضها منخفض.
 
-**المصدر:** صفحة 39 من الكتاب.
+### كيف نحلّ؟
+
+توضح العبارة الثانية معنى الكلمة المطلوبة: توجد أسعار غالية وأخرى رخيصة. نستخدم \`vary\` أي «تختلف» مع الفاعل الجمع \`prices\`. والتعبير \`from shop to shop\` يبين أن المقارنة بين المتاجر.
+
+### الإجابة
+
+**vary**
 
 :::
 
@@ -199,17 +223,17 @@ differ
 final-answer:
 **vary**
 solution:
-**الإجابة:** vary
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+اختر من القائمة كلمة بمعنى \`differ\`، أي «يختلف».
 
-> If things __________, they are different in different situations.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 39 من الكتاب.
+تصف \`differ\` اختلاف الأشياء عن بعضها، ولها في القائمة مرادف هو \`vary\`. يمكنك ربط المعنى بمثال \`The prices vary from shop to shop\`، أي «تختلف الأسعار من متجر إلى آخر».
 
+### الإجابة
 
-
-وترد الكلمة في النص: “figures obviously vary between countries”.
+**vary**
 
 ![الكلمة في سياقها](assets/lessons/curriculum-evidence/14c83e053f19889f08a6.webp)
 
@@ -230,15 +254,17 @@ caused or encouraged
 final-answer:
 **motivated**
 solution:
-**الإجابة:** motivated
+### المطلوب منك
 
-**مدخل الكلمة والمعنى في عمودي جدول المطابقة:**
+طابق التعريف \`caused or encouraged\`، أي «دَفَع أو شجَّع»، مع كلمة من القائمة.
 
-> motivated; caused or encouraged
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+يشير التعريف إلى وجود سبب يشجّع شخصًا على القيام بشيء. كلمة \`motivated\` تأتي من \`motivate\`، أي «يحفّز». مثلًا تعني \`His goal motivated him to study\` أن هدفه دفعه إلى الدراسة.
 
+### الإجابة
 
+**motivated**
 
 :::
 
@@ -258,11 +284,17 @@ People who are legal members of a country
 final-answer:
 **citizens**
 solution:
-الإجابة: citizens، أي المواطنون.
+### المطلوب منك
 
-المقصود هنا أعضاء البلد الذين يتمتعون بصفة المواطنة؛ مجرد السكن في بلد لا يجعل كل مقيم مواطنًا فيه. هذا يميز citizens من residents، أي المقيمين.
+اختر الكلمة التي تعني «أشخاص ينتمون إلى بلد بصفة قانونية».
 
-**المصدر:** صفحة 41 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`citizen\` تعني «مواطن»، وجمعها \`citizens\` يطابق كلمة \`people\` في التعريف. تصف المواطنة علاقة قانونية بالبلد، بينما تصف \`residents\` أشخاصًا يعيشون فيه.
+
+### الإجابة
+
+**citizens**
 
 :::
 
@@ -281,17 +313,17 @@ Possible to take place in the future
 final-answer:
 **potential**
 solution:
-**الإجابة:** potential
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+اختر الكلمة التي تصف شيئًا من الممكن أن يحدث في المستقبل.
 
-> A __________ problem isn’t a problem yet, but might become one in the future.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 39 من الكتاب.
+تشير \`in the future\` إلى احتمال لاحق. الصفة \`potential\` تعني «محتمل»، مثل \`a potential problem\` أي «مشكلة قد تظهر». تُستخدم \`capable\` للتعبير عن قدرة شخص أو شيء على فعل شيء.
 
+### الإجابة
 
-
-الكلمة المستخرجة من النص هي potential في “What potential dangers are out there in the online world?”
+**potential**
 
 ![استعمال الصفة في النص](assets/lessons/curriculum-evidence/c0fd84e35d2ad4e0850b.webp)
 
@@ -312,15 +344,17 @@ Difficult to get to
 final-answer:
 **remote**
 solution:
-**الإجابة:** remote
+### المطلوب منك
 
-**مدخل الكلمة والمعنى في عمودي جدول المطابقة:**
+اختر الكلمة التي تعني «يصعب الوصول إليه».
 
-> remote; difficult to get to
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+تعني \`get to a place\` «يصل إلى مكان». نستخدم \`remote\` لوصف مكان ناءٍ يصعب الوصول إليه، مثل \`a remote island\` أي «جزيرة نائية».
 
+### الإجابة
 
+**remote**
 
 :::
 
@@ -339,13 +373,17 @@ Palestinians never stop fighting because they are ………… by love of land.
 final-answer:
 **motivated**
 solution:
-**Answer:** motivated
+### المطلوب منك
 
-motivated تعني «مدفوعين أو محفَّزين».
-عبارة by love of land تبين الدافع، أي حب الأرض.
-are motivated by تركيب يوضح ما يحفزهم.
+أكمل بكلمة من القائمة. يواصل الفلسطينيون النضال لأنهم … بحبّ الأرض.
 
-**المصدر:** صفحة 41 من الكتاب.
+### كيف نحلّ؟
+
+ابحث عن كلمة تصل الأشخاص بما يدفعهم إلى الفعل. يدلّ الجزء \`by love of land\` على الدافع في هذه الجملة. التعبير \`are motivated by\` يعني «يدفعهم» أو «يحفّزهم» ما يأتي بعد \`by\`.
+
+### الإجابة
+
+**motivated**
 
 :::
 
@@ -364,12 +402,17 @@ Although she prepared well for the exam, she still has a ………… of failing
 final-answer:
 **fear**
 solution:
-**Answer:** fear
+### المطلوب منك
 
-fear تعني «خوفًا».
-وجود a و of failing يكوّن التعبير a fear of failing، أي خوفًا من الفشل رغم الاستعداد.
+أكمل بكلمة من القائمة. مع أنها استعدّت جيدًا للامتحان، فما زال لديها … من الرسوب.
 
-**المصدر:** صفحة 39 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`Although\` «مع أنّ»، فتبيّن أن الاستعداد الجيد لم يُزِل الشعور المذكور. نحتاج إلى اسم بين \`a\` و\`of failing\`، والتعبير \`a fear of failing\` يعني «خوف من الرسوب». يمكن أن يأتي بعد \`of\` فعل بـ \`-ing\` مثل \`failing\`.
+
+### الإجابة
+
+**fear**
 
 :::
 
@@ -388,13 +431,17 @@ Temperatures ………… from city to city even in the same state.
 final-answer:
 **vary**
 solution:
-**Answer:** vary
+### المطلوب منك
 
-vary تعني «تختلف».
-من مدينة إلى أخرى دليل اختلاف درجات الحرارة.
-Temperatures جمع؛ فنستخدم vary.
+أكمل بكلمة من القائمة. درجات الحرارة … من مدينة إلى أخرى حتى داخل الولاية نفسها.
 
-**المصدر:** صفحة 39 من الكتاب.
+### كيف نحلّ؟
+
+توجّهنا عبارة \`from city to city\` إلى مقارنة درجات الحرارة بين المدن. نستخدم \`vary\` للتعبير عن اختلافها. الفاعل \`temperatures\` جمع، فيأتي الفعل بلا \`s\`.
+
+### الإجابة
+
+**vary**
 
 :::
 
@@ -413,15 +460,17 @@ Dane lives a solitary life in a ………… area in China.
 final-answer:
 **remote**
 solution:
-**الإجابة:** remote
+### المطلوب منك
 
-**مدخل الكلمة والمعنى في عمودي جدول المطابقة:**
+أكمل بكلمة من القائمة. يعيش داين وحيدًا في منطقة … في الصين.
 
-> remote; difficult to get to
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+يصف \`solitary\` حياة داين المنعزلة، والفراغ قبل \`area\` يطلب صفة تصف المكان نفسه. من القائمة، تعني \`remote\` «ناءٍ» أو «يصعب الوصول إليه». لذلك تعني \`a remote area\` «منطقة نائية».
 
+### الإجابة
 
+**remote**
 
 :::
 
@@ -440,14 +489,17 @@ A good ………… respects the laws.
 final-answer:
 **citizen**
 solution:
-**Answer:** citizen
+### المطلوب منك
 
-citizen تعني «مواطنًا».
-a good تدل على اسم مفرد، والمعنى أن المواطن الجيد يحترم القوانين.
+أكمل بكلمة من القائمة. … الصالح يحترم القوانين.
 
-مع A good citizen المفرد نضيف s إلى الفعل: respects the laws.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+نحتاج بعد \`A good\` إلى اسم مفرد لشخص. كلمة \`citizen\` تعني «مواطن»، وتلائم الحديث عن احترام قوانين البلد. نرى \`-s\` في \`respects\` لأن الفاعل \`a good citizen\` مفرد.
+
+### الإجابة
+
+**citizen**
 
 :::
 
@@ -466,13 +518,17 @@ Our new teacher certainly knows how to ………… his classes.
 final-answer:
 **motivate**
 solution:
-**Answer:** motivate
+### المطلوب منك
 
-motivate تعني «يحفز».
-المعلم يعرف كيف يحفز طلاب صفوفه.
-بعد how to نستخدم الفعل الأساسي motivate.
+أكمل بكلمة من القائمة. يعرف معلّمنا الجديد بالتأكيد كيف … طلاب صفوفه.
 
-**المصدر:** صفحة 41 من الكتاب.
+### كيف نحلّ؟
+
+يشير \`his classes\` هنا إلى مجموعات الطلاب الذين يدرّسهم المعلّم. الفعل \`motivate\` يعني «يحفّز» أي يشجّعهم على التعلّم وبذل الجهد. نضع الفعل في صورته الأساسية بعد \`how to\`.
+
+### الإجابة
+
+**motivate**
 
 :::`;
 

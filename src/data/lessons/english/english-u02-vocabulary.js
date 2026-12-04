@@ -15,23 +15,17 @@ If you are finding a job difficult, it is important that you **don’t give up**
 final-answer:
 If you are finding a job difficult, it is important that you **persevere**.
 solution:
-**الإجابة:** If you are finding a job difficult, it is important that you persevere.
+### المطلوب منك
 
-**شاهد الكتاب الرسمي الكامل 1:**
+استبدل «لا تستسلم» بكلمة من القائمة. إذا وجدت أن عملًا ما صعب، فمن المهم ألّا تستسلم.
 
-> First, persevere: with a bit more effort, you may find that you break through the wall.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 14 من الكتاب.
+تعني \`don’t give up\` أن تستمر في المحاولة عندما يصعب عليك عمل ما. اختر فعلًا يؤدي هذا المعنى، وهو \`persevere\` «يثابر». يمكنك أن تتذكره في جملة مثل \`It’s difficult, but I’ll persevere\` «الأمر صعب، لكنني سأواصل المحاولة».
 
+### الإجابة
 
-
-**شاهد الكتاب الرسمي الكامل 2:**
-
-> If you’re finding a job difficult, it’s important that you don’t give up.
-
-**المصدر:** صفحة 15 من الكتاب.
-
-
+If you are finding a job difficult, it is important that you **persevere**.
 
 :::
 
@@ -50,20 +44,17 @@ Her husband wasn’t **persuaded** by her argument that they needed a bigger hou
 final-answer:
 Her husband wasn’t **convinced** by her argument that they needed a bigger house.
 solution:
-persuaded و convinced يصفان الاقتناع بالفكرة بعد عرض الحجة. نضع convinced بعد wasn’t، ونبقي by her argument كما هي.
+### المطلوب منك
 
-**الإجابة:** Her husband wasn’t convinced by her argument that they needed a bigger house.
+استبدل الكلمة المكتوبة بخط عريض بكلمة من القائمة. لم **يقتنع** زوجها بحجتها بأنهما بحاجة إلى منزل أكبر.
 
-**شاهد الكتاب الرسمي الكامل 1:**
+### كيف نحلّ؟
 
-> convinced
-> sure or certain that something is true
+توضح \`by her argument\` أن سبب الاقتناع المفترض هو الحجة التي قدّمتها. الكلمة \`convinced\` تعني «مقتنع»، وتناسب التركيب \`wasn’t convinced by\` «لم يقتنع بـ». نبقي \`wasn’t\` لأن الجملة تتحدث عن عدم اقتناعه.
 
-الكلمة والتعريف واردان في عمودين منفصلين من تمرين المطابقة؛ المقابلة بينهما هي نتيجة حل التمرين.
+### الإجابة
 
-**المصدر:** صفحة 17 من الكتاب.
-
-
+Her husband wasn’t **convinced** by her argument that they needed a bigger house.
 
 :::
 
@@ -82,16 +73,17 @@ We need to make people **knowledgeable about** the effect of their life style on
 final-answer:
 We need to make people **aware of** the effect of their life style on the environment.
 solution:
-aware of تعني على علمٍ بـ. نستخدمها هنا بعد make people لوصف وعي الناس بأثر أسلوب حياتهم، ونحافظ على of قبل الشيء الذي يعرفونه.
+### المطلوب منك
 
-**الإجابة:** We need to make people aware of the effect of their life style on the environment.
+استبدل عبارة \`knowledgeable about\` بعبارة من القائمة. نحتاج إلى تعريف الناس بأثر أسلوب حياتهم في البيئة.
 
-**المثال المحلول في الكتاب المرفق:**
-> The careers adviser can make students aware of job opportunities.
+### كيف نحلّ؟
 
-استعمل الكتاب التركيب نفسه بعد make students؛ ونطبقه هنا بعد make people. هذا شاهد استعمال، وليس اقتباساً لتعريف knowledgeable about حرفياً.
+عندما تعرف أن شيئًا موجود أو تدرك تأثيره، يمكنك أن تقول إنك \`aware of\` هذا الشيء. بعد \`make people\` نضع \`aware of\`، ثم نذكر ما نريد أن يدركه الناس، وهو \`the effect of their life style on the environment\`.
 
-**المصدر:** صفحة 35 من الكتاب.
+### الإجابة
+
+We need to make people **aware of** the effect of their life style on the environment.
 
 ![المثال المحلول aware of](assets/lessons/curriculum-evidence/225cdf8c5067792a55ab.webp)
 
@@ -111,18 +103,17 @@ He depends on his parents for his university … . (money you pay for a service)
 final-answer:
 He depends on his parents for his university **fees**.
 solution:
-**الإجابة:** He depends on his parents for his university fees.
+### المطلوب منك
 
-**شاهد الكتاب الرسمي الكامل 1:**
+أكمل الفراغ بكلمة من القائمة. هو يعتمد على والديه في دفع … جامعته. العبارة بين القوسين تعني «المال الذي تدفعه مقابل خدمة».
 
-> fees
-> money you pay for a service
+### كيف نحلّ؟
 
-الكلمة والتعريف واردان في عمودين منفصلين من تمرين المطابقة؛ المقابلة بينهما هي نتيجة حل التمرين.
+ابحث عن اسم يصف مبلغًا يدفعه شخص للحصول على خدمة. هنا الخدمة هي الدراسة الجامعية، فنقول \`university fees\` أي «رسوم الجامعة». ويمكن أن ترى الكلمة نفسها في \`school fees\` أي «الرسوم المدرسية».
 
-**المصدر:** صفحة 17 من الكتاب.
+### الإجابة
 
-
+He depends on his parents for his university **fees**.
 
 :::
 
@@ -140,33 +131,17 @@ The company gave him a … for his years of service. (something good)
 final-answer:
 The company gave him a **reward** for his years of service.
 solution:
-بعد a نحتاج اسماً مفرداً. تجيز قائمة الكتاب استعمال reward اسماً وفعلاً؛ فنستخدم a reward بمعنى مكافأة على سنوات الخدمة.
+### المطلوب منك
 
-**الإجابة:** The company gave him a reward for his years of service.
+أكمل الفراغ بكلمة من القائمة. أعطته الشركة … تقديرًا لسنوات خدمته. التلميح هو «شيء جيد».
 
-**شاهد الكتاب الرسمي الكامل 1:**
+### كيف نحلّ؟
 
-> Divide large tasks into smaller parts that are easier to manage, and reward yourself for completing them by doing something fun.
+الأداة \`a\` قبل الفراغ تخبرك بأنك تحتاج إلى اسم مفرد يُعدّ، وعبارة \`for his years of service\` تُبيّن سبب العطاء. اسم الشيء الذي يحصل عليه الشخص تقديرًا لعمله هو \`reward\`. وتركيب \`give someone a reward\` يعني «يعطي شخصًا مكافأة».
 
-**المصدر:** صفحة 14 من الكتاب.
+### الإجابة
 
-
-
-**شاهد الكتاب الرسمي الكامل 2:**
-
-> Some parents give their children something good if they do well in exams.
-
-**المصدر:** صفحة 15 من الكتاب.
-
-
-
-**شاهد الكتاب الرسمي الكامل 3:**
-
-> reward (verb / noun)
-
-**المصدر:** صفحة 93 من الكتاب.
-
-
+The company gave him a **reward** for his years of service.
 
 :::
 
@@ -184,12 +159,17 @@ Are you … the risks involved in this job?
 final-answer:
 Are you **aware of** the risks involved in this job?
 solution:
-السؤال عن إدراك المخاطر ومعرفتها. التركيب الصحيح aware of؛ وتأتي المخاطر بعد of.
+### المطلوب منك
 
-**الإجابة:**
-Are you aware of the risks involved in this job?
+أكمل السؤال بكلمة أو عبارة من القائمة «هل أنت … المخاطر المرتبطة بهذا العمل؟».
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`the risks involved in this job\` تعني «المخاطر المرتبطة بهذا العمل». السؤال يستفسر إن كان الشخص يعرف بهذه المخاطر، لذلك نستخدم \`aware of\` «مُدرك لـ». لاحظ أن \`of\` تصل بين \`aware\` والشيء الذي يدركه الشخص.
+
+### الإجابة
+
+Are you **aware of** the risks involved in this job?
 
 :::
 
@@ -207,20 +187,17 @@ She was … that sooner or later she would fulfill her dreams.
 final-answer:
 She was **convinced** that sooner or later she would fulfill her dreams.
 solution:
-الجملة تعبر عن يقينها بتحقيق أحلامها؛ نختار convinced، ثم تأتي that لعرض مضمون القناعة.
+### المطلوب منك
 
-**الإجابة:** She was convinced that sooner or later she would fulfill her dreams.
+أكمل الجملة بكلمة من القائمة «كانت … بأنها ستحقق أحلامها عاجلًا أم آجلًا».
 
-**شاهد الكتاب الرسمي الكامل 1:**
+### كيف نحلّ؟
 
-> convinced
-> sure or certain that something is true
+تعني \`sooner or later\` «عاجلًا أم آجلًا»، وهي تعبّر هنا عن توقّع أن تتحقق الأحلام في وقت ما. نستخدم \`convinced\` بعد \`was\` للتعبير عن مدى يقينها. وبعد \`that\` تأتي الفكرة التي هي مقتنعة بها كاملة.
 
-الكلمة والتعريف واردان في عمودين منفصلين من تمرين المطابقة؛ المقابلة بينهما هي نتيجة حل التمرين.
+### الإجابة
 
-**المصدر:** صفحة 17 من الكتاب.
-
-
+She was **convinced** that sooner or later she would fulfill her dreams.
 
 :::
 
@@ -238,25 +215,17 @@ They don’t know any English. But if they …, they will become good students.
 final-answer:
 They don’t know any English. But if they **persevere**, they will become good students.
 solution:
-persevere تعني يثابر ولا يستسلم. في هذه الجملة الشرطية نستخدم المصدر مع they بعد if: if they persevere.
+### المطلوب منك
 
-**الإجابة:** They don’t know any English. But if they persevere, they will become good students.
+أكمل الجملة بكلمة من القائمة «لا يعرفون شيئًا من الإنجليزية. لكن إذا … فسيصبحون طلابًا جيدين».
 
-**شاهد الكتاب الرسمي الكامل 1:**
+### كيف نحلّ؟
 
-> First, persevere: with a bit more effort, you may find that you break through the wall.
+تذكر الجملة الأولى مشكلة، ويقدّم الجزء الذي يبدأ بـ \`if they\` طريقة للتغلب عليها. فعل \`persevere\` يعني «يثابر ويواصل المحاولة». في هذا الشرط نكتب \`if they persevere\` بالمضارع البسيط، ثم تأتي النتيجة المستقبلية \`they will become good students\`.
 
-**المصدر:** صفحة 14 من الكتاب.
+### الإجابة
 
-
-
-**شاهد الكتاب الرسمي الكامل 2:**
-
-> If you’re finding a job difficult, it’s important that you don’t give up.
-
-**المصدر:** صفحة 15 من الكتاب.
-
-
+They don’t know any English. But if they **persevere**, they will become good students.
 
 :::
 
@@ -274,20 +243,17 @@ At university today, … are too high for students to pay.
 final-answer:
 At university today, **fees** are too high for students to pay.
 solution:
-الكلمة المطلوبة هي fees بمعنى رسوم الخدمة التعليمية. نستخدمها بالجمع لتوافق are؛ والمقصود رسوم الجامعة.
+### المطلوب منك
 
-**الإجابة:** At university today, fees are too high for students to pay.
+أكمل الجملة بكلمة من القائمة «في الجامعة اليوم، … مرتفعة جدًا بحيث يصعب على الطلاب دفعها».
 
-**شاهد الكتاب الرسمي الكامل 1:**
+### كيف نحلّ؟
 
-> fees
-> money you pay for a service
+كلمة \`pay\` تُشير إلى شيء يدفعه الطلاب، و\`at university\` تحدّد المكان الذي يُدفع فيه. إذن نبحث عن كلمة تعني رسوم الدراسة، وهي \`fees\`. الكلمة جمع، ولذلك تناسبها \`are\` في \`fees are too high\`.
 
-الكلمة والتعريف واردان في عمودين منفصلين من تمرين المطابقة؛ المقابلة بينهما هي نتيجة حل التمرين.
+### الإجابة
 
-**المصدر:** صفحة 17 من الكتاب.
-
-
+At university today, **fees** are too high for students to pay.
 
 :::
 
@@ -305,20 +271,17 @@ There are some problems with this idea. I’m not really … it will work.
 final-answer:
 There are some problems with this idea. I’m not really **convinced** it will work.
 solution:
-وجود مشكلات يجعل المتكلم غير مقتنع بنجاح الفكرة؛ لذلك نضع الصفة convinced بعد I’m not really.
+### المطلوب منك
 
-**الإجابة:** There are some problems with this idea. I’m not really convinced it will work.
+أكمل الجملة بكلمة من القائمة «هناك بعض المشكلات في هذه الفكرة. لستُ حقًا … بأنها ستنجح».
 
-**شاهد الكتاب الرسمي الكامل 1:**
+### كيف نحلّ؟
 
-> convinced
-> sure or certain that something is true
+ابدأ من العلاقة بين الجملتين. وجود مشكلات جعل المتكلم يشكّ في نجاح الفكرة، و\`not really convinced\` تعني «لستُ مقتنعًا تمامًا». عبارة \`it will work\` تُبيّن ما يشكّ فيه، ويمكن وصلها بالصفة إما مباشرة كما في السؤال أو بقول \`convinced that it will work\`.
 
-الكلمة والتعريف واردان في عمودين منفصلين من تمرين المطابقة؛ المقابلة بينهما هي نتيجة حل التمرين.
+### الإجابة
 
-**المصدر:** صفحة 17 من الكتاب.
-
-
+There are some problems with this idea. I’m not really **convinced** it will work.
 
 :::
 
@@ -336,33 +299,17 @@ The school has a system of … and punishments to encourage good behavior.
 final-answer:
 The school has a system of **rewards** and punishments to encourage good behavior.
 solution:
-العقوبات تقابلها المكافآت. تجيز قائمة الكتاب reward اسماً؛ ونستخدم جمعه rewards لأن السؤال يعرض نظام مكافآت وعقوبات.
+### المطلوب منك
 
-**الإجابة:** The school has a system of rewards and punishments to encourage good behavior.
+أكمل الجملة بكلمة من القائمة «لدى المدرسة نظام من … والعقوبات لتشجيع السلوك الجيد».
 
-**شاهد الكتاب الرسمي الكامل 1:**
+### كيف نحلّ؟
 
-> Divide large tasks into smaller parts that are easier to manage, and reward yourself for completing them by doing something fun.
+تعني \`punishments\` «عقوبات»، وتأتي بعد \`and\` لتُكمل شيئين في نظام المدرسة. السؤال يذكر أن الهدف تشجيع السلوك الجيد، فابحث عما يُعطى للطالب عندما يتصرف بشكل جيد. المكافأة الواحدة \`reward\`، والجمع الذي يناسب نظام المدرسة هو \`rewards\`.
 
-**المصدر:** صفحة 14 من الكتاب.
+### الإجابة
 
-
-
-**شاهد الكتاب الرسمي الكامل 2:**
-
-> Some parents give their children something good if they do well in exams.
-
-**المصدر:** صفحة 15 من الكتاب.
-
-
-
-**شاهد الكتاب الرسمي الكامل 3:**
-
-> reward (verb / noun)
-
-**المصدر:** صفحة 93 من الكتاب.
-
-
+The school has a system of **rewards** and punishments to encourage good behavior.
 
 :::
 
@@ -380,12 +327,17 @@ The most frequent flights were taken by those who were most … environmental is
 final-answer:
 The most frequent flights were taken by those who were most **aware of** environmental issues.
 solution:
-المقصود أشخاص أكثر وعياً بالقضايا البيئية. التركيب هو aware of، ويأتي بعد were لوصف هؤلاء الأشخاص.
+### المطلوب منك
 
-**الإجابة:**
-The most frequent flights were taken by those who were most aware of environmental issues.
+أكمل الفراغ من القائمة «كان أكثر الناس سفرًا بالطائرة هم الأكثر … القضايا البيئية».
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`environmental issues\` «قضايا البيئة»، مثل التلوث. العبارة \`aware of\` تصف أشخاصًا يدركون هذه القضايا، وتناسب \`were most\` فيصبح المعنى «كانوا أكثر وعيًا بالقضايا البيئية». لدينا بالفعل \`were\` في الجملة، وهي صيغة ماضية من \`be\`.
+
+### الإجابة
+
+The most frequent flights were taken by those who were most **aware of** environmental issues.
 
 :::
 
@@ -403,12 +355,17 @@ Word bank: convinced — revision — impatient — on the market — be aware o
 final-answer:
 **Revision** can be stressful, but it’s necessary.
 solution:
-المطلوب نشاط قد يسبب ضغطاً لكنه ضروري، وهو revision بمعنى مراجعة الدروس استعداداً للامتحان.
+### المطلوب منك
 
-**الإجابة:**
-Revision can be stressful, but it’s necessary.
+أكمل الجملة بكلمة من القائمة «قد تكون … مرهقة، لكنها ضرورية».
 
-**المصدر:** صفحة 15 من الكتاب.
+### كيف نحلّ؟
+
+\`Stressful\` تعني «تسبّب التوتر»، و\`necessary\` تعني «ضرورية». في سياق الدراسة، الكلمة التي تسمّي عملًا قد يُتعب الطالب لكنه ضروري قبل الاختبار هي \`revision\`، أي مراجعة الدروس. نكتبها \`Revision\` بحرف كبير لأنها في أول الجملة.
+
+### الإجابة
+
+**Revision** can be stressful, but it’s necessary.
 
 :::
 
@@ -426,12 +383,17 @@ There are many Chinese products … nowadays.
 final-answer:
 There are many Chinese products **on the market** nowadays.
 solution:
-المنتجات المتاحة للبيع توصف بأنها on the market، أي مطروحة في السوق. نستخدم العبارة كاملة بعد products.
+### المطلوب منك
 
-**الإجابة:**
-There are many Chinese products on the market nowadays.
+أكمل الجملة بعبارة من القائمة «توجد منتجات صينية كثيرة … في الوقت الحاضر».
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`products\` تعني «منتجات»، و\`nowadays\` تعني «في الوقت الحاضر». ما نبحث عنه في الفراغ هو وصف يوضّح أن المنتجات معروضة للبيع. عبارة \`on the market\` كاملة تعني «مطروحة في السوق»، ونحفظها مع حرف الجر \`on\`.
+
+### الإجابة
+
+There are many Chinese products **on the market** nowadays.
 
 :::
 
@@ -449,12 +411,17 @@ He says he is doing it for benefits. Hum, I’m still not … about his intentio
 final-answer:
 He says he is doing it for benefits. Hum, I’m still not **convinced** about his intentions.
 solution:
-المتكلم يشك في دوافعه، لذلك يقول إنه غير مقتنع. الصفة convinced تأتي بعد am not، ويتبعها هنا about لتحديد موضوع القناعة.
+### المطلوب منك
 
-**الإجابة:**
-He says he is doing it for benefits. Hum, I’m still not convinced about his intentions.
+أكمل الجملة بكلمة من القائمة «يقول إنه يفعل ذلك من أجل المنافع. همم، ما زلت غير … بشأن نواياه».
 
-**المصدر:** صفحة 17 من الكتاب.
+### كيف نحلّ؟
+
+تدل \`intentions\` على «النوايا» أو ما يقصده الشخص بفعله. كلمة \`convinced\` تعني «مقتنع»، ونضعها بعد \`I’m still not\` للتعبير عن أن المتكلم ما زال يشكّ في نواياه. حرف الجر \`about\` يوضح هنا موضوع الشك.
+
+### الإجابة
+
+He says he is doing it for benefits. Hum, I’m still not **convinced** about his intentions.
 
 :::
 
@@ -473,12 +440,17 @@ Just be reasonable with your diet, … what sugary food and drinks can do to you
 final-answer:
 Just be reasonable with your diet; **be aware of** what sugary food and drinks can do to your teeth.
 solution:
-المطلوب نصيحة بإدراك أثر السكريات. نبدأ الأمر بالمصدر be، ثم aware of بمعنى كن واعياً بـ.
+### المطلوب منك
 
-**الإجابة:**
-Just be reasonable with your diet; be aware of what sugary food and drinks can do to your teeth.
+أكمل النصيحة بعبارة من القائمة «اعتدل في طعامك، و… بما يمكن أن تسببه الأطعمة والمشروبات السكرية لأسنانك».
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تبدأ النصيحة الأولى بـ \`be reasonable\` «كن معتدلًا»، ونحتاج إلى صيغة أمر كذلك في النصيحة الثانية. ابدأ بالفعل \`be\` ثم ضع \`aware of\` ليصبح المعنى «كن على دراية بـ». بعد \`of\` تأتي المعلومة التي يجب الانتباه إليها، وهي أثر السكريات في الأسنان.
+
+### الإجابة
+
+Just be reasonable with your diet; **be aware of** what sugary food and drinks can do to your teeth.
 
 :::
 
@@ -491,12 +463,17 @@ question: Choose the correct answer: We will be pleased to send you more informa
 - [x] option-1 | on request
 - [ ] option-2 | in request
 explanation:
-on request تعني عند الطلب؛ أي نرسل التفاصيل إذا طلبها الشخص. حرف الجر في هذا التعبير الثابت هو on.
+### المطلوب منك
 
-**الإجابة:**
-We will be pleased to send you more information on request.
+اختر العبارة الصحيحة لإكمال الجملة «يسرّنا أن نرسل إليك مزيدًا من المعلومات …».
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+المعلومات تُرسل إذا طلبها الشخص، وهذا هو معنى \`on request\`. نحفظها عبارةً ثابتة بحرف الجر \`on\`. مثال آخر \`Tickets are available on request\`، أي «التذاكر متاحة عند الطلب».
+
+### الإجابة
+
+We will be pleased to send you more information **on request**.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -511,12 +488,17 @@ question: Choose the correct answer: You should be … your own strengths and we
 - [x] option-1 | aware of
 - [ ] option-2 | aware for
 explanation:
-الصفة aware ترتبط بحرف الجر of للدلالة على إدراك شيء. لذلك نختار aware of، أي واعياً بنقاط القوة والضعف.
+### المطلوب منك
 
-**الإجابة:**
-You should be aware of your own strengths and weaknesses.
+اختر العبارة الصحيحة لإكمال الجملة «ينبغي أن تكون … نقاط قوتك وضعفك».
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تشير \`your own strengths and weaknesses\` إلى نقاط قوتك وضعفك أنت. للتعبير عن معرفتك بهذه الأمور نستخدم \`be aware of\`، وفيها \`of\` قبل الشيء الذي تدركه. نجمعها مع \`should\` فنكتب \`You should be aware of\`.
+
+### الإجابة
+
+You should be **aware of** your own strengths and weaknesses.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -530,12 +512,17 @@ question: Choose the correct answer: The patient was getting worse, so the nurse
 - [x] option-1 | on duty
 - [ ] option-2 | on business
 explanation:
-الممرضة التي تعمل في نوبتها هي the nurse on duty. أما on business فتعني لغرض العمل التجاري ولا تناسب دور المناوبة هنا.
+### المطلوب منك
 
-**الإجابة:**
-The patient was getting worse, so the nurse on duty called the doctor.
+اختر العبارة الصحيحة «كانت حالة المريض تزداد سوءًا، فاتصلت الممرضة … بالطبيب».
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+تشير حالة المريض إلى أن الممرضة المسؤولة في ذلك الوقت هي التي اتصلت بالطبيب. عبارة \`on duty\` تعني «في المناوبة»، فتصف الممرضة بعد كلمة \`nurse\`. أما \`on business\` فتقال عادةً عند الحديث عن السفر أو الخروج لغرض العمل.
+
+### الإجابة
+
+The patient was getting worse, so the nurse **on duty** called the doctor.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -549,12 +536,17 @@ question: Choose the correct answer: Policemen usually wear uniforms when they a
 - [ ] option-1 | on the way
 - [x] option-2 | on duty
 explanation:
-on duty تعني أثناء تأدية العمل أو المناوبة؛ وهذا يفسر ارتداء الزي الرسمي. كلمة Policeman المفردة في السؤال لا تتفق مع الفعل؛ والصياغة العامة السليمة Policemen usually wear uniforms when they are on duty.
+### المطلوب منك
 
-**الإجابة:**
-Policemen usually wear uniforms when they are on duty.
+اختر العبارة الصحيحة «عادةً يرتدي رجال الشرطة زيّهم الرسمي عندما يكونون …».
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`wear uniforms\` تعني «يرتدون الزي الرسمي»، وهو لباس العمل في المثال. عندما يكونون في الخدمة نقول \`they are on duty\`. أما \`on the way\` فتعني «في الطريق»، وهي تخبرك أن الشخص يتجه إلى مكان ما.
+
+### الإجابة
+
+Policemen usually wear uniforms when they are **on duty**.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -568,12 +560,17 @@ question: Choose the correct answer: … at the hospital, please go to the recep
 - [x] option-1 | On arrival
 - [ ] option-2 | On duty
 explanation:
-التوجيه مطلوب عند الوصول إلى المستشفى، لذلك نختار On arrival. العبارة لا تعني أثناء المناوبة بل لحظة الوصول.
+### المطلوب منك
 
-**الإجابة:**
-On arrival at the hospital, please go to the reception desk.
+اختر العبارة الصحيحة «… إلى المستشفى، توجّه من فضلك إلى مكتب الاستقبال».
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`please go to the reception desk\` تعليمات تخبر الزائر أين يذهب. المطلوب في أول الجملة تحديد متى يبدأ باتباعها. نختار \`On arrival\` بمعنى «عند الوصول»، ونستخدم بعدها \`at the hospital\` لتحديد المكان.
+
+### الإجابة
+
+**On arrival** at the hospital, please go to the reception desk.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -587,12 +584,17 @@ question: Choose the correct answer: Fire fighters and paramedics usually wear s
 - [ ] option-1 | on purpose
 - [x] option-2 | on duty
 explanation:
-الملابس الخاصة ترتبط بأداء العمل، لذا on duty تعني أثناء تأدية الواجب؛ on purpose تعني عمداً ولا تناسب السياق.
+### المطلوب منك
 
-**الإجابة:**
-Fire fighters and paramedics usually wear special clothes when they are on duty.
+اختر العبارة الصحيحة «عادةً يرتدي رجال الإطفاء والمسعفون ملابس خاصة عندما يكونون …».
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+الملابس الخاصة مرتبطة بالوقت الذي يؤدّي فيه رجال الإطفاء والمسعفون عملهم. عبارة \`on duty\` تعني «أثناء تأدية العمل» وتكمّل \`when they are\`. أما \`on purpose\` فتدل على فعل شيء عن قصد، ولا تحدد وقت ارتداء الملابس.
+
+### الإجابة
+
+Fire fighters and paramedics usually wear special clothes when they are **on duty**.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -606,12 +608,17 @@ question: Choose the correct answer: The doctor is … duty from 9 to 4 p.m.
 - [x] option-1 | on
 - [ ] option-2 | in
 explanation:
-الفترة المذكورة ساعات عمل الطبيب. التعبير الصحيح on duty، لذا نملأ الفراغ بحرف الجر on.
+### المطلوب منك
 
-**الإجابة:**
-The doctor is on duty from 9 to 4 p.m.
+اختر حرف الجر الذي يكمل \`… duty\` في الجملة عن عمل الطبيب من التاسعة إلى الرابعة عصرًا.
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+الوقت \`from 9 to 4 p.m.\` يحدّد ساعات عمل الطبيب. الكلمة \`duty\` موجودة في الجملة، والمطلوب حرف الجر في العبارة الثابتة \`on duty\` «في المناوبة». احفظ الكلمتين معًا كما في \`The nurse is on duty tonight\`.
+
+### الإجابة
+
+The doctor is **on** duty from 9 to 4 p.m.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -625,14 +632,17 @@ question: Choose the correct answer: You can’t always make your brain work on 
 - [x] option-1 | demand
 - [ ] option-2 | on the way
 explanation:
-**الإجابة:** You can’t always make your brain work on demand.
+### المطلوب منك
 
-**الشاهد من الكتاب الرسمي الكامل:**
-> You can’t always make your brain work on demand.
+اختر الكلمة التي تكمل \`on …\` في جملة «لا يمكنك دائمًا أن تجعل ذهنك يعمل …».
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
 
+عبارة \`make your brain work\` تعني «تجعل ذهنك يعمل». الكلمة الموجودة قبل الفراغ هي \`on\`، ونضيف إليها \`demand\` لتكوين \`on demand\` بمعنى «عند الطلب» أو «في اللحظة التي تريده فيها». الجملة تفيد بأن الذهن لا يستجيب دائمًا في اللحظة التي تريدها.
 
+### الإجابة
+
+You can’t always make your brain work on **demand**.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -646,12 +656,17 @@ question: Choose the correct answer: The president was greeted by the queen … 
 - [x] option-1 | on arrival
 - [ ] option-2 | in arrival
 explanation:
-الاستقبال حدث عند الوصول، فيناسبه on arrival. هذا تعبير ثابت بحرف الجر on، لا in.
+### المطلوب منك
 
-**الإجابة:**
-The president was greeted by the queen on arrival at the palace.
+اختر العبارة الصحيحة «استقبلت الملكة الرئيسَ … إلى القصر».
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`was greeted\` تدل على حدوث استقبال، ونبحث في الفراغ عمّا يحدد توقيته. نستخدم \`on arrival\` بمعنى «عند الوصول»، ثم \`at the palace\` أي «إلى القصر». العبارة ثابتة بحرف الجر \`on\` حتى عندما يتغير مكان الوصول.
+
+### الإجابة
+
+The president was greeted by the queen **on arrival** at the palace.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -665,12 +680,17 @@ question: Choose the correct answer: This isn’t a holiday. We’re … .
 - [x] option-1 | on business
 - [ ] option-2 | on request
 explanation:
-مقابلة الرحلة بالعطلة تبين أن الهدف العمل. يعرّف الكتاب on business بأنها for business reasons، أي لأغراض العمل.
+### المطلوب منك
 
-**الإجابة:**
-This isn’t a holiday. We’re on business.
+اختر العبارة الصحيحة «هذه ليست عطلة. نحن …».
 
-**المصدر:** صفحة 47 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`holiday\` تشير إلى عطلة، والمتكلم يوضّح أن هدف الرحلة مختلف. نختار \`on business\` «لغرض العمل»، كما في \`She’s in town on business\`. أما \`on request\` فتعني «عند الطلب»، وتستعمل عندما يكون تقديم شيء مرتبطًا بطلبه.
+
+### الإجابة
+
+This isn’t a holiday. We’re **on business**.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -685,12 +705,17 @@ question: Choose the correct answer: He stopped to buy some groceries … home.
 - [x] option-1 | on the way
 - [ ] option-2 | on arrival
 explanation:
-توقف للشراء أثناء طريق العودة إلى المنزل؛ لذلك on the way home تعني في الطريق إلى البيت.
+### المطلوب منك
 
-**الإجابة:**
-He stopped to buy some groceries on the way home.
+اختر العبارة الصحيحة «توقّف لشراء بعض الحاجات … البيت».
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+تعبير \`stopped to buy\` يشير إلى توقف أثناء التنقل لشراء الحاجات. نستخدم \`on the way home\` «في الطريق إلى البيت»، فنضع \`home\` مباشرة بعد \`way\`. عبارة \`on arrival\` تُستعمل عندما يكون المقصود لحظة الوصول نفسها.
+
+### الإجابة
+
+He stopped to buy some groceries **on the way** home.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -704,12 +729,17 @@ question: Choose the correct answer: Two town guides are … to make visitors fe
 - [x] option-1 | on duty
 - [ ] option-2 | on arrival
 explanation:
-المرشدان موجودان لتأدية مهمتهما وخدمة الزوار، فنختار on duty بمعنى في العمل أو المناوبة.
+### المطلوب منك
 
-**الإجابة:**
-Two town guides are on duty to make visitors feel really welcomed.
+اختر العبارة الصحيحة «هناك مرشدان في البلدة … ليشعرا الزوّار بأنهم موضع ترحيب».
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`to make visitors feel really welcomed\` تشرح المهمة التي يؤديها المرشدان. عندما يكون شخص حاضرًا لأداء عمله نستخدم \`on duty\`، أي «في الخدمة». وبما أن الفاعل هنا مرشدان، تأتي العبارة بعد فعل الجمع \`are\`.
+
+### الإجابة
+
+Two town guides are **on duty** to make visitors feel really welcomed.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -723,12 +753,17 @@ question: Choose the correct answer: There are lots of varied but expensive tech
 - [x] option-1 | on the market
 - [ ] option-2 | on purpose
 explanation:
-المقصود أجهزة متنوعة متاحة للبيع، فيناسبها on the market. أما on purpose فمعناها عمداً ولا تصف إتاحة السلع.
+### المطلوب منك
 
-**الإجابة:**
-There are lots of varied but expensive technological items on the market.
+اختر العبارة الصحيحة «توجد أدوات تقنية كثيرة ومتنوعة لكنها غالية …».
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+تشير \`technological items\` إلى أدوات أو أجهزة تقنية، ووصفها بأنها \`expensive\` يشير إلى أسعارها. نختار \`on the market\` لتوضيح أنها مطروحة للبيع. عبارة \`on purpose\` تصف فعلًا تمّ عن قصد، مثل \`He did it on purpose\`.
+
+### الإجابة
+
+There are lots of varied but expensive technological items **on the market**.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::`;

@@ -14,13 +14,17 @@ What kind of activities does she practice in her free time?
 final-answer:
 I asked Mona **what kind of activities she practised in her free time.**
 solution:
-**Answer:** I asked Mona what kind of activities she practised in her free time.
+### المطلوب منك
 
-في السؤال المنقول نحافظ على أداة السؤال، ثم نرتب فاعلًا وفعلًا، ونرجع المضارع إلى الماضي بعد asked.
-نحتفظ بـ what kind of activities؛ نحذف does، و practice → practised.
-ثم نكتب she practised، لا ترتيب السؤال does she practice.
+أعد كتابة السؤال بدءًا بـ «سألتُ منى» — ما نوع الأنشطة التي تمارسها في وقت فراغها؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+عندما تحكي عن سؤال طرحته من قبل، ابدأ بعبارة السؤال \`what kind of activities\` ثم ضع الفاعل \`she\` قبل الفعل كما في الجملة العادية. احذف \`does\` لأنه ساعد فقط في تكوين السؤال المباشر، واكتب الفعل في الماضي \`practised\` بعد \`asked\`.
+
+### الإجابة
+
+I asked Mona **what kind of activities she practised in her free time.**
 
 :::
 
@@ -38,13 +42,17 @@ Are you going to the market?
 final-answer:
 She asked me **if I was going to the market.**
 solution:
-**Answer:** She asked me if I was going to the market.
+### المطلوب منك
 
-سؤال نعم/لا يُنقل باستخدام if أو whether، ثم فاعل وفعل دون قلب.
-asked ماضٍ، فنرجع are going إلى was going مع I.
-you المخاطِبة تعود على me في الرواية، فتصبح I؛ ثم if I was going.
+أعد كتابة السؤال بدءًا بـ «سألتني» — هل أنت ذاهب إلى السوق؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+يمكن الإجابة عن هذا السؤال بنعم أو لا، ولذلك نبدأ الجزء المنقول بـ \`if\` بمعنى «ما إذا». السائلة كانت تخاطبني، فأستخدم \`I\` مكان \`you\`، وأضعه قبل \`was going\` لأنني أحكي بعد \`asked\` في الماضي.
+
+### الإجابة
+
+She asked me **if I was going to the market.**
 
 :::
 
@@ -62,13 +70,17 @@ How much money did you pay for the gift?
 final-answer:
 I asked Huda **how much money she had paid for the gift.**
 solution:
-**Answer:** I asked Huda how much money she had paid for the gift.
+### المطلوب منك
 
-في السؤال المنقول نحافظ على How much money ونجعل الترتيب فاعلًا ثم فعلًا.
-الماضي البسيط يرجع إلى \`had + التصريف الثالث\`؛ pay → paid، لذلك had paid.
-you تعود على Huda فتصبح she؛ نحذف did ونكتب she had paid.
+انقل السؤال بعد «سألتُ هدى» — كم دفعتِ ثمنًا للهدية؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+احتفظ بالعبارة التي تسأل عن المبلغ \`how much money\` وضع بعدها \`she\` لأن المخاطَبة هي هدى. علامة الماضي في السؤال الأصلي هي \`did\`، وعند النقل نحذفها ونستخدم \`had\` مع التصريف الثالث \`paid\`.
+
+### الإجابة
+
+I asked Huda **how much money she had paid for the gift.**
 
 :::
 
@@ -86,13 +98,17 @@ Is that the best way to do the job?
 final-answer:
 I asked him **if that was the best way to do the job.**
 solution:
-**Answer:** I asked him if that was the best way to do the job.
+### المطلوب منك
 
-سؤال نعم/لا يحتاج if أو whether عند نقله، مع ترتيب الجملة العادي.
-بعد asked نرجع is إلى was.
-that هو فاعل السؤال الداخلي؛ فنكتب if that was، لا if was that.
+انقل السؤال بعد «سألته» — هل تلك أفضل طريقة لإنجاز العمل؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+سؤال يبدأ بـ \`Is\` هنا ويمكن الإجابة عنه بنعم أو لا. أدخل السؤال بـ \`if\`، ثم ضع اسم الإشارة \`that\` أولًا لأنه فاعل الجملة، وغيّر \`is\` إلى \`was\` بعد \`asked\` في الماضي.
+
+### الإجابة
+
+I asked him **if that was the best way to do the job.**
 
 :::
 
@@ -112,13 +128,17 @@ Are you planning to go to Deir Qruntil?
 final-answer:
 She asked the tourists **if they were planning to go to Deir Qruntil.**
 solution:
-**Answer:** She asked the tourists if they were planning to go to Deir Qruntil.
+### المطلوب منك
 
-نبدأ سؤال نعم/لا المنقول بـ if أو whether، ثم الفاعل فالفعل.
-you تعود على tourists الجمع فتصبح they.
-المضارع المستمر يرجع إلى الماضي المستمر: are planning → were planning؛ ثم if they were planning.
+انقل السؤال بعد «سألت السيّاح» — هل تخططون للذهاب إلى دير قرنطل؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+الجواب المحتمل نعم أو لا، فنربط السؤال بعبارة \`if\`. السائلة خاطبت مجموعة السيّاح، لذلك عند الحكاية نستخدم \`they\` ثم \`were planning\` لننقل التخطيط من المضارع المستمر إلى الماضي المستمر.
+
+### الإجابة
+
+She asked the tourists **if they were planning to go to Deir Qruntil.**
 
 :::
 
@@ -136,13 +156,17 @@ Why must we leave the hall so early?
 final-answer:
 The workers asked the manager **why they had to leave the hall so early.**
 solution:
-**Answer:** The workers asked the manager why they had to leave the hall so early.
+### المطلوب منك
 
-في السؤال المنقول نبقي why، ونجعل الفاعل قبل الفعل.
-we تعود على العمال فتتحول إلى they.
-must بمعنى الإلزام يرجع في النقل الماضي إلى had to؛ فنكتب why they had to leave.
+انقل السؤال بعد «سأل العمّال المدير» — لماذا علينا مغادرة القاعة مبكرًا هكذا؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+ابدأ بـ \`why\` لأن السؤال يطلب السبب، ثم حدّد من قال \`we\`. المتحدثون هم العمّال، فنقول عنهم \`they\`. تعبّر \`must\` هنا عن وجوب المغادرة، وعند الحكاية في الماضي نستخدم \`had to leave\` بمعنى «كان عليهم أن يغادروا».
+
+### الإجابة
+
+The workers asked the manager **why they had to leave the hall so early.**
 
 :::
 
@@ -160,13 +184,17 @@ Does anyone know where the nearest police station is?
 final-answer:
 He asked **if anyone knew where the nearest police station was.**
 solution:
-**Answer:** He asked if anyone knew where the nearest police station was.
+### المطلوب منك
 
-السؤال الرئيسي نعم/لا، لذا نستخدم if ثم anyone ثم الفعل.
-بعد asked يرجع المضارع إلى الماضي: know → knew، ونحذف does.
-داخل السؤال الداخلي يبقى ترتيب where the nearest police station، ونرجع is إلى was.
+أعد كتابة السؤال بدءًا بـ «سأل» — هل يعرف أحد أين يقع أقرب مركز للشرطة؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+اقرأ بداية السؤال أولًا. عبارة \`Does anyone know ...?\` تسأل هل يعرف أحد الجواب، فننقلها بـ \`if anyone knew\`. أما الجزء الذي يبدأ بـ \`where\` فترتيبه عادي أصلًا، فنُبقي \`the nearest police station\` قبل الفعل ونحوّل \`is\` إلى \`was\`.
+
+### الإجابة
+
+He asked **if anyone knew where the nearest police station was.**
 
 :::
 
@@ -184,13 +212,17 @@ Why don’t you phone me before 9.30?
 final-answer:
 Ahmad asked his father **why he didn't phone him before 9.30.**
 solution:
-**Answer:** Ahmad asked his father why he didn't phone him before 9.30.
+### المطلوب منك
 
-في سؤال why المنقول نحتفظ بـ why ونستخدم ترتيب الفاعل ثم الفعل.
-المضارع البسيط المنفي يرجع إلى الماضي البسيط المنفي: don’t phone → didn’t phone.
-you تعود على الأب فتصبح he، و me تعود على أحمد فتصبح him.
+انقل السؤال بعد «سأل أحمد أباه» — لماذا لا تتصل بي قبل الساعة التاسعة والنصف؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+احتفظ بـ \`why\` لأن أحمد يسأل عن السبب. ضع \`he\` مكان \`you\` للإشارة إلى الأب، و\`him\` مكان \`me\` للإشارة إلى أحمد، ثم غيّر \`don't phone\` إلى \`didn't phone\` لأنك تنقل السؤال بعد \`asked\`. بعد \`didn't\` يبقى الفعل \`phone\` في صورته الأساسية.
+
+### الإجابة
+
+Ahmad asked his father **why he didn't phone him before 9.30.**
 
 :::
 
@@ -208,13 +240,17 @@ What time do banks close in Palestine during Ramadan?
 final-answer:
 The tourists asked **what time banks closed in Palestine during Ramadan.**
 solution:
-**Answer:** The tourists asked what time banks closed in Palestine during Ramadan.
+### المطلوب منك
 
-في السؤال المنقول نحتفظ بـ what time ثم نضع الفاعل banks قبل الفعل.
-بعد asked نرجع المضارع البسيط إلى الماضي: close → closed، ونحذف do.
-لا نضع علامة استفهام في نهاية النقل.
+انقل السؤال بعد «سأل السيّاح» — في أي ساعة تُغلق البنوك في فلسطين خلال رمضان؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+احتفظ بـ \`what time\` كاملة لأنها تطلب ساعة محددة. ضع بعدها الفاعل \`banks\`، واحذف مساعد السؤال \`do\` واجعل \`close\` في الماضي \`closed\` بعد \`asked\`. عبارة \`during Ramadan\` تحدّد الفترة المقصودة وتبقى كما هي.
+
+### الإجابة
+
+The tourists asked **what time banks closed in Palestine during Ramadan.**
 
 :::
 
@@ -233,14 +269,17 @@ Is your plane arriving on schedule on Monday?
 final-answer:
 My friend asked **if my plane was arriving on schedule on Monday.**
 solution:
-**Answer:** My friend asked if my plane was arriving on schedule on Monday.
+### المطلوب منك
 
-سؤال نعم/لا يُنقل بـ if أو whether ثم فاعل وفعل.
-المضارع المستمر يرجع إلى الماضي المستمر: is arriving → was arriving.
-بافتراض أن الصديق سألني، your plane تصبح my plane؛ ثم if my plane was arriving.
+انقل السؤال بعد «سألني صديقي» — هل ستصل طائرتك في موعدها يوم الاثنين؟
 
+### كيف نحلّ؟
 
-**المصدر:** صفحة 34 من الكتاب.
+تسأل بداية الجملة عن شيء يمكن تأكيده بنعم أو لا، فنستخدم \`if\`. يقول صديقي \`your plane\` لي، ولذلك أحكي عن \`my plane\`، وأضع هذا الفاعل قبل \`was arriving\` عند النقل إلى الماضي. تعني \`on schedule\` «وفق الموعد المحدد». يمكنك إبقاء \`me\` بعد \`asked\` كما جاءت في تعليمات السؤال، مع أن نموذج الإجابة حذفها.
+
+### الإجابة
+
+My friend asked **if my plane was arriving on schedule on Monday.**
 
 :::
 
@@ -258,13 +297,17 @@ Were you at the party with your father?
 final-answer:
 My friend asked me **if I had been at the party with my father.**
 solution:
-**Answer:** My friend asked me if I had been at the party with my father.
+### المطلوب منك
 
-سؤال نعم/لا يحتاج if أو whether، ثم ترتيب الجملة العادي.
-الماضي من be يرجع إلى الماضي التام: were → had been.
-you تصبح I لأن الصديق سألني، و your father تصبح my father.
+انقل السؤال بعد «سألني صديقي» — هل كنتَ في الحفلة مع أبيك؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+أضف \`if\` لأن السؤال جوابه نعم أو لا. الصديق يسألني عن وجودي في الحفلة، فأستخدم \`I\` و\`my father\`. الفعل \`were\` ماضٍ أصلًا، فننقله هنا إلى الماضي التام \`had been\` للدلالة على أن وجودي هناك يسبق السؤال عنه.
+
+### الإجابة
+
+My friend asked me **if I had been at the party with my father.**
 
 :::
 
@@ -282,13 +325,17 @@ Why didn't you take the medicine regularly?
 final-answer:
 She asked the patient **why he/she hadn't taken the medicine regularly.**
 solution:
-**Answer:** She asked the patient why he/she hadn't taken the medicine regularly.
+### المطلوب منك
 
-في السؤال المنقول نبقي why ونقدم الفاعل على الفعل.
-الماضي البسيط المنفي يرجع إلى \`hadn’t + التصريف الثالث\`؛ take → taken، لذلك hadn’t taken.
-you تعود على patient؛ نستخدم he أو she بحسب جنس المريض.
+أعد صياغة السؤال بعد «سألت المريض» — لماذا لم تتناول الدواء بانتظام؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+ابدأ بـ \`why\`، ثم استخدم \`he\` للمريض أو \`she\` للمريضة. في السؤال المباشر \`didn't take\` ماضٍ بسيط منفي، فننقله هنا بصيغة \`hadn't taken\`. تعني \`regularly\` «بانتظام»، فنُبقيها لتوضح طريقة تناول الدواء.
+
+### الإجابة
+
+She asked the patient **why he/she hadn't taken the medicine regularly.**
 
 :::
 
@@ -306,15 +353,17 @@ How much money did you pay for that suit?
 final-answer:
 She asked her friend **how much money she had paid for that suit.**
 solution:
-**Answer:** She asked her friend how much money she had paid for that suit.
+### المطلوب منك
 
-في السؤال المنقول نحتفظ بـ how much money ونضع الفاعل قبل الفعل.
-الماضي البسيط يرجع إلى \`had + التصريف الثالث\`؛ did pay → had paid.
-إذا كانت الصديقة أنثى نستخدم she، ونحذف did في السؤال غير المباشر.
+انقل السؤال بعد «سألت صديقتها» — كم دفعتِ ثمنًا لتلك البدلة؟
 
-كلمة friend لا تحدد الجنس؛ الضمير she تفترض صديقة، ويصح he لو كان المقصود صديقًا ذكرًا.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 34 من الكتاب.
+احتفظ بـ \`how much money\` لأن السؤال عن المبلغ، ثم ضع \`she\` لأن الصديقة هي المخاطَبة. الماضي \`did ... pay\` يصبح \`had paid\` في السؤال المنقول، و\`paid\` هو التصريف الثالث من \`pay\`.
+
+### الإجابة
+
+She asked her friend **how much money she had paid for that suit.**
 
 :::
 
@@ -332,13 +381,17 @@ I asked ..............
 final-answer:
 I asked **if all the workers got the same wages.**
 solution:
-**Answer:** I asked if all the workers got the same wages.
+### المطلوب منك
 
-سؤال نعم/لا المنقول يبدأ بـ if أو whether ثم الفاعل فالفعل.
-بعد asked نرجع المضارع البسيط إلى الماضي: get → got، ونحذف do.
-نحافظ على all the workers فاعلًا: if all the workers got.
+أكمل بعد «سألتُ» — هل يتقاضى جميع العمّال الأجر نفسه؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+المطلوب معرفة ما إذا كانت الأجور متساوية، فنبدأ بـ \`if\`. نضع \`all the workers\` قبل الفعل لأنه الفاعل، ونحذف \`do\` الذي كوّن السؤال ثم نحوّل \`get\` إلى \`got\` بعد \`asked\`.
+
+### الإجابة
+
+I asked **if all the workers got the same wages.**
 
 :::
 
@@ -356,15 +409,17 @@ My cousin asked me ..............
 final-answer:
 My cousin asked me **why I hadn't phoned him.**
 solution:
-**Answer:** My cousin asked me why I hadn't phoned him.
+### المطلوب منك
 
-في سؤال why المنقول نبقي الأداة ثم نضع الفاعل قبل الفعل.
-الماضي البسيط المنفي يرجع إلى \`hadn’t + التصريف الثالث\`: didn’t phone → hadn’t phoned.
-you تصبح I لأن السؤال موجه إليّ، و me تعود على ابن العم فتصبح him.
+أكمل بعد «سألني قريبي» — لماذا لم تتصل بي؟
 
-cousin لا تحدد الجنس؛ him يفترض قريبًا ذكرًا، وقد تكون her إذا كانت قريبة أنثى. صيغة الزمن وترتيب النقل ثابتان في الحالتين.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 34 من الكتاب.
+حافظ على \`why\` وضع بعدها \`I\` لأن القريب وجّه إليّ السؤال. غيّر \`didn't phone\` إلى \`hadn't phoned\` عند نقل الماضي المنفي، واكتب \`him\` مكان \`me\` لأنني أحكي عن قريبي الذي طلب الاتصال به.
+
+### الإجابة
+
+My cousin asked me **why I hadn't phoned him.**
 
 :::
 
@@ -384,13 +439,17 @@ The teacher asked the boy ..............
 final-answer:
 The teacher asked the boy **if he had ever been to a concert.**
 solution:
-**Answer:** The teacher asked the boy if he had ever been to a concert.
+### المطلوب منك
 
-سؤال نعم/لا المنقول يستخدم if أو whether، ثم ترتيب الفاعل والفعل.
-المضارع التام يرجع إلى الماضي التام: have been → had been.
-you تعود على boy فتصبح he، و ever تبقى بين had و been.
+أكمل بعد «سأل المعلّم الصبي» — هل سبق لك أن حضرت حفلًا موسيقيًا؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+سؤال الخبرة الذي يبدأ بـ \`Have you ever\` يمكن الإجابة عنه بنعم أو لا، فابدأ الجزء المنقول بـ \`if\`. استخدم \`he\` لأن المخاطَب هو الصبي، ثم غيّر \`have ... been\` إلى \`had ... been\` مع إبقاء \`ever\` بمعنى «في أي وقت من قبل».
+
+### الإجابة
+
+The teacher asked the boy **if he had ever been to a concert.**
 
 :::
 
@@ -408,13 +467,17 @@ The insurance company asked ..............
 final-answer:
 The insurance company asked **what Samir always wore at work.**
 solution:
-**Answer:** The insurance company asked what Samir always wore at work.
+### المطلوب منك
 
-في السؤال المنقول نبقي what، ثم Samir، ثم الفعل.
-بعد asked نرجع المضارع البسيط إلى الماضي: wear → wore، ونحذف does.
-always تبقى قبل الفعل wore.
+أكمل بعد «سألت شركة التأمين» — ماذا يلبس سمير دائمًا في العمل؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+نحتفظ بـ \`what\` لأن المطلوب معرفة اللباس. في الجزء المنقول نضع \`Samir\` قبل الفعل، ونحذف \`does\` ونستعمل الماضي \`wore\` من \`wear\`. تبقى \`always\` قبل الفعل لأنها تصف تكرار اللبس.
+
+### الإجابة
+
+The insurance company asked **what Samir always wore at work.**
 
 :::
 
@@ -432,13 +495,17 @@ He asked ..............
 final-answer:
 He asked **when they would leave the station.**
 solution:
-**Answer:** He asked when they would leave the station.
+### المطلوب منك
 
-في السؤال المنقول نحافظ على when ثم نستخدم ترتيب الفاعل فالفعل.
-بعد asked تتحول will إلى would.
-نكتب when they would leave؛ leave يبقى بصيغته الأساسية بعد would.
+أكمل بعد «سأل» — متى سيغادرون المحطة؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`when\` تسأل عن الوقت، فاحتفظ بها وأتبعها بالفاعل \`they\`. عند نقل سؤال عن المستقبل بعد \`asked\` نكتب \`would leave\` مكان \`will leave\`. يظل \`leave\` في صورته الأساسية بعد \`would\`.
+
+### الإجابة
+
+He asked **when they would leave the station.**
 
 :::
 
@@ -460,13 +527,17 @@ I asked my brother ..............
 final-answer:
 I asked my brother **if he was happy with his new house.**
 solution:
-**Answer:** I asked my brother if he was happy with his new house.
+### المطلوب منك
 
-سؤال نعم/لا المنقول يبدأ بـ if أو whether.
-you تعود على brother فتصبح he، و your تصبح his.
-بعد asked نرجع are إلى was مع he؛ فنكتب if he was happy.
+أكمل بعد «سألت أخي» — هل أنت سعيد بمنزلك الجديد؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+هذا سؤال نعم أو لا، فابدأ الجزء المنقول بـ \`if\`. كنتُ أخاطب أخي، ولذلك تتحول \`you\` إلى \`he\` و\`your\` إلى \`his\`. اكتب \`he was happy\` لأن ترتيب الجزء المنقول مثل ترتيب الجملة ولأن \`asked\` في الماضي.
+
+### الإجابة
+
+I asked my brother **if he was happy with his new house.**
 
 :::
 
@@ -485,14 +556,17 @@ The boss asked me ..............
 final-answer:
 The boss asked **why I had missed the meeting.**
 solution:
-**Answer:** The boss asked why I had missed the meeting.
+### المطلوب منك
 
-في سؤال why المنقول نبقي الأداة ونضع الفاعل ثم الفعل.
-الماضي البسيط يرجع إلى \`had + التصريف الثالث\`: miss → missed، فنكتب had missed ونحذف did.
+أكمل بعد «سألني المدير» — لماذا فاتك الاجتماع؟
 
-لم يحدد النص من يسأله المدير؛ I جواب صحيح إذا كان السائل يخاطب الراوي، وقد تُستخدم he أو she أو they تبعًا للمخاطَب المقصود.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 34 من الكتاب.
+ابدأ بـ \`why\` ثم استخدم \`I\` لأن المدير يخاطب الراوي. غيّر \`did ... miss\` إلى \`had missed\` لأن فوات الاجتماع حدث قبل سؤال المدير عنه. يمكنك إبقاء \`me\` بعد \`asked\` كما في بداية السؤال، بينما حذفه نموذج الإجابة.
+
+### الإجابة
+
+The boss asked **why I had missed the meeting.**
 
 :::
 
@@ -512,13 +586,17 @@ The doctor asked the patient ..............
 final-answer:
 The doctor asked the patient **why he/she hadn't taken the medicine regularly.**
 solution:
-**Answer:** The doctor asked the patient why he/she hadn't taken the medicine regularly.
+### المطلوب منك
 
-في سؤال why المنقول نحافظ على الأداة ونستخدم ترتيب الفاعل والفعل.
-الماضي المنفي يرجع إلى \`hadn’t + التصريف الثالث\`: didn’t take → hadn’t taken.
-you تعود على patient؛ نكتب he أو she وفق الجنس.
+أكمل بعد «سأل الطبيب المريض» — لماذا لم تتناول الدواء بانتظام؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+السؤال يطلب تفسيرًا، فاحتفظ بـ \`why\` وابدأ بعده بفاعل يمثّل المريض، \`he\` أو \`she\`. في الماضي التام المنفي نكتب \`hadn't\` مع التصريف الثالث، فنستعمل \`taken\` من \`take\`. احتفظ بـ \`regularly\` لأن السؤال عن الاستمرار في أخذ الدواء بانتظام.
+
+### الإجابة
+
+The doctor asked the patient **why he/she hadn't taken the medicine regularly.**
 
 :::
 
@@ -536,13 +614,17 @@ The guide asked ..............
 final-answer:
 The guide asked **if the tourists had enjoyed the beautiful scenes of the city.**
 solution:
-**Answer:** The guide asked if the tourists had enjoyed the beautiful scenes of the city.
+### المطلوب منك
 
-هذا سؤال نعم/لا؛ نبدأ النقل بـ if أو whether ثم the tourists.
-بعد asked يرجع المضارع التام have enjoyed إلى had enjoyed.
-نحذف علامة الاستفهام في الصيغة المنقولة.
+أكمل بعد «سأل المرشد» — هل استمتع السيّاح بمناظر المدينة الجميلة؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+المرشد يريد التأكد من الاستمتاع، لذلك نصل السؤال بـ \`if\` ثم نضع \`the tourists\` قبل الفعل. نحوّل \`have enjoyed\` إلى \`had enjoyed\` عند النقل بعد \`asked\`، ويبقى \`enjoyed\` كما هو لأنه التصريف الثالث.
+
+### الإجابة
+
+The guide asked **if the tourists had enjoyed the beautiful scenes of the city.**
 
 :::
 
@@ -562,13 +644,17 @@ The secretary asked herself ..............
 final-answer:
 The secretary asked herself **if she was following the instructions well.**
 solution:
-**Answer:** The secretary asked herself if she was following the instructions well.
+### المطلوب منك
 
-سؤال نعم/لا المنقول يبدأ بـ if أو whether، والفاعل يسبق الفعل.
-السكرتيرة تسأل نفسها؛ I تصبح she.
-بعد asked يرجع am following إلى was following؛ فنكتب if she was following.
+أكمل بعد «سألت السكرتيرة نفسها» — هل أتّبع التعليمات جيدًا؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+قبل اختيار الضمير، انتبه إلى \`herself\` التي تبيّن أن السكرتيرة هي من تسأل وهي المقصودة بـ \`I\`. السؤال جوابه نعم أو لا، فنكتب \`if she\`. ثم نستعمل \`was following\` بدل \`am following\` عند الحكاية في الماضي.
+
+### الإجابة
+
+The secretary asked herself **if she was following the instructions well.**
 
 :::
 
@@ -586,13 +672,17 @@ They asked Ahmed ..............
 final-answer:
 They asked Ahmed **what he would do after travelling.**
 solution:
-**Answer:** They asked Ahmed what he would do after travelling.
+### المطلوب منك
 
-في السؤال المنقول نحتفظ بـ what ونضع الفاعل قبل الفعل المنقول.
-you تعود على Ahmed فتصبح he.
-will ترجع إلى would بعد asked؛ ثم he would do، لا would he do.
+أكمل بعد «سألوا أحمد» — ماذا ستفعل بعد السفر؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+احتفظ بـ \`what\` ثم استخدم \`he\` لأن المخاطَب هو أحمد. غيّر \`will\` إلى \`would\` بعد \`asked\` واستعمل \`do\` بمعنى «يفعل». في \`what he would do\` كلمة \`do\` تحمل معنى السؤال وتبقى في الجملة.
+
+### الإجابة
+
+They asked Ahmed **what he would do after travelling.**
 
 :::
 
@@ -610,13 +700,17 @@ I asked the teacher ..............
 final-answer:
 I asked the teacher **if he/she had ever worked at schools before.**
 solution:
-**Answer:** I asked the teacher if he/she had ever worked at schools before.
+### المطلوب منك
 
-سؤال نعم/لا يُنقل بـ if أو whether، ثم الفاعل والفعل.
-المضارع التام يرجع إلى \`had + التصريف الثالث\`: have worked → had worked.
-you تعود على teacher؛ نختار he أو she بحسب الجنس، ونبقي ever قبل worked.
+أكمل بعد «سألتُ المعلّم» — هل سبق لك أن عملت في مدارس؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+تسأل \`ever\` عن تجربة سابقة، والسؤال كله يحتمل جواب نعم أو لا، لذلك نستخدم \`if\`. استبدل \`you\` بضمير يعود على المعلّم أو المعلّمة، ثم اكتب \`had ever worked\` بدل \`have ... ever worked\` لأننا ننقل السؤال بعد فعل ماضٍ.
+
+### الإجابة
+
+I asked the teacher **if he/she had ever worked at schools before.**
 
 :::
 
@@ -634,13 +728,17 @@ We asked Sameer ..............
 final-answer:
 We asked Sameer **who he usually met on Fridays.**
 solution:
-**Answer:** We asked Sameer who he usually met on Fridays.
+### المطلوب منك
 
-who هنا مفعول به: السؤال عن الشخص الذي يقابله سمير.
-في النقل نبقي who ثم الفاعل he ثم الفعل.
-you → he، ونحذف do ونرجع meet إلى met بعد asked؛ usually تبقى قبل met.
+أكمل بعد «سألنا سمير» — مَن تقابل عادة أيام الجمعة؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+في هذا السؤال \`who\` تعني الشخص الذي يقابله سمير، وسمير نفسه هو من يقوم بالمقابلة. لذلك نكتب \`who he\` في النقل، ونحذف \`do\` ونستعمل الماضي \`met\` من \`meet\`. ضع \`usually\` قبل \`met\` لتبيّن أن المقابلات تحدث عادة.
+
+### الإجابة
+
+We asked Sameer **who he usually met on Fridays.**
 
 :::
 
@@ -658,13 +756,17 @@ I asked my friend ..............
 final-answer:
 I asked my friend **if he/she had ever seen such a huge pyramid.**
 solution:
-**Answer:** I asked my friend if he/she had ever seen such a huge pyramid.
+### المطلوب منك
 
-سؤال نعم/لا المنقول يبدأ بـ if أو whether ثم الفاعل.
-بعد asked يرجع المضارع التام إلى الماضي التام: have seen → had seen.
-you تعود على friend؛ نستخدم he أو she، ونبقي ever بين had و seen.
+أكمل بعد «سألتُ صديقي» — هل سبق لك أن رأيت هرمًا بهذا الحجم؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+نستخدم \`if\` لأن السؤال يستفسر عن وجود تجربة سابقة. حوّل \`you\` إلى \`he\` أو \`she\` بحسب الصديق المقصود، و\`have ever seen\` إلى \`had ever seen\` بعد \`asked\`. تعني \`such a huge pyramid\` «هرمًا بهذا الحجم الهائل».
+
+### الإجابة
+
+I asked my friend **if he/she had ever seen such a huge pyramid.**
 
 :::
 
@@ -684,13 +786,17 @@ The student asked the head teacher ..............
 final-answer:
 The student asked the head teacher **what he/she had done to deserve such a severe punishment.**
 solution:
-**Answer:** The student asked the head teacher what he/she had done to deserve such a severe punishment.
+### المطلوب منك
 
-في السؤال المنقول نبقي what ونستخدم ترتيب الفاعل ثم الفعل.
-المضارع التام يرجع إلى الماضي التام: have done → had done.
-I تعود على الطالب، فتصبح he أو she؛ ثم what he/she had done.
+أكمل بعد «سأل الطالب مدير المدرسة» — ماذا فعلتُ لأستحق عقابًا شديدًا كهذا؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+المتكلّم في السؤال هو الطالب، فتصبح \`I\` عند النقل \`he\` أو \`she\` بحسب المقصود. ضع الضمير بعد \`what\` ثم غيّر \`have done\` إلى \`had done\`. تبقى \`to deserve\` بعد الفعل لأنها توضّح ما الذي يظن الطالب أن فعله جعله يستحقّه.
+
+### الإجابة
+
+The student asked the head teacher **what he/she had done to deserve such a severe punishment.**
 
 :::
 
@@ -708,13 +814,17 @@ The manager asked me ..............
 final-answer:
 The manager asked me **if I had done secretarial work before.**
 solution:
-**Answer:** The manager asked me if I had done secretarial work before.
+### المطلوب منك
 
-سؤال نعم/لا المنقول يبدأ بـ if أو whether، ثم الفاعل فالفعل.
-you تعود على me في الرواية فتصبح I.
-المضارع التام يرجع إلى الماضي التام: have done → had done؛ لذلك if I had done.
+أكمل بعد «سألني المدير» — هل سبق لك أن عملت في أعمال السكرتارية؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+ابدأ بـ \`if\` لأن المدير يسأل عن تجربة يمكن تأكيدها بنعم أو لا. كان المدير يقول \`you\` لي، فأستخدم \`I\` عند الحكاية. ثم أكتب \`had done\` بدل \`have done\` وأُبقي \`before\` بمعنى «من قبل».
+
+### الإجابة
+
+The manager asked me **if I had done secretarial work before.**
 
 :::
 
@@ -732,13 +842,17 @@ Muna asked her teacher ..............
 final-answer:
 Muna asked her teacher **when she would know the results of the examination.**
 solution:
-**Answer:** Muna asked her teacher when she would know the results of the examination.
+### المطلوب منك
 
-في السؤال المنقول نحافظ على when ثم نضع الفاعل قبل الفعل.
-I تعود على Muna فتصبح she.
-بعد asked ترجع will إلى would؛ فنكتب when she would know.
+أكمل بعد «سألت منى معلّمها» — متى سأعرف نتائج الامتحان؟
 
-**المصدر:** صفحة 34 من الكتاب.
+### كيف نحلّ؟
+
+السؤال عن الوقت، لذلك نحتفظ بـ \`when\`. المتكلمة منى، فنكتب بعدها \`she\` بدل \`I\`، ثم نضع \`would know\` مكان \`will know\` بعد \`asked\` في الماضي. في \`when she would know\` يأتي الفاعل قبل \`would\`.
+
+### الإجابة
+
+Muna asked her teacher **when she would know the results of the examination.**
 
 :::
 
@@ -756,15 +870,17 @@ Alia asked her friend ..............
 final-answer:
 Alia asked her friend **if there was anything she could do for her.**
 solution:
-**Answer:** Alia asked her friend if there was anything she could do for her.
+### المطلوب منك
 
-سؤال نعم/لا المنقول يبدأ بـ if أو whether، ثم there فالفعل.
-بعد asked نرجع is إلى was و can إلى could.
-I تعود على Alia فتصبح she؛ و you تعود على الصديقة فتصبح her.
+أكمل بعد «سألت علياء صديقتها» — هل هناك شيء يمكنني فعله من أجلك؟
 
-friend لا تحدد الجنس؛ her في نهاية الجواب تفترض صديقة أنثى، ويمكن him إذا كان الصديق ذكرًا.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 34 من الكتاب.
+ابدأ بـ \`if there was\` لأن \`Is there ...?\` سؤال نعم أو لا، و\`is\` تصبح \`was\` عند الحكاية. علياء هي من تعرض المساعدة فتتحول \`I can\` إلى \`she could\`. والصديقة هي من ستتلقى المساعدة، لذلك تصبح \`for you\` عبارة \`for her\`.
+
+### الإجابة
+
+Alia asked her friend **if there was anything she could do for her.**
 
 :::
 
@@ -781,13 +897,17 @@ She speaks three languages, ..............?
 final-answer:
 She speaks three languages, **doesn't she?**
 solution:
-**Answer:** She speaks three languages, doesn't she?
+### المطلوب منك
 
-في السؤال المذيل نعكس الإثبات والنفي، ونطابق الفاعل والفعل المساعد.
-She speaks مضارع بسيط مثبت؛ مع she نستخدم does ثم ننفيه إلى doesn’t.
-الضمير يبقى she؛ إذن doesn’t she?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — هي تتحدث ثلاث لغات، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+نعرف المضارع البسيط من \`speaks\` التي تنتهي بـ \`s\` مع \`she\`. عند إضافة سؤال قصير لجملة مثبتة نستخدم صيغة النفي. ليس في الجملة فعل مساعد ظاهر، لذلك نستعمل \`doesn't\` مع \`she\`.
+
+### الإجابة
+
+She speaks three languages, **doesn't she?**
 
 :::
 
@@ -804,13 +924,17 @@ Maher won’t buy the trainers, ..............?
 final-answer:
 Maher won’t buy the trainers, **will he?**
 solution:
-**Answer:** Maher won’t buy the trainers, will he?
+### المطلوب منك
 
-في السؤال المذيل نعكس الإثبات والنفي ونكرر الفعل المساعد.
-won’t تعني will not، فالجملة منفية؛ لذلك التذييل will مثبت.
-Maher يُستبدل بـ he؛ إذن will he?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — ماهر لن يشتري الحذاء الرياضي، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تختصر \`won’t\` كلمتي \`will not\`، فالجملة منفية والسؤال القصير للتأكيد يأتي مثبتًا. أعد \`will\` إلى صورته دون نفي، واستعمل \`he\` للإشارة إلى ماهر.
+
+### الإجابة
+
+Maher won’t buy the trainers, **will he?**
 
 :::
 
@@ -827,14 +951,17 @@ Samy put his car in the garage, ..............?
 final-answer:
 Samy put his car in the garage, **didn't he?**
 solution:
-**Answer:** Samy put his car in the garage, didn't he?
+### المطلوب منك
 
-السؤال المذيل يعكس الإثبات والنفي ويطابق زمن الجملة.
-put مع Samy المفرد هنا ماضٍ؛ لو كان مضارعًا لكان puts.
-للماضي البسيط دون مساعد نستخدم did، ثم ننفيه: didn’t؛ Samy → he.
-إذن didn’t he?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — سامي وضع سيارته في المرأب، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تكتب \`put\` بالطريقة نفسها في الماضي والمضارع، لكن المضارع مع سامي المفرد سيكون \`puts\`. لهذا تدل \`put\` هنا على الماضي البسيط، ونستخدم \`didn't\` للسؤال القصير المنفي مع ضمير سامي \`he\`.
+
+### الإجابة
+
+Samy put his car in the garage, **didn't he?**
 
 :::
 
@@ -851,13 +978,17 @@ She'd walked all the distance to the bus station, ..............?
 final-answer:
 She'd walked all the distance to the bus station, **hadn't she?**
 solution:
-**Answer:** She'd walked all the distance to the bus station, hadn't she?
+### المطلوب منك
 
-نكرر المساعد في السؤال المذيل ونعكس الإثبات إلى النفي.
-She’d walked تعني She had walked، لأن walked تصريف ثالث بعد had.
-نستخدم hadn’t مع she؛ إذن hadn’t she?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — كانت قد مشت طوال الطريق إلى محطة الحافلات، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+يمكن أن تختصر \`'d\` كلمة \`had\` أو \`would\`. هنا جاءت بعدها \`walked\` في صيغة التصريف الثالث، ولذلك تعني \`had walked\`. نُبقي المساعد \`had\` وننفيه في السؤال القصير مع \`she\` لأن الجملة مثبتة.
+
+### الإجابة
+
+She'd walked all the distance to the bus station, **hadn't she?**
 
 :::
 
@@ -874,13 +1005,17 @@ Your neighbors never use their car, ..............?
 final-answer:
 Your neighbors never use their car, **do they?**
 solution:
-**Answer:** Your neighbors never use their car, do they?
+### المطلوب منك
 
-الكلمة never تجعل معنى الجملة منفيًا، لذلك يأتي السؤال المذيل مثبتًا.
-use مضارع بسيط، والفاعل Your neighbors جمع؛ فنستخدم do.
-neighbors → they؛ إذن do they?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — جيرانك لا يستخدمون سيارتهم أبدًا، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تحمل \`never\` معنى النفي، لذلك يأتي السؤال القصير مثبتًا حتى لو لم تجد كلمة \`not\`. الفعل \`use\` في المضارع البسيط وفاعله \`your neighbors\` جمع، لذلك نختار \`do\` ونستبدل الفاعل بـ \`they\`.
+
+### الإجابة
+
+Your neighbors never use their car, **do they?**
 
 :::
 
@@ -897,13 +1032,17 @@ Ramy hurt his hand while fixing the door, ..............?
 final-answer:
 Ramy hurt his hand while fixing the door, **didn't he?**
 solution:
-**Answer:** Ramy hurt his hand while fixing the door, didn't he?
+### المطلوب منك
 
-السؤال المذيل للجملة المثبتة يكون منفيًا.
-hurt مع Ramy المفرد ماضٍ هنا؛ المضارع كان hurts.
-الماضي البسيط يحتاج did في التذييل؛ Ramy → he، فنكتب didn’t he?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — جرح رامي يده وهو يصلح الباب، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+شكل \`hurt\` واحد في الماضي والمضارع، لكن المضارع مع المفرد رامي يكون \`hurts\`. هنا الفعل ماضٍ والجملة مثبتة، لذلك نستخدم \`didn't\` ثم \`he\` لأن رامي هو الفاعل.
+
+### الإجابة
+
+Ramy hurt his hand while fixing the door, **didn't he?**
 
 :::
 
@@ -920,13 +1059,17 @@ He has been here recently, ..............?
 final-answer:
 He has been here recently, **hasn't he?**
 solution:
-**Answer:** He has been here recently, hasn't he?
+### المطلوب منك
 
-في السؤال المذيل نكرر المساعد ونعكس الإثبات والنفي.
-He has been مضارع تام مثبت، فالمساعد has يصبح hasn’t.
-الضمير he ثابت؛ إذن hasn’t he?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — لقد كان هنا مؤخرًا، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+في \`has been\` كلمة \`has\` هي المساعد الذي نحتاجه للسؤال القصير. الجملة مثبتة، فنستعمل \`hasn't\` متبوعة بالضمير نفسه \`he\`. كلمة \`recently\` تعني «مؤخرًا» ولا تغيّر اختيار المساعد.
+
+### الإجابة
+
+He has been here recently, **hasn't he?**
 
 :::
 
@@ -943,13 +1086,17 @@ Their story wasn't true, ..............?
 final-answer:
 Their story wasn't true, **was it?**
 solution:
-**Answer:** Their story wasn't true, was it?
+### المطلوب منك
 
-السؤال المذيل للجملة المنفية يكون مثبتًا، ونكرر فعل be.
-wasn’t true منفية؛ لذلك was مثبت.
-Their story مفرد غير عاقل، فيُستبدل بـ it؛ إذن was it?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — قصّتهم لم تكن صحيحة، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تختصر \`wasn't\` عبارة \`was not\` وتبيّن أن الجملة منفية. نجعل السؤال القصير مثبتًا بـ \`was\`. الفاعل هو \`their story\` أي قصّة واحدة، فنستخدم \`it\` بدل الاسم.
+
+### الإجابة
+
+Their story wasn't true, **was it?**
 
 :::
 
@@ -966,13 +1113,17 @@ She's the fastest in the group, ..............?
 final-answer:
 She's the fastest in the group, **isn't she?**
 solution:
-**Answer:** She's the fastest in the group, isn't she?
+### المطلوب منك
 
-نكرر فعل be في السؤال المذيل ونعكس الإثبات إلى النفي.
-She’s the fastest تعني She is؛ ما بعدها وصف لا تصريف ثالث.
-is تصبح isn’t، والفاعل she؛ إذن isn’t she?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — هي الأسرع في المجموعة، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+في \`She's the fastest\` الاختصار \`'s\` يعني \`is\` لأن \`the fastest\` تصفها. لإضافة سؤال قصير إلى هذه الجملة المثبتة، استخدم نفي \`is\` وهو \`isn't\` مع الضمير \`she\`.
+
+### الإجابة
+
+She's the fastest in the group, **isn't she?**
 
 :::
 
@@ -989,13 +1140,17 @@ The letter hasn't arrived yet, ..............?
 final-answer:
 The letter hasn't arrived yet, **has it?**
 solution:
-**Answer:** The letter hasn't arrived yet, has it?
+### المطلوب منك
 
-السؤال المذيل يعكس نفي الجملة ويكرر المساعد.
-hasn’t arrived مضارع تام منفي؛ لذلك has مثبت في التذييل.
-The letter مفرد غير عاقل → it؛ إذن has it?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — لم تصل الرسالة بعد، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+في \`hasn't arrived yet\` كلمة \`hasn't\` هي المساعد المنفي. نعيده إلى \`has\` في السؤال القصير المثبت. الفاعل \`the letter\` شيء مفرد، لذلك يمثله الضمير \`it\`.
+
+### الإجابة
+
+The letter hasn't arrived yet, **has it?**
 
 :::
 
@@ -1012,13 +1167,17 @@ They play football on Sundays, ..............?
 final-answer:
 They play football on Sundays, **don't they?**
 solution:
-**Answer:** They play football on Sundays, don't they?
+### المطلوب منك
 
-السؤال المذيل للمضارع البسيط دون مساعد يستخدم do/does، ويعكس الإثبات إلى النفي.
-They play مثبتة، و they تحتاج do؛ ننفيه إلى don’t.
-إذن don’t they?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — هم يلعبون كرة القدم أيام الأحد، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تدل \`on Sundays\` على عادة متكررة، وصيغة \`play\` مع \`they\` مضارع بسيط. نستخدم المساعد \`do\` مع الجمع، وننفيه إلى \`don't\` في السؤال القصير لأن الجملة مثبتة.
+
+### الإجابة
+
+They play football on Sundays, **don't they?**
 
 :::
 
@@ -1035,13 +1194,17 @@ Amal has never travelled to America, ..............?
 final-answer:
 Amal has never travelled to America, **has she?**
 solution:
-**Answer:** Amal has never travelled to America, has she?
+### المطلوب منك
 
-never تجعل الجملة منفية المعنى، فيكون السؤال المذيل مثبتًا.
-has travelled مضارع تام؛ المساعد has.
-Amal → she؛ فنكتب has she?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — لم تسافر أمل إلى أمريكا قطّ، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تعطي \`never\` الجملة معنى النفي. لذلك نستعمل المساعد \`has\` الموجود في \`has travelled\` في صيغة مثبتة. نمثّل أمل بالضمير \`she\` في نهاية السؤال القصير.
+
+### الإجابة
+
+Amal has never travelled to America, **has she?**
 
 :::
 
@@ -1058,13 +1221,17 @@ Ahmed’s car is really durable, ..............?
 final-answer:
 Ahmed’s car is really durable, **isn't it?**
 solution:
-**Answer:** Ahmed’s car is really durable, isn't it?
+### المطلوب منك
 
-السؤال المذيل يكرر فعل be ويعكس الإثبات إلى النفي.
-الفاعل هو Ahmed’s car كله، أي السيارة لا أحمد؛ لذلك الضمير it.
-is تصبح isn’t؛ إذن isn’t it?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — سيارة أحمد متينة جدًا، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+ابحث عن الشيء الموصوف بـ \`durable\` أي «متين». إنه السيارة، فنستعمل الضمير \`it\`. المساعد \`is\` ظاهر والجملة مثبتة، لذلك يصبح \`isn't\` في السؤال القصير.
+
+### الإجابة
+
+Ahmed’s car is really durable, **isn't it?**
 
 :::
 
@@ -1081,14 +1248,17 @@ The students’ books had disappeared, ..............?
 final-answer:
 The students’ books had disappeared, **hadn't they?**
 solution:
-**Answer:** The students’ books had disappeared, hadn't they?
+### المطلوب منك
 
-في السؤال المذيل نكرر المساعد ونعكس الإثبات إلى النفي.
-had disappeared ماضٍ تام مثبت؛ ننفي had إلى hadn’t.
-الفاعل books جمع، لا students المالكون؛ books → they.
-إذن hadn’t they?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — كانت كتب الطلاب قد اختفت، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+في \`had disappeared\` تعمل \`had\` فعلًا مساعدًا للماضي التام، فنستخدمها في السؤال القصير أيضًا. الجملة مثبتة فنكتب \`hadn't\`. الفاعل هو \`books\` وهي جمع، ولذلك نستخدم \`they\`.
+
+### الإجابة
+
+The students’ books had disappeared, **hadn't they?**
 
 :::
 
@@ -1105,13 +1275,17 @@ It can’t be as easy as it looks, ..............?
 final-answer:
 It can’t be as easy as it looks, **can it?**
 solution:
-**Answer:** It can’t be as easy as it looks, can it?
+### المطلوب منك
 
-السؤال المذيل للجملة المنفية يكون مثبتًا ويكرر المساعد.
-can’t منفية، فنستخدم can مثبتة؛ والفاعل it لا يتغير.
-إذن can it?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — لا يمكن أن يكون الأمر سهلًا بقدر ما يبدو، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`can't\` هي المساعد المنفي في الجزء الرئيسي \`It can't be\`. لذلك نعيده إلى \`can\` في السؤال القصير ونستعمل \`it\`. الجزء \`as it looks\` يوضح المقارنة ولا يحدد المساعد الذي نحتاج إليه.
+
+### الإجابة
+
+It can’t be as easy as it looks, **can it?**
 
 :::
 
@@ -1128,17 +1302,17 @@ They had much work to do yesterday, ..............?
 final-answer:
 They had much work to do yesterday, **didn't they?**
 solution:
-**Answer:** They had much work to do yesterday, didn't they?
+### المطلوب منك
 
-السؤال المذيل للماضي البسيط دون مساعد يستخدم did ويعكس الإثبات إلى النفي.
-had هنا فعل رئيسي بمعنى «كان لديهم»، لا مساعدًا يتبعه تصريف ثالث.
-They تبقى they؛ لذلك didn’t they?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — كان عليهم إنجاز أعمال كثيرة أمس، أليس كذلك؟
 
-في بعض الاستعمال البريطاني يمكن استعمال hadn’t they مع had بمعنى الملكية أووجود شيء لديهم. didn’t they هو جواب do-support المعتمد هنا؛ فلا ينبغي جعل التمييز بين الفعل الرئيسي والمساعد حظرًا مطلقًا لذلك البديل.
+### كيف نحلّ؟
 
+كلمة \`had\` هنا فعل رئيسي يدل على أن لديهم عملًا، وتأتي بعدها عبارة الاسم \`much work\`. كلمة \`yesterday\` تؤكد أن الزمن ماضٍ، فنختار مساعد الماضي \`didn't\` للسؤال القصير المنفي مع \`they\`.
 
+### الإجابة
 
-**المصدر:** صفحة 35 من الكتاب.
+They had much work to do yesterday, **didn't they?**
 
 :::
 
@@ -1155,13 +1329,17 @@ She rarely comes these days, ..............?
 final-answer:
 She rarely comes these days, **does she?**
 solution:
-**Answer:** She rarely comes these days, does she?
+### المطلوب منك
 
-rarely تعني «نادرًا» وتجعل الجملة شبه منفية، فيأتي السؤال المذيل مثبتًا.
-comes مضارع بسيط مع she؛ لذلك نختار does.
-إذن does she?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — هي نادرًا ما تأتي هذه الأيام، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`rarely\` «نادرًا» وتحمل معنى النفي في هذا النوع من التذييل، لذلك يأتي السؤال القصير مثبتًا. الفعل \`comes\` مضارع بسيط مع \`she\`، فنستخدم المساعد \`does\`.
+
+### الإجابة
+
+She rarely comes these days, **does she?**
 
 :::
 
@@ -1178,13 +1356,17 @@ Children won’t come to the party, ..............?
 final-answer:
 Children won’t come to the party, **will they?**
 solution:
-**Answer:** Children won’t come to the party, will they?
+### المطلوب منك
 
-السؤال المذيل يعكس نفي الجملة ويكرر المساعد.
-won’t تعني will not؛ فنستخدم will مثبتة.
-Children جمع ويعود عليها they؛ إذن will they?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — لن يأتي الأطفال إلى الحفلة، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+ابدأ من \`won't\` بمعنى \`will not\`. الجملة منفية، فنستخدم \`will\` دون نفي في السؤال القصير. \`Children\` جمع، ولذلك نستبدله بـ \`they\`.
+
+### الإجابة
+
+Children won’t come to the party, **will they?**
 
 :::
 
@@ -1201,13 +1383,17 @@ He had cake and coffee for dessert, ..............?
 final-answer:
 He had cake and coffee for dessert, **didn't he?**
 solution:
-**Answer:** He had cake and coffee for dessert, didn't he?
+### المطلوب منك
 
-السؤال المذيل للماضي البسيط المثبت دون مساعد يستخدم didn’t.
-had هنا فعل رئيسي بمعنى تناول، وليس مساعد ماضٍ تام؛ بعده cake لا تصريف ثالث.
-الفاعل he؛ لذلك didn’t he?
+أضف سؤالًا قصيرًا إلى نهاية الجملة — تناول كعكًا وقهوة للتحلية، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تأتي \`had\` قبل أسماء الطعام والشراب وتعني «تناول»، فهي فعل رئيسي في الماضي. في جملة مثبتة من هذا النوع نضيف السؤال القصير بـ \`didn't\` ثم نكرر الضمير \`he\`.
+
+### الإجابة
+
+He had cake and coffee for dessert, **didn't he?**
 
 :::
 
@@ -1224,13 +1410,17 @@ The student read the poem by heart, ..............?
 final-answer:
 The student read the poem by heart, **didn't he/she?**
 solution:
-**Answer:** The student read the poem by heart, didn't he/she?
+### المطلوب منك
 
-السؤال المذيل يعكس الإثبات والنفي ويطابق الزمن.
-read مع The student المفرد ماضٍ هنا؛ المضارع المفرد يكون reads.
-نستخدم didn’t، ثم he أو she بحسب جنس الطالب؛ إذن didn’t he/she?
+أضف سؤالًا قصيرًا للتأكيد — ألقى الطالب القصيدة عن ظهر قلب.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+في \`by heart\` المقصود «عن ظهر قلب». نعرف أن \`read\` هنا ماضٍ لأن المضارع مع \`the student\` المفرد يكون \`reads\`. الجملة مثبتة فنضيف \`didn't\`، ثم نختار \`he\` للطالب أو \`she\` للطالبة.
+
+### الإجابة
+
+The student read the poem by heart, **didn't he/she?**
 
 :::
 
@@ -1247,13 +1437,17 @@ She's very pretty, ..............?
 final-answer:
 She's very pretty, **isn't she?**
 solution:
-**Answer:** She's very pretty, isn't she?
+### المطلوب منك
 
-السؤال المذيل يكرر be ويعكس الإثبات إلى النفي.
-She’s very pretty تعني She is؛ pretty صفة.
-ننفي is إلى isn’t؛ إذن isn’t she?
+أضف سؤالًا قصيرًا للتأكيد — هي جميلة جدًا.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تأتي \`pretty\` صفة بعد \`She's\`، لذلك نفكّ الاختصار إلى \`She is\`. ولأن الجملة مثبتة، نضع \`isn't\` في السؤال القصير ونكرّر الضمير \`she\`.
+
+### الإجابة
+
+She's very pretty, **isn't she?**
 
 :::
 
@@ -1270,13 +1464,17 @@ You never come on time, ..............?
 final-answer:
 You never come on time, **do you?**
 solution:
-**Answer:** You never come on time, do you?
+### المطلوب منك
 
-never تجعل الجملة منفية المعنى؛ لذلك التذييل مثبت.
-come مضارع بسيط مع you؛ نستخدم do.
-إذن do you?
+أضف سؤالًا قصيرًا للتأكيد — أنت لا تأتي في الموعد أبدًا.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`never\` تعني «أبدًا» مع النفي، لذلك يحتاج السؤال القصير إلى صيغة مثبتة. الفعل \`come\` مضارع بسيط مع \`you\`، فمساعده هو \`do\`، ثم نعيد \`you\`.
+
+### الإجابة
+
+You never come on time, **do you?**
 
 :::
 
@@ -1294,13 +1492,17 @@ Nowadays, they usually cut these branches in March, ..............?
 final-answer:
 Nowadays, they usually cut these branches in March, **don’t they?**
 solution:
-Nowadays و usually تدلان على عادة في الوقت الحاضر، فنستخدم مساعد المضارع البسيط do مع they. الجملة مثبتة، لذلك يكون الذيل منفيًا: don’t they?
+### المطلوب منك
 
-الفعل cut لا يغيّر شكله بين المضارع والماضي؛ القرينة Nowadays هي التي تحدد الزمن هنا.
+أضف سؤالًا قصيرًا للتأكيد — في الوقت الحالي، يقطعون هذه الأغصان عادةً في مارس.
 
-الإجابة: Nowadays, they usually cut these branches in March, don’t they?
+### كيف نحلّ؟
 
-**المصدر:** صفحة 36 من الكتاب.
+الفعل \`cut\` له الشكل نفسه في المضارع والماضي، لذلك ابحث عن دليل من باقي الجملة. تدل \`nowadays\` على الوقت الحالي و\`usually\` على التكرار، فهنا مضارع بسيط. مع \`they\` نختار \`do\` وننفيه إلى \`don't\` لأن الجملة مثبتة.
+
+### الإجابة
+
+Nowadays, they usually cut these branches in March, **don’t they?**
 
 :::
 
@@ -1318,14 +1520,17 @@ My grandfather’s sickness made it difficult for him to move, ..............?
 final-answer:
 My grandfather’s sickness made it difficult for him to move, **didn't it?**
 solution:
-**Answer:** My grandfather’s sickness made it difficult for him to move, didn't it?
+### المطلوب منك
 
-السؤال المذيل يتبع الفاعل الرئيسي، لا أقرب ضمير داخل الجملة.
-الفاعل My grandfather’s sickness مفرد غير عاقل، لذلك it.
-made ماضٍ بسيط مثبت؛ نستخدم didn’t.
-إذن didn’t it?
+أضف سؤالًا قصيرًا للتأكيد — جعل مرض جدّي الحركة صعبةً عليه.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+اسأل نفسك ما الذي جعل الحركة صعبة. الإجابة \`my grandfather’s sickness\`، وهو مرض واحد فنستعمل له \`it\`. الفعل \`made\` ماضٍ مثبت من \`make\`، فنضيف \`didn't\` قبل الضمير.
+
+### الإجابة
+
+My grandfather’s sickness made it difficult for him to move, **didn't it?**
 
 :::
 
@@ -1342,13 +1547,17 @@ He is never late for his appointment, ..............?
 final-answer:
 He is never late for his appointment, **is he?**
 solution:
-**Answer:** He is never late for his appointment, is he?
+### المطلوب منك
 
-never تجعل الجملة منفية المعنى، فيكون السؤال المذيل مثبتًا.
-الفعل الرئيسي is؛ لذلك نكرره مثبتًا مع he.
-إذن is he?
+أضف سؤالًا قصيرًا للتأكيد — لا يتأخر أبدًا عن موعده.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+رغم وجود \`is\` دون \`not\`، تعطي \`never\` الجملة معنى النفي. لهذا نستخدم \`is\` مثبتة في سؤال التأكيد ونضع بعدها الفاعل \`he\`. تعني \`appointment\` موعدًا محددًا.
+
+### الإجابة
+
+He is never late for his appointment, **is he?**
 
 :::
 
@@ -1365,13 +1574,17 @@ We haven't seen him for a long time, ..............?
 final-answer:
 We haven't seen him for a long time, **have we?**
 solution:
-**Answer:** We haven't seen him for a long time, have we?
+### المطلوب منك
 
-السؤال المذيل يعكس النفي إلى الإثبات ويكرر المساعد.
-haven’t seen مضارع تام منفي؛ لذلك نستخدم have مثبتة.
-الفاعل we؛ إذن have we?
+أضف سؤالًا قصيرًا للتأكيد — لم نره منذ مدة طويلة.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تضم عبارة \`haven't seen\` فعلًا مساعدًا منفيًا. السؤال القصير يحتاج مساعدًا مثبتًا، فنحوّل \`haven't\` إلى \`have\`. نضع بعدها \`we\` لأننا نحن من لم يره.
+
+### الإجابة
+
+We haven't seen him for a long time, **have we?**
 
 :::
 
@@ -1388,13 +1601,17 @@ My children prefer watching cartoons, ..............?
 final-answer:
 My children prefer watching cartoons, **don't they?**
 solution:
-**Answer:** My children prefer watching cartoons, don't they?
+### المطلوب منك
 
-السؤال المذيل للمضارع البسيط المثبت يستخدم do/does منفيًا.
-prefer مع children جمع، فنستخدم do ثم don’t.
-My children → they؛ إذن don’t they?
+أضف سؤالًا قصيرًا للتأكيد — أولادي يفضّلون مشاهدة الرسوم المتحركة.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+الكلمة التي تبيّن زمن الجملة هي \`prefer\` بمعنى «يفضّلون». هي في المضارع البسيط مع \`my children\`، فنستعمل \`do\` مع ضمير الجمع \`they\`. الجملة مثبتة، فنكتب المساعد بصيغة النفي \`don't\`.
+
+### الإجابة
+
+My children prefer watching cartoons, **don't they?**
 
 :::
 
@@ -1411,14 +1628,17 @@ The news of the queen’s death shocked everyone, ..............?
 final-answer:
 The news of the queen’s death shocked everyone, **didn't it?**
 solution:
-**Answer:** The news of the queen’s death shocked everyone, didn't it?
+### المطلوب منك
 
-السؤال المذيل يتبع الفاعل الرئيسي وزمن الفعل.
-The news اسم مفرد في المعنى النحوي رغم s، فيُستبدل بـ it.
-shocked ماضٍ بسيط مثبت؛ نستخدم didn’t.
-إذن didn’t it?
+أضف سؤالًا قصيرًا للتأكيد — صدم خبر وفاة الملكة الجميع.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+ما الذي صدم الجميع؟ إنه \`the news\` أي «الخبر». في الإنجليزية تعامل \`news\` معاملة المفرد رغم نهايتها بـ \`s\`، ولذلك نستخدم \`it\`. الفعل \`shocked\` ماضٍ مثبت، فالسؤال القصير يبدأ بـ \`didn't\`.
+
+### الإجابة
+
+The news of the queen’s death shocked everyone, **didn't it?**
 
 :::
 
@@ -1435,13 +1655,17 @@ She’s never been annoying, ..............?
 final-answer:
 She’s never been annoying, **has she?**
 solution:
-**Answer:** She’s never been annoying, has she?
+### المطلوب منك
 
-never تجعل الجملة منفية المعنى، فيكون التذييل مثبتًا.
-She’s never been تعني She has never been؛ been تصريف ثالث في المضارع التام.
-نكرر has مع she؛ إذن has she?
+أضف سؤالًا قصيرًا للتأكيد — لم تكن مزعجة قطّ.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+في \`She’s never been\` استخدمنا \`been\` وهو التصريف الثالث من \`be\`، لذلك \`'s\` تعني \`has\`. تعطي \`never\` الجملة معنى النفي، فنختار السؤال القصير المثبت بـ \`has\` ونستعمل الضمير \`she\`.
+
+### الإجابة
+
+She’s never been annoying, **has she?**
 
 :::
 
@@ -1458,13 +1682,17 @@ She wasn't playing tennis when I saw her, ..............?
 final-answer:
 She wasn't playing tennis when I saw her, **was she?**
 solution:
-**Answer:** She wasn't playing tennis when I saw her, was she?
+### المطلوب منك
 
-نطابق فعل الجملة الرئيسية ونعكس نفيها في السؤال المذيل.
-She wasn’t playing ماضٍ مستمر منفي؛ نستخدم was مثبتة.
-لا نتبع الفعل saw في الجملة التابعة؛ إذن was she?
+أضف سؤالًا قصيرًا للتأكيد — لم تكن تلعب التنس عندما رأيتها.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+ابحث في الجزء الرئيسي \`She wasn't playing tennis\` عن الفعل المساعد. ظهرت \`wasn't\` بصيغة النفي، ولذلك نرجعها إلى \`was\` ثم نضيف \`she\`. عبارة \`when I saw her\` تحدّد وقت اللعب فقط.
+
+### الإجابة
+
+She wasn't playing tennis when I saw her, **was she?**
 
 :::
 
@@ -1481,13 +1709,17 @@ Your aunt worked as a teacher for 30 years, ..............?
 final-answer:
 Your aunt worked as a teacher for 30 years, **didn't she?**
 solution:
-**Answer:** Your aunt worked as a teacher for 30 years, didn't she?
+### المطلوب منك
 
-السؤال المذيل للماضي البسيط المثبت دون مساعد يستخدم didn’t.
-worked فعل ماضٍ، والفاعل Your aunt مؤنث مفرد → she.
-إذن didn’t she?
+أضف سؤالًا قصيرًا للتأكيد — عملت عمّتك أو خالتك معلّمةً مدة ثلاثين سنة.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+الفعل \`worked\` في الماضي البسيط، فنستخدم مساعد الماضي \`did\` في السؤال القصير. ولأن الجملة مثبتة، نستعمل \`didn't\` ثم \`she\` للدلالة على \`your aunt\`.
+
+### الإجابة
+
+Your aunt worked as a teacher for 30 years, **didn't she?**
 
 :::
 
@@ -1504,13 +1736,17 @@ The criteria of evaluation aren't clear, ..............?
 final-answer:
 The criteria of evaluation aren't clear, **are they?**
 solution:
-**Answer:** The criteria of evaluation aren't clear, are they?
+### المطلوب منك
 
-السؤال المذيل للجملة المنفية يكون مثبتًا ويكرر be.
-aren’t clear منفية، لذلك are مثبتة.
-criteria جمع criterion، فيعود عليها they؛ إذن are they?
+أضف سؤالًا قصيرًا للتأكيد — معايير التقييم غير واضحة.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`criteria\` جمع \`criterion\` وتعني «معايير». لهذا جاءت معها \`aren't\`، ونعبّر عن المعايير بالضمير \`they\`. نستخدم \`are\` في السؤال القصير لأن الجملة منفية.
+
+### الإجابة
+
+The criteria of evaluation aren't clear, **are they?**
 
 :::
 
@@ -1527,13 +1763,17 @@ She's finished her studies, ..............?
 final-answer:
 She's finished her studies, **hasn't she?**
 solution:
-**Answer:** She's finished her studies, hasn't she?
+### المطلوب منك
 
-السؤال المذيل يكرر المساعد ويعكس الإثبات إلى النفي.
-She’s finished her studies تعني She has finished؛ الصيغة مضارع تام.
-ننفي has إلى hasn’t؛ إذن hasn’t she?
+أضف سؤالًا قصيرًا للتأكيد — لقد أنهت دراستها.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+في \`She's finished her studies\` تعني \`'s\` كلمة \`has\`، و\`finished\` هو التصريف الثالث من \`finish\`. نستخدم المساعد نفسه في السؤال القصير وننفيه إلى \`hasn't\` لأن الجملة مثبتة.
+
+### الإجابة
+
+She's finished her studies, **hasn't she?**
 
 :::
 
@@ -1550,13 +1790,17 @@ We'd prefer to stay at a hotel, ..............?
 final-answer:
 We'd prefer to stay at a hotel, **wouldn't we?**
 solution:
-**Answer:** We'd prefer to stay at a hotel, wouldn't we?
+### المطلوب منك
 
-نكرر المساعد في السؤال المذيل ونعكس الإثبات إلى النفي.
-We’d prefer تعني We would prefer؛ prefer فعل أساسي بعد would، وليست تصريفًا ثالثًا بعد had.
-would تصبح wouldn’t، والفاعل we؛ إذن wouldn’t we?
+أضف سؤالًا قصيرًا للتأكيد — نفضّل الإقامة في فندق.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+بعد \`We’d\` نجد \`prefer\` من دون تغيير، لذلك \`’d\` هي \`would\`. عبارة \`would prefer\` تعبّر عن تفضيل. نبقي \`we\` ونضع قبله \`wouldn't\` للتأكيد على الجملة المثبتة.
+
+### الإجابة
+
+We'd prefer to stay at a hotel, **wouldn't we?**
 
 :::
 
@@ -1573,14 +1817,17 @@ Nabil's aunt hit him hard, ..............?
 final-answer:
 Nabil's aunt hit him hard, **didn't she?**
 solution:
-**Answer:** Nabil's aunt hit him hard, didn't she?
+### المطلوب منك
 
-السؤال المذيل يتبع الفاعل الرئيسي ويعكس الإثبات إلى النفي.
-hit مع aunt المفرد ماضٍ؛ المضارع المفرد يكون hits.
-نستخدم didn’t، والفاعل aunt → she، لا Nabil ولا him.
-إذن didn’t she?
+أضف سؤالًا قصيرًا للتأكيد — ضربت عمّة نبيل أو خالته نبيلًا بقوّة.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+المضارع مع فاعل مفرد يكون \`hits\`، لذا تدلّ \`hit\` هنا على الماضي. الجملة مثبتة، فنختار \`didn't\`. الشخص الذي قام بالفعل هو \`Nabil's aunt\`، لذلك نستخدم \`she\` في السؤال القصير.
+
+### الإجابة
+
+Nabil's aunt hit him hard, **didn't she?**
 
 :::
 
@@ -1597,13 +1844,17 @@ Their problem won't be solved easily, ..............?
 final-answer:
 Their problem won't be solved easily, **will it?**
 solution:
-**Answer:** Their problem won't be solved easily, will it?
+### المطلوب منك
 
-السؤال المذيل يعكس النفي إلى الإثبات ويكرر المساعد الأول.
-won’t be solved منفية؛ نكرر will مثبتة.
-Their problem مفرد غير عاقل → it؛ إذن will it?
+أضف سؤالًا قصيرًا للتأكيد — لن تُحلّ مشكلتهم بسهولة.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+في \`won't be solved\` المساعد الأول هو \`won't\` بمعنى \`will not\`. نحوّله إلى \`will\` لأن الجملة منفية. المقصود بالسؤال القصير هو \`their problem\`، وهي مشكلة واحدة نعبّر عنها بـ \`it\`.
+
+### الإجابة
+
+Their problem won't be solved easily, **will it?**
 
 :::
 
@@ -1620,13 +1871,17 @@ Heba has had no money, ..............?
 final-answer:
 Heba has had no money, **has she?**
 solution:
-**Answer:** Heba has had no money, has she?
+### المطلوب منك
 
-no تجعل معنى الجملة منفيًا، فيكون السؤال المذيل مثبتًا.
-has had مضارع تام؛ has هي المساعد، و had الفعل الرئيسي.
-Heba → she؛ لذلك has she?
+أضف سؤالًا قصيرًا للتأكيد — لم يكن لدى هبة أي مال.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+في \`has had no money\` أول كلمة \`has\` هي المساعد، و\`had\` هي التصريف الثالث من فعل الملكية \`have\`. عبارة \`no money\` تحمل معنى النفي، فنضع المساعد \`has\` مثبتًا ونستخدم \`she\` بدل هبة.
+
+### الإجابة
+
+Heba has had no money, **has she?**
 
 :::
 
@@ -1643,13 +1898,17 @@ Your aunt works as a teacher, ..............?
 final-answer:
 Your aunt works as a teacher, **doesn't she?**
 solution:
-**Answer:** Your aunt works as a teacher, doesn't she?
+### المطلوب منك
 
-السؤال المذيل للمضارع البسيط المثبت يستخدم do/does منفيًا.
-works مع Your aunt المفرد؛ لذلك does ثم doesn’t.
-aunt → she؛ إذن doesn’t she?
+أضف سؤالًا قصيرًا للتأكيد — تعمل عمّتك أو خالتك معلّمةً.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+لاحظ \`s\` في \`works\`، فهي علامة المضارع البسيط مع فاعل مفرد. لذلك نستخدم \`does\` ونحوّله إلى \`doesn't\` لأن الجملة مثبتة، ثم نعوّض \`your aunt\` بالضمير \`she\`.
+
+### الإجابة
+
+Your aunt works as a teacher, **doesn't she?**
 
 :::
 
@@ -1666,13 +1925,17 @@ Dina and Muna never wear uniform, ..............?
 final-answer:
 Dina and Muna never wear uniform, **do they?**
 solution:
-**Answer:** Dina and Muna never wear uniform, do they?
+### المطلوب منك
 
-never تجعل الجملة منفية المعنى، فيكون السؤال المذيل مثبتًا.
-wear مضارع بسيط، و Dina and Muna جمع → they.
-نستخدم do؛ إذن do they?
+أضف سؤالًا قصيرًا للتأكيد — دينا ومنى لا ترتديان زيًّا موحّدًا أبدًا.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+الاسمان \`Dina and Muna\` يشيران إلى شخصين، فنضع مكانهما \`they\` في السؤال القصير. مع المضارع البسيط \`wear\` نختار \`do\`، ونبقيه مثبتًا لأن \`never\` تجعل الجملة منفية.
+
+### الإجابة
+
+Dina and Muna never wear uniform, **do they?**
 
 :::
 
@@ -1689,13 +1952,17 @@ She's sent us two invitations, ..............?
 final-answer:
 She's sent us two invitations, **hasn't she?**
 solution:
-**Answer:** She's sent us two invitations, hasn't she?
+### المطلوب منك
 
-السؤال المذيل يكرر المساعد ويعكس الإثبات إلى النفي.
-She’s sent تعني She has sent؛ sent تصريف ثالث من send.
-نستخدم hasn’t مع she؛ إذن hasn’t she?
+أضف سؤالًا قصيرًا للتأكيد — لقد أرسلت إلينا دعوتين.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+يأتي \`sent\` هنا بوصفه التصريف الثالث من \`send\`، وتدل \`She's sent\` على \`She has sent\`. الجملة مثبتة، فنكتب \`hasn't\` ثم نعيد \`she\` لأنها هي التي أرسلت الدعوتين.
+
+### الإجابة
+
+She's sent us two invitations, **hasn't she?**
 
 :::
 
@@ -1712,13 +1979,17 @@ Rania never visited Paris, ..............?
 final-answer:
 Rania never visited Paris, **did she?**
 solution:
-**Answer:** Rania never visited Paris, did she?
+### المطلوب منك
 
-never تجعل الجملة منفية المعنى، فيكون التذييل مثبتًا.
-visited ماضٍ بسيط؛ لذلك نستخدم did.
-Rania → she؛ إذن did she?
+أضف سؤالًا قصيرًا للتأكيد — لم تزر رانيا باريس قطّ.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+اختر المساعد من الزمن أولًا. \`visited\` يدل على الماضي البسيط، ومساعده \`did\`. نبقيه مثبتًا لأن \`never\` تنفي الزيارة، ونضع \`she\` للدلالة على رانيا.
+
+### الإجابة
+
+Rania never visited Paris, **did she?**
 
 :::
 
@@ -1735,13 +2006,17 @@ I cut my fingers two days ago, ..............?
 final-answer:
 I cut my fingers two days ago, **didn't I?**
 solution:
-**Answer:** I cut my fingers two days ago, didn't I?
+### المطلوب منك
 
-السؤال المذيل للماضي البسيط المثبت دون مساعد يستخدم didn’t.
-two days ago تؤكد أن cut ماضٍ، رغم أن شكل الفعل لا يتغير.
-الفاعل I يبقى I؛ إذن didn’t I?
+أضف سؤالًا قصيرًا للتأكيد — جرحت أصابعي قبل يومين.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+يمكن كتابة \`cut\` بالشكل نفسه في الماضي والمضارع، ولكن عبارة \`two days ago\` تحدّد الماضي. الجملة مثبتة، لذلك نضيف \`didn't\` ثم نكرّر الضمير \`I\`.
+
+### الإجابة
+
+I cut my fingers two days ago, **didn't I?**
 
 :::
 
@@ -1758,18 +2033,17 @@ Corona virus has a dangerous effect on sick people, ..............?
 final-answer:
 Corona virus has a dangerous effect on sick people, **doesn't it?**
 solution:
-**Answer:** Corona virus has a dangerous effect on sick people, doesn't it?
+### المطلوب منك
 
-السؤال المذيل للمضارع البسيط المثبت دون مساعد يستخدم do/does منفيًا.
-has هنا فعل رئيسي بمعنى «له تأثير»، لا مساعد مضارع تام؛ بعده الاسم a dangerous effect لا تصريف ثالث.
-Corona virus مفرد غير عاقل → it؛ لذلك doesn’t it?
+أضف سؤالًا قصيرًا للتأكيد — لفيروس كورونا أثر خطير على المرضى.
 
+### كيف نحلّ؟
 
-يمكن في بعض الاستعمال البريطاني قول hasn’t it مع has كفعل رئيسي أيضًا. doesn’t it هو جواب do-support المعتمد هنا؛ وجود اسم بعد has يميزها عن المضارع التام، لكنه لا يجعل البديل البريطاني ممنوعًا مطلقًا.
+في \`has a dangerous effect\` تأتي بعد \`has\` عبارة اسمية، وتعني أن للفيروس أثرًا. هنا \`has\` فعل رئيسي في المضارع البسيط، فنستخدم المساعد \`does\`. ننفيه إلى \`doesn't\` لأن الجملة مثبتة، ونشير إلى الفيروس بضمير \`it\`.
 
+### الإجابة
 
-
-**المصدر:** صفحة 35 من الكتاب.
+Corona virus has a dangerous effect on sick people, **doesn't it?**
 
 :::
 
@@ -1786,13 +2060,17 @@ The funny lady shut the door violently, ..............?
 final-answer:
 The funny lady shut the door violently, **didn't she?**
 solution:
-**Answer:** The funny lady shut the door violently, didn't she?
+### المطلوب منك
 
-السؤال المذيل للماضي البسيط المثبت يستخدم didn’t.
-shut مع lady المفرد ماضٍ هنا؛ المضارع المفرد يكون shuts.
-The funny lady → she؛ إذن didn’t she?
+أضف سؤالًا قصيرًا للتأكيد — أغلقت السيدة الطريفة الباب بعنف.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+يبقى شكل \`shut\` نفسه في الماضي والمضارع مع بعض الضمائر، لكن المضارع مع \`the funny lady\` سيكون \`shuts\`. لهذا نعرف أنه ماضٍ هنا. نكتب \`didn't\` لأن الجملة مثبتة و\`she\` للإشارة إلى السيدة.
+
+### الإجابة
+
+The funny lady shut the door violently, **didn't she?**
 
 :::
 
@@ -1809,13 +2087,17 @@ My mother's sickness was very serious, ..............?
 final-answer:
 My mother's sickness was very serious, **wasn't it?**
 solution:
-**Answer:** My mother's sickness was very serious, wasn't it?
+### المطلوب منك
 
-السؤال المذيل يكرر be ويعكس الإثبات إلى النفي.
-الفاعل My mother’s sickness هو المرض، لا الأم؛ لذلك الضمير it.
-was تصبح wasn’t؛ إذن wasn’t it?
+أضف سؤالًا قصيرًا للتأكيد — كان مرض أمي خطيرًا جدًا.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+ما الذي كان خطيرًا؟ الفاعل هو \`my mother's sickness\` ويمثله \`it\`. الفعل \`was\` موجود وهو مثبت، فنضع نفيه \`wasn't\` قبل الضمير في السؤال القصير.
+
+### الإجابة
+
+My mother's sickness was very serious, **wasn't it?**
 
 :::
 
@@ -1832,13 +2114,17 @@ You won’t get the results soon, ..............?
 final-answer:
 You won’t get the results soon, **will you?**
 solution:
-**Answer:** You won’t get the results soon, will you?
+### المطلوب منك
 
-السؤال المذيل يعكس نفي الجملة ويكرر المساعد.
-won’t تعني will not؛ لذلك نستخدم will مثبتة.
-الفاعل you يبقى you؛ إذن will you?
+أضف سؤالًا قصيرًا للتأكيد — لن تحصل على النتائج قريبًا.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تتكوّن \`won’t\` من \`will not\`، فتدل على نفي الفعل في المستقبل. في سؤال التأكيد نستخدم \`will\` في صيغة مثبتة ونضع بعده الضمير \`you\`.
+
+### الإجابة
+
+You won’t get the results soon, **will you?**
 
 :::
 
@@ -1855,13 +2141,17 @@ The man I met downtown was our previous teacher, ..............?
 final-answer:
 The man I met downtown was our previous teacher, **wasn't he?**
 solution:
-**Answer:** The man I met downtown was our previous teacher, wasn't he?
+### المطلوب منك
 
-السؤال المذيل يتبع الجملة الرئيسية، لا الفعل داخل جملة الوصل.
-الفاعل The man → he، والفعل الرئيسي was مثبت؛ ننفيه إلى wasn’t.
-I met تصف الرجل فقط ولا تحدد التذييل؛ إذن wasn’t he?
+أضف سؤالًا قصيرًا للتأكيد — كان الرجل الذي التقيتُه وسط المدينة معلّمنا السابق.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+الجملة الأساسية هي \`The man ... was our previous teacher\`. أما \`I met downtown\` فتحدّد أيّ رجل نعنيه. نعتمد على \`was\` في الجزء الأساسي فنستعمل \`wasn't\` لأن الجملة مثبتة، و\`he\` لأن الحديث عن الرجل.
+
+### الإجابة
+
+The man I met downtown was our previous teacher, **wasn't he?**
 
 :::
 
@@ -1878,13 +2168,17 @@ You’d never say a thing behind my back, ..............?
 final-answer:
 You’d never say a thing behind my back, **would you?**
 solution:
-**Answer:** You’d never say a thing behind my back, would you?
+### المطلوب منك
 
-never تجعل معنى الجملة منفيًا، فيكون التذييل مثبتًا.
-You’d say تعني You would say؛ say فعل أساسي بعد would.
-نكرر would مع you؛ إذن would you?
+أضف سؤالًا قصيرًا للتأكيد — لن تقول شيئًا من وراء ظهري أبدًا.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+الفعل \`say\` بعد \`you’d never\` في صورته الأساسية، لذلك تدل \`’d\` على \`would\`. تعطي \`never\` الجملة معنى النفي، فنكتب \`would\` مثبتة ثم \`you\`. وتعني \`behind my back\` أن الكلام يحدث في غياب المتكلم ومن دون علمه.
+
+### الإجابة
+
+You’d never say a thing behind my back, **would you?**
 
 :::
 
@@ -1901,13 +2195,17 @@ They always look happy together, ..............?
 final-answer:
 They always look happy together, **don't they?**
 solution:
-**Answer:** They always look happy together, don't they?
+### المطلوب منك
 
-السؤال المذيل للمضارع البسيط المثبت يستخدم do/does منفيًا.
-look مع they جمع؛ نستخدم do ثم don’t.
-always لا تنفي الجملة؛ لذلك don’t they?
+أضف سؤالًا قصيرًا للتأكيد — يبدون سعداء دائمًا عندما يكونون معًا.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`look happy\` «يبدون سعداء»، والفعل \`look\` في المضارع البسيط مع \`they\`. نستخدم المساعد \`do\` لهذا الفاعل وننفيه إلى \`don't\` لأن \`always\` تدل على التكرار ولا تنفي الجملة.
+
+### الإجابة
+
+They always look happy together, **don't they?**
 
 :::
 
@@ -1924,13 +2222,17 @@ The monster of Loch Ness has never existed, ..............?
 final-answer:
 The monster of Loch Ness has never existed, **has it?**
 solution:
-**Answer:** The monster of Loch Ness has never existed, has it?
+### المطلوب منك
 
-never تجعل الجملة منفية المعنى، فيكون السؤال المذيل مثبتًا.
-has existed مضارع تام، فنكرر المساعد has.
-The monster مفرد غير عاقل → it؛ إذن has it?
+أضف سؤالًا قصيرًا للتأكيد — لم يكن وحش بحيرة لوخ نِس موجودًا قطّ.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+في \`has never existed\` نأخذ المساعد \`has\` من المضارع التام. كلمة \`never\` تنفي الوجود، فنستعمل \`has\` مثبتة في السؤال القصير. يُشار إلى وحش البحيرة في الجواب النموذجي بالضمير \`it\`.
+
+### الإجابة
+
+The monster of Loch Ness has never existed, **has it?**
 
 :::
 
@@ -1947,15 +2249,17 @@ The butcher cut the meat into small pieces, ..............?
 final-answer:
 The butcher cut the meat into small pieces, **didn't he?**
 solution:
-**Answer:** The butcher cut the meat into small pieces, didn't he?
+### المطلوب منك
 
-السؤال المذيل للماضي البسيط المثبت يستخدم didn’t.
-cut مع butcher المفرد ماضٍ هنا؛ المضارع المفرد يكون cuts.
-The butcher → he في الجواب المعتمد؛ إذن didn’t he?
+أضف سؤالًا قصيرًا للتأكيد — قطّع الجزّار اللحم إلى قطع صغيرة.
 
-butcher اسم مهنة لا يحدد الجنس. didn’t he صحيح إذا كان الجزار رجلًا، و didn’t she صحيح إذا كانت امرأة؛ ويمكن didn’t they عند عدم معرفة الجنس في الاستعمال العام. يظل زمن did ثابتًا في هذه الصيغ.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+مع المفرد \`the butcher\` يكون المضارع \`cuts\`، ولذلك تدل صيغة \`cut\` هنا على الماضي. نختار \`didn't\` لأن الجملة مثبتة، والجواب النموذجي يستخدم \`he\` للإشارة إلى الجزّار.
+
+### الإجابة
+
+The butcher cut the meat into small pieces, **didn't he?**
 
 :::
 
@@ -1972,13 +2276,17 @@ The headmaster has interviewed two candidates for the teaching position, isn't h
 final-answer:
 The headmaster has interviewed two candidates for the teaching position, **hasn't he?**
 solution:
-**Answer:** The headmaster has interviewed two candidates for the teaching position, hasn't he?
+### المطلوب منك
 
-السؤال المذيل يكرر المساعد الموجود في الجملة الرئيسية ويعكس الإثبات إلى النفي.
-has interviewed مضارع تام مثبت؛ المساعد has لا is.
-نصحح isn’t إلى hasn’t، و The headmaster → he؛ إذن hasn’t he?
+توجد غلطة واحدة في الجملة الإنجليزية. صحّحها — أجرى مدير المدرسة مقابلة مع مرشّحَين لوظيفة التدريس، أليس كذلك؟
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+نعرف أن الزمن مضارع تام من \`has interviewed\`، ولذلك نأخذ المساعد \`has\` من الجملة الأصلية. نكتب \`hasn't\` لأن الجملة مثبتة ونستعمل \`he\` للإشارة إلى المدير. التذييل الحالي \`isn't he\` يستعمل مساعدًا مختلفًا.
+
+### الإجابة
+
+The headmaster has interviewed two candidates for the teaching position, **hasn't he?**
 
 :::
 
@@ -1995,12 +2303,17 @@ He'd never met her before, hadn't he?
 final-answer:
 He'd never met her before, **had he?**
 solution:
-السؤال الذيلي يستعمل فعل الجملة المساعد بعكس النفي والإثبات. هنا He'd = He had لأن بعدها met، وهي التصريف الثالث. وكلمة never تجعل الجملة منفية؛ لذلك الذيل مثبت: had he.
+### المطلوب منك
 
-**المصدر:** صفحة 35 من الكتاب.
+توجد غلطة واحدة في الجملة الإنجليزية. صحّحها — لم يكن قد قابلها من قبل، أليس كذلك؟
 
-**Answer:**
-He'd never met her before, had he?
+### كيف نحلّ؟
+
+في \`He'd never met\` كلمة \`met\` هي التصريف الثالث من \`meet\`، ولذلك \`'d\` تعني \`had\`. تجعل \`never\` الجملة منفية، فيحتاج السؤال القصير إلى المساعد المثبت \`had\` متبوعًا بـ \`he\`.
+
+### الإجابة
+
+He'd never met her before, **had he?**
 
 :::
 
@@ -2017,12 +2330,17 @@ They’d replace the offer soon, don’t they?
 final-answer:
 They’d replace the offer soon, **wouldn’t they?**
 solution:
-هنا They’d = They would لأن replace فعل مجرد، وليست had التي يليها التصريف الثالث. الجملة مثبتة؛ نعكس would إلى wouldn’t، ويبقى الضمير they.
+### المطلوب منك
 
-**المصدر:** صفحة 35 من الكتاب.
+توجد غلطة واحدة في الجملة الإنجليزية. صحّحها — سيستبدلون العرض قريبًا، أليس كذلك؟
 
-**Answer:**
-They’d replace the offer soon, wouldn’t they?
+### كيف نحلّ؟
+
+تأتي بعد \`They’d\` كلمة \`replace\` في صورتها الأساسية، ولذلك \`’d\` تعني \`would\`. نستعمل \`would\` نفسه في السؤال القصير وننفيه إلى \`wouldn’t\` لأن الجملة مثبتة. يبقى الفاعل \`they\`.
+
+### الإجابة
+
+They’d replace the offer soon, **wouldn’t they?**
 
 :::
 
@@ -2039,12 +2357,17 @@ You don’t really like that painting, don’t you?
 final-answer:
 You don’t really like that painting, **do you?**
 solution:
-الجملة منفية بـ don’t؛ لذلك يكون الذيل مثبتًا. المساعد في المضارع البسيط هو do والفاعل you؛ فنكتب do you.
+### المطلوب منك
 
-**المصدر:** صفحة 35 من الكتاب.
+صحّح الخطأ في الجملة الإنجليزية — أنت لا تحبّ تلك اللوحة فعلًا، أليس كذلك؟
 
-**Answer:**
-You don’t really like that painting, do you?
+### كيف نحلّ؟
+
+الجملة الرئيسية تحتوي على \`don't\`، لذلك يأتي السؤال القصير بصيغة مثبتة. نكتب \`do\` بدل \`don't\` ونكرر \`you\`. كلمة \`really\` تضيف معنى «فعلًا»، والمساعد هو الذي يحدد صيغة التذييل هنا.
+
+### الإجابة
+
+You don’t really like that painting, **do you?**
 
 :::
 
@@ -2061,12 +2384,17 @@ Sarah never comes to school late, doesn’t she?
 final-answer:
 Sarah never comes to school late, **does she?**
 solution:
-never تنفي المعنى رغم عدم وجود not. الفعل comes مضارع بسيط مع مفرد، فمساعده does؛ نحوله إلى ذيل مثبت، ونستبدل Sarah بـ she.
+### المطلوب منك
 
-**المصدر:** صفحة 35 من الكتاب.
+صحّح الخطأ في الجملة الإنجليزية — سارة لا تأتي إلى المدرسة متأخرة أبدًا، أليس كذلك؟
 
-**Answer:**
-Sarah never comes to school late, does she?
+### كيف نحلّ؟
+
+انتبه إلى \`never\` لأنها تجعل المعنى منفيًا، فالسؤال القصير يكون مثبتًا. في \`comes\` علامة المضارع مع سارة المفردة، لذلك المساعد هو \`does\`. نعوّض اسم سارة بالضمير \`she\`.
+
+### الإجابة
+
+Sarah never comes to school late, **does she?**
 
 :::
 
@@ -2083,12 +2411,17 @@ He’s just arrived, isn’t he?
 final-answer:
 He’s just arrived, **hasn’t he?**
 solution:
-He’s هنا اختصار He has لأن arrived تصريف ثالث في المضارع التام. just تشير إلى حدث اكتمل للتو. نأخذ has وننفيه في الذيل لأن الجملة مثبتة: hasn’t he.
+### المطلوب منك
 
-**المصدر:** صفحة 35 من الكتاب.
+صحّح الخطأ في الجملة الإنجليزية — وصل للتوّ، أليس كذلك؟
 
-**Answer:**
-He’s just arrived, hasn’t he?
+### كيف نحلّ؟
+
+تعبير \`has just arrived\` في المضارع التام ويعني أن الوصول حدث قبل لحظات. الاختصار \`He's\` هنا هو \`He has\`، لذا نستخدم \`hasn't\` في السؤال القصير لأن الجملة مثبتة ونكرر \`he\`.
+
+### الإجابة
+
+He’s just arrived, **hasn’t he?**
 
 :::
 
@@ -2105,12 +2438,17 @@ He's arrived too late, isn’t he?
 final-answer:
 He's arrived too late, **hasn't he?**
 solution:
-arrived هنا تصريف ثالث؛ لذلك He's = He has في المضارع التام. too late تصف التأخر ولا تنفي الجملة. نستخدم الذيل المنفي hasn’t he، وليس isn’t he.
+### المطلوب منك
 
-**المصدر:** صفحة 35 من الكتاب.
+صحّح الخطأ في الجملة الإنجليزية — لقد وصل بعد فوات الأوان، أليس كذلك؟
 
-**Answer:**
-He's arrived too late, hasn't he?
+### كيف نحلّ؟
+
+في \`He's arrived\` كلمة \`arrived\` هي التصريف الثالث و\`'s\` تختصر \`has\`. تصف \`too late\` توقيت الوصول، وتبقى الجملة مثبتة. لهذا نحتاج إلى \`hasn't\` مع \`he\` في سؤال التأكيد.
+
+### الإجابة
+
+He's arrived too late, **hasn't he?**
 
 :::
 
@@ -2128,12 +2466,17 @@ She has nothing to do today, has she?
 final-answer:
 She has nothing to do today, **does she?**
 solution:
-nothing تجعل المعنى منفيًا، فالذيل مثبت. has هنا فعل بمعنى لديها، وليس مساعدًا في زمن تام؛ وفق استعمال do مع الملكية نستخدم does للمفرد ثم she. الأصل has she صحيح في بعض الاستعمال البريطاني. جواب does she يعيد صياغة الذيل وفق قاعدة do التي يستهدفها تدريب الكتاب، وليس تصحيحاً لخطأ لازم في كل استعمال.
+### المطلوب منك
 
-**المصدر:** صفحة 35 من الكتاب.
+أعد كتابة السؤال القصير باستخدام \`do\` أو \`does\` للتعبير عن الملكية — ليس لديها شيء تفعله اليوم، أليس كذلك؟
 
-**Answer:**
-She has nothing to do today, does she?
+### كيف نحلّ؟
+
+تعني \`has\` هنا «لديها»، وهي الفعل الرئيسي، و\`nothing\` تجعل المعنى منفيًا. وفق الصيغة المطلوبة في السؤال نختار المساعد المثبت \`does\` مع المفرد \`she\`. يمكن أن تسمع \`has she?\` في بعض الاستعمال البريطاني، وهذا التدريب يطلب صيغة \`does\` تحديدًا.
+
+### الإجابة
+
+She has nothing to do today, **does she?**
 
 :::`;
 

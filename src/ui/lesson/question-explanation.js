@@ -9,20 +9,25 @@ import { renderQuestionChoice, renderQuestionExample } from "./question-layout.j
 import { highlightEnglishText } from "./english-text.js";
 import { mountSummaryScans } from "./summary-scans.js";
 
-function renderQuestionRecap(step, notation) {
+function renderQuestionRecap(step, notation, english) {
   if (!step) return "";
   const { content, type } = step;
   const { locale } = notation;
   const question = type === "exam-question" ? renderWrittenQuestionCopy(content.body, notation)
     : `<p class="question-explanation-prompt">${renderLessonInline(content.prompt, notation)}</p>${renderQuestionExample(content.example, notation)}<ol class="question-explanation-choices" role="list" aria-label="${getLessonUiCopy(locale).answerChoices}">${content.answers.map((answer, index) =>
       `<li><span>${lessonChoiceMarker(index, locale)}</span><span>${renderQuestionChoice(answer, notation)}</span></li>`).join("")}</ol>`;
+  if (english) return `<details class="question-explanation-recap question-explanation-recap--english"><summary>نص السؤال بالإنجليزية</summary><div class="question-explanation-original" lang="en" dir="ltr">${question}</div></details>`;
   return `<section class="question-explanation-recap" aria-labelledby="question-explanation-recap-title"><h3 id="question-explanation-recap-title">${locale === "ar" ? "السؤال" : "Question"}</h3>${question}</section>`;
 }
 
 /** A purchase opens reading only; it never answers or completes the question. */
 export function mountQuestionExplanation({ host, step = null, explanation, locale = "ar", signal, onOpen }) {
   if (!explanation) return;
-  const ar = locale === "ar";
+  const subject = host.closest("[data-subject]")?.getAttribute("data-subject");
+  const english = host.hasAttribute("data-english-reading") || /(?:^|-)english(?:-reading-plus)?$/.test(subject || "");
+  const explanationLocale = english ? "ar" : locale;
+  const questionLocale = english ? "en" : locale;
+  const ar = explanationLocale === "ar";
   const footer = host.querySelector(".level-layout-actions");
   const primary = footer?.querySelector("[data-template-primary]");
   if (!primary) return;
@@ -31,6 +36,10 @@ export function mountQuestionExplanation({ host, step = null, explanation, local
   button.className = "level-action level-action--explain system-action--gold";
   button.dataset.questionExplain = "";
   button.setAttribute("aria-haspopup","dialog");
+  if (ar) {
+    button.lang = "ar";
+    button.dir = "rtl";
+  }
   const updateLabel = () => {
     const unlocked = explanation.isUnlocked();
     const included = explanation.isIncluded?.();
@@ -85,12 +94,11 @@ export function mountQuestionExplanation({ host, step = null, explanation, local
     dialog = document.createElement("dialog");
     const activeDialog = dialog;
     activeDialog.className = "question-explanation-dialog";
-    const subject = host.closest("[data-subject]")?.getAttribute("data-subject");
     if (subject) activeDialog.dataset.subject = subject;
     activeDialog.dir = ar ? "rtl" : "ltr";
-    activeDialog.lang = locale;
+    activeDialog.lang = explanationLocale;
     activeDialog.setAttribute("aria-labelledby","question-explanation-title");
-    activeDialog.innerHTML = `<header><h2 id="question-explanation-title">${ar ? "الشرح المفصّل" : "Detailed explanation"}</h2><button class="app-close" type="button" data-explanation-close aria-label="${ar ? "إغلاق الشرح" : "Close explanation"}">×</button></header><div class="question-explanation-reading"><div id="question-explanation-scroll" data-explanation-body tabindex="0" role="region" aria-labelledby="question-explanation-title" aria-busy="true"><p role="status">${ar ? "جارٍ فتح الشرح…" : "Opening explanation…"}</p></div>${renderTemplateScrollIndicators({scrollId:"question-explanation-scroll",locale,horizontal:true})}</div>`;
+    activeDialog.innerHTML = `<header><h2 id="question-explanation-title">${ar ? "الشرح المفصّل" : "Detailed explanation"}</h2><button class="app-close" type="button" data-explanation-close aria-label="${ar ? "إغلاق الشرح" : "Close explanation"}">×</button></header><div class="question-explanation-reading"><div id="question-explanation-scroll" data-explanation-body tabindex="0" role="region" aria-labelledby="question-explanation-title" aria-busy="true"><p role="status">${ar ? "جارٍ فتح الشرح…" : "Opening explanation…"}</p></div>${renderTemplateScrollIndicators({scrollId:"question-explanation-scroll",locale:explanationLocale,horizontal:true})}</div>`;
     let closing = false;
     const dismiss = () => {
       if (closing || !activeDialog.open) return;
@@ -119,15 +127,23 @@ export function mountQuestionExplanation({ host, step = null, explanation, local
       if (unlockError) throw unlockError;
       if (requestSignal.aborted || dialog !== activeDialog) return;
       updateLabel();
-      const notation = { locale, westernNotation:usesWesternLessonNotation(activeDialog) };
-      body.innerHTML = `${renderQuestionRecap(step, notation)}${result.note ? `<p class="question-explanation-note">${escapeHtml(result.note)}</p>` : ""}<div class="markdown-rendered" data-explanation-solution>${renderMarkdownDocument(result.markdown,{ ...notation, highlightQuotes:true })}</div>`;
+      const westernNotation = english || usesWesternLessonNotation(activeDialog);
+      const questionNotation = { locale:questionLocale, westernNotation };
+      const solutionNotation = { locale:explanationLocale, westernNotation, highlightQuotes:true };
+      body.innerHTML = `${renderQuestionRecap(step, questionNotation, english)}${result.note ? `<p class="question-explanation-note">${escapeHtml(result.note)}</p>` : ""}<div class="markdown-rendered" data-explanation-solution>${renderMarkdownDocument(result.markdown, solutionNotation)}</div>`;
       const recap = body.querySelector(".question-explanation-recap");
       if (recap) {
-        if (ar) highlightEnglishText(recap);
-        mountSummaryScans(recap,{titleId:"question-explanation-recap",locale,signal:requestSignal,exam:true});
+        if (questionLocale === "ar") highlightEnglishText(recap);
+        mountSummaryScans(recap,{titleId:"question-explanation-recap",locale:explanationLocale,signal:requestSignal,exam:true});
       }
-      spaceWorkedEquations(body.querySelector("[data-explanation-solution]"));
-      mountMarkdownFeatures(body,{locale,signal:requestSignal,scrollSurface:body});
+      const solution = body.querySelector("[data-explanation-solution]");
+      if (english) {
+        solution.querySelectorAll('bdi[dir="ltr"],p[dir="auto"],li > span[dir="auto"]').forEach(element => {
+          if (/[A-Za-z]/.test(element.textContent) && !/\p{Script=Arabic}/u.test(element.textContent)) element.lang = "en";
+        });
+      }
+      spaceWorkedEquations(solution);
+      mountMarkdownFeatures(body,{locale:explanationLocale,signal:requestSignal,scrollSurface:body});
       mountTemplateScrollIndicator(activeDialog.querySelector(".question-explanation-reading"),{surface:body,signal:requestSignal});
       onOpen?.();
     } catch (error) {

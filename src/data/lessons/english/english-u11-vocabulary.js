@@ -13,18 +13,17 @@ He developed an American __________. (way of speaking)
 final-answer:
 He developed an American **accent**.
 solution:
-**الإجابة:** He developed an American accent.
+### المطلوب منك
 
-**الشاهد من الكتاب الرسمي الكامل:**
+أكمل بكلمة من الصندوق تطابق المعنى بين القوسين. اكتسب ____ أمريكية. المعنى المطلوب: طريقة نطق الكلام.
 
-> accent
-> way of speaking
+### كيف نحلّ؟
 
-الكلمة والمعنى واردان في عمودين منفصلين؛ المطابقة بينهما هي حل التمرين.
+تبحث الجملة عن اسم لما يمكن أن يكتسبه الشخص في نطقه. كلمة \`accent\` تعني «لكنة»، أي طريقة نطق تُسمع في الكلام. لذلك يلائم التعبير \`an American accent\` الوصف \`way of speaking\`.
 
-**المصدر:** صفحة 85 من الكتاب.
+### الإجابة
 
-
+He developed an American **accent**.
 
 :::
 
@@ -41,25 +40,17 @@ The Palestinian refugees had a __________ that they would return to their home o
 final-answer:
 The Palestinian refugees had a **conviction** that they would return to their home one day.
 solution:
-**الإجابة:** The Palestinian refugees had a conviction that they would return to their home one day.
+### المطلوب منك
 
-**الشاهد من الكتاب الرسمي الكامل:**
+أكمل بكلمة من الصندوق تطابق المعنى بين القوسين. كان لدى اللاجئين الفلسطينيين ____ بأنهم سيعودون إلى ديارهم يومًا ما. المعنى المطلوب: اعتقاد راسخ.
 
-> her conviction that our situation was only temporary.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 82 من الكتاب.
+تشرح الجملة بعد \`that\` مضمون ما كان اللاجئون يؤمنون به. \`Conviction\` اسم يعني هنا «قناعة راسخة»، ولذلك يناسب التعريف \`strong belief\`. يمكنك تذكّر التركيب كاملًا: \`have a conviction that …\`.
 
+### الإجابة
 
-
-**الشاهد من الكتاب الرسمي الكامل:**
-
-> He has a strong belief that what he is doing is the right thing.
-
-يطلب التمرين استبدال العبارة المسطّرة بكلمة من النص في ص82؛ والكلمة المطلوبة هي conviction.
-
-**المصدر:** صفحة 83 من الكتاب.
-
-
+The Palestinian refugees had a **conviction** that they would return to their home one day.
 
 :::
 
@@ -77,11 +68,17 @@ The Palestinian __________ are an important source of economic and political sup
 final-answer:
 The Palestinian **expatriates** are an important source of economic and political support to their country.
 solution:
-expatriates تعني أشخاصًا يعيشون خارج بلدهم الأصلي. لا تشترط الكلمة وحدها أن تكون الإقامة دائمة؛ فقد تكون مؤقتة أو دائمة بحسب السياق.
+### المطلوب منك
 
-الإجابة: The Palestinian expatriates are an important source of economic and political support to their country.
+أكمل بكلمة من الصندوق تطابق المعنى بين القوسين. يُعدّ ____ الفلسطينيون مصدرًا مهمًا للدعم الاقتصادي والسياسي لبلدهم. المعنى المطلوب: أشخاص يعيشون خارج بلدهم.
 
-**المصدر:** صفحة 85 من الكتاب.
+### كيف نحلّ؟
+
+المطلوب اسم يدل على أشخاص يعيشون خارج بلدهم. في الإنجليزية \`expatriate\` مفرد و\`expatriates\` جمع وتعني «مغتربين». نختار الجمع لأن الجملة تتحدث عن جماعة وتستخدم \`are\`.
+
+### الإجابة
+
+The Palestinian **expatriates** are an important source of economic and political support to their country.
 
 :::
 
@@ -98,25 +95,17 @@ You can’t convince her easily, she’s __________. (unwilling to change her mi
 final-answer:
 You can’t convince her easily; she’s **stubborn**.
 solution:
-**الإجابة:** You can’t convince her easily; she’s stubborn.
+### المطلوب منك
 
-**الشاهد من الكتاب الرسمي الكامل:**
+أكمل بكلمة من الصندوق تطابق المعنى بين القوسين. يصعب إقناعها؛ فهي ____. المعنى المطلوب: لا ترغب في تغيير رأيها.
 
-> At the time, I remember feeling annoyed with her stubborn attitude
+### كيف نحلّ؟
 
-**المصدر:** صفحة 82 من الكتاب.
+عبارة \`You can’t convince her easily\` تخبرك أن تغيير رأيها صعب. بعد \`she’s\` نحتاج صفة تصفها، فتطابق \`stubborn\` معنى «عنيدة». أما \`conviction\` الموجودة في الصندوق فهي اسم يعني «قناعة».
 
+### الإجابة
 
-
-**الشاهد من الكتاب الرسمي الكامل:**
-
-> I don’t know why you’re being so unwilling to change your mind.
-
-يطلب التمرين استبدال العبارة المسطّرة بكلمة من النص في ص82؛ والكلمة المطلوبة هي stubborn.
-
-**المصدر:** صفحة 83 من الكتاب.
-
-
+You can’t convince her easily; she’s **stubborn**.
 
 :::
 
@@ -133,18 +122,17 @@ I guessed from her __________ that she is from America.
 final-answer:
 I guessed from her **accent** that she is from America.
 solution:
-**الإجابة:** I guessed from her accent that she is from America.
+### المطلوب منك
 
-**الشاهد من الكتاب الرسمي الكامل:**
+أكمل بكلمة من الصندوق. خمّنتُ من ____ أنها من أمريكا.
 
-> accent
-> way of speaking
+### كيف نحلّ؟
 
-الكلمة والمعنى واردان في عمودين منفصلين؛ المطابقة بينهما هي حل التمرين.
+ابحث عن اسم لشيء في الكلام يمكن للمتكلم أن يلاحظه، لأن \`I guessed from her …\` تقدّم قرينة اعتمد عليها في تخمينه. كلمة \`accent\` تعني «لكنة»، أي طريقة نطقها للكلمات. تقول الجملة إنه خمّن أصلها من النطق.
 
-**المصدر:** صفحة 85 من الكتاب.
+### الإجابة
 
-
+I guessed from her **accent** that she is from America.
 
 :::
 
@@ -161,18 +149,17 @@ The Palestinian __________ are an important source of economic and political sup
 final-answer:
 The Palestinian **expatriates** are an important source of economic and political support to their country.
 solution:
-**الإجابة:** The Palestinian expatriates are an important source of economic and political support to their country.
+### المطلوب منك
 
-**الشاهد من الكتاب الرسمي الكامل:**
+أكمل بكلمة من الصندوق. يُعدّ ____ الفلسطينيون مصدرًا مهمًا للدعم الاقتصادي والسياسي لبلدهم.
 
-> expatriates
-> people who live permanently in another country
+### كيف نحلّ؟
 
-الكلمة والمعنى واردان في عمودين منفصلين؛ المطابقة بينهما هي حل التمرين.
+ابحث في الصندوق عن اسم جمع يصلح للحديث عن أشخاص، لأن ما بعد الفراغ يبدأ بـ \`are\`. تعني \`expatriates\` «مغتربين»، أي أشخاصًا يعيشون خارج بلدهم. وعبارة \`support to their country\` تصف الدعم الذي يقدمونه لبلدهم.
 
-**المصدر:** صفحة 85 من الكتاب.
+### الإجابة
 
-
+The Palestinian **expatriates** are an important source of economic and political support to their country.
 
 :::
 
@@ -189,18 +176,17 @@ His __________ sounds strange; I can’t decide where he comes from.
 final-answer:
 His **accent** sounds strange; I can’t decide where he comes from.
 solution:
-**الإجابة:** His accent sounds strange; I can’t decide where he comes from.
+### المطلوب منك
 
-**الشاهد من الكتاب الرسمي الكامل:**
+أكمل بكلمة من الصندوق. تبدو ____ غريبة حين أسمعها؛ لا أستطيع تحديد البلد أو المكان الذي جاء منه.
 
-> accent
-> way of speaking
+### كيف نحلّ؟
 
-الكلمة والمعنى واردان في عمودين منفصلين؛ المطابقة بينهما هي حل التمرين.
+لاحظ \`sounds strange\`، أي «يبدو غريبًا عند سماعه». يتحدث المتكلم عمّا يسمعه في طريقة نطق الرجل، لأن الجملة تربط ذلك بأصل الرجل. الاسم المناسب هو \`accent\`، أي «لكنة»، وتصبح العبارة \`his accent\`.
 
-**المصدر:** صفحة 85 من الكتاب.
+### الإجابة
 
-
+His **accent** sounds strange; I can’t decide where he comes from.
 
 :::
 
@@ -217,20 +203,17 @@ I know a lot of Palestinian __________ in America longing to come home.
 final-answer:
 I know a lot of Palestinian **expatriates** in America longing to come home.
 solution:
-**الإجابة:** I know a lot of Palestinian expatriates in America longing to come home.
+### المطلوب منك
 
-**الشاهد من الكتاب الرسمي الكامل:**
+أكمل بكلمة من الصندوق. أعرف عددًا كبيرًا من ____ الفلسطينيين في أمريكا ممن يتوقون إلى العودة إلى الوطن.
 
-> expatriates
-> people who live permanently in another country
+### كيف نحلّ؟
 
-الكلمة والمعنى واردان في عمودين منفصلين؛ المطابقة بينهما هي حل التمرين.
+عبارة \`longing to come home\` تعني «يشتاقون إلى العودة إلى الوطن». وبما أن هؤلاء يعيشون في بلد آخر، فالكلمة المناسبة هي \`expatriates\`، أي «مغتربون». واستخدام \`a lot of\` هنا ينسجم مع اسم جمع يشير إلى الأشخاص.
 
-**المصدر:** صفحة 85 من الكتاب.
+### الإجابة
 
-
-
-expatriates هي الإجابة المقصودة لأنها تصف الإقامة خارج الوطن. وقد تلائم fellow countrymen الجملة أيضاً إذا كان المتكلم فلسطينياً؛ جنسية المتكلم غير مذكورة.
+I know a lot of Palestinian **expatriates** in America longing to come home.
 
 :::`;
 

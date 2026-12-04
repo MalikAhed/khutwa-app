@@ -9,13 +9,17 @@ question: Circle the correct option. Ladies and gentlemen, the play …………
 - [ ] option-1 | may begin
 - [x] option-2 | will begin
 explanation:
-**Answer:** Ladies and gentlemen, the play will begin in five minutes.
+### المطلوب منك
 
-\`will + الفعل الأساسي\` تستخدم لإعلان حدث مستقبلي مؤكد في هذا السياق.
-مخاطبة الجمهور وتحديد in five minutes يدلان على إعلان موعد بدء المسرحية.
-نختار will begin؛ may begin تعني احتمالًا غير مؤكد.
+ضع دائرة حول الخيار الصحيح. سيداتي وسادتي، المسرحية … بعد خمس دقائق.
 
-**المصدر:** صفحة 43 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`in five minutes\` تعني «بعد خمس دقائق من الآن». عندما يعلن شخص للجمهور موعد بدء العرض، يستخدم \`will\` ثم الفعل في صورته الأساسية مثل \`begin\`. أما \`may begin\` فتعني أن البدء في ذلك الموعد مجرد احتمال.
+
+### الإجابة
+
+\`Ladies and gentlemen, the play will begin in five minutes.\` ستبدأ المسرحية بعد خمس دقائق.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -29,13 +33,17 @@ question: Circle the correct option. Ahmed is better than most of the others, so
 - [x] option-1 | may well
 - [ ] option-2 | may not
 explanation:
-**Answer:** Ahmed is better than most of the others, so he may well win the prize.
+### المطلوب منك
 
-\`may well + الفعل الأساسي\` تعني «من المحتمل جدًا أن».
-تفوق أحمد على معظم الآخرين سبب يرجح الفوز، دون ضمانه.
-نكتب may well win؛ أما may not فتعني احتمال عدم الفوز.
+ضع دائرة حول الخيار الصحيح. أحمد أفضل من معظم الآخرين، ولذلك هو … يفوز بالجائزة.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`so\` تربط السبب بالنتيجة، ومعناها هنا «لذلك». تفوّق أحمد يجعل فوزه مرجّحًا، فنستخدم \`may well\` بمعنى «من المحتمل جدًا أن»، ثم الفعل \`win\`. أما \`may not win\` فتعني «قد لا يفوز».
+
+### الإجابة
+
+\`Ahmed is better than most of the others, so he may well win the prize.\` من المحتمل جدًا أن يفوز أحمد بالجائزة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -51,13 +59,17 @@ question: Circle the correct option. You obviously ………… the job if you d
 - [ ] option-1 | could get
 - [x] option-2 | won’t get
 explanation:
-**Answer:** You obviously won’t get the job if you don’t apply for it.
+### المطلوب منك
 
-\`won’t + الفعل الأساسي\` تعبر عن توقع سلبي مؤكد لدى المتكلم.
-عدم التقدم للوظيفة يمنع الحصول عليها في السياق، و obviously تؤكد الاستنتاج.
-نكتب won’t get.
+ضع دائرة حول الخيار الصحيح. من الواضح أنك … الوظيفة إذا لم تتقدّم إليها.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`apply for a job\` تعني «يتقدّم إلى وظيفة»، و\`get a job\` تعني «يحصل على وظيفة». ابدأ من الشرط \`if you don’t apply\`، أي إذا لم تتقدّم. النتيجة المتوقعة من هذا الشرط هي أنك لن تحصل عليها، فنضع \`won’t\`، اختصار \`will not\`، قبل \`get\`.
+
+### الإجابة
+
+\`You obviously won’t get the job if you don’t apply for it.\` لن تحصل على الوظيفة إذا لم تتقدّم إليها.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -73,13 +85,17 @@ question: Circle the correct option. Tom ………… with us when he visits Pal
 - [x] option-1 | might stay
 - [ ] option-2 | will stay
 explanation:
-**Answer:** Tom might stay with us when he visits Palestine. He didn’t promise.
+### المطلوب منك
 
-\`might + الفعل الأساسي\` تعبر عن احتمال غير مؤكد.
-He didn’t promise تعني أنه لم يعد بالإقامة؛ فلا نجزم باستخدام will.
-نختار might stay.
+ضع دائرة حول الخيار الصحيح. توم … معنا عندما يزور فلسطين. لم يعِدنا بذلك.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+الجملة \`He didn’t promise\` تعني «لم يعِد بذلك». إذن إقامته معنا احتمال في المستقبل، ونعبّر عنه باستخدام \`might\` ثم الفعل \`stay\` في صورته الأساسية. أما \`will stay\` فتقدّم الإقامة على أنها أمر متوقَّع بثقة.
+
+### الإجابة
+
+\`Tom might stay with us when he visits Palestine. He didn’t promise.\` قد يقيم توم معنا عندما يزور فلسطين.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -93,13 +109,17 @@ question: Circle the correct option. My parents have firmly refused permission, 
 - [x] option-1 | won’t
 - [ ] option-2 | could
 explanation:
-السياق يثبت الرفض ويؤكد أن القرار لن يتغير. نحتاج إذن نفيًا جازمًا عن المستقبل.
+### المطلوب منك
 
-won’t هي اختصار will not، أما could فتدل هنا على إمكان السماح، ولا تعبّر عن الرفض المؤكد.
+ضع دائرة حول الخيار الصحيح. رفض والداي السماح لي رفضًا قاطعًا، وأنا متأكد أن قرارهما لن يتغيّر. أنا متأكد أنهما … يسمحان لي بالذهاب إلى الحفلة.
 
-**الجملة:** I’m sure they won’t let me go to the party.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 42 من الكتاب.
+عبارة \`I’m sure\` تعني «أنا متأكد». بما أن الوالدين رفضا والقرار ثابت في كلام المتحدث، نحتاج إلى نفي في المستقبل. نضع \`won’t\`، أي \`will not\`، قبل \`let\` التي تعني هنا «يسمح».
+
+### الإجابة
+
+\`I’m sure they won’t let me go to the party.\` أنا متأكد أنهما لن يسمحا لي بالذهاب إلى الحفلة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -115,13 +135,17 @@ question: Circle the correct option. The company ………… accept her applica
 - [x] option-1 | probably won’t
 - [ ] option-2 | won’t probably
 explanation:
-**Answer:** The company probably won’t accept her application.
+### المطلوب منك
 
-في التوقع المنفي، يوضع probably عادة قبل won’t: probably won’t + V1.
-لذلك نكتب probably won’t accept.
-won’t probably ليست الصياغة المعتادة المستهدفة في هذا التمرين.
+ضع دائرة حول الخيار الصحيح. الشركة … تقبل طلبها.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`probably\` «على الأرجح»، وتعني \`won’t accept\` «لن تقبل». في الترتيب المعتاد ضَع \`probably\` قبل \`won’t\`، ثم يأتي الفعل \`accept\` في صورته الأساسية. قارن بين \`will probably accept\` للترجيح بالإيجاب و\`probably won’t accept\` للترجيح بالنفي.
+
+### الإجابة
+
+\`The company probably won’t accept her application.\` على الأرجح لن تقبل الشركة طلبها.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -137,13 +161,17 @@ question: Circle the correct option. The questions are very unclear, so he …�
 - [ ] option-1 | might well
 - [x] option-2 | might not
 explanation:
-**Answer:** The questions are very unclear, so he might not answer them.
+### المطلوب منك
 
-\`might not + الفعل الأساسي\` تعني «قد لا».
-غموض الأسئلة سبب لاحتمال عجزه عن الإجابة.
-نكتب might not answer؛ might well ترجح الإجابة إيجابًا فلا تناسب السبب.
+ضع دائرة حول الخيار الصحيح. الأسئلة غير واضحة إطلاقًا، ولذلك هو … يجيب عنها.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+ابدأ من \`very unclear\`، أي «غير واضحة إطلاقًا»، ثم اسأل نفسك ما النتيجة التي يرجّحها هذا السبب. إذا كانت الأسئلة مبهمة فمن الممكن ألّا يجيب عنها، ونكتب هذا الاحتمال بصيغة \`might not + الفعل الأساسي\`. الضمير \`them\` يعود على الأسئلة.
+
+### الإجابة
+
+\`The questions are very unclear, so he might not answer them.\` قد لا يجيب عن الأسئلة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -157,13 +185,17 @@ question: Circle the correct option. Their team is better than most of the other
 - [ ] option-1 | may not
 - [x] option-2 | may well
 explanation:
-**Answer:** Their team is better than most of the others, so it may well win the cup.
+### المطلوب منك
 
-\`may well + الفعل الأساسي\` تعني احتمالًا قويًا.
-الفريق أفضل من معظم الفرق، وهذا يرجح الفوز بالكأس.
-نكتب may well win دون الجزم بالنتيجة.
+ضع دائرة حول الخيار الصحيح. فريقهم أفضل من معظم الفرق الأخرى، ولذلك هو … يفوز بالكأس.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+الضمير \`it\` يشير إلى الفريق. عبارة \`better than most\` تعني «أفضل من معظمها»، وهي سبب يجعل الفوز محتملًا بدرجة كبيرة. استخدم \`may well win\` لهذا المعنى، واترك \`win\` في صورته الأساسية بعد \`may well\`.
+
+### الإجابة
+
+\`Their team is better than most of the others, so it may well win the cup.\` من المحتمل جدًا أن يفوز فريقهم بالكأس.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -177,15 +209,17 @@ question: “I’ve just missed the 8:00 lecture. It’s okay; ………… wait
 - [x] option-1 | I’ll
 - [ ] option-2 | I’m going to
 explanation:
-القرار اتُّخذ عند الكلام بعد اكتشاف فوات المحاضرة.
+### المطلوب منك
 
-في تقسيم الدرس نستخدم will أو اختصارها ’ll للقرار المتخذ الآن. ونستخدم be going to للتعبير عن نية سبق اتخاذها.
+«لقد فاتتني لتوّي محاضرة الساعة الثامنة. لا بأس، … أنتظر المحاضرة التالية». اختر الصيغة التي تعبّر، وفق قاعدة الدرس، عن قرار تتخذه في لحظة الكلام.
 
-**الإجابة:** It’s okay; I’ll wait for the next one.
+### كيف نحلّ؟
 
-الطلب هنا يختبر هذا الفرق التعليمي المحدد، ولا يحكم بأن I’m going to غير صحيحة في كل سياق.
+كلمة \`just\` في \`I’ve just missed\` تدل على أن المتحدث فوّت المحاضرة قبل لحظات. بعد أن أدرك ذلك، قرّر الآن أن ينتظر؛ في هذا الدرس نستخدم \`I’ll\`، اختصار \`I will\`، للقرار الذي يُتّخذ وقت الكلام. تُستخدم \`I’m going to\` عادة للتعبير عن نية أصبحت قائمة قبل الكلام.
 
-**المصدر:** صفحة 43 من الكتاب.
+### الإجابة
+
+\`It’s okay; I’ll wait for the next one.\` لا بأس، سأنتظر المحاضرة التالية.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -203,13 +237,17 @@ question: Circle the correct option. He’s very exhausted, so he ………… g
 - [x] option-1 | probably won’t
 - [ ] option-2 | might
 explanation:
-**Answer:** He’s very exhausted, so he probably won’t go out tonight.
+### المطلوب منك
 
-\`probably won’t + الفعل الأساسي\` تعبر عن ترجيح عدم حدوث الفعل.
-الإرهاق الشديد سبب لترجيح عدم خروجه.
-نكتب probably won’t go out؛ might go out تعطي احتمال الخروج رغم أن السبب يرجح العكس.
+ضع دائرة حول الخيار الصحيح. هو مرهق جدًا، ولذلك هو … يخرج الليلة.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`exhausted\` تعني «مرهق جدًا»، وهذا سبب لترجيح البقاء في البيت. للتعبير عن توقّع أن شيئًا لن يحدث على الأرجح، نضع \`probably\` قبل \`won’t\` ثم الفعل. هنا الفعل هو \`go out\`، أي «يخرج».
+
+### الإجابة
+
+\`He’s very exhausted, so he probably won’t go out tonight.\` على الأرجح لن يخرج الليلة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -223,13 +261,17 @@ question: Circle the correct option. The table looks heavy. I ………… you c
 - [x] option-1 | will help
 - [ ] option-2 | may help
 explanation:
-**Answer:** The table looks heavy. I will help you carry it if you don’t mind.
+### المطلوب منك
 
-\`will + الفعل الأساسي\` تستخدم لعرض المساعدة وقت الكلام.
-رؤية الطاولة الثقيلة دفعت المتكلم إلى عرض المساعدة.
-نكتب I will help you carry it.
+ضع دائرة حول الخيار الصحيح. تبدو الطاولة ثقيلة. … أساعدك على حملها إذا لم تمانع.
 
-**المصدر:** صفحة 43 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`if you don’t mind\` تعني «إذا لم تمانع»، وهنا يتحدث شخص يعرض المساعدة بعدما لاحظ ثقل الطاولة. نستخدم \`I will + الفعل الأساسي\` في هذا العرض. المثال \`I will help you\` معناه «سأساعدك»، أما \`I may help you\` ففيه احتمال فقط.
+
+### الإجابة
+
+\`The table looks heavy. I will help you carry it if you don’t mind.\` سأساعدك على حمل الطاولة إذا لم تمانع.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -243,13 +285,17 @@ question: Circle the correct option. The wall doesn’t look safe. It ………�
 - [x] option-1 | is going to fall
 - [ ] option-2 | is falling
 explanation:
-**Answer:** The wall doesn’t look safe. It is going to fall over one day.
+### المطلوب منك
 
-\`be going to + الفعل الأساسي\` تستخدم لتوقع يقوم على دليل حاضر.
-الجدار لا يبدو آمنًا الآن؛ هذا دليل على احتمال سقوطه مستقبلًا.
-مع it نستخدم is: is going to fall.
+ضع دائرة حول الخيار الصحيح. لا يبدو الجدار آمنًا. إنه … يومًا ما.
 
-**المصدر:** صفحة 44 من الكتاب.
+### كيف نحلّ؟
+
+المتكلم يلاحظ الآن أن الجدار يبدو غير آمن ويتوقّع سقوطه في المستقبل. نستخدم \`be going to + الفعل الأساسي\` لتوقّعٍ مبنيّ على شيء نلاحظه الآن. مع \`it\` نستخدم \`is\`، ونكتب \`is going to fall over\`، أي «سيسقط».
+
+### الإجابة
+
+\`The wall doesn’t look safe. It is going to fall over one day.\` سيسقط الجدار يومًا ما.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -265,15 +311,17 @@ question: Circle the correct option. I promise I ………… anybody what happe
 - [x] option-1 | won’t tell
 - [ ] option-2 | won’t told
 explanation:
-الحديث وعد بعدم الإخبار في لقاء سيقع غدًا.
+### المطلوب منك
 
-نستخدم will not، واختصارها won’t، للنفي في هذا الوعد. وبعد الفعل الناقص will نضع المصدر المجرد tell.
+ضع دائرة حول الخيار الصحيح. أعدك أنني … أيَّ أحدٍ بما حدث عندما ألتقي بهم غدًا.
 
-**الجملة:** I promise I won’t tell anybody what happened when I meet them tomorrow.
+### كيف نحلّ؟
 
-won’t told غير صحيح؛ لأن told تصريف ماضٍ، وليس المصدر المطلوب بعد won’t.
+تدل \`I promise\` على أن المتحدث يقطع وعدًا، وتدل \`tomorrow\` على أن اللقاء في المستقبل. لصياغة وعد بعدم الإخبار استخدم \`won’t\`، اختصار \`will not\`. يأتي الفعل بعدها بصورته الأساسية \`tell\`؛ أما \`told\` فهي صيغة الماضي.
 
-**المصدر:** صفحة 43 من الكتاب.
+### الإجابة
+
+\`I promise I won’t tell anybody what happened when I meet them tomorrow.\` أعدك بأنني لن أخبر أحدًا بما حدث.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -287,15 +335,17 @@ question: Choose the form used in the lesson to express a future intention. Ruba
 - [ ] option-1 | rents
 - [x] option-2 | is going to rent
 explanation:
-الانتقال لم يحدث بعد، و next month تحدد المستقبل. المعنى نية لاستئجار شقة.
+### المطلوب منك
 
-نعبّر عن النية بـ \`be going to + المصدر\`؛ ومع she نستخدم is، ثم rent.
+اختر الصيغة التي تعبّر عن نية في المستقبل. لم تنتقل رُبا بعد. تقول إنها … شقة جديدة الشهر المقبل، فهذه نيّتها.
 
-**الجملة:** She says she is going to rent a new flat next month.
+### كيف نحلّ؟
 
-rents في هذا السياق ليس الصيغة المطلوبة للنية المستقبلية؛ فهو مضارع بسيط، ولا يصف سكنًا قائمًا لأن السؤال نفاه.
+عبارة \`next month\` تعني «الشهر المقبل»، والسؤال يقول إن رُبا تنوي الاستئجار في ذلك الوقت. للتعبير عن هذه النية استخدم \`be going to + الفعل الأساسي\`. مع \`she\` تصبح \`be\` هي \`is\`، ويظل فعل الاستئجار \`rent\` كما هو.
 
-**المصدر:** صفحة 44 من الكتاب.
+### الإجابة
+
+\`She says she is going to rent a new flat next month.\` تقول إنها تنوي استئجار شقة جديدة الشهر المقبل.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -309,13 +359,17 @@ question: Circle the correct option. Ali is quite sick, so he ………… go to
 - [ ] option-1 | will probably
 - [x] option-2 | probably won’t
 explanation:
-**Answer:** Ali is quite sick, so he probably won’t go to school tomorrow.
+### المطلوب منك
 
-\`probably won’t + الفعل الأساسي\` تعني ترجيح عدم حدوث الفعل.
-مرض علي يرجح غيابه عن المدرسة غدًا.
-نكتب probably won’t go؛ will probably go ترجح الحضور وتعاكس السبب.
+ضع دائرة حول الخيار الصحيح. علي مريض إلى حدٍّ كبير، ولذلك هو … يذهب إلى المدرسة غدًا.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+بعد \`so\` نبحث عن النتيجة التي يفسّرها المرض في بداية الجملة. المتوقع هنا هو غياب علي. تعني \`probably won’t go\` «على الأرجح لن يذهب»، بينما تعني \`will probably go\` «على الأرجح سيذهب»؛ ترتيب الكلمات ووجود \`won’t\` يغيّران المعنى.
+
+### الإجابة
+
+\`Ali is quite sick, so he probably won’t go to school tomorrow.\` على الأرجح لن يذهب علي إلى المدرسة غدًا.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -329,15 +383,17 @@ question: She has already decided. She ………… buy a flat near there.
 - [x] option-1 | is going to
 - [ ] option-2 | will
 explanation:
-النية مقررة قبل الكلام، كما يوضح already decided.
+### المطلوب منك
 
-الصيغة التي يخصصها الدرس لهذه النية هي \`be going to + المصدر\`. ومع she تصبح is going to buy.
+«لقد قرّرت بالفعل. هي … تشتري شقة بالقرب من ذلك المكان». اختر، وفق قاعدة الدرس، الصيغة التي تعبّر عن نيّة قرّرتها مسبقًا.
 
-**الإجابة:** She is going to buy a flat near there.
+### كيف نحلّ؟
 
-will يمكن استعمالها في حديث صحيح عن المستقبل، لكن السؤال يطلب تحديدًا صيغة النية السابقة في هذا التقسيم.
+عبارة \`has already decided\` تخبرك بأن القرار موجود قبل لحظة الكلام. في الدرس نعبّر عن النية المقرّرة باستخدام \`be going to + الفعل الأساسي\`. الفاعل \`she\` يأخذ \`is\`، ونضع \`buy\` كما هو بعد \`going to\`.
 
-**المصدر:** صفحة 44 من الكتاب.
+### الإجابة
+
+\`She is going to buy a flat near there.\` تنوي شراء شقة قرب ذلك المكان.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -353,15 +409,17 @@ question: “You look very tired! I ………… wash these dishes for you.”
 - [ ] option-1 | am going to
 - [x] option-2 | will
 explanation:
-المتكلم يرى التعب ويعرض المساعدة الآن.
+### المطلوب منك
 
-يستعمل الدرس will أو ’ll لتقديم عرض من هذا النوع؛ لذلك نختار will، ثم المصدر wash.
+«تبدو متعبًا جدًا! … أغسل هذه الأطباق عنك». اختر، وفق قاعدة الدرس، الصيغة التي تقدّم عرضًا في لحظة الكلام.
 
-**الإجابة:** I will wash these dishes for you.
+### كيف نحلّ؟
 
-be going to قد تعبّر عن نية صحيحة في سياق آخر؛ المطلوب هنا صيغة العرض في تقسيم الدرس.
+ينتبه المتحدث لتعب الشخص أمامه ويعرض عليه غسل الأطباق في تلك اللحظة. لعرض المساعدة وقت الكلام نستخدم \`will\` ثم الفعل بصورته الأساسية، هنا \`wash\`. على النمط نفسه، يمكن أن تقول \`I’ll carry your bag\` لعرض حمل حقيبة شخص.
 
-**المصدر:** صفحة 43 من الكتاب.
+### الإجابة
+
+\`I will wash these dishes for you.\` سأغسل هذه الأطباق عنك.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -377,13 +435,17 @@ question: Circle the correct option. He’s quite unpopular, so he ………… 
 - [x] option-1 | will probably
 - [ ] option-2 | probably won’t
 explanation:
-**Answer:** He’s quite unpopular, so he will probably lose the election.
+### المطلوب منك
 
-\`will probably + الفعل الأساسي\` تعبر عن توقع مرجح.
-قلة شعبيته ترجح خسارته الانتخاب، لذلك will probably lose.
-probably won’t lose ترجح عدم الخسارة فتعاكس المعنى.
+ضع دائرة حول الخيار الصحيح. شعبيته ضعيفة، ولذلك هو … يخسر الانتخابات.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`unpopular\` أن شخصًا لا يحظى بتأييد كثيرين، وهذا يجعل خسارته للانتخابات مرجّحة. الفعل الموجود بعد الفراغ هو \`lose\`، أي «يخسر»، فنستخدم \`will probably lose\` لتوقّع الخسارة. انتبه إلى أن \`probably won’t lose\` ترجّح عدم الخسارة.
+
+### الإجابة
+
+\`He’s quite unpopular, so he will probably lose the election.\` على الأرجح سيخسر الانتخابات.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -399,13 +461,17 @@ question: Circle the correct option. The wind is blowing very hard and one of th
 - [x] option-1 | is going to fall
 - [ ] option-2 | is falling
 explanation:
-**Answer:** The wind is blowing very hard and one of the big trees in the garden is making creaking noises. The tree is going to fall down.
+### المطلوب منك
 
-\`be going to + الفعل الأساسي\` تستعمل لتوقع يستند إلى دليل مشاهد الآن.
-الرياح الشديدة وصوت صرير الشجرة دليلان على خطر سقوطها.
-مع The tree المفرد نكتب is going to fall.
+ضع دائرة حول الخيار الصحيح. تهبّ الرياح بقوة شديدة، وتصدر إحدى الأشجار الكبيرة في الحديقة أصوات صرير. الشجرة … .
 
-**المصدر:** صفحة 44 من الكتاب.
+### كيف نحلّ؟
+
+الرياح القوية والصرير علامتان يلاحظهما المتحدث الآن ويستخدمهما لتوقّع ما سيحدث للشجرة. لهذا التوقّع نستخدم \`be going to + الفعل الأساسي\`، ومع شجرة واحدة تكون الصيغة \`is going to fall down\`. أما \`is falling down\` فتصف الشجرة أثناء سقوطها بالفعل.
+
+### الإجابة
+
+\`The tree is going to fall down.\` ستسقط الشجرة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -419,15 +485,17 @@ question: It’s very cold. I ………… a fire after I collect the wood.
 - [x] option-1 | am going to light
 - [ ] option-2 | am lighting
 explanation:
-المطلوب التعبير عن نية بصيغة محددة: \`be + going to + المصدر\`.
+### المطلوب منك
 
-مع I نستعمل am؛ والمصدر من الفعل هو light.
+«الجو بارد جدًا. … نارًا بعد أن أجمع الحطب». اختر الصيغة التي تتبع تركيب \`be + going to + الفعل الأساسي\` وتعبّر عن نيّة المتحدث.
 
-**الإجابة:** I am going to light a fire after I collect the wood.
+### كيف نحلّ؟
 
-am lighting مضارع مستمر؛ له استعمالات أخرى، لكنه لا يطابق التركيب الذي طلبه السؤال.
+جمع الحطب يأتي أولًا، والمتحدث ينوي إشعال النار بعد ذلك. ركّب الصيغة خطوة خطوة: مع \`I\` نختار \`am\`، ثم نضيف \`going to\`، ثم \`light\` بصورته الأساسية. عبارة \`light a fire\` تعني «يشعل نارًا».
 
-**المصدر:** صفحة 44 من الكتاب.
+### الإجابة
+
+\`It’s very cold. I am going to light a fire after I collect the wood.\` أنوي إشعال نار بعد أن أجمع الحطب.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -443,13 +511,17 @@ question: Circle the correct option. Mum, Can I go out now? I promise I ……�
 - [x] option-1 | will do
 - [ ] option-2 | going to do
 explanation:
-**Answer:** Mum, Can I go out now? I promise I will do my homework tonight.
+### المطلوب منك
 
-\`will + الفعل الأساسي\` تستعمل للوعد.
-I promise هي الدليل؛ نكتب I will do my homework.
-going to do وحدها ناقصة بعد I، لأنها تحتاج am.
+ضع دائرة حول الخيار الصحيح. أمي، هل أستطيع الخروج الآن؟ أعدك بأنني … واجبي المدرسي الليلة.
 
-**المصدر:** صفحة 43 من الكتاب.
+### كيف نحلّ؟
+
+عند قراءة \`I promise\`، أي «أعدك»، استعدَّ لصيغة الوعد \`will + الفعل الأساسي\`. نقول \`do my homework\` بمعنى «أحلّ واجبي». صيغة \`going to do\` وحدها بعد \`I\` ينقصها \`am\`، والتمرين هنا يختبر الوعد.
+
+### الإجابة
+
+\`I promise I will do my homework tonight.\` أعدك بأنني سأحلّ واجبي الليلة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -465,13 +537,17 @@ question: Circle the correct option. Ali ………… go out tonight. He isn’t
 - [x] option-1 | may not
 - [ ] option-2 | will
 explanation:
-**Answer:** Ali may not go out tonight. He isn’t feeling well.
+### المطلوب منك
 
-\`may not + الفعل الأساسي\` تعني «قد لا».
-شعور علي بالتوعك سبب لاحتمال عدم خروجه.
-نكتب may not go؛ will go تعطي توقعًا إيجابيًا لا يناسب هذا السبب.
+ضع دائرة حول الخيار الصحيح. علي … يخرج الليلة. إنه لا يشعر بأنه على ما يرام.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+الجملة الثانية \`He isn’t feeling well\` تعطينا سببًا لاحتمال بقائه في البيت، من دون أن يقول إن القرار حُسم. نقول \`may not\` بمعنى «قد لا»، ونُلحقها بالفعل \`go\` مباشرة. \`May not go out\` هنا تعبّر عن احتمال عدم الخروج.
+
+### الإجابة
+
+\`Ali may not go out tonight. He isn’t feeling well.\` قد لا يخرج علي الليلة لأنه ليس على ما يرام.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -485,13 +561,17 @@ question: Circle the correct option. A: When is Laila going to phone you? B: I d
 - [x] option-1 | might
 - [ ] option-2 | must
 explanation:
-**Answer:** A: When is Laila going to phone you? B: I don’t know. She might phone this afternoon.
+### المطلوب منك
 
-\`might + الفعل الأساسي\` تدل على احتمال غير مؤكد.
-I don’t know تنفي المعرفة بموعد اتصال ليلى.
-نكتب might phone؛ must تعطي استنتاجًا قويًا لا يسنده الكلام.
+ضع دائرة حول الخيار الصحيح. أ: متى ستتصل بك ليلى؟ ب: لا أعرف. هي … تتصل بعد ظهر اليوم.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`I don’t know\` تبيّن أن الشخص لا يعرف موعد الاتصال. نستخدم \`might\` عندما نذكر احتمالًا مثل اتصال ليلى بعد الظهر، ثم نضع \`phone\` في صورته الأساسية. هنا \`phone\` فعل معناه «يتصل».
+
+### الإجابة
+
+\`She might phone this afternoon.\` قد تتصل ليلى بعد ظهر اليوم.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -505,13 +585,17 @@ question: Circle the correct option. They can try, but I’m sure they ………
 - [ ] option-1 | aren’t succeeding
 - [x] option-2 | won’t succeed
 explanation:
-**Answer:** They can try, but I’m sure they won’t succeed.
+### المطلوب منك
 
-\`won’t + الفعل الأساسي\` تعبر عن توقع سلبي مؤكد لدى المتكلم.
-I’m sure مع but بعد can try يعني أنه واثق من عدم نجاحهم.
-نختار won’t succeed.
+ضع دائرة حول الخيار الصحيح. بإمكانهم المحاولة، لكنني متأكد أنهم … .
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`but\` تنقلنا من إمكان المحاولة إلى توقّع نتيجة مختلفة، وعبارة \`I’m sure\` تعني «أنا متأكد». المتحدث يتوقّع أنهم لن ينجحوا حين يحاولون، فيستخدم \`won’t\` ثم الفعل الأساسي \`succeed\`. صيغة \`aren’t succeeding\` تصف ما يجري في الوقت الحالي.
+
+### الإجابة
+
+\`They can try, but I’m sure they won’t succeed.\` بإمكانهم المحاولة، لكنني متأكد أنهم لن ينجحوا.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -525,13 +609,17 @@ question: Circle the correct option. I can’t be sure, but this idea ………�
 - [x] option-1 | will probably
 - [ ] option-2 | will
 explanation:
-**Answer:** I can’t be sure, but this idea will probably solve the matter.
+### المطلوب منك
 
-\`will probably + الفعل الأساسي\` تعني توقعًا مرجحًا دون يقين.
-I can’t be sure تنفي اليقين؛ لذلك probably تلائمها.
-نكتب will probably solve.
+ضع دائرة حول الخيار الصحيح. لا أستطيع أن أكون متأكدًا، لكن هذه الفكرة … تحل المشكلة.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`I can’t be sure\` تعني أن المتحدث غير متأكد من النتيجة. لإظهار أنه يرجّح حدوثها نقول \`will probably + الفعل الأساسي\`. هنا يأتي الفعل \`solve\` بعد \`probably\`، و\`solve the matter\` تعني «يحلّ المشكلة».
+
+### الإجابة
+
+\`I can’t be sure, but this idea will probably solve the matter.\` أرجّح أن تحل هذه الفكرة المشكلة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -546,14 +634,17 @@ question: Choose the phrase that expresses a strong likelihood, rather than a me
 - [ ] option-1 | may
 - [x] option-2 | may well
 explanation:
-**Answer:** Reem is very good at playing tennis. She may well win the match.
+### المطلوب منك
 
-\`may well + الفعل الأساسي\` تدل على احتمال قوي.
-إجادة ريم للتنس ترجح فوزها؛ لذلك may well win تعبّر عن ترجيح الفوز.
+اختر العبارة التي تدل على احتمال قوي للفوز. ريم ماهرة جدًا في لعب التنس. هي … تفوز بالمباراة.
 
-may win صحيحة لغويًا أيضًا، فهي تثبت احتمال الفوز. إضافة well أدق إذا أُريد إبراز قوة الاحتمال من سبب very good؛ ليست may خطأً مطلقًا.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 42 من الكتاب.
+تعني \`may win\` «قد تفوز»، ويمكن إضافة \`well\` لتقوية الاحتمال فنقول \`may well win\`. وصف ريم بأنها \`very good at playing tennis\` يوضح لماذا يبدو الفوز مرجّحًا. يأتي \`win\` بصورته الأساسية في الحالتين.
+
+### الإجابة
+
+\`Reem is very good at playing tennis. She may well win the match.\` من المحتمل جدًا أن تفوز ريم بالمباراة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -567,13 +658,17 @@ question: Circle the correct option. Where is Ann? I don’t know, she ………
 - [x] option-1 | might
 - [ ] option-2 | will
 explanation:
-**Answer:** Where is Ann? I don’t know, she might be at the park.
+### المطلوب منك
 
-\`might + الفعل الأساسي\` تعني «قد».
-I don’t know يدل على أن وجود آن في الحديقة مجرد احتمال.
-نختار might be.
+ضع دائرة حول الخيار الصحيح. أين آن؟ لا أعرف، هي … تكون في الحديقة العامة.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+الشخص يجيب أولًا بـ \`I don’t know\`، أي «لا أعرف»، ثم يقترح مكانًا ممكنًا. نستخدم \`might\` للتخمين ونضع بعدها \`be\` كما هي، حتى لو كان الفاعل \`she\`. عبارة \`might be at the park\` تعني «قد تكون في الحديقة العامة».
+
+### الإجابة
+
+\`She might be at the park.\` قد تكون آن في الحديقة العامة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -587,11 +682,17 @@ question: Circle the correct option. Mira ………… not be here when you come
 - [ ] option-1 | will
 - [x] option-2 | may
 explanation:
-may not تعني أن عدم الحضور احتمال غير مؤكد، وهو ما يناسب I am not sure. أما will not فتقدّم نفي الحضور على أنه توقع مؤكد، ولا تعبّر عن درجة عدم اليقين المطلوبة.
+### المطلوب منك
 
-الإجابة: Mira may not be here when you come. I am not sure.
+ضع دائرة حول الخيار الصحيح لإكمال الجملة عن عدم وجود ميرا هنا عند مجيئك. يقول المتحدث إنه غير متأكد.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+الفراغ قبل \`not be\`، لذلك كلمة النفي \`not\` موجودة أصلًا في السؤال. تدل \`I am not sure\` على أن عدم وجود ميرا احتمال، فنكتب \`may not be\` بمعنى «قد لا تكون». أما \`will not be\` فتقول إن غيابها متوقَّع بثقة أكبر.
+
+### الإجابة
+
+\`Mira may not be here when you come. I am not sure.\` قد لا تكون ميرا هنا عندما تأتي.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -609,13 +710,17 @@ question: Circle the correct option. Jenny ………… be at the office. I can�
 - [ ] option-1 | might not
 - [x] option-2 | could
 explanation:
-**Answer:** Jenny could be at the office. I can’t reach her at home.
+### المطلوب منك
 
-\`could + الفعل الأساسي\` تعبر عن احتمال.
-عدم القدرة على الوصول إلى جيني في المنزل يجعل وجودها في المكتب احتمالًا.
-نكتب could be at the office؛ might not تعني «قد لا تكون في المكتب»، ولا تنفي إمكان وجودها نفيًا قاطعًا؛ السبب المعطى يوجه إلى احتمال وجودها هناك.
+ضع دائرة حول الخيار الصحيح. جيني … تكون في المكتب. لا أستطيع التواصل معها في المنزل.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+هذا استعمال لكلمة \`could\` للتعبير عن احتمال. لم يستطع المتحدث الوصول إلى جيني في المنزل، فاقترح مكانًا آخر وقال \`could be at the office\`، أي «ربما تكون في المكتب». أما \`might not be\` فتعني احتمال غيابها عن المكتب.
+
+### الإجابة
+
+\`Jenny could be at the office. I can’t reach her at home.\` ربما تكون جيني في المكتب.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -629,13 +734,17 @@ question: Circle the correct option. He doesn’t speak English fluently. He …
 - [x] option-1 | may well
 - [ ] option-2 | may not
 explanation:
-**Answer:** He doesn’t speak English fluently. He may well face problems in communication.
+### المطلوب منك
 
-\`may well + الفعل الأساسي\` تعني احتمالًا قويًا.
-عدم الطلاقة في الإنجليزية يرجح مواجهة مشكلات في التواصل.
-نكتب may well face، بينما may not تطرح احتمال عدم مواجهة المشكلات، ولا تدل وحدها على ترجيح ذلك.
+ضع دائرة حول الخيار الصحيح. هو لا يتحدث الإنجليزية بطلاقة. هو … يواجه صعوبات في التواصل.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`fluently\` تعني «بطلاقة»، وعبارة \`face problems\` تعني «يواجه صعوبات». ضعف الطلاقة يجعل صعوبات التواصل أمرًا مرجّحًا في هذا السياق. نضع \`may well\` قبل \`face\` للتعبير عن احتمال قوي، بينما \`may not\` تجعل الاحتمال هو عدم مواجهة الصعوبات.
+
+### الإجابة
+
+\`He doesn’t speak English fluently. He may well face problems in communication.\` من المحتمل جدًا أن يواجه صعوبات في التواصل.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -649,15 +758,17 @@ question: “Don’t you have any money? Don’t worry, I ………… for the t
 - [x] option-1 | will pay
 - [ ] option-2 | am paying
 explanation:
-المتكلم يعرض دفع أجرة سيارة الأجرة بعد معرفته أن الآخر لا يملك مالًا.
+### المطلوب منك
 
-نستخدم \`will + المصدر\` لتقديم العرض: will pay.
+«أليس معك أيّ نقود؟ لا تقلق، … أجرة سيارة الأجرة عندما نصل». اختر الصيغة المستخدمة لتقديم عرض جديد.
 
-**الجملة:** Don’t worry, I will pay for the taxi when we arrive.
+### كيف نحلّ؟
 
-المضارع المستمر am paying قد يعبّر عن ترتيب في سياق آخر، لكن الطلب يحدد هنا عرضًا جديدًا.
+حين يقول المتحدث \`Don’t worry\` ثم يعرض دفع الأجرة، فهو يعرض المساعدة الآن. في هذا الاستعمال نكتب \`will + الفعل الأساسي\`، أي \`will pay\`. يأتي حرف الجر \`for\` مع الشيء الذي يدفع ثمنه، كما في \`pay for the taxi\`.
 
-**المصدر:** صفحة 43 من الكتاب.
+### الإجابة
+
+\`Don’t worry, I will pay for the taxi when we arrive.\` لا تقلق، سأدفع أجرة سيارة الأجرة عندما نصل.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -673,15 +784,17 @@ question: Look! The plane is coming closer and closer to the runway. It ……�
 - [ ] option-1 | will land
 - [x] option-2 | is going to land
 explanation:
-المعطى دليل مرئي الآن: الطائرة تقترب من المدرج.
+### المطلوب منك
 
-يستخدم الدرس \`be going to + المصدر\` للتنبؤ المبني على دليل حاضر؛ ومع it نستخدم is going to land.
+انظر! تقترب الطائرة أكثر فأكثر من المدرج. إنها … . اختر، وفق قاعدة الدرس، الصيغة التي تعبّر عن توقّع يستند إلى دليل تراه الآن.
 
-**الإجابة:** It is going to land.
+### كيف نحلّ؟
 
-will land تنبؤ صحيح في استعمالات أخرى، لكن السؤال يطلب الصيغة التي يربطها الدرس بالدليل الحاضر.
+تشير \`Look!\` إلى شيء يراه المتحدث أمامه، وهو اقتراب الطائرة من المدرج. عندما يبني توقّعه على هذا الدليل، تكون صيغة الدرس \`be going to + الفعل الأساسي\`. نختار \`is\` مع \`it\`، والفعل \`land\` مع الطائرة يعني «تهبط».
 
-**المصدر:** صفحة 44 من الكتاب.
+### الإجابة
+
+\`It is going to land.\` ستهبط الطائرة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -699,13 +812,17 @@ question: Circle the correct option. Just try it. You ………… find it easie
 - [ ] option-1 | won’t
 - [x] option-2 | may
 explanation:
-**Answer:** Just try it. You may find it easier than you thought. Who knows?
+### المطلوب منك
 
-\`may + الفعل الأساسي\` تعني احتمالًا.
-Who knows? تدل على عدم اليقين؛ فقد يجد التجربة أسهل مما توقع.
-نكتب may find؛ won’t تنفي حدوث ذلك بثقة أكبر مما يسمح به النص.
+ضع دائرة حول الخيار الصحيح. جرّب الأمر. أنت … تجده أسهل مما توقّعت. من يدري؟
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+تدل عبارة \`Who knows?\`، أي «من يدري؟»، على أن المتحدث يطرح إمكانية. نستخدم \`may\` بمعنى «قد» ونضع بعدها الفعل \`find\` من دون تغيير. عبارة \`find it easier\` تعني هنا «تجده أسهل» بعد تجربته.
+
+### الإجابة
+
+\`Just try it. You may find it easier than you thought. Who knows?\` جرّبه، فقد تجده أسهل مما توقّعت.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -721,15 +838,17 @@ question: The boat has not started sinking yet, but water is entering through a 
 - [x] option-1 | going to sink
 - [ ] option-2 | sinking
 explanation:
-السؤال ينفي أن الغرق قد بدأ، لكنه يذكر دخول الماء دليلًا على خطر لاحق.
+### المطلوب منك
 
-نستخدم \`going to + المصدر\` للتنبؤ المبني على هذا الدليل: going to sink.
+لم يبدأ القارب بالغرق بعد، لكن الماء يدخل من ثقب في قاعه. أظن أنه … ما لم يُصلَح الثقب. اختر الصيغة التي تتوقّع حدثًا في المستقبل.
 
-**الجملة:** I think it is going to sink unless the hole is repaired.
+### كيف نحلّ؟
 
-sinking وحدها بعد is تصف الغرق الجاري، وهو ما نفاه السؤال صراحةً.
+قارن بين ما يحدث الآن، وهو دخول الماء، وبين ما يُتوقَّع لاحقًا، وهو الغرق. استخدم \`is going to sink\` للتوقّع المبني على دخول الماء؛ كلمة \`is\` موجودة أصلًا قبل الفراغ. أما \`is sinking\` فتخبرنا أن الغرق بدأ بالفعل.
 
-**المصدر:** صفحة 44 من الكتاب.
+### الإجابة
+
+\`I think it is going to sink unless the hole is repaired.\` أظن أن القارب سيغرق ما لم يُصلَح الثقب.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -745,15 +864,17 @@ question: It is not snowing now. You’d better wear heavy clothes tomorrow. The
 - [x] option-1 | going to snow
 - [ ] option-2 | snowing
 explanation:
-المعطى أن الثلج لا يتساقط الآن، والتوقع خاص بغد مساءً.
+### المطلوب منك
 
-نستخدم is going to snow للتنبؤ بهذا الحدث المستقبلي.
+الثلج لا يتساقط الآن. من الأفضل أن ترتدي ملابس ثقيلة غدًا. تقول النشرة الجوية إن الثلج … غدًا مساءً. اختر صيغة \`going to\` للتوقّع في المستقبل.
 
-**الإجابة:** The weather forecast says it’s going to snow tomorrow evening.
+### كيف نحلّ؟
 
-snowing بعد is صيغة مضارع مستمر؛ لا تطابق بنية going to المحددة في الطلب. لا يعني ذلك أن كل استعمال للمضارع المستمر في كلام عن الطقس المستقبلي غير صحيح.
+عبارة \`tomorrow evening\` تعني «غدًا مساءً»، والنشرة تتوقّع حالة الطقس في ذلك الوقت. تبدأ الجملة بـ \`it’s\`، اختصار \`it is\`، لذلك أكملها بـ \`going to\` ثم الفعل \`snow\` بصورته الأساسية. يُستخدم \`it\` عادة في جمل الطقس، مثل \`It is going to rain\`.
 
-**المصدر:** صفحة 44 من الكتاب.
+### الإجابة
+
+\`The weather forecast says it’s going to snow tomorrow evening.\` تقول النشرة الجوية إن الثلج سيتساقط غدًا مساءً.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -769,13 +890,17 @@ question: Circle the correct option. I’m certain Hani ………… get a visa.
 - [x] option-1 | won’t
 - [ ] option-2 | will
 explanation:
-**Answer:** I’m certain Hani won’t get a visa. His passport isn’t available.
+### المطلوب منك
 
-\`won’t + الفعل الأساسي\` تعبر عن توقع سلبي مؤكد لدى المتكلم.
-I’m certain مع عدم توافر الجواز دليلان على توقع عدم الحصول على التأشيرة.
-نكتب won’t get.
+ضع دائرة حول الخيار الصحيح. أنا متأكد أن هاني … يحصل على تأشيرة. جواز سفره غير متوفّر.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`I’m certain\` «أنا متأكد»، و\`visa\` تعني «تأشيرة». من غياب جواز السفر يخلص المتحدث إلى أن هاني لن يحصل عليها. نكوّن هذا التوقع المنفي باستخدام \`won’t + get\`، فـ \`won’t\` اختصار \`will not\`.
+
+### الإجابة
+
+\`I’m certain Hani won’t get a visa. His passport isn’t available.\` أنا متأكد أن هاني لن يحصل على تأشيرة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -789,13 +914,17 @@ question: Circle the correct option. Take your seats. This evening’s concert �
 - [ ] option-1 | may
 - [x] option-2 | will
 explanation:
-**Answer:** Take your seats. This evening’s concert will start in a few minutes.
+### المطلوب منك
 
-\`will + الفعل الأساسي\` تستعمل لإعلان حدث متوقع بثقة.
-أمر الجمهور بالجلوس وتحديد in a few minutes يشيران إلى بدء الحفل قريبًا.
-نكتب will start؛ may تعني مجرد احتمال.
+ضع دائرة حول الخيار الصحيح. تفضّلوا بالجلوس. حفل هذا المساء … يبدأ بعد دقائق قليلة.
 
-**المصدر:** صفحة 43 من الكتاب.
+### كيف نحلّ؟
+
+القول \`Take your seats\` يوجّه الجمهور للجلوس استعدادًا للبدء. في إعلان كهذا، نستخدم \`will\` ثم \`start\` للتعبير عن بدء الحفل بعد دقائق. لو قال المذيع \`may start\` لكان يذكر احتمالًا فقط.
+
+### الإجابة
+
+\`Take your seats. This evening’s concert will start in a few minutes.\` سيبدأ حفل هذا المساء بعد دقائق قليلة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -809,15 +938,17 @@ question: Fuad ………… win the race despite his limited training, but I am 
 - [x] option-1 | may
 - [ ] option-2 | will
 explanation:
-المتكلم يترك الفوز ممكنًا، لكنه يصرّح بأنه غير متأكد.
+### المطلوب منك
 
-\`may + المصدر\` تعبّر عن الإمكان، أما will في هذا التقسيم فتنقل توقعًا جازمًا أكثر. لذلك نختار may win.
+فؤاد … يفوز بالسباق رغم قلّة تدريبه، لكنني غير متأكد. اختر الفعل المساعد الذي يدل على الاحتمال دون اليقين.
 
-**الجملة:** Fuad may win the race despite his limited training, but I am not certain.
+### كيف نحلّ؟
 
-despite تعني «على الرغم من»؛ قلة التدريب عقبة أمام الفوز، لا سبب يساعد عليه.
+عبارة \`despite his limited training\` تعني «على الرغم من قلّة تدريبه»، وتدلّ على أن التدريب القليل عقبة أمام الفوز. ومع ذلك يظل الفوز ممكنًا، كما توضح عبارة \`I am not certain\`. نعبّر عن احتمال الفوز بـ \`may\` ثم الفعل الأساسي \`win\`.
 
-**المصدر:** صفحة 42 من الكتاب.
+### الإجابة
+
+\`Fuad may win the race despite his limited training, but I am not certain.\` قد يفوز فؤاد بالسباق رغم قلّة تدريبه.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -833,13 +964,17 @@ question: Circle the correct option. She ………… definitely help you becaus
 - [x] option-1 | will
 - [ ] option-2 | might
 explanation:
-**Answer:** She will definitely help you because she is a kind person.
+### المطلوب منك
 
-\`will definitely + الفعل الأساسي\` تعبر عن توقع مؤكد لدى المتكلم.
-definitely وكونها لطيفة يبينان ثقته في مساعدتها.
-نختار will help؛ might تعني احتمالًا أضعف.
+ضع دائرة حول الخيار الصحيح. هي … تساعدك بالتأكيد، لأنها إنسانة لطيفة.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`definitely\` «بالتأكيد»، فهي تشير إلى ثقة المتحدث بأنها ستساعدك. لتركيب هذا التوقّع نضع \`will\` ثم \`definitely\` ثم الفعل \`help\`. كلمة \`might\` وحدها تعني «قد»، فتعبّر عن احتمال أضعف من درجة الثقة المطلوبة هنا.
+
+### الإجابة
+
+\`She will definitely help you because she is a kind person.\` ستساعدك بالتأكيد لأنها لطيفة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -855,13 +990,17 @@ question: Circle the correct option. She didn’t prepare her lessons, so she �
 - [x] option-1 | may not
 - [ ] option-2 | could
 explanation:
-**Answer:** She didn’t prepare her lessons, so she may not participate well.
+### المطلوب منك
 
-\`may not + الفعل الأساسي\` تعني «قد لا».
-عدم تحضير الدروس يفسر احتمال عدم المشاركة الجيدة.
-نكتب may not participate؛ could participate تثبت احتمال المشاركة فلا تلائم النتيجة المقصودة.
+ضع دائرة حول الخيار الصحيح. لم تحضّر دروسها، ولذلك هي … تشارك بشكل جيد.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`participate well\` تعني «تشارك بشكل جيد». عدم التحضير يجعل من الممكن ألّا تكون مشاركتها جيدة، فنضع \`may not\` قبل \`participate\`. النفي هنا يتعلّق بجودة المشاركة، وقد تشارك بالفعل ولكن بشكل أقل جودة.
+
+### الإجابة
+
+\`She didn’t prepare her lessons, so she may not participate well.\` قد لا تشارك بشكل جيد لأنها لم تحضّر دروسها.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -875,15 +1014,17 @@ question: I don’t think we should throw the old printer away. We ………… 
 - [ ] option-1 | will
 - [x] option-2 | might
 explanation:
-المعطى أن الحاجة إلى الطابعة محتملة وغير مؤكدة.
+### المطلوب منك
 
-\`might + المصدر\` تعبّر عن إمكان حدوث شيء؛ لذلك نكتب might need.
+لا أرى أن علينا التخلّص من الطابعة القديمة. نحن … نحتاج إليها يومًا ما، لكن لا يمكننا أن نكون متأكدين. اختر الفعل المساعد الذي يجعل الحاجة إليها في المستقبل مجرد احتمال.
 
-**الجملة:** We might need it one day, but we cannot be sure.
+### كيف نحلّ؟
 
-will وحدها لا تعبّر عن درجة الاحتمال التي طلبها السؤال في هذا التقسيم.
+المتكلم يقترح الاحتفاظ بالطابعة لأن الحاجة إليها في يوم من الأيام واردة. تؤكد عبارة \`we cannot be sure\` أن الحاجة غير مؤكدة. ضع \`might\` قبل \`need\` للحصول على \`might need\`، أي «قد نحتاج».
 
-**المصدر:** صفحة 42 من الكتاب.
+### الإجابة
+
+\`We might need it one day, but we cannot be sure.\` قد نحتاج إلى الطابعة يومًا ما، لكننا لا نعرف على وجه اليقين.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -903,13 +1044,17 @@ A: “Sami, I can’t go out because I haven’t got any money.” B: “Don’t
 final-answer:
 A: “Sami, I can’t go out because I haven’t got any money.” B: “Don’t worry I **will lend** you some.”
 solution:
-**Answer:** A: “Sami, I can’t go out because I haven’t got any money.” B: “Don’t worry I will lend you some.”
+### المطلوب منك
 
-\`will + الفعل الأساسي\` تستخدم لعرض المساعدة فورًا.
-السماع بمشكلة المال ثم قول Don’t worry يوضح أن قرار الإقراض اتُخذ الآن.
-نضع will قبل lend: I will lend you some.
+أكمل الحوار بالصيغة المناسبة من الفعل \`lend\` «يُقرِض». أ: «يا سامي، لا أستطيع الخروج لأنه ليس معي أي نقود». ب: «لا تقلق، … لك بعض المال».
 
-**المصدر:** صفحة 43 من الكتاب.
+### كيف نحلّ؟
+
+سامي يسمع بالمشكلة الآن ويردّ بعرض المساعدة \`Don’t worry\`. لعرض المساعدة في لحظة الكلام نضع \`will\` قبل \`lend\` ونبقي الفعل بصورته الأساسية. في \`lend you some\` تشير \`some\` إلى بعض المال المذكور في أول الحوار.
+
+### الإجابة
+
+A: “Sami, I can’t go out because I haven’t got any money.” B: “Don’t worry I **will lend** you some.” سأقرضك بعض المال.
 
 :::
 
@@ -926,15 +1071,17 @@ Ahmed can’t come to our meeting. He ………… the car to the garage at 5 p.
 final-answer:
 Ahmed can’t come to our meeting. He **is taking** the car to the garage at 5 p.m.
 solution:
-**Answer:** Ahmed can’t come to our meeting. He is taking the car to the garage at 5 p.m.
+### المطلوب منك
 
-المضارع المستمر am/is/are + ing يستعمل لترتيب مستقبلي محدد.
-موعد المرآب at 5 p.m. يمنع أحمد من حضور الاجتماع، فيُفهم أنه ترتيب قائم.
-مع He نستخدم is؛ take → taking: is taking.
+أكمل باستعمال الصيغة المناسبة من \`take\` «يأخذ». لا يستطيع أحمد حضور اجتماعنا. هو … السيارة إلى ورشة التصليح الساعة الخامسة مساءً.
 
-is going to take ممكنة أيضًا للتعبير عن الخطة؛ is taking هو الجواب المعتمد الذي يبرز الموعد المرتب.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 44 من الكتاب.
+عبارة \`at 5 p.m.\` تحدّد وقتًا مرتبطًا بترتيب قائم يمنع أحمد من حضور الاجتماع. للتعبير عن ترتيب في المستقبل يمكن استعمال المضارع المستمر \`am/is/are + فعل ينتهي بـ -ing\`. مع \`he\` نختار \`is\`، ونحذف حرف \`e\` الأخير من \`take\` قبل إضافة \`-ing\`. ويمكن أيضًا استخدام \`is going to take\` للتعبير عن الخطة، بينما تُبرز الإجابة المعتمدة أن للأمر موعدًا.
+
+### الإجابة
+
+Ahmed can’t come to our meeting. He **is taking** the car to the garage at 5 p.m. لدى أحمد ترتيب لأخذ السيارة إلى الورشة الساعة الخامسة مساءً.
 
 :::
 
@@ -951,13 +1098,17 @@ A: Why are you filling that packet with water? B: I ………… the car. (wash)
 final-answer:
 A: Why are you filling that packet with water? B: I **am going to wash** the car.
 solution:
-**Answer:** A: Why are you filling that packet with water? B: I am going to wash the car.
+### المطلوب منك
 
-\`be going to + الفعل الأساسي\` تعبر عن نية سابقة.
-تعبئة الماء تحضير لغسل السيارة؛ إذن المتكلم ينوي الغسل.
-مع I نكتب am going to wash.
+أكمل الحوار بالصيغة المناسبة من \`wash\` «يغسل». أ: لماذا تملأ ذلك الكيس بالماء؟ ب: … السيارة.
 
-**المصدر:** صفحة 44 من الكتاب.
+### كيف نحلّ؟
+
+ملء الوعاء بالماء يدل على أن المتحدث بدأ يستعدّ لغسل السيارة. نعبّر عن نيّة كانت قائمة قبل الكلام بصيغة \`be going to + الفعل الأساسي\`. مع \`I\` نستعمل \`am\`، ثم نضيف \`going to wash\`. كلمة \`packet\` في نص السؤال تعني عادة عبوة أو كيسًا صغيرًا، والمهم هنا أنه يملأ شيئًا بالماء استعدادًا للغسل.
+
+### الإجابة
+
+A: Why are you filling that packet with water? B: I **am going to wash** the car. أنوي غسل السيارة.
 
 :::
 
@@ -974,15 +1125,17 @@ I ………… my friends at the weekend so I can’t see you. (meet)
 final-answer:
 I **am meeting** my friends at the weekend so I can’t see you.
 solution:
-**Answer:** I am meeting my friends at the weekend so I can’t see you.
+### المطلوب منك
 
-المضارع المستمر am/is/are + ing يصف ترتيبًا مستقبليًا.
-وجود موعد مع الأصدقاء في عطلة الأسبوع يفسر عدم التفرغ للمخاطب.
-مع I نستخدم am؛ meet → meeting: am meeting.
+أكمل بالصيغة المناسبة من \`meet\` «يلتقي». أنا … أصدقائي في عطلة نهاية الأسبوع، ولذلك لا أستطيع لقاءك.
 
-am going to meet صحيحة أيضًا إذا ركزنا على الخطة؛ أما المضارع المستمر فيبرز الترتيب المحدد.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 44 من الكتاب.
+اللقاء بالأصدقاء ترتيب يفسّر عدم تفرّغ المتحدث في عطلة نهاية الأسبوع. يمكن أن يعبّر المضارع المستمر عن ترتيب مستقبلي عندما يدل السياق على الوقت، مثل \`at the weekend\`. اختر \`am\` مع \`I\`، وأضف \`-ing\` إلى \`meet\` لتصبح \`meeting\`. ويمكن أن تقول \`am going to meet\` عند التركيز على الخطة، بينما تُبرز الإجابة المعتمدة أن اللقاء مرتّب.
+
+### الإجابة
+
+I **am meeting** my friends at the weekend so I can’t see you. لديّ موعد للقاء أصدقائي في عطلة نهاية الأسبوع.
 
 :::
 
@@ -999,13 +1152,17 @@ A: Why are you holding a piece of paper? B: I ………… a letter to my friend
 final-answer:
 A: Why are you holding a piece of paper? B: I **am going to write** a letter to my friend in Palestine.
 solution:
-**Answer:** A: Why are you holding a piece of paper? B: I am going to write a letter to my friend in Palestine.
+### المطلوب منك
 
-\`be going to + الفعل الأساسي\` تعبر عن نية قبل الكلام.
-حمل الورقة استعداد لكتابة الرسالة، لا قرار يُتخذ في هذه اللحظة.
-مع I نستخدم am going to write.
+أكمل الحوار بالصيغة المناسبة من \`write\` «يكتب». أ: لماذا تمسك ورقة؟ ب: … رسالة إلى صديقي في فلسطين.
 
-**المصدر:** صفحة 44 من الكتاب.
+### كيف نحلّ؟
+
+إمساك الورقة استعدادٌ للكتابة، ومنه نفهم أن المتحدث ينوي كتابة الرسالة من قبل أن يُسأل. مع \`I\` نبدأ بـ \`am going to\`، ثم نضع \`write\` في صورته الأساسية. يبقى حرف \`e\` في آخر \`write\` لأننا لا نضيف \`-ing\` هنا.
+
+### الإجابة
+
+A: Why are you holding a piece of paper? B: I **am going to write** a letter to my friend in Palestine. أنوي كتابة رسالة إلى صديقي في فلسطين.
 
 :::
 
@@ -1022,15 +1179,17 @@ Ali ………… a garage sale this weekend. He’s put out signs and organized 
 final-answer:
 Ali **is having** a garage sale this weekend. He’s put out signs and organized everything he wants to sell.
 solution:
-**Answer:** Ali is having a garage sale this weekend. He’s put out signs and organized everything he wants to sell.
+### المطلوب منك
 
-المضارع المستمر am/is/are + ing يستخدم لموعد أو نشاط مستقبلي مرتب.
-وضع الإعلانات وتجهيز السلع دليلان على ترتيب البيع في نهاية الأسبوع.
-مع Ali المفرد نكتب is having.
+أكمل بالفعل \`have\` مستخدمًا \`going to\` أو \`will\` أو المضارع المستمر. علي … بيعًا لأغراض مستعملة من بيته في عطلة نهاية هذا الأسبوع. وضع لافتات الإعلان ورتّب كل ما يريد بيعه.
 
-is going to have صحيحة أيضًا كخطة؛ is having لإبراز اكتمال الترتيب.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 44 من الكتاب.
+عبارة \`garage sale\` تعني بيع أغراض منزلية مستعملة في البيت أو أمامه. وضع اللافتات وتجهيز الأغراض مع تحديد عطلة نهاية الأسبوع يدلّ على ترتيب قائم. الجواب المعتمد يستعمل المضارع المستمر لإبراز الترتيب: مع \`Ali\` نضع \`is\`، ونحذف \`e\` من \`have\` قبل إضافة \`-ing\` لنحصل على \`having\`. صيغة \`is going to have\` ممكنة أيضًا للتعبير عن خطة البيع.
+
+### الإجابة
+
+Ali **is having** a garage sale this weekend. He’s put out signs and organized everything he wants to sell.
 
 :::
 
@@ -1047,13 +1206,17 @@ There’s no milk. Really? In that case I ………… and get some. (go)
 final-answer:
 There’s no milk. Really? In that case I **will go** and get some.
 solution:
-**Answer:** There’s no milk. Really? In that case I will go and get some.
+### المطلوب منك
 
-\`will + الفعل الأساسي\` تستخدم لقرار يتخذه الشخص أثناء الحديث.
-Really? In that case تبين أن قرار شراء الحليب جاء استجابة للمعلومة الآن.
-نكتب I will go and get some.
+أكمل بالفعل \`go\` مستخدمًا \`going to\` أو \`will\` أو المضارع المستمر. «ليس هناك حليب». «حقًا؟ في هذه الحالة، … وأحضر بعضًا منه».
 
-**المصدر:** صفحة 43 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`In that case\` تعني «في هذه الحالة». قرّر المتحدث أن يذهب بعدما سمع للتو أن الحليب نفد، فنستخدم \`will\` للقرار وقت الكلام. يأتي بعدها \`go\` في صورته الأساسية، و\`some\` تشير إلى بعض الحليب.
+
+### الإجابة
+
+There’s no milk. Really? In that case I **will go** and get some. في هذه الحالة سأذهب وأحضر بعض الحليب.
 
 :::
 
@@ -1070,13 +1233,17 @@ A: Why are you carrying a hammer? B: I ………… up some pictures. (put)
 final-answer:
 A: Why are you carrying a hammer? B: I **am going to put** up some pictures.
 solution:
-**Answer:** A: Why are you carrying a hammer? B: I am going to put up some pictures.
+### المطلوب منك
 
-\`be going to + الفعل الأساسي\` تستخدم لنية قائمة قبل الكلام.
-حمل المطرقة تحضير لتعليق الصور.
-مع I نكتب am going to put؛ up موجودة بعد الفراغ.
+أكمل بالفعل \`put\` مستخدمًا \`going to\` أو \`will\` أو المضارع المستمر. أ: لماذا تحمل مطرقة؟ ب: … بعض الصور على الحائط.
 
-**المصدر:** صفحة 44 من الكتاب.
+### كيف نحلّ؟
+
+يتكوّن الفعل \`put up\` من كلمتين، ومعناه هنا «يعلّق». حمل المطرقة دليل على أن المتحدث يستعدّ لشيء ينوي فعله، لذلك نستخدم \`I am going to\` ثم \`put\`. كلمة \`up\` موجودة أصلًا بعد الفراغ.
+
+### الإجابة
+
+A: Why are you carrying a hammer? B: I **am going to put** up some pictures. أنوي تعليق بعض الصور.
 
 :::
 
@@ -1098,15 +1265,17 @@ I’m sure scientists may find a solution to the problem of climate change.
 final-answer:
 I’m sure scientists **will find** a solution to the problem of climate change.
 solution:
-**Answer:** I’m sure scientists will find a solution to the problem of climate change.
+### المطلوب منك
 
-\`will + الفعل الأساسي\` تعبر هنا عن توقع واثق، بينما may تعبر عن احتمال.
-I’m sure هي إشارة اليقين لدى المتكلم.
-نستبدل may بـ will لتصبح will find.
+أعد كتابة الجملة الإنجليزية باستخدام \`will\` لتعبّر عن اليقين بحدوث الأمر في المستقبل. الجملة المعطاة تقول: «أنا متأكد أن العلماء قد يجدون حلًا لمشكلة تغيّر المناخ».
 
-التصحيح يفترض أن I’m sure تعني اليقين بوقوع الحل نفسه. ويمكن فهم الأصل لغويًا على أنه واثق من وجود احتمال للحل، لا من وقوعه؛ عند هذا المعنى لا تكون may خطأ نحويًا. ينقل will اليقين بالنتيجة المقصود في التمرين.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 43 من الكتاب.
+في الجملة المعطاة تترك \`may find\` العثور على حلّ في دائرة الاحتمال. المطلوب أن يعبّر المتحدث عن ثقته بحدوثه، كما في \`I’m sure\`، فنستبدل \`may\` بـ \`will\`. نُبقي الفعل \`find\` في صورته الأساسية ونترك بقية الجملة كما هي.
+
+### الإجابة
+
+I’m sure scientists **will find** a solution to the problem of climate change.
 
 :::
 
@@ -1124,13 +1293,17 @@ Only applicants are considered for this job. Ali didn’t apply, so he may get i
 final-answer:
 Only applicants are considered for this job. Ali didn’t apply, so he **won’t get** it.
 solution:
-**Answer:** Only applicants are considered for this job. Ali didn’t apply, so he won’t get it.
+### المطلوب منك
 
-\`won’t + الفعل الأساسي\` تعبر عن توقع سلبي مؤكد في هذا السياق.
-لم يتقدم علي للوظيفة، فلا يُتوقع حصوله عليها.
-نستبدل may get بـ won’t get.
+صحّح عبارة التوقّع في آخر الجملة. لا يُنظر في طلب إلا من تقدّم للوظيفة، وعلي لم يتقدّم.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+\`May\` تعني «قد» وتعبّر عن احتمال. لكن النص يضع شرطًا حاسمًا: لن يُنظر إلا في طلبات المتقدّمين. بما أن علي لم يتقدّم، نحتاج إلى توقع منفي للمستقبل. نستخدم اختصار \`will not\` وهو \`won’t\`، ثم الفعل بصورته الأساسية \`get\`.
+
+### الإجابة
+
+\`Only applicants are considered for this job. Ali didn’t apply, so he won’t get it.\` لم يتقدّم علي؛ لذلك لن يحصل على الوظيفة.
 
 :::
 
@@ -1148,13 +1321,17 @@ What we can predict in advance is that the new generation couldn’t forget Jeru
 final-answer:
 What we can predict in advance is that the new generation **won’t forget** Jerusalem.
 solution:
-**Answer:** What we can predict in advance is that the new generation won’t forget Jerusalem.
+### المطلوب منك
 
-\`won’t + الفعل الأساسي\` تعبر عن توقع مستقبلي منفي.
-predict in advance تحدد الحديث عن المستقبل؛ couldn’t تعبر عادة عن عجز ماضٍ أو عدم إمكان فلا تطابق المقصود.
-نصحح couldn’t forget إلى won’t forget.
+صحّح جملة التنبؤ المسبق بشأن نسيان الجيل الجديد للقدس، مع الحفاظ على معنى النفي.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`predict in advance\` التنبؤ مقدّمًا، فتدلّ على المستقبل هنا. يمكن أن تدل \`couldn’t forget\` على عدم القدرة على النسيان في الماضي، وهو معنى مختلف عن التوقع. للتنبؤ بأن النسيان لن يحدث نستخدم \`won’t + الفعل الأساسي\`.
+
+### الإجابة
+
+\`What we can predict in advance is that the new generation won’t forget Jerusalem.\` ما نستطيع توقّعه مقدّمًا أن الجيل الجديد لن ينسى القدس.
 
 :::
 
@@ -1172,15 +1349,17 @@ A: This exercise is too difficult for me! B: Don’t worry I am going to help yo
 final-answer:
 A: This exercise is too difficult for me! B: Don’t worry, I **will help** you.
 solution:
-**Answer:** A: This exercise is too difficult for me! B: Don’t worry, I will help you.
+### المطلوب منك
 
-\`will + الفعل الأساسي\` تستخدم لعرض المساعدة وقت الكلام.
-قول Don’t worry رد مباشر على صعوبة التمرين؛ لذلك I will help you.
-be going to أنسب لنية كانت موجودة من قبل، وهي ليست القراءة المقصودة في هذا الحوار.
+صحّح عرض المساعدة في هذا الحوار. يقول الأول إن التمرين صعب، فيطمئنه الثاني ويعرض عليه المساعدة.
 
-الأصل I am going to help you يمكن أن يكون صحيحًا إذا أعلن المتكلم نيته للمساعدة؛ اختيار will هنا يبرز العرض الفوري بعد الشكوى. لذلك هذا تعديل إلى الصيغة التعليمية المقصودة، وليس علاجًا لخطأ نحوي لازم في الأصل.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 43 من الكتاب.
+عندما نقدّم عرضًا فور سماع مشكلة، نستخدم عادةً \`I will …\` مثل \`I’ll open the door for you.\` أما \`be going to\` فتناسب غالبًا نية أو خطة موجودة من قبل. هنا جاء العرض في لحظة سماع المشكلة بعد \`Don’t worry\`، فاختر صيغة العرض المباشر.
+
+### الإجابة
+
+\`A: This exercise is too difficult for me! B: Don’t worry, I will help you.\` لا تقلق، سأساعدك.
 
 :::
 
@@ -1198,15 +1377,17 @@ I’m sure that Ahmed may arrive soon.
 final-answer:
 I’m sure that Ahmed **will arrive** soon.
 solution:
-**Answer:** I’m sure that Ahmed will arrive soon.
+### المطلوب منك
 
-\`will + الفعل الأساسي\` تناسب التوقع الواثق.
-I’m sure تعني أن المتكلم واثق من وصول أحمد قريبًا.
-نستبدل may بـ will: Ahmed will arrive soon.
+صحّح عبارة أحمد سيصل قريبًا بحيث تتوافق مع قول المتحدث «أنا متأكد».
 
-إذا كان اليقين متعلقًا بوصول أحمد نفسه فـ will هو المقصود. أما إن قصد المتكلم أنه واثق من إمكان الوصول لا من وقوعه، فـ may يمكن الدفاع عنها. الجملة الأصلية ليست مستحيلة نحويًا في كل معنى.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 42 من الكتاب.
+\`May arrive\` تعني «قد يصل»، فتترك النتيجة مفتوحة. لكن \`I’m sure\` تعني «أنا واثق»، فيحتاج التوقع إلى صيغة تؤدي هذه الثقة. نكتب \`will\` ثم \`arrive\` بصورته الأساسية، من غير إضافة إلى الفعل.
+
+### الإجابة
+
+\`I’m sure that Ahmed will arrive soon.\` أنا متأكد من أن أحمد سيصل قريبًا.
 
 :::
 
@@ -1224,15 +1405,17 @@ He is quite unpopular, so he could win the elections.
 final-answer:
 He is quite unpopular, so he **probably won’t win** the elections.
 solution:
-**Answer:** He is quite unpopular, so he probably won’t win the elections.
+### المطلوب منك
 
-\`probably won’t + الفعل الأساسي\` تعبر عن ترجيح عدم الفعل.
-قلة الشعبية ترجح عدم الفوز؛ لذلك probably won’t win.
-لا نجزم باستحالة الفوز، بل نصلح اتجاه التوقع.
+صحّح توقع نتيجة الانتخابات في جملة تقول إن المرشّح غير محبوب إلى حدّ ما.
 
-could win ممكنة منطقيًا؛ فقد يفوز شخص رغم قلة شعبيته. جواب التصحيح المعتمد يعامل so على أنها تقدم النتيجة المرجحة من السبب، لا مجرد إمكان مخالف له.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 42 من الكتاب.
+تعني \`unpopular\` «غير محبوب أو ليس واسع الشعبية». هذا يجعل فوزه غير مرجّح، لكنه لا يجعله مستحيلًا. نستخدم \`probably\` أي «على الأرجح» مع \`won’t win\`، فنقول إن الخسارة هي الأقرب دون جزم مطلق.
+
+### الإجابة
+
+\`He is quite unpopular, so he probably won’t win the elections.\` شعبيته ضعيفة إلى حدّ ما، ولذلك لن يفوز بالانتخابات على الأرجح.
 
 :::
 
@@ -1250,11 +1433,17 @@ Don’t worry I’m sure the economic situation could get better.
 final-answer:
 Don’t worry, I’m sure the economic situation **will get** better.
 solution:
-يطلب السؤال التعبير عن الثقة بوقوع التحسن في المستقبل باستخدام will. لذلك نكتب will get better بدل could get better التي تصف إمكان التحسن.
+### المطلوب منك
 
-الإجابة: Don’t worry, I’m sure the economic situation will get better.
+صحّح توقّع المتحدث الواثق بشأن تحسّن الوضع الاقتصادي.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+في عبارة \`I’m sure\` يبدي المتحدث ثقته بالتحسّن. \`Could get better\` تعني أنه قد يتحسّن، أما المطلوب في هذا السياق فهو توقع واثق بأن التحسن سيحدث. بعد \`will\` نضع \`get\` بصورته الأساسية.
+
+### الإجابة
+
+\`Don’t worry, I’m sure the economic situation will get better.\` لا تقلق، أنا متأكد من أن الوضع الاقتصادي سيتحسّن.
 
 :::
 
@@ -1274,13 +1463,17 @@ I promise I may phone you as soon as possible.
 final-answer:
 I promise I **will phone** you as soon as possible.
 solution:
-**Answer:** I promise I will phone you as soon as possible.
+### المطلوب منك
 
-\`will + الفعل الأساسي\` تستخدم للوعد.
-I promise تتطلب التزامًا بالاتصال، لا مجرد احتماله.
-نستبدل may بـ will: I will phone you.
+صحّح الجملة بحيث تكون وعدًا بالاتصال في أقرب وقت ممكن.
 
-**المصدر:** صفحة 43 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`I promise\` تعني «أعدك». إذا قلنا \`may phone\` يصبح الاتصال مجرد احتمال، فلا يتفق ذلك مع الوعد. نستخدم في الوعد \`will + الفعل الأساسي\`، كما في \`I’ll call you.\`
+
+### الإجابة
+
+\`I promise I will phone you as soon as possible.\` أعدك أن أتصل بك في أقرب وقت ممكن.
 
 :::
 
@@ -1299,13 +1492,17 @@ Murad will win the final competition. Who knows?
 final-answer:
 Murad **may win** the final competition. Who knows?
 solution:
-**Answer:** Murad may win the final competition. Who knows?
+### المطلوب منك
 
-\`may/might/could + الفعل الأساسي\` تعبر عن احتمال.
-Who knows? تنفي الجزم، بينما will في الأصل تعطي توقعًا واثقًا.
-نختار may win؛ ويمكن أيضًا might win أو could win.
+صحّح التوقع بشأن فوز مراد؛ المتحدث يضيف «مَن يدري؟».
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+تدل \`Who knows?\` على عدم الثقة بالنتيجة. في هذا السياق \`will win\` تعطي توقعًا أقوى من المطلوب. نستخدم \`may\` أي «قد»، ثم \`win\` من دون \`to\` للتعبير عن احتمال الفوز.
+
+### الإجابة
+
+\`Murad may win the final competition. Who knows?\` قد يفوز مراد في المسابقة النهائية. مَن يدري؟
 
 :::
 
@@ -1327,13 +1524,17 @@ The one thing we can predict is that ………… (show a 100% possibility)
 final-answer:
 The one thing we can predict is that the figures **will continue** to rise in the future.
 solution:
-**Answer:** The one thing we can predict is that the figures will continue to rise in the future.
+### المطلوب منك
 
-في صياغة التوقع المدرسية، \`will + الفعل الأساسي\` تعبر عن اليقين لدى المتكلم.
-المطلوب show a 100% possibility، فنستبدل may بـ will.
-نحافظ على الفعل continue في صورته الأساسية.
+أعد صياغة التوقع بأن الأرقام ستواصل الارتفاع بدرجة يقين كاملة كما يطلب السؤال.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+المطلوب في التمرين هو التمييز بين احتمال وبين توقع يطرحه المتحدث بوصفه مؤكدًا. \`May continue\` تعني «قد تستمر»، بينما \`will continue\` تعبّر هنا عن التوقع الجازم. لا نغيّر معنى الفعل \`continue to rise\` أي تستمر في الارتفاع.
+
+### الإجابة
+
+\`The one thing we can predict is that the figures will continue to rise in the future.\` الأمر الذي يمكننا توقعه هو أن الأرقام ستستمر في الارتفاع في المستقبل.
 
 :::
 
@@ -1352,11 +1553,17 @@ We ………… (express future impossibility using will not be able to)
 final-answer:
 We **won’t be able to** breathe in space without special equipment.
 solution:
-المطلوب التعبير عن استحالة في المستقبل بصيغة will not be able to. نضع won’t be able to قبل المصدر breathe، ونحتفظ بشرط without special equipment.
+### المطلوب منك
 
-الإجابة: We won’t be able to breathe in space without special equipment.
+أعد الصياغة للتعبير عن عدم القدرة في المستقبل على التنفس في الفضاء دون تجهيزات خاصة. استخدم \`will not be able to\`.
 
-**المصدر:** صفحة 42 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`be able to\` «يستطيع». نجعلها منفية في المستقبل باستخدام \`will not be able to\` أو اختصارها \`won’t be able to\`. بعد \`to\` نحتفظ بالفعل \`breathe\`، ونحافظ أيضًا على شرط عدم وجود تجهيزات خاصة.
+
+### الإجابة
+
+\`We won’t be able to breathe in space without special equipment.\` لن نستطيع التنفس في الفضاء بدون تجهيزات خاصة.
 
 :::`;
 

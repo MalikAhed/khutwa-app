@@ -249,6 +249,10 @@ The renderer is a fixed white flashcard: `body` is the front and `final-answer` 
 
 ## Explanation style
 
+For English questions, use three sections in `explanation:` or `solution:`. Start with `### المطلوب منك` and state the task in simple Arabic. Under `### كيف نحلّ؟`, explain the clue, meaning, or rule from the beginning using the relevant English words and a short example when helpful. End with `### الإجابة` and the source answer or model response. Keep the original prompt and assessed answer in their existing fields.
+
+Written questions in the split English passage reader may end with an optional `evidence:` section. Put one exact, uniquely identifiable passage excerpt on each line, with punctuation and case preserved. The reader highlights these excerpts after the answer is revealed. Leave the section absent for scans and questions where individual lines do not support the answer.
+
 Choose the answer style by the thinking the question requires, across all subjects. Direct recall (a size, extension, name, definition, listed feature or other textbook fact) needs no invented reasoning. When the supplied textbook states the answer, write `يقول الكتاب:` followed by the exact verified passage in a Markdown blockquote, bold the answer inside that passage, and cite the printed page. Preserve the book's wording; joining line wraps is acceptable, paraphrasing is not a quotation. Record `explanationKind: "textbook-quote"` and `textbookQuotes` with the text, highlighted substrings, printed/PDF pages and source hash in worked-solution records. Keep source errors and qualifications outside the quotation. If no matching passage was verified, give a concise direct answer (`explanationKind: "direct-answer"`) without claiming it is a book quote.
 
 Calculations, applications, code/SQL execution, diagram interpretation and questions requiring a deduction still get a clear explanation. An MCQ is not automatically a recall question. In a mixed question, quote the factual subparts and explain only the parts requiring reasoning. Preserve question IDs, answer keys, blocker status and existing review findings.

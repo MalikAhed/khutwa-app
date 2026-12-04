@@ -14,23 +14,17 @@ causing argument ..............
 final-answer:
 **controversial**
 solution:
-**الإجابة:** controversial
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر من الصندوق الكلمة التي تعني «يسبّب خلافًا أو جدلًا».
 
-> It quickly became clear that the Minister’s words were controversial, with teachers and university heads reacting strongly to his advice.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 32 للنص، وص 33 للتمرين المقتبس.
+تعني \`argument\` هنا خلافًا في الرأي. نبحث عن صفة نستخدمها لوصف شيء يجعل الناس يختلفون، مثل \`a controversial decision\`، أي قرار يثير الجدل.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 6 causing a lot of argument (Text B, paragraph 2)
-
-**المصدر:** صفحة 33 من الكتاب.
-
-
+**controversial** — مثير للجدل.
 
 :::
 
@@ -48,13 +42,17 @@ more important than ..............
 final-answer:
 **outweigh**
 solution:
-**الإجابة:** outweigh
+### المطلوب منك
 
-**تمرين معنى الكلمة في الكتاب:**
+اختر من الصندوق الكلمة التي تعني أن شيئًا أهم من شيء آخر.
 
-> 4 outweighs (line 22) A is heavier than B is more important than
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+تلاحظ كلمة \`weigh\` داخل الفعل المطلوب. في هذا السؤال نقارن أهمية شيئين، كما في \`The benefits outweigh the costs\`، أي إن الفوائد أهم من التكاليف.
+
+### الإجابة
+
+**outweigh** — يفوق في الأهمية.
 
 ![تمرين المعنى](assets/lessons/curriculum-evidence/26cf2eb9bcb4cdce7376.webp)
 
@@ -74,13 +72,17 @@ non-profit organization ..............
 final-answer:
 **charity**
 solution:
-**الإجابة:** charity
+### المطلوب منك
 
-**تمرين معنى الكلمة في الكتاب:**
+اختر من الصندوق الكلمة التي تعني «منظمة غير ربحية».
 
-> 7 charity (line 51) A non-profit organisation B taking great care
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+تعني \`non-profit\` أن هدف المنظمة ليس تحقيق الربح. الكلمة المناسبة هنا اسم لمنظمة تُقدّم المساعدة، كما في \`a charity that helps families\`، أي جمعية خيرية تساعد العائلات.
+
+### الإجابة
+
+**charity** — جمعية خيرية.
 
 ![تمرين المعنى](assets/lessons/curriculum-evidence/089bdcfab2616aef9ca9.webp)
 
@@ -100,23 +102,17 @@ different parts working together ..............
 final-answer:
 **coordinated**
 solution:
-**الإجابة:** coordinated
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر من الصندوق الكلمة التي تصف أجزاءً مختلفة تعمل معًا.
 
-> It’s part of a co-ordinated programme that aims to make students aware of the employment options available, and how to make the most of them. It’s too late to start talking about work in their final year.’
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 32 للنص، وص 33 للتمرين المقتبس.
+التعبير \`working together\` يعني «تعمل معًا». الكلمة المطلوبة تصف الأجزاء عندما تنسجم أعمالها، مثل \`a coordinated effort\`، أي جهد منسّق يشارك فيه أكثر من طرف.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 4 different parts working together (Text A, paragraph 3)
-
-**المصدر:** صفحة 33 من الكتاب.
-
-
+**coordinated** — منسّق. وتُكتب أيضًا \`co-ordinated\`.
 
 :::
 
@@ -134,13 +130,17 @@ unreality ..............
 final-answer:
 **fantasy**
 solution:
-**الإجابة:** fantasy
+### المطلوب منك
 
-**تمرين معنى الكلمة في الكتاب:**
+اختر من الصندوق الكلمة التي تعني «شيئًا غير واقعي».
 
-> 2 fantasy (line 3) A unreality B excellence
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+تعني \`real\` «حقيقي»، وتضيف \`un-\` معنى النفي، فتكون \`unreality\` بمعنى عدم الواقعية. الكلمة المطلوبة اسم لشيء نتخيّله، مثل \`a fantasy story\`، أي قصة خيالية.
+
+### الإجابة
+
+**fantasy** — خيال.
 
 ![تمرين المعنى](assets/lessons/curriculum-evidence/d782466f9ada4599c1c6.webp)
 
@@ -160,23 +160,17 @@ ignore, not pay attention ..............
 final-answer:
 **neglect**
 solution:
-**الإجابة:** neglect
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر من الصندوق الكلمة التي تعني «يتجاهل أو لا يهتمّ».
 
-> Of course science and technology are important,’ said one, ‘but it would be completely wrong to neglect the arts. They provide important skills and an understanding of the world and people in general. Also, the economy depends as much on creativity as on technical knowledge.’
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 32 للنص، وص 33 للتمرين المقتبس.
+عبارة \`pay attention to\` تعني «ينتبه إلى» أو «يهتمّ بـ»، ووجود \`not\` يقلب المعنى. نستخدم الفعل المطلوب عند إهمال شيء يحتاج إلى اهتمام، مثل \`neglect your duties\`، أي تهمل واجباتك.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 7 ignore, not pay attention to (Text B, paragraph 2)
-
-**المصدر:** صفحة 33 من الكتاب.
-
-
+**neglect** — يُهمل.
 
 :::
 
@@ -195,17 +189,17 @@ He refused to do it because it wasn't part of **the list of duties involved in h
 final-answer:
 He refused to do it because it wasn’t part of his **job description**.
 solution:
-job description تعني قائمة المهام التي تشملها الوظيفة.
+### المطلوب منك
 
-نستبدل العبارة كلها بـ his job description؛ نحتاج his حتى يبقى الاسم المفرد مرتبطاً بصاحب الوظيفة.
+رفض أن يفعل ذلك لأنه لم يكن جزءًا من «قائمة المهام التي تشملها وظيفته». استبدل العبارة المبرزة بكلمات من الصندوق.
 
-**الإجابة:** He refused to do it because it wasn’t part of his job description.
+### كيف نحلّ؟
 
-**الشاهد من تمرين الكتاب:**
+تعني \`duties\` المهام التي يجب على الشخص القيام بها. العبارة \`job description\` هي الوصف الذي يحدّد مهام الوظيفة. اكتب \`his\` قبلها لأن الجملة تتكلم عن وظيفته هو.
 
-> He refused to do it because it wasn’t part of his list of duties involved in his job.
+### الإجابة
 
-**المصدر:** صفحة 33 من الكتاب.
+He refused to do it because it wasn’t part of his **job description**. أي إن العمل المطلوب لم يكن ضمن وصف وظيفته.
 
 ![العبارة المطلوب استبدالها](assets/lessons/curriculum-evidence/0c7e63b412cc9d092039.webp)
 
@@ -226,13 +220,17 @@ Doctors are not allowed to **show** confidential information about their patient
 final-answer:
 **reveal**
 solution:
-**الإجابة:** reveal
+### المطلوب منك
 
-**تمرين معنى الكلمة في الكتاب:**
+لا يُسمح للأطباء «بإظهار» معلومات سرية عن مرضاهم. استبدل الكلمة المبرزة بكلمة من الصندوق.
 
-> 1 revealed (line 1) A repeated B shown
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+تعني \`confidential information\` معلومات سرية. عندما يكون المقصود إطلاع شخص على معلومات كانت مخفية، نستخدم \`reveal\`، أي يكشف. يُكتب الفعل بصورته الأساسية بعد \`allowed to\`.
+
+### الإجابة
+
+**reveal** — يكشف. \`Doctors are not allowed to reveal confidential information about their patients.\`
 
 ![تمرين المعنى](assets/lessons/curriculum-evidence/35a4119422ad630a8311.webp)
 
@@ -255,13 +253,17 @@ Some people work hard to **earn enough money to survive**.
 final-answer:
 **make a living**
 solution:
-**الإجابة:** make a living
+### المطلوب منك
 
-**تمرين معنى الكلمة في الكتاب:**
+يعمل بعض الناس بجدّ لكي «يكسبوا ما يكفي من المال للعيش». استبدل العبارة المبرزة بتعبير من الصندوق.
 
-> 6 make a living (line 32) A feel more alive than before B earn enough money to survive
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+تعني \`earn money\` «يكسب المال»، وتضيف \`to survive\` فكرة تغطية حاجات المعيشة. عبارة \`make a living\` تحمل المعنيين معًا. تبقى \`to\` قبل العبارة لأنها تبيّن لماذا يعمل الناس بجد.
+
+### الإجابة
+
+**make a living** — يكسب رزقه. \`Some people work hard to make a living.\`
 
 ![تمرين المعنى](assets/lessons/curriculum-evidence/79c68c64a637b96d1dd5.webp)
 
@@ -282,33 +284,17 @@ He **didn't pay attention** to the advice given by his parents, so he failed his
 final-answer:
 He **neglected the advice** given by his parents, so he failed his exams.
 solution:
-**Answer:** neglected
+### المطلوب منك
 
-**Completed sentence:** He neglected the advice given by his parents, so he failed his exams.
+«لم يهتمّ» بالنصيحة التي قدّمها له والداه، فرسب في امتحاناته. استبدل العبارة المبرزة بكلمة من الصندوق واكتب الجملة.
 
-neglect تعني «يهمل أو لا ينتبه إلى».
-الجملة تحكي عن إهمال النصيحة في الماضي، فنستخدم neglected.
-عند استبدال الجزء كله نحذف didn’t pay attention ونضع neglected.
+### كيف نحلّ؟
 
-pay attention يتبعها to، أما neglect فيتبعها المفعول مباشرة. لذلك نحذف to أيضًا، رغم وجودها خارج الجزء المحدد: neglected the advice، لا neglected to the advice.
+نقول \`pay attention to an idea\`، أي نهتمّ بفكرة. الفعل \`neglect\` يأخذ الشيء الذي نُهمله مباشرة، فنكتب \`neglected the advice\` من دون \`to\`. نستخدم صيغة الماضي لأن عدم الاهتمام والرسوب حدثا في الماضي.
 
-**المصدر:** صفحة 33 من الكتاب.
+### الإجابة
 
-**شاهد القاعدة أو السياق من الكتاب 1:**
-
-> Of course science and technology are important,’ said one, ‘but it would be completely wrong to neglect the arts. They provide important skills and an understanding of the world and people in general. Also, the economy depends as much on creativity as on technical knowledge.’
-
-**المصدر:** صفحة 32 من الكتاب.
-
-
-
-**شاهد القاعدة أو السياق من الكتاب 2:**
-
-> 7 ignore, not pay attention to (Text B, paragraph 2)
-
-**المصدر:** صفحة 33 من الكتاب.
-
-
+He **neglected the advice** given by his parents, so he failed his exams. أي إنه أهمل نصيحة والديه.
 
 :::
 
@@ -327,17 +313,22 @@ We never know the **value** of water till the well is dry.
 final-answer:
 We never know the **worth** of water till the well is dry.
 solution:
-worth يمكن أن تأتي اسماً بمعنى «قيمة». هنا value اسم بعد the، فنستبدله بالاسم worth ونبقي of water.
+### المطلوب منك
 
-**الإجابة:** We never know the worth of water till the well is dry.
+لا نعرف «قيمة» الماء حتى يجفّ البئر. استبدل الكلمة المبرزة بكلمة من الصندوق.
 
-يعرض الكتاب معنى القيمة باستعمال worth صفةً في “it’s worth it”، ويقابله التعريف “giving good value”. أما the worth of water فهو تطبيق للصيغة الاسمية في هذه الجملة.
+### كيف نحلّ؟
 
-**مصدر معنى الدرس:** اللغة الإنجليزية، ص32–33 المطبوعة، PDF34–35
+تدل \`value\` هنا على أهمية الماء. بعد \`the\` وقبل \`of water\` نحتاج إلى اسم، و\`worth\` في هذا الموضع اسم يعني «قيمة». عبارة \`till the well is dry\` تصف اللحظة التي ندرك فيها تلك القيمة.
+
+### الإجابة
+
+We never know the **worth** of water till the well is dry. هنا \`worth\` تعني قيمة الماء.
 
 ![تعريف معنى الدرس](assets/lessons/curriculum-evidence/3d5890bb4cc42ea51252.webp)
 
-**تحقق الصيغة الاسمية:** [Cambridge Dictionary — worth, noun](https://dictionary.cambridge.org/dictionary/english/worth).
+[Cambridge Dictionary — worth, noun](https://dictionary.cambridge.org/dictionary/english/worth)
+
 :::
 
 :::exam-question
@@ -355,13 +346,17 @@ It is sometimes hard to distinguish between reality and **unreality**.
 final-answer:
 **fantasy**
 solution:
-**الإجابة:** fantasy
+### المطلوب منك
 
-**تمرين معنى الكلمة في الكتاب:**
+يصعب أحيانًا التمييز بين الواقع و«ما هو غير واقعي». استبدل الجزء المبرز بكلمة من الصندوق.
 
-> 2 fantasy (line 3) A unreality B excellence
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+نستخدم \`distinguish between A and B\` عندما نريد التمييز بين شيئين. يذكر السؤال \`reality\`، أي الواقع، أولًا. نحتاج بعد \`and\` إلى اسم يدلّ على الأشياء المتخيّلة، فنكتب \`fantasy\`.
+
+### الإجابة
+
+**fantasy** — الخيال. \`It is sometimes hard to distinguish between reality and fantasy.\`
 
 ![تمرين المعنى](assets/lessons/curriculum-evidence/d782466f9ada4599c1c6.webp)
 
@@ -381,23 +376,17 @@ He hopes this course will improve his career .............. (possibilities for f
 final-answer:
 **prospects**
 solution:
-**الإجابة:** prospects
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+يأمل أن تحسّن هذه الدورة ____ في مسيرته المهنية. اختر من الصندوق ما يعني «الإمكانات المتاحة في المستقبل».
 
-> In a speech yesterday, the Education Minister advised students to avoid arts subjects and choose science or maths if they want to improve their job prospects.
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 32 للنص، وص 33 للتمرين المقتبس.
+تعني \`career\` المسيرة المهنية، وتعني \`prospects\` الفرص أو الإمكانات في المستقبل. نقرأ الكلمتين معًا في \`career prospects\` للدلالة على فرص التقدّم والعثور على عمل في مجال الشخص بعد الدورة.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 5 possibilities for the future (Text B, paragraph 1)
-
-**المصدر:** صفحة 33 من الكتاب.
-
-
+**prospects** — \`career prospects\` تعني الفرص المستقبلية في المسيرة المهنية.
 
 :::
 
@@ -415,23 +404,17 @@ Kind words are .............. much and cost a little. (giving good value)
 final-answer:
 **worth**
 solution:
-**الإجابة:** worth
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+الكلمات الطيبة ____ كثيرًا وتكلّف قليلًا. اختر من الصندوق ما يدلّ على أن لها قيمة جيدة.
 
-> Head teacher Harriet Downs believes it’s worth it, though:
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 32 للنص، وص 33 للتمرين المقتبس.
+تركيب \`be worth\` يدل على قيمة شيء. هنا نجد \`are\` بعد \`Kind words\` ونجد \`much\` بعد الفراغ، فيصبح التعبير \`are worth much\`. المعنى أن للكلام الطيب قيمة كبيرة رغم أنه لا يكلّف كثيرًا.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 3 giving good value (Text A, paragraph 3)
-
-**المصدر:** صفحة 33 من الكتاب.
-
-
+**worth** — \`Kind words are worth much and cost a little.\`
 
 :::
 
@@ -449,13 +432,17 @@ The BC is a .............. which works to provide educational chances. (non-prof
 final-answer:
 **charity**
 solution:
-**الإجابة:** charity
+### المطلوب منك
 
-**تمرين معنى الكلمة في الكتاب:**
+المجلس الثقافي البريطاني (BC) هو ____ تعمل على توفير فرص تعليمية. اختر من الصندوق ما يعني «منظمة غير ربحية».
 
-> 7 charity (line 51) A non-profit organisation B taking great care
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+وجود \`a\` قبل الفراغ يدلّ على أننا نحتاج إلى اسم مفرد. والمعنى بين القوسين \`non-profit organization\` يصف جهة لا تهدف إلى الربح. يناسبها الاسم \`charity\`، وتبيّن الكلمات التي تلي \`which\` عمل هذه الجهة في التعليم.
+
+### الإجابة
+
+**charity** — مؤسسة خيرية.
 
 ![تمرين المعنى](assets/lessons/curriculum-evidence/089bdcfab2616aef9ca9.webp)
 
@@ -475,23 +462,17 @@ Many graduates are looking for .............. (having or getting a job)
 final-answer:
 **employment**
 solution:
-**الإجابة:** employment
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+يبحث كثير من الخريجين عن ____. اختر من الصندوق ما يدل على العمل أو الحصول على وظيفة.
 
-> The emphasis on employment continues during the first two years at Milton,
+### كيف نحلّ؟
 
-**المصدر في كتاب غزة:** ص 32 للنص، وص 33 للتمرين المقتبس.
+تعني \`graduates\` الأشخاص الذين أنهوا دراستهم وتخرّجوا، وتعني \`look for\` «يبحث عن». بعد \`for\` نضع الشيء الذي يبحثون عنه. كلمة \`employment\` اسم يدل على العمل، ويمكن استخدامها هنا بمعنى الحصول على وظيفة.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 1 having or getting a job (Text A, paragraph 2)
-
-**المصدر:** صفحة 33 من الكتاب.
-
-
+**employment** — عمل أو وظيفة. \`Many graduates are looking for employment.\`
 
 :::
 
@@ -509,14 +490,17 @@ Are you .............. the risks involved in this job?
 final-answer:
 **aware of**
 solution:
-**Answer:** aware of
+### المطلوب منك
 
-**Completed sentence:** Are you aware of the risks involved in this job?
+هل أنت ____ المخاطر التي تنطوي عليها هذه الوظيفة؟ أكمل بالكلمة أو العبارة المناسبة من الصندوق.
 
-aware of تعني «على دراية بـ».
-السؤال يسأل عن معرفة مخاطر الوظيفة، لذلك نستخدم الصفة aware مع حرف الجر of.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+تعني \`risks\` المخاطر. الجملة تسأل هل يعرف الشخص بوجود تلك المخاطر، فنستخدم التركيب \`be aware of + شيء\`. في السؤال يأتي فعل \`be\` في البداية على صورة \`Are\`، لذلك نكتب \`aware of\` بعد \`you\`.
+
+### الإجابة
+
+**aware of** — على علم بـ. \`Are you aware of the risks involved in this job?\`
 
 :::
 
@@ -534,13 +518,17 @@ That gentleman supports a .............. that helps disabled people.
 final-answer:
 **charity**
 solution:
-**الإجابة:** charity
+### المطلوب منك
 
-**الشاهد من تمرين الكتاب:**
+يدعم ذلك الرجل ____ تساعد الأشخاص ذوي الإعاقة. أكمل بالكلمة المناسبة من الصندوق.
 
-> 7 charity (line 51) A non-profit organisation B taking great care
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+تعني \`supports\` «يدعم». بعد \`a\` نبحث عن اسم لجهة، وتخبرنا العبارة \`that helps disabled people\` بما تفعله الجهة. لذلك تلائم الجملة كلمة \`charity\`، أي جمعية تقدّم المساعدة.
+
+### الإجابة
+
+**charity** — جمعية خيرية.
 
 ![شاهد المفردة](assets/lessons/curriculum-evidence/089bdcfab2616aef9ca9.webp)
 
@@ -560,13 +548,17 @@ A new study .............. that the population is increasing sharply.
 final-answer:
 **revealed**
 solution:
-**Answer:** revealed
+### المطلوب منك
 
-reveal تعني «يكشف أو يُظهر».
-الدراسة كشفت ارتفاع السكان؛ نستخدم الماضي revealed كما ورد في الصندوق.
+____ دراسة جديدة أن عدد السكان يزداد بسرعة كبيرة. أكمل بالكلمة المناسبة من الصندوق.
 
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+نحتاج إلى فعل بعد \`A new study\`، والكلمات بعد \`that\` تبيّن ما أظهرته الدراسة. نستعمل \`reveal\` عندما يكشف بحث عن معلومة، ونكتب هنا الماضي \`revealed\` لأن الدراسة أظهرت هذه النتيجة بالفعل.
+
+### الإجابة
+
+**revealed** — كشفت. \`A new study revealed that the population is increasing sharply.\`
 
 :::
 
@@ -584,15 +576,17 @@ In order to keep a tidy kitchen, don't .............. washing your dishes.
 final-answer:
 **neglect**
 solution:
-**Answer:** neglect
+### المطلوب منك
 
-**Completed sentence:** In order to keep a tidy kitchen, don't neglect washing your dishes.
+لتحافظ على ترتيب المطبخ، لا ____ غسل الأطباق. أكمل بالكلمة المناسبة من الصندوق.
 
-neglect تعني «يهمل».
-المقصود عدم إهمال غسل الصحون للحفاظ على ترتيب المطبخ.
-بعد don’t يأتي الفعل الأساسي neglect.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 33 من الكتاب.
+تبيّن عبارة \`in order to keep a tidy kitchen\` الهدف، وهو بقاء المطبخ مرتّبًا. غسل الأطباق مهم لهذا الهدف، فيناسب الفراغ فعل بمعنى «يُهمل». بعد \`don’t\` يأتي الفعل بصورته الأساسية، فنكتب \`don’t neglect\`.
+
+### الإجابة
+
+**neglect** — \`don’t neglect washing your dishes\` أي لا تُهمل غسل أطباقك.
 
 :::
 
@@ -610,13 +604,17 @@ The film is a mixture between reality and ..............
 final-answer:
 **fantasy**
 solution:
-**الإجابة:** fantasy
+### المطلوب منك
 
-**الشاهد من تمرين الكتاب:**
+يمزج الفيلم بين الواقع و____. أكمل بالكلمة المناسبة من الصندوق.
 
-> 2 fantasy (line 3) A unreality B excellence
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+تعني \`reality\` الواقع، ويدلّ \`and\` على أن الفراغ هو العنصر الثاني في المزيج. يمكن للفيلم أن يعرض أحداثًا مألوفة وأحداثًا متخيّلة معًا، ولهذا تناسبه كلمة \`fantasy\`. ومن التراكيب الشائعة \`a mixture of reality and fantasy\`.
+
+### الإجابة
+
+**fantasy** — الخيال.
 
 ![شاهد المفردة](assets/lessons/curriculum-evidence/d782466f9ada4599c1c6.webp)
 
@@ -636,14 +634,17 @@ Medical experts maintain that benefits of the new drug .............. the costs 
 final-answer:
 **outweigh**
 solution:
-**Answer:** outweigh
+### المطلوب منك
 
-outweigh تعني «تفوق في الأهمية أو القيمة».
-المقصود أن فوائد الدواء تفوق تكلفته.
-benefits جمع؛ لذلك outweigh دون s.
+يؤكد خبراء الطب أن فوائد الدواء الجديد ____ تكاليفه. أكمل بالكلمة المناسبة من الصندوق.
 
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+الكلمتان \`benefits\` و\`costs\` هما طرفا المقارنة: الفوائد والتكاليف. نحتاج إلى فعل يبيّن أن أهمية الطرف الأول أكبر، وهو \`outweigh\`. كلمة \`benefits\` جمع، فنكتب الفعل في المضارع من دون \`-s\`.
+
+### الإجابة
+
+**outweigh** — تفوق في الأهمية. يرى الخبراء أن فوائد الدواء أكبر من تكاليفه.
 
 :::
 
@@ -663,13 +664,17 @@ I get .............. whenever I have to speak in front of a large group of peopl
 final-answer:
 **stage fright**
 solution:
-**الإجابة:** stage fright
+### المطلوب منك
 
-**شاهد تمرين المعنى:**
+أشعر بـ____ كلما اضطررت إلى التحدث أمام مجموعة كبيرة من الناس. أكمل بالتعبير المناسب من الصندوق.
 
-> stage fright — A feeling nervous before appearing in public
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+القرينة هي \`speak in front of a large group\`، أي يتحدث أمام مجموعة كبيرة. تعني \`fright\` الخوف، ويصف التعبير \`stage fright\` التوتر عند الوقوف أو التحدث أمام جمهور، سواء أكان الشخص على خشبة المسرح أم أمام مجموعة في الصف.
+
+### الإجابة
+
+**stage fright** — رهبة التحدث أو الظهور أمام الجمهور.
 
 ![معنى رهبة الجمهور](assets/lessons/curriculum-evidence/d8a87adc16e513837af6.webp)
 
@@ -691,13 +696,17 @@ Her preferred reading was horror and .............. stories.
 final-answer:
 **fantasy**
 solution:
-**الإجابة:** fantasy
+### المطلوب منك
 
-**الشاهد من تمرين الكتاب:**
+كانت تفضّل قراءة قصص الرعب وقصص ____. أكمل بالكلمة المناسبة من الصندوق.
 
-> 2 fantasy (line 3) A unreality B excellence
+### كيف نحلّ؟
 
-**المصدر:** صفحة 31 من الكتاب.
+تعني \`preferred reading\` القراءة التي تفضّلها، وتذكر الجملة نوعين من القصص. نقرأ الكلمة في الفراغ مع \`stories\`: عبارة \`fantasy stories\` تعني قصصًا خيالية، مثل قصة فيها مخلوقات من الخيال.
+
+### الإجابة
+
+**fantasy** — \`horror and fantasy stories\` أي قصص الرعب والخيال.
 
 ![شاهد المفردة](assets/lessons/curriculum-evidence/d782466f9ada4599c1c6.webp)
 
@@ -717,15 +726,17 @@ The research has .............. the highest results of using smart phones among 
 final-answer:
 **revealed**
 solution:
-**Answer:** revealed
+### المطلوب منك
 
-**Completed sentence:** The research has revealed the highest results of using smart phones among children.
+لقد ____ البحثُ أعلى نتائج لاستخدام الهواتف الذكية لدى الأطفال. أكمل بالكلمة المناسبة من الصندوق.
 
-reveal تعني «يكشف».
-بعد has في المضارع التام نحتاج التصريف الثالث؛ reveal فعل منتظم، فتصريفه revealed.
+### كيف نحلّ؟
 
+عندما يُظهر البحث معلومة نستخدم الفعل \`reveal\`. بعد \`has\` في المضارع التام نحتاج إلى التصريف الثالث، وهو \`revealed\` لأن الفعل منتظم. عبارة \`the highest results\` في السؤال لا تحدّد ما قِيس في البحث، ويمكن تحديد صيغة الفعل من التركيب \`has revealed\`.
 
-**المصدر:** صفحة 31 من الكتاب.
+### الإجابة
+
+**revealed** — كشف أو أظهر. \`The research has revealed the highest results of using smart phones among children.\`
 
 :::
 
@@ -743,14 +754,17 @@ Teachers should be aware .............. the needs of their students.
 final-answer:
 **of**
 solution:
-**Answer:** of
+### المطلوب منك
 
-**Completed sentence:** Teachers should be aware of the needs of their students.
+على المعلّمين أن يكونوا على دراية ____ احتياجات طلابهم. اختر حرف الجر المناسب من الصندوق.
 
-التعبير الثابت هو be aware of، ومعناه «يكون على دراية بـ».
-المعلمون ينبغي أن يكونوا على دراية باحتياجات طلابهم؛ لذلك of.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+تأتي \`aware\` بمعنى «على دراية». لذكر الشيء الذي نعرفه نستخدم \`aware of + اسم\`. هنا الشيء هو \`the needs of their students\`، أي احتياجات طلابهم.
+
+### الإجابة
+
+**of** — \`aware of the needs of their students\` أي على دراية باحتياجات طلابهم.
 
 :::
 
@@ -768,17 +782,17 @@ It seemed that people were more interested .............. eating than the game i
 final-answer:
 **in**
 solution:
-**Answer:** in
+### المطلوب منك
 
-**Completed sentence:** It seemed that people were more interested in eating than the game itself.
+بدا أن الناس كانوا مهتمّين ____ تناول الطعام أكثر من المباراة نفسها. اختر حرف الجر المناسب من الصندوق.
 
-التعبير هو be interested in، أي «يكون مهتمًا بـ».
-بعد in يأتي الاسم أو ing؛ هنا eating.
-لذلك نكمل interested in eating.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 95 من الكتاب.
+عند ذكر ما يثير اهتمامنا نقول \`interested in\`. بعد \`in\` يمكن أن يأتي اسم أو فعل منتهٍ بـ\`-ing\`، كما في \`interested in eating\`. وتُظهر \`more … than\` أن الناس اهتموا بالأكل أكثر من المباراة.
 
-**شاهد التركيب:** “he’s not interested in watching it on TV”.
+### الإجابة
+
+**in** — \`more interested in eating than the game itself\`.
 
 :::
 
@@ -796,15 +810,17 @@ Physical exercises can protect you .............. heart disease.
 final-answer:
 **from**
 solution:
-**Answer:** from
+### المطلوب منك
 
-**Completed sentence:** Physical exercises can protect you from heart disease.
+يمكن للتمارين البدنية أن تحميك ____ أمراض القلب. اختر حرف الجر المناسب من الصندوق.
 
-التركيب protect someone from something يعني «يحمي شخصًا من شيء».
-المخاطب هو you، والخطر heart disease؛ فنضع from قبل الخطر.
+### كيف نحلّ؟
 
+ترتيب العبارة هو \`protect + الشخص + from + الخطر\`. في السؤال \`you\` هو الشخص الذي يتلقّى الحماية، و\`heart disease\` هو الخطر. لذلك يأتي \`from\` بينهما.
 
-**المصدر:** صفحة 35 من الكتاب.
+### الإجابة
+
+**from** — \`protect you from heart disease\` أي تحميك من أمراض القلب.
 
 :::
 
@@ -822,16 +838,17 @@ The farmer was responsible .............. the damage done by the animals.
 final-answer:
 **for**
 solution:
-**Answer:** for
+### المطلوب منك
 
-**Completed sentence:** The farmer was responsible for the damage done by the animals.
+كان المزارع مسؤولًا ____ الضرر الذي أحدثته الحيوانات. اختر حرف الجر المناسب من الصندوق.
 
-التعبير be responsible for يعني «يكون مسؤولًا عن».
-الشيء المسؤول عنه هو الضرر الناتج من الحيوانات؛ لذلك for.
+### كيف نحلّ؟
 
+استخدم \`responsible for\` لذكر الشيء الذي يتحمّل الشخص مسؤوليته. عبارة \`done by the animals\` تحدّد مَن أحدث الضرر، أما \`responsible for the damage\` فتحدّد ما كان المزارع مسؤولًا عنه.
 
+### الإجابة
 
-**شاهد التركيب:** “are not responsible for, the contents of such third party websites”.
+**for** — \`responsible for the damage\` أي مسؤول عن الضرر.
 
 :::
 
@@ -850,15 +867,17 @@ She had to .............. keeping her job and looking after her family full-time
 final-answer:
 **choose between**
 solution:
-**Answer:** choose between
+### المطلوب منك
 
-**Completed sentence:** She had to choose between keeping her job and looking after her family full-time.
+كان عليها أن ____ بين الاحتفاظ بوظيفتها ورعاية أسرتها بدوام كامل. أكمل بالتعبير المناسب من الصندوق.
 
-choose between تعني «يختار بين بديلين».
-الجملة تعرض بديلين مرتبطين بـ and: الاحتفاظ بالوظيفة ورعاية الأسرة طوال الوقت؛ لذلك نستخدم choose between.
-بعد had to نستخدم choose بصيغته الأساسية.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+تعرض الجملة خيارين بعد الفراغ: \`keeping her job\` و\`looking after her family full-time\`. عند الاختيار بين خيارين نستخدم \`choose between A and B\`. تأتي \`choose\` بصورتها الأساسية بعد \`had to\`.
+
+### الإجابة
+
+**choose between** — تختار بين خيارين.
 
 :::
 
@@ -876,14 +895,17 @@ The city lifestyle seems .............. her; she certainly looks very well.
 final-answer:
 **suitable for**
 solution:
-**Answer:** suitable for
+### المطلوب منك
 
-**Completed sentence:** The city lifestyle seems suitable for her; she certainly looks very well.
+يبدو أن نمط الحياة في المدينة ____ لها، فهي تبدو بخير. أكمل بالتعبير المناسب من الصندوق.
 
-suitable for تعني «مناسبًا لـ».
-seems يتبعه وصف، ونمط الحياة يبدو مناسبًا لها؛ نستخدم suitable ثم for قبل her.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+يأتي بعد \`seems\` وصف للشكل الذي يبدو عليه الشيء. كلمة \`suitable\` تعني «مناسب»، ولذكر الشخص الذي يناسبه الشيء نضيف \`for\`. لذلك يدلّ \`suitable for her\` على أن أسلوب العيش في المدينة يناسبها.
+
+### الإجابة
+
+**suitable for** — مناسب لـ. \`The city lifestyle seems suitable for her.\`
 
 :::
 
@@ -901,14 +923,17 @@ The most frequent flights were taken by those who were most .............. envir
 final-answer:
 **aware of**
 solution:
-**Answer:** aware of
+### المطلوب منك
 
-**Completed sentence:** The most frequent flights were taken by those who were most aware of environmental issues.
+كان أكثر الناس سفرًا بالطائرة هم الأكثر ____ القضايا البيئية. أكمل بالتعبير المناسب من الصندوق.
 
-aware of تعني «على دراية بـ».
-المقصود الوعي بالقضايا البيئية؛ were قبل الفراغ و environmental issues بعده يناسبان aware of.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+تعني \`environmental issues\` القضايا البيئية. المطلوب بعد \`were most\` وصف لمدى معرفة الأشخاص بهذه القضايا. نستخدم \`aware of\` لذكر الموضوع الذي هم على دراية به، فيكون \`most aware of environmental issues\` بمعنى الأكثر دراية بالقضايا البيئية.
+
+### الإجابة
+
+**aware of** — على دراية بـ.
 
 :::
 
@@ -926,13 +951,17 @@ Cyclists have to wear helmets to .............. them .............. injuries.
 final-answer:
 Cyclists have to wear helmets to **protect** them **from** injuries.
 solution:
-**Answer:** Cyclists have to wear helmets to protect them from injuries.
+### المطلوب منك
 
-protect someone from something يعني «يحمي شخصًا من شيء».
-them هم راكبو الدراجات، و injuries هو الخطر.
-نضع protect قبل them و from قبل injuries.
+على راكبي الدراجات ارتداء خوذات لكي ____ راكبي الدراجات ____ الإصابات. أكمل الفراغين بتعبير من الصندوق.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+نقول \`protect someone from something\` أي «يحمي شخصًا من شيء». يقع ضمير الشخص \`them\` بين جزأي العبارة، وهو يعود على \`cyclists\`، ثم يأتي الخطر \`injuries\` بعد \`from\`. وتبقى \`protect\` في صورتها الأساسية بعد \`to\`.
+
+### الإجابة
+
+Cyclists have to wear helmets to **protect** them **from** injuries. أي لحماية راكبي الدراجات من الإصابات.
 
 :::
 
@@ -950,15 +979,17 @@ He isn't .............. his present job so he wants to apply for another.
 final-answer:
 **satisfied with**
 solution:
-**Answer:** satisfied with
+### المطلوب منك
 
-**Completed sentence:** He isn't satisfied with his present job so he wants to apply for another.
+هو غير ____ عن وظيفته الحالية، لذا يريد التقدّم لوظيفة أخرى. أكمل بالتعبير المناسب من الصندوق.
 
-satisfied with تعني «راضٍ عن».
-رغبته في طلب وظيفة أخرى تدل على أنه غير راضٍ عن عمله الحالي.
-نستخدم with بعد satisfied.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+رغبته في وظيفة أخرى تشير إلى شعوره تجاه وظيفته الحالية. نقول \`satisfied with\` للتعبير عن الرضا عن شيء، و\`isn’t\` في أول الجملة تنفي هذا الرضا. يأتي اسم الشيء بعد \`with\`.
+
+### الإجابة
+
+**satisfied with** — \`He isn’t satisfied with his present job\` أي إنه غير راضٍ عن وظيفته الحالية.
 
 :::
 
@@ -976,14 +1007,17 @@ This job isn't .............. older people.
 final-answer:
 **suitable for**
 solution:
-**Answer:** suitable for
+### المطلوب منك
 
-**Completed sentence:** This job isn't suitable for older people.
+هذه الوظيفة ليست ____ لكبار السن. أكمل بالتعبير المناسب من الصندوق.
 
-suitable for تعني «مناسبًا لـ».
-الجملة تنفي مناسبة الوظيفة لكبار السن؛ لذلك for قبل older people.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+تسألنا الجملة ضمنًا إن كانت الوظيفة تلائم فئة معيّنة. لوصف شيء ملائم لشخص أو مجموعة نستخدم \`suitable for + اسم\`. وجود \`isn’t\` يجعل المعنى أن الوظيفة لا تلائم هذه الفئة.
+
+### الإجابة
+
+**suitable for** — \`This job isn’t suitable for older people\` أي هذه الوظيفة غير مناسبة لكبار السن.
 
 :::
 
@@ -1001,13 +1035,17 @@ Physical exercise can .............. you .............. heart disease.
 final-answer:
 Physical exercise can **protect** you **from** heart disease.
 solution:
-**Answer:** Physical exercise can protect you from heart disease.
+### المطلوب منك
 
-protect someone from something يعني «يحمي شخصًا من شيء».
-بعد can نستخدم الفعل الأساسي protect، ثم you المفعول، ثم from قبل الخطر heart disease.
+يمكن للتمارين البدنية أن ____ك ____ أمراض القلب. أكمل الفراغين بالتعبير المناسب من الصندوق.
 
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+يأتي الفعل بصورته الأساسية بعد \`can\`، لذلك نضع \`protect\` في الفراغ الأول. وفي تركيب \`protect + شخص + from + خطر\` يقع \`you\` بعد الفعل، ويأتي \`from\` قبل الخطر \`heart disease\`.
+
+### الإجابة
+
+Physical exercise can **protect** you **from** heart disease. أي يمكن للتمارين البدنية أن تحميك من أمراض القلب.
 
 :::
 
@@ -1025,15 +1063,17 @@ The school brought in an .............. career advice.
 final-answer:
 **expert in**
 solution:
-**Answer:** expert in
+### المطلوب منك
 
-**Completed sentence:** The school brought in an expert in career advice.
+استعانت المدرسة بـ____ في مجال الإرشاد المهني. أكمل التعبير الإنجليزي بكلمات من الصندوق.
 
-expert in تعني «خبيرًا في».
-الحقل هو career advice، لذلك نستخدم in بعد expert.
-وجود an قبل الفراغ يطلب اسمًا؛ expert اسم مفرد يبدأ بصوت متحرك.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+تعني \`brought in\` هنا «استعانت بـ» أو «استدعت». تشير \`an\` إلى أننا نذكر شخصًا، وتحدّد عبارة \`career advice\` مجاله. نستخدم \`an expert in + مجال\` لذكر ما يتخصّص فيه ذلك الشخص.
+
+### الإجابة
+
+**expert in** — خبير في. \`The school brought in an expert in career advice.\`
 
 :::
 
@@ -1051,15 +1091,17 @@ You may have to .............. job satisfaction and high salary.
 final-answer:
 **choose between**
 solution:
-**Answer:** choose between
+### المطلوب منك
 
-**Completed sentence:** You may have to choose between job satisfaction and high salary.
+قد تضطر إلى ____ بين الرضا عن العمل والراتب المرتفع. أكمل بالتعبير المناسب من الصندوق.
 
-choose between تعني «يختار بين».
-الخياران هما الرضا الوظيفي والراتب المرتفع؛ لذلك between تربط البديلين.
-بعد have to نستخدم choose.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+\`Job satisfaction\` هو رضا الشخص عن وظيفته، و\`high salary\` يعني راتبًا مرتفعًا. هذان بديلان في الجملة، ونعبّر عن الاختيار بينهما بتركيب \`choose between A and B\`. ضع \`choose between\` بعد \`have to\`.
+
+### الإجابة
+
+**choose between** — تختار بين الرضا عن العمل والراتب المرتفع.
 
 :::
 
@@ -1077,14 +1119,17 @@ He was satisfied .............. his test result as he didn't study hard.
 final-answer:
 **with**
 solution:
-**Answer:** with
+### المطلوب منك
 
-**Completed sentence:** He was satisfied with his test result as he didn't study hard.
+كان راضيًا ____ نتيجته في الاختبار لأنه لم يدرس بجدّ. اختر حرف الجر المناسب من الصندوق.
 
-التعبير be satisfied with يعني «يكون راضيًا عن».
-موضوع الرضا هو نتيجة الاختبار؛ فنكتب with his test result.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+تعني \`satisfied\` «راضٍ»، و\`his test result\` هي النتيجة التي يتكلّم عن رضاه عنها. لربط الصفة بالشيء الذي نرضى عنه نستخدم \`with\`، كما في \`satisfied with the result\`.
+
+### الإجابة
+
+**with** — \`He was satisfied with his test result.\`
 
 :::
 
@@ -1102,14 +1147,17 @@ He isn't suitable .............. this job; he needs to practice more.
 final-answer:
 **for**
 solution:
-**Answer:** for
+### المطلوب منك
 
-**Completed sentence:** He isn't suitable for this job; he needs to practice more.
+هو غير مناسب ____ هذه الوظيفة ويحتاج إلى مزيد من التدرّب. اختر حرف الجر المناسب من الصندوق.
 
-التعبير be suitable for يعني «يكون مناسبًا لـ».
-المقصود مناسبة الشخص للوظيفة؛ لذلك for this job.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+تصف \`suitable\` مدى ملاءمة شخص أو شيء. يأتي \`for\` قبل الشيء الذي نحدّد الملاءمة له، وهو هنا \`this job\`. والجملة الثانية، \`he needs to practice more\`، تذكر حاجته إلى التدريب.
+
+### الإجابة
+
+**for** — \`He isn’t suitable for this job.\`
 
 :::
 
@@ -1127,14 +1175,17 @@ You have two forms A and B; you have to choose .............. them.
 final-answer:
 **between**
 solution:
-**Answer:** between
+### المطلوب منك
 
-**Completed sentence:** You have two forms A and B; you have to choose between them.
+لديك نموذجان، A وB، وعليك أن تختار ____هما. اختر حرف الجر المناسب من الصندوق.
 
-choose between تعني «يختار بين بديلين».
-A و B بديلان محددان، و them تعود عليهما؛ لذلك between them.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+تذكر الجملة خيارين محدّدين هما \`A and B\`. يعود الضمير \`them\` على النموذجين معًا، لذلك يمكن أن نقول \`choose between A and B\` أو \`choose between them\`.
+
+### الإجابة
+
+**between** — بين. \`You have to choose between them.\`
 
 :::
 
@@ -1152,15 +1203,17 @@ This room is safe, enclosed and protected .............. the sun’s heat.
 final-answer:
 **from**
 solution:
-**Answer:** from
+### المطلوب منك
 
-**Completed sentence:** This room is safe, enclosed and protected from the sun’s heat.
+هذه الغرفة آمنة ومغلقة ومحمية ____ حرارة الشمس. اختر حرف الجر المناسب من الصندوق.
 
-protected from تعني «محمي من».
-ما يحتمي منه الشخص هو حرارة الشمس، لذلك from.
-صيغة protected موجودة قبل الفراغ؛ نضيف حرف الجر فقط.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+عندما نصف شيئًا بأنه محميّ، يمكننا استخدام \`be protected from + الخطر\`. في الجملة الشيء المحمي هو \`this room\`، والخطر هو \`the sun’s heat\`، أي حرارة الشمس.
+
+### الإجابة
+
+**from** — \`protected from the sun’s heat\` أي محمية من حرارة الشمس.
 
 :::
 
@@ -1174,13 +1227,17 @@ question: Choose the correct answer. This ____ should be filled in to get that p
 - [x] option-1 | job application
 - [ ] option-2 | job prospect
 explanation:
-**الإجابة:** job application
+### المطلوب منك
 
-**الشاهد من تمرين الكتاب:**
+اختر الإجابة الصحيحة. ينبغي تعبئة هذا ____ للحصول على تلك الوظيفة.
 
-> 4 It’s important to know how to write a good letter or form to try and get a job.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 33 من الكتاب.
+عبارة \`filled in\` تعني «تُملأ»، كأن نكتب الاسم والمؤهلات في خانات نموذج. وكلمة \`post\` تعني هنا وظيفة أو منصبًا. ما يُملأ للتقدّم إلى هذا المنصب هو \`job application\`؛ أما \`job prospect\` فيدلّ على احتمال الحصول على وظيفة.
+
+### الإجابة
+
+**job application** — طلب توظيف.
 
 ![شاهد المفردة](assets/lessons/curriculum-evidence/42779b61c3adcd32f542.webp)
 
@@ -1196,14 +1253,17 @@ question: Choose the correct answer. You should be ____ your own strengths and w
 - [x] option-1 | aware of
 - [ ] option-2 | aware for
 explanation:
-**Answer:** aware of
+### المطلوب منك
 
-**Completed sentence:** You should be aware of your own strengths and weaknesses.
+اختر العبارة الصحيحة. ينبغي أن تكون ____ نقاط قوّتك وضعفك.
 
-التعبير الثابت be aware of يعني «يكون على دراية بـ».
-المطلوب معرفة نقاط القوة والضعف؛ لذلك aware of، وليس aware for.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+تعني \`strengths and weaknesses\` نقاط القوة والضعف. نكتب \`be aware of + الشيء\` حين نعني أن الشخص يعرف بهذا الشيء. بعد \`should be\` توضع العبارة كاملة ثم ما ينبغي أن يكون الشخص على دراية به.
+
+### الإجابة
+
+**aware of** — \`You should be aware of your own strengths and weaknesses.\`
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1218,15 +1278,17 @@ question: Choose the correct answer. A job ____ is a letter or form you fill in 
 - [ ] option-1 | opportunity
 - [x] option-2 | application
 explanation:
-**الإجابة:** application
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أي كلمة تُكمل \`job ____\`؟ المقصود رسالة أو نموذج تعبّئه لكي تحصل على وظيفة.
 
-> 4 It’s important to know how to write a good letter or form to try and get a job.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 33 من الكتاب.
+التعريف بعد \`is\` يصف شيئًا تكتبه أو تعبّئه، بدليل \`a letter or form\`. عبارة \`job application\` تُسمّي طلب التوظيف، بينما \`job opportunity\` تعني وجود فرصة عمل. القرينة \`fill in\` تدل على الطلب الذي يُملأ.
 
+### الإجابة
 
+**application** — \`job application\` تعني طلب توظيف.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1242,14 +1304,17 @@ question: Choose the correct answer. Do you think this gift is ____ a little boy
 - [ ] option-1 | suitable of
 - [x] option-2 | suitable for
 explanation:
-**Answer:** suitable for
+### المطلوب منك
 
-**Completed sentence:** Do you think this gift is suitable for a little boy?
+اختر العبارة الصحيحة. هل تعتقد أن هذه الهدية ____ لصبي صغير؟
 
-suitable for تعني «مناسبًا لـ».
-السؤال عن مناسبة الهدية لصبي صغير؛ لذلك for هي الصحيحة بعد suitable.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+كلمة \`suitable\` تصف شيئًا مناسبًا. إذا جاء بعدها الشخص الذي نقيّم مدى ملاءمة الشيء له، نستخدم \`for\`، مثل \`This book is suitable for beginners\`. الشخص هنا هو \`a little boy\`.
+
+### الإجابة
+
+**suitable for** — \`Do you think this gift is suitable for a little boy?\`
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1263,11 +1328,17 @@ question: Choose the correct answer. You must ____ honor and death.
 - [x] option-1 | choose between
 - [ ] option-2 | choose of
 explanation:
-choose between تعني الاختيار بين بديلين محددين، وتلائم الربط بين honor و death. أما choose of فليست الصيغة المستعملة لهذا التركيب.
+### المطلوب منك
 
-الإجابة: You must choose between honor and death.
+اختر العبارة الصحيحة. يجب أن ____ بين الشرف والموت.
 
-**المصدر:** صفحة 35 من الكتاب.
+### كيف نحلّ؟
+
+تعطي الجملة بديلين، هما \`honor\` و\`death\`. نضعهما بعد \`choose between\` ونربطهما بـ\`and\` في تركيب \`choose between A and B\`. وبعد \`must\` يأتي الفعل \`choose\` بصورته الأساسية.
+
+### الإجابة
+
+**choose between** — \`You must choose between honor and death.\`
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1281,14 +1352,17 @@ question: Choose the correct answer. I don't think many people can say that they
 - [ ] option-1 | satisfied in
 - [x] option-2 | satisfied with
 explanation:
-**Answer:** satisfied with
+### المطلوب منك
 
-**Completed sentence:** I don't think many people can say that they are satisfied with their salaries.
+اختر العبارة الصحيحة. لا أظن أن كثيرًا من الناس يستطيعون القول إنهم ____ عن رواتبهم.
 
-satisfied with تعني «راضٍ عن».
-الشيء الذي يقيس الناس رضاهم عنه هو salaries؛ نستخدم with لا in.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+\`Salaries\` تعني الرواتب، وهي الشيء الذي يتحدّث الناس عن رضاهم عنه. نمط التعبير هو \`be satisfied with + اسم\`، مثل \`I’m satisfied with my work\`. لذلك تكمل \`satisfied with\` العبارة بعد \`they are\`.
+
+### الإجابة
+
+**satisfied with** — \`they are satisfied with their salaries\` أي إنهم راضون عن رواتبهم.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1302,14 +1376,17 @@ question: Choose the correct answer. It's important to protect your skin ____ th
 - [x] option-1 | from
 - [ ] option-2 | of
 explanation:
-**Answer:** from
+### المطلوب منك
 
-**Completed sentence:** It's important to protect your skin from the harmful effects of the sun.
+اختر حرف الجر الصحيح. من المهم أن تحمي بشرتك ____ آثار الشمس الضارّة.
 
-protect someone from something يعني «يحمي شخصًا من شيء».
-المفعول your skin والخطر harmful effects of the sun؛ لذلك from.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 35 من الكتاب.
+في تركيب \`protect A from B\`، يشير A إلى ما نحميه، ويشير B إلى الخطر. في الجملة \`your skin\` هو ما نحميه و\`the harmful effects of the sun\` هو الخطر. لذلك يأتي \`from\` بعد \`your skin\`.
+
+### الإجابة
+
+**from** — \`protect your skin from the harmful effects of the sun\`.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1323,13 +1400,17 @@ question: Choose the correct answer. He refused to do it because it wasn't part 
 - [x] option-1 | job description
 - [ ] option-2 | job security
 explanation:
-**الإجابة:** job description
+### المطلوب منك
 
-**الشاهد من تمرين الكتاب:**
+اختر الإجابة الصحيحة. رفض أن يفعل ذلك لأنه لم يكن جزءًا من ____ الخاص بوظيفته.
 
-> 3 He refused to do it because it wasn’t part of his list of duties involved in his job.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 33 من الكتاب.
+تقول الجملة \`part of his\` وتسأل عمّا إذا كان ذلك العمل ضمن المهام المسندة إليه. \`Job description\` هو الوصف الذي يحدّد مهام الوظيفة. أما \`job security\` فيشير إلى مدى استقرار الوظيفة واحتمال استمرارها.
+
+### الإجابة
+
+**job description** — الوصف الوظيفي. \`It wasn’t part of his job description.\`
 
 ![شاهد معنى الكلمة](assets/lessons/curriculum-evidence/0c7e63b412cc9d092039.webp)
 
@@ -1345,13 +1426,17 @@ question: Choose the correct answer. Your job ____ will be better if you choose 
 - [x] option-1 | prospects
 - [ ] option-2 | description
 explanation:
-**الإجابة:** prospects
+### المطلوب منك
 
-**الشاهد من تمرين الكتاب:**
+اختر الكلمة المناسبة: سيكون وضعك في ما يتعلّق بالعمل في المستقبل أفضل إذا اخترت مواد تقنية.
 
-> 5 possibilities for the future (Text B, paragraph 1)
+### كيف نحلّ؟
 
-**المصدر:** صفحة 33 من الكتاب.
+\`Job prospects\` تعني آفاق العمل، أي مدى احتمال العثور على وظيفة جيدة في المستقبل. أما \`job description\` فهو قائمة واجبات وظيفة محدّدة. اختيار المواد الدراسية قد يحسّن فرصك المستقبلية، ولا يغيّر قائمة مهام وظيفة غير موجودة بعد.
+
+### الإجابة
+
+\`prospects\` — آفاق العمل المستقبلية.
 
 ![شاهد معنى الكلمة](assets/lessons/curriculum-evidence/745920a284b18bf73e83.webp)
 
@@ -1367,12 +1452,17 @@ question: Choose the correct answer. Sorting out everyone’s social life isn’
 - [ ] option-1 | opportunities
 - [x] option-2 | description
 explanation:
-**Answer:** description
+### المطلوب منك
 
-job description تعني «الوصف الوظيفي»، أي الواجبات التي يتضمنها العمل.
-ترتيب الحياة الاجتماعية للجميع ليس ضمن تلك الواجبات؛ لذلك description.
+اختر الكلمة المناسبة: ترتيب الحياة الاجتماعية للجميع ليس جزءًا من ____ وظيفتي.
 
-**المصدر:** صفحة 33 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`part of my job\` تلمّح إلى ما يدخل في واجبات العمل. \`Job description\` هو الوصف الوظيفي الذي يبيّن هذه الواجبات. أما \`job opportunities\` فهي فرص العمل المتاحة، ولا تعني مسؤوليات الموظف.
+
+### الإجابة
+
+\`description\` — الوصف الوظيفي.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1386,13 +1476,17 @@ question: Choose the correct answer. He refused to do the work because it wasn�
 - [ ] option-1 | job opportunity
 - [x] option-2 | job description
 explanation:
-**الإجابة:** job description
+### المطلوب منك
 
-**الشاهد من تمرين الكتاب:**
+اختر التعبير المناسب: رفض أن يؤدّي ذلك العمل لأنه ليس جزءًا من ____ الخاص به.
 
-> 3 He refused to do it because it wasn’t part of his list of duties involved in his job.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 33 من الكتاب.
+\`Refused\` تعني رفض، و\`wasn’t part of\` تعني لم يكن جزءًا من. \`Job description\` تعني الواجبات المحددة في الوظيفة، بينما \`job opportunity\` فرصة للحصول على وظيفة جديدة. الجملة تتحدث عمّا يجب عليه فعله في عمله الحالي.
+
+### الإجابة
+
+\`job description\` — الوصف الوظيفي.
 
 ![شاهد معنى الكلمة](assets/lessons/curriculum-evidence/0c7e63b412cc9d092039.webp)
 
@@ -1409,11 +1503,17 @@ question: Choose the correct answer. Some people prefer to work in the public se
 - [x] option-1 | job security
 - [ ] option-2 | job description
 explanation:
-job security تعني استقرار العمل أو الاطمئنان إلى استمرار الوظيفة. هذا هو الشيء الذي يريد الأشخاص في المثال الحصول عليه. أما job description فهو وصف واجبات الوظيفة، وليس ضمان استمرارها.
+### المطلوب منك
 
-الإجابة: job security.
+اختر ماذا يريد بعض الناس عندما يفضّلون العمل في القطاع العام.
 
-**المصدر:** صفحة 33 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`public sector\` قطاع المؤسسات الحكومية. يصف \`job security\` الاطمئنان إلى استمرار الوظيفة، بينما يصف \`job description\` واجباتها. الفرق مثل الفرق بين «هل سأحتفظ بوظيفتي؟» و«ماذا أفعل فيها؟». السياق يتحدث عن الرغبة في الاستقرار.
+
+### الإجابة
+
+\`job security\` — الأمان الوظيفي.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1427,12 +1527,17 @@ question: Choose the correct answer. His job ____ allows him to ask about these 
 - [x] option-1 | description
 - [ ] option-2 | opportunity
 explanation:
-**Answer:** description
+### المطلوب منك
 
-job description يحدد مهام الوظيفة وصلاحيات صاحبها.
-كون عمله يسمح له بالسؤال في هذه الأمور يرتبط بوصفه الوظيفي؛ لذلك description.
+أكمل الجملة: ____ الخاص بعمله يسمح له بالاستفسار عن هذه الأمور.
 
-**المصدر:** صفحة 33 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`allows him to ask\` تسمح له بالسؤال. من واجبات العمل وصلاحياته ما يُذكر ضمن \`job description\`. أما \`job opportunity\` ففرصة للحصول على وظيفة، وهي لا تبيّن ما يُسمح للموظف أن يفعله داخلها.
+
+### الإجابة
+
+\`description\` — الوصف الوظيفي.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1448,13 +1553,17 @@ question: Choose the correct answer. The job ____ will be better if you choose t
 - [x] option-1 | prospects
 - [ ] option-2 | application
 explanation:
-**الإجابة:** prospects
+### المطلوب منك
 
-**الشاهد من تمرين الكتاب:**
+اختر ما سيصبح أفضل في ما يتعلّق بالعمل إذا اخترت مواد تقنية.
 
-> 5 possibilities for the future (Text B, paragraph 1)
+### كيف نحلّ؟
 
-**المصدر:** صفحة 33 من الكتاب.
+تحتمل كلمة \`better\` تحسين أكثر من شيء، لذلك نرجع إلى شرط \`if you choose technical subjects\`. المواد الدراسية قد تحسّن \`job prospects\`، أي فرص العمل في المستقبل. أما \`job application\` فطلب تقدّم إلى وظيفة محددة.
+
+### الإجابة
+
+\`prospects\` — آفاق العمل أو فرصه المستقبلية.
 
 ![شاهد معنى الكلمة](assets/lessons/curriculum-evidence/745920a284b18bf73e83.webp)
 
@@ -1470,13 +1579,17 @@ question: Choose the correct answer. Because of economic problems in the world, 
 - [ ] option-1 | job description
 - [x] option-2 | job opportunities
 explanation:
-**Answer:** job opportunities
+### المطلوب منك
 
-job opportunities تعني «فرص عمل».
-المشكلات الاقتصادية تقلل فرص العمل المتاحة.
-وجود as many يطلب جمعًا؛ opportunities جمع، بينما description مفرد.
+اختر ما أصبح عدده أقل بسبب المشكلات الاقتصادية حول العالم.
 
-**المصدر:** صفحة 33 من الكتاب.
+### كيف نحلّ؟
+
+تأتي عبارة \`as many\` مع اسم جمع يمكن عدّه، مثل \`as many jobs\`. والمشكلات الاقتصادية قد تقلّل \`job opportunities\` أي فرص العمل. أما \`job description\` فتعني وصف وظيفة، وهي هنا مفرد ولا توافق المعنى.
+
+### الإجابة
+
+\`job opportunities\` — فرص العمل.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1491,15 +1604,17 @@ question: Choose the correct answer. This section of the ____ is where the detai
 - [x] option-1 | job description
 - [ ] option-2 | job opportunities
 explanation:
-**الإجابة:** job description
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+اختر اسم ما يحدّد هذا الجزء منه تفاصيل الوظيفة.
 
-> 3 He refused to do it because it wasn’t part of his list of duties involved in his job.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 33 من الكتاب.
+تعني \`details are set out\` أن التفاصيل تُعرض وتُذكر بوضوح. أماكن عرض واجبات الوظيفة ومسؤولياتها تقع ضمن \`job description\`. \`Job opportunities\` هي وظائف قد تتقدم لها، وليس لكل هذه الفرص وصف واحد مشترك.
 
+### الإجابة
 
+\`job description\` — الوصف الوظيفي.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1513,12 +1628,17 @@ question: Choose the correct answer. Please send a full CV with your ____.
 - [ ] option-1 | job satisfaction
 - [x] option-2 | job application
 explanation:
-**Answer:** job application
+### المطلوب منك
 
-job application تعني «طلب توظيف».
-ترسل السيرة الذاتية CV مع الطلب عند التقدم لوظيفة، لا مع الرضا الوظيفي.
+مع ماذا يُطلب منك إرسال سيرة ذاتية كاملة؟ اختر المصطلح المناسب.
 
-**المصدر:** صفحة 33 من الكتاب.
+### كيف نحلّ؟
+
+\`CV\` اختصار \`curriculum vitae\` وتعني السيرة الذاتية. عندما تتقدّم إلى وظيفة، ترسل \`job application\` أي طلب التوظيف، ويمكن أن ترفق سيرتك به. \`Job satisfaction\` هو رضاك عن العمل، وليس وثيقة ترسلها.
+
+### الإجابة
+
+\`job application\` — طلب التوظيف.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1533,11 +1653,17 @@ question: Choose the correct answer. The firm expects to keep its existing emplo
 - [ ] option-1 | job application
 - [x] option-2 | job security
 explanation:
-job security تعني الاطمئنان إلى استمرار الوظيفة. ذكر إبقاء الموظفين في وظائف مستقرة يحدد هذا المعنى. أما job application فهو طلب التوظيف، ولا يدل على استقرار العمل.
+### المطلوب منك
 
-الإجابة: job security.
+اختر ما تحسّن للموظفين عندما توقعت الشركة الإبقاء عليهم في مناصب مستقرة.
 
-**المصدر:** صفحة 33 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`stable posts\` وظائف مستقرة، وتصف \`keep existing employees\` الإبقاء على العاملين الحاليين. هذه قرائن على \`job security\`، أي الأمان من فقدان الوظيفة. \`Job application\` هو طلب تقدُّم إلى وظيفة، وهو غير مطلوب لوصف استقرار هؤلاء الموظفين.
+
+### الإجابة
+
+\`job security\` — الأمان الوظيفي.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1551,12 +1677,17 @@ question: Choose the correct answer. In urban areas, there are now more ____ for
 - [ ] option-1 | job description
 - [x] option-2 | job opportunities
 explanation:
-**Answer:** job opportunities
+### المطلوب منك
 
-job opportunities تعني «فرص عمل».
-there are more يتطلب اسمًا جمعًا، والسياق يتحدث عن فرص النساء في المدن؛ لذلك job opportunities.
+اختر التعبير المناسب لما صار أكثر توفرًا في المدن للنساء الحاصلات على تعليم ثانوي.
 
-**المصدر:** صفحة 33 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`urban areas\` المناطق الحضرية أو المدن. عبارة \`there are more\` تهيئنا لاسم جمع، والسياق يقارن ما هو متاح للعمل أمام النساء. \`Job opportunities\` مناسبة لأنها تعني فرصًا متاحة، وليست قائمة واجبات في وظيفة.
+
+### الإجابة
+
+\`job opportunities\` — فرص عمل.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1570,23 +1701,17 @@ question: Choose the correct answer. ____ is the pleasure that you get from doin
 - [x] option-1 | Job satisfaction
 - [ ] option-2 | Job security
 explanation:
-**الإجابة:** Job satisfaction
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+اختر التعبير الذي يعني المتعة التي تشعر بها من أداء وظيفتك.
 
-> It’s the job satisfaction, isn’t it?
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+تعطي العبارة \`the pleasure that you get\` تعريف الكلمة. \`Satisfaction\` تعني الرضا، وهو شعور يمكن أن تحصل عليه بدون دخل كبير. \`Security\` تعني الأمان والاستقرار، وهو أمر مختلف عن الاستمتاع بما تعمل.
 
+### الإجابة
 
-
-**الشاهد من الكتاب 2:**
-
-> 5 For her, feeling happy about what she does is more important than a high salary.
-
-**المصدر:** صفحة 33 من الكتاب.
-
-
+\`Job satisfaction\` — الرضا الوظيفي.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1600,15 +1725,17 @@ question: Choose the correct answer. The Japanese are known to be ____ manufactu
 - [x] option-1 | experts in
 - [ ] option-2 | protected from
 explanation:
-**Answer:** experts in
+### المطلوب منك
 
-**Completed sentence:** The Japanese are known to be experts in manufacturing goods at lowering costs.
+اختر العبارة لإكمال وصف اليابانيين في مجال تصنيع السلع بتكاليف أقل.
 
-expert in تعني «خبيرًا في»، وجمع expert هو experts.
-السياق يطلب وصف الخبرة في التصنيع؛ فنكتب experts in قبل manufacturing.
+### كيف نحلّ؟
 
+تعني \`manufacturing\` تصنيعًا. بعد \`experts\` التي تعني خبراء، نستخدم \`in\` لذكر مجال خبرتهم، مثل \`experts in engineering\`. أما \`protected from\` فمعناها محميّون من شيء، ولا تعبر عن المهارة في الإنتاج.
 
-**المصدر:** صفحة 35 من الكتاب.
+### الإجابة
+
+\`experts in\` — خبراء في.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::`;

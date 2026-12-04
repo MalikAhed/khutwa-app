@@ -13,13 +13,17 @@ When I ………… (enter) the shop I realized I ………… (forget) the mone
 final-answer:
 When I **entered** the shop I realized I **had forgotten** the money at home.
 solution:
-**Answer:** When I entered the shop I realized I had forgotten the money at home.
+### المطلوب منك
 
-الماضي البسيط يروي الحدث المنتهي، والماضي التام يوضح حدثًا وقع قبله، وصيغته \`had + التصريف الثالث\`.
-الدخول حدث القصة: enter → entered.
-نسيان المال وقع قبل الدخول والإدراك؛ forget → forgotten، فنكتب had forgotten.
+أكمل الفراغين بصيغة الفعل المناسبة: عندما … (أدخل) المتجر، أدركت أنني … (أنسى) المال في البيت.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+رتّب الأفعال من الأسبق إلى الأحدث: نسيان المال، ثم دخول المتجر، ثم إدراك ما حصل. الدخول فعل ماضٍ بسيط، فنضيف \`-ed\` إلى \`enter\`. نرجع إلى النسيان الأسبق بصيغة الماضي التام \`had + التصريف الثالث\`، والتصريف الثالث من \`forget\` هو \`forgotten\`.
+
+### الإجابة
+
+When I **entered** the shop I realized I **had forgotten** the money at home.
 
 :::
 
@@ -36,13 +40,17 @@ The boy fell while he ………… the garden’s wall. (climb)
 final-answer:
 The boy fell while he **was climbing** the garden’s wall.
 solution:
-**Answer:** The boy fell while he was climbing the garden’s wall.
+### المطلوب منك
 
-الماضي المستمر يصف فعلًا كان جاريًا عندما وقع حدث آخر، وصيغته was/were + verb-ing.
-التسلق كان جاريًا حين سقط الصبي؛ ومع he نستخدم was.
-climb → climbing، إذن was climbing.
+أكمل: سقط الصبي بينما كان … (يتسلّق) سور الحديقة.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`while\` هنا تعني «بينما» وتربط السقوط بالفعل الذي كان جاريًا. عندما وقع السقوط \`fell\` كان الصبي في أثناء التسلق. مع \`he\` نقول \`was + climbing\`، حيث تعطي \`-ing\` معنى استمرار الفعل عند تلك اللحظة.
+
+### الإجابة
+
+The boy fell while he **was climbing** the garden’s wall.
 
 :::
 
@@ -60,15 +68,18 @@ final-answer:
 - I **had written** to him many times before he replied.
 - I **wrote** to him many times before he replied.
 solution:
-**Answer:** I had written to him many times before he replied.
+### المطلوب منك
 
-عندما نعود إلى حدث أسبق من حدث ماضٍ، نستخدم الماضي التام: \`had + التصريف الثالث\`.
-الكتابة تكررت قبل رده؛ before he replied هي الدليل.
-تصريف write الثالث written، إذن had written.
+أكمل: … (أكتب) إليه مرات كثيرة قبل أن يردّ.
 
-لأن before تحدد ترتيب الحدثين بوضوح، تصح أيضًا I wrote to him many times before he replied. الماضي التام هنا اختيار لإبراز الأسبقية، وليس الصيغة الوحيدة الممكنة.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 25 من الكتاب.
+ابدأ من \`before he replied\`، أي «قبل أن يردّ». حصلت المراسلات أولًا، ويبرز الماضي التام \`had written\` هذه الأسبقية. احفظ صور \`write → wrote → written\`. يصح أيضًا \`wrote\` لأن \`before\` توضّح ترتيب الحدثين بنفسها.
+
+### الإجابة
+
+- I **had written** to him many times before he replied.
+- I **wrote** to him many times before he replied.
 
 :::
 
@@ -85,13 +96,17 @@ While Jamal ………… (travel) home, he realized that he ………… the key
 final-answer:
 While Jamal **was travelling** home, he realized that he **had forgotten** the keys.
 solution:
-**Answer:** While Jamal was travelling home, he realized that he had forgotten the keys.
+### المطلوب منك
 
-الفعل الجاري وقت حدث ماضٍ يأخذ was/were + ing، والفعل الأسبق يأخذ \`had + التصريف الثالث\`.
-السفر كان جاريًا وقت الإدراك: Jamal مفرد، لذلك was travelling.
-نسيان المفاتيح سبق الإدراك: forget → forgotten، لذلك had forgotten.
+أكمل: بينما كان جمال … (يسافر) عائدًا إلى البيت، أدرك أنه … (ينسى) المفاتيح.
 
-**المصدر:** الصفحات 23، 25 من الكتاب.
+### كيف نحلّ؟
+
+لحظة الإدراك هي نقطة المقارنة. السفر كان جاريًا عندها، لذلك نضع \`was travelling\` مع الاسم المفرد \`Jamal\`. نسيان المفاتيح حدث قبل الإدراك، فنستخدم \`had forgotten\`، أي الماضي التام من \`forget\`.
+
+### الإجابة
+
+While Jamal **was travelling** home, he realized that he **had forgotten** the keys.
 
 :::
 
@@ -108,13 +123,17 @@ Our teacher was absent yesterday, so we ………… the exam. (not take)
 final-answer:
 Our teacher was absent yesterday, so we **didn’t take** the exam.
 solution:
-**Answer:** Our teacher was absent yesterday, so we didn’t take the exam.
+### المطلوب منك
 
-نفي حدث منتهٍ في الماضي يكون \`didn’t + الفعل الأساسي\`.
-yesterday يحدد الماضي، وغياب المعلم نتج عنه عدم تقديم الامتحان.
-نكتب didn’t take؛ لا نضع took بعد didn’t.
+أكمل: غاب معلّمنا أمس، ولذلك … (لا نقدّم) الامتحان.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+حدّدت \`yesterday\` وقتًا ماضيًا انتهى. لنفي الفعل في الماضي البسيط نضع \`didn’t\` قبل صورته الأساسية. تحمل \`did\` علامة الماضي هنا، فتبقى صيغة الفعل \`take\`، مثلما نقول \`didn’t go\` للنفي من \`went\`.
+
+### الإجابة
+
+Our teacher was absent yesterday, so we **didn’t take** the exam.
 
 :::
 
@@ -131,13 +150,17 @@ While I ………… (work) in the garden, I ………… (hurt) my back.
 final-answer:
 While I **was working** in the garden, I **hurt** my back.
 solution:
-**Answer:** While I was working in the garden, I hurt my back.
+### المطلوب منك
 
-نستخدم الماضي المستمر للفعل الجاري، والماضي البسيط للحدث الذي وقع أثناءه.
-العمل في الحديقة كان جاريًا: I was working.
-إصابة الظهر حدث وقع خلاله؛ ماضي hurt هو hurt نفسه.
+أكمل: بينما كنت … (أعمل) في الحديقة، … (أؤذي) ظهري.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+تخيّل بداية العمل ثم لحظة الإصابة في وسطه. نعبّر عن العمل الجاري بـ \`I was working\`، ونسرد لحظة الإصابة بالماضي البسيط. الفعل \`hurt\` شكله واحد في الأساس والماضي، فيظهر في الإجابة بلا تغيير.
+
+### الإجابة
+
+While I **was working** in the garden, I **hurt** my back.
 
 :::
 
@@ -154,13 +177,17 @@ The accident took place while the students ………… the street. (cross)
 final-answer:
 The accident took place while the students **were crossing** the street.
 solution:
-**Answer:** The accident took place while the students were crossing the street.
+### المطلوب منك
 
-الفعل المستمر أثناء حدث ماضٍ يُصاغ was/were + ing.
-الحادث وقع أثناء عبور الطلاب؛ while تحدد الفعل الجاري.
-students جمع، فنختار were crossing.
+أكمل: وقع الحادث بينما كان الطلاب … (يعبرون) الشارع.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+العبور كان مستمرًا عند وقوع الحادث، وتبين \`while\` تزامن الحدثين. نستخدم \`were\` مع \`the students\` لأن الفاعل جمع، ثم نضيف \`-ing\` إلى \`cross\` لنحصل على \`were crossing\`.
+
+### الإجابة
+
+The accident took place while the students **were crossing** the street.
 
 :::
 
@@ -178,15 +205,18 @@ final-answer:
 - She **hadn’t seen** a bear before she moved to Alaska.
 - She **didn’t see** a bear before she moved to Alaska.
 solution:
-**Answer:** She hadn’t seen a bear before she moved to Alaska.
+### المطلوب منك
 
-نفي حدث أسبق من حدث ماضٍ يكون \`hadn’t + التصريف الثالث\`.
-قبل الانتقال إلى ألاسكا لم تكن قد رأت دبًا.
-see تصريفه الثالث seen؛ إذن hadn’t seen.
+أكمل: … (لا ترى) دبًا قبل أن تنتقل إلى ألاسكا.
 
-تصح أيضًا She didn’t see a bear before she moved to Alaska إذا سُردت الفترة الماضية مباشرة؛ before تكفي لتوضيح ترتيبها. استخدام hadn’t seen يبرز أنها لم تكن قد رأت دبًا حتى لحظة الانتقال.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 25 من الكتاب.
+نتحدث عن الفترة حتى لحظة انتقالها. إذا أردنا إبراز ما لم يحدث حتى تلك اللحظة، نركّب \`hadn’t + التصريف الثالث\`، ومع \`see\` يكون التصريف \`seen\`. وتصلح \`didn’t see\` أيضًا لسرد الفترة الماضية لأن \`before\` تحدد نهايتها.
+
+### الإجابة
+
+- She **hadn’t seen** a bear before she moved to Alaska.
+- She **didn’t see** a bear before she moved to Alaska.
 
 :::
 
@@ -203,13 +233,17 @@ When I returned home, I realized I ………… my keys. (forget)
 final-answer:
 When I returned home, I realized I **had forgotten** my keys.
 solution:
-**Answer:** When I returned home, I realized I had forgotten my keys.
+### المطلوب منك
 
-الماضي التام يوضح الحدث السابق لحدث آخر في الماضي: \`had + التصريف الثالث\`.
-نسيان المفاتيح حدث قبل الرجوع واكتشاف الأمر.
-forget → forgotten؛ إذن had forgotten.
+أكمل: عندما عدت إلى البيت، أدركت أنني … (أنسى) مفاتيحي.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+ميّز لحظة نسيان المفاتيح من لحظة اكتشاف ذلك عند العودة. نضع النسيان الأسبق في الماضي التام، وصيغته \`had + التصريف الثالث\`. التصريف الثالث من \`forget\` هو \`forgotten\`، فنكتب \`had forgotten\`.
+
+### الإجابة
+
+When I returned home, I realized I **had forgotten** my keys.
 
 :::
 
@@ -226,13 +260,17 @@ The teacher asked the student to come back later because he ………… . (work
 final-answer:
 The teacher asked the student to come back later because he **was working**.
 solution:
-**Answer:** The teacher asked the student to come back later because he was working.
+### المطلوب منك
 
-الماضي المستمر يصف فعلًا كان جارياً وقت حدث ماضٍ: was/were + ing.
-العمل كان سبب طلب المعلم من الطالب العودة لاحقًا؛ أي كان مشغولًا بالعمل وقت الطلب.
-he مفرد؛ فنكتب was working.
+أكمل: طلب المعلّم من الطالب أن يعود لاحقًا لأنه كان … (يعمل).
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`come back later\` تعني «يعود لاحقًا». كان العمل جاريًا وقت الطلب، وهو سبب طلب المعلّم. مع \`he\` نركب الماضي المستمر من \`was\` ثم \`working\`.
+
+### الإجابة
+
+The teacher asked the student to come back later because he **was working**.
 
 :::
 
@@ -249,13 +287,17 @@ While the teacher ………… (explain) the lesson, the headmistress ………�
 final-answer:
 While the teacher **was explaining** the lesson, the headmistress **entered**.
 solution:
-**Answer:** While the teacher was explaining the lesson, the headmistress entered.
+### المطلوب منك
 
-الفعل الجاري في الماضي يأخذ was/were + ing، والحدث الذي يقع أثناءه يأخذ الماضي البسيط.
-الشرح كان جاريًا: teacher مفرد → was explaining.
-الدخول حدث خلال الشرح: enter → entered.
+أكمل: بينما كان المعلّم … (يشرح) الدرس، … (تدخل) المديرة.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+الشرح استغرق وقتًا، ودخول المديرة وقع في أثنائه. نستخدم \`was explaining\` للشرح الجاري مع المعلّم المفرد، ونستخدم \`entered\` للدخول الذي نرويه كحدث واحد في الماضي. في \`entered\` أضفنا \`-ed\` إلى \`enter\`.
+
+### الإجابة
+
+While the teacher **was explaining** the lesson, the headmistress **entered**.
 
 :::
 
@@ -272,13 +314,17 @@ As I ………… to school, it rained. (walk)
 final-answer:
 As I **was walking** to school, it rained.
 solution:
-**Answer:** As I was walking to school, it rained.
+### المطلوب منك
 
-الماضي المستمر يصف نشاطًا جارياً وقت حدث ماضٍ: was/were + ing.
-As تربط سير المتكلم إلى المدرسة بهطول المطر.
-مع I نستخدم was، ثم walk → walking: was walking.
+أكمل: بينما كنت … (أسير) إلى المدرسة، هطل المطر.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+تأتي \`as\` هنا بمعنى «بينما»، فتربط المشي بهطول المطر. المشي كان جاريًا حين هطل المطر، لذلك نستخدم صيغة الماضي المستمر. مع \`I\` نقول \`was walking\`.
+
+### الإجابة
+
+As I **was walking** to school, it rained.
 
 :::
 
@@ -296,13 +342,17 @@ He was happy yesterday because he ………… the joyful days of childhood. (re
 final-answer:
 He was happy yesterday because he **had recalled** the joyful days of childhood.
 solution:
-**Answer:** He was happy yesterday because he had recalled the joyful days of childhood.
+### المطلوب منك
 
-الماضي التام \`had + التصريف الثالث\` يبين فعلًا تم قبل حالة أو حدث ماضٍ آخر.
-يطلب السؤال إبراز أن التذكر اكتمل قبل شعوره بالسعادة؛ لذلك had recalled.
-recall فعل منتظم، وتصريفه الثالث recalled.
+أكمل بالماضي التام: كان سعيدًا أمس لأنه … (يسترجع) أيام طفولته السعيدة.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+يربط \`because\` بين الاسترجاع والشعور بالسعادة. يطلب التمرين صيغة تُظهر أن تذكّر أيام الطفولة تمّ قبل الشعور بالسعادة، فنختار \`had + التصريف الثالث\`. الفعل \`recall\` منتظم وتصريفه الثالث \`recalled\`، فتكون الصيغة \`had recalled\`.
+
+### الإجابة
+
+He was happy yesterday because he **had recalled** the joyful days of childhood.
 
 :::
 
@@ -319,13 +369,17 @@ We ………… home until very late last night. (not get)
 final-answer:
 We **didn’t get** home until very late last night.
 solution:
-**Answer:** We didn’t get home until very late last night.
+### المطلوب منك
 
-نفي الماضي البسيط يكون \`didn’t + الفعل الأساسي\`.
-last night وقت ماضٍ منتهٍ، و not … until تعني أن الوصول لم يحدث إلا متأخرًا.
-نكتب didn’t get، ولا نستخدم got بعد didn’t.
+أكمل: … (لا نصل) إلى البيت حتى ساعة متأخرة جدًا من الليلة الماضية.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`didn’t … until\` أن الفعل تأخّر إلى الوقت المذكور بعد \`until\`. ولأن الوصول حصل في الليلة الماضية، ننفي صيغة الماضي البسيط بـ \`didn’t\` ثم نضع الفعل في صورته الأساسية \`get\`. تعني \`get home\` «يصل إلى البيت».
+
+### الإجابة
+
+We **didn’t get** home until very late last night.
 
 :::
 
@@ -342,13 +396,17 @@ I ………… music coming from my neighbor’s apartment last night. (hear)
 final-answer:
 I **heard** music coming from my neighbor’s apartment last night.
 solution:
-**Answer:** I heard music coming from my neighbor’s apartment last night.
+### المطلوب منك
 
-الماضي البسيط يصف حدثًا وقع في وقت ماضٍ منتهٍ.
-last night يحدد ذلك الوقت.
-hear فعل غير منتظم؛ ماضيه heard.
+أكمل: … (أسمع) الليلة الماضية موسيقى قادمة من شقة جاري.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+تشير \`last night\` إلى وقت ماضٍ انتهى، والجملة تسرد ما سمعه المتكلم في ذلك الوقت. استخدم الماضي البسيط \`heard\`، فالفعل \`hear\` غير منتظم. ويمكن حفظه في مثال قصير: \`I heard a sound\` أي «سمعت صوتًا».
+
+### الإجابة
+
+I **heard** music coming from my neighbor’s apartment last night.
 
 :::
 
@@ -365,13 +423,17 @@ I saw that most people ………… already ………… the party when I arrive
 final-answer:
 I saw that most people **had already left** the party when I arrived.
 solution:
-**Answer:** I saw that most people had already left the party when I arrived.
+### المطلوب منك
 
-الماضي التام \`had + التصريف الثالث\` يوضح ما حدث قبل لحظة ماضية.
-المغادرة سبقت وصولي، وتؤكد already وقوعها سابقًا.
-leave → left؛ نضع already بين had و left: had already left.
+أكمل: رأيت أن معظم الناس … بالفعل … (يغادرون) الحفلة حين وصلت.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+اسأل نفسك: عند وصولي، هل كان الناس ما زالوا في الحفلة؟ المغادرة سبقت الوصول، فنستخدم الماضي التام. نضع \`already\` بعد \`had\` وقبل \`left\`، وهو التصريف الثالث من \`leave\`.
+
+### الإجابة
+
+I saw that most people **had already left** the party when I arrived.
 
 :::
 
@@ -388,13 +450,17 @@ When they got home last night, they ………… (find) that somebody ………�
 final-answer:
 When they got home last night, they **found** that somebody **had broken into** their apartment.
 solution:
-**Answer:** When they got home last night, they found that somebody had broken into their apartment.
+### المطلوب منك
 
-الماضي البسيط يروي الاكتشاف، والماضي التام يبين حدثًا وقع قبله.
-عند وصولهم وجدوا الأمر: find → found.
-اقتحام الشقة سبق ذلك: break → broken، إذن had broken into.
+أكمل: عندما عادوا إلى البيت الليلة الماضية، … (يكتشفون) أن شخصًا … (يقتحم) شقتهم.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+عند العودة حصل الاكتشاف، لذلك نضع \`found\`، وهو الماضي البسيط من \`find\`. واقتحام الشقة حصل قبل اكتشافه، فنستخدم \`had broken into\`. تتكوّن الصيغة من \`had\` و\`broken\`، وتبقى \`into\` جزءًا من التعبير \`break into\` أي «يقتحم».
+
+### الإجابة
+
+When they got home last night, they **found** that somebody **had broken into** their apartment.
 
 :::
 
@@ -412,15 +478,18 @@ final-answer:
 - Nuha **was watching** a frightening movie at ten p.m. last night.
 - Nuha **watched** a frightening movie at ten p.m. last night.
 solution:
-**Answer:** Nuha was watching a frightening movie at ten p.m. last night.
+### المطلوب منك
 
-الماضي المستمر was/were + ing يصف ما كان جاريًا عند وقت محدد في الماضي.
-at ten p.m. last night يحدد لحظة كانت نُهى تشاهد فيها الفيلم.
-Nuha مفرد؛ إذن was watching.
+أكمل: … (تشاهد) نُهى فيلمًا مخيفًا عند الساعة العاشرة مساءً الليلة الماضية.
 
-watched يمكن أن يصف مشاهدة مكتملة بدأت عند العاشرة. الجواب المعتمد was watching يفهم الوقت لقطةً أثناء المشاهدة، وهو المقصود في تمرين الأزمنة.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 23 من الكتاب.
+يمكن أن تكون العاشرة لحظة كانت المشاهدة جارية فيها. عندئذ نقول \`was watching\`، ونختار \`was\` لأن نُهى شخص واحد. وتصلح \`watched\` أيضًا إذا سردنا مشاهدة الفيلم كحدث في ذلك الوقت.
+
+### الإجابة
+
+- Nuha **was watching** a frightening movie at ten p.m. last night.
+- Nuha **watched** a frightening movie at ten p.m. last night.
 
 :::
 
@@ -437,13 +506,17 @@ She ………… (have) a beautiful dream when the alarm clock ………… (rin
 final-answer:
 She **was having** a beautiful dream when the alarm clock **rang**.
 solution:
-**Answer:** She was having a beautiful dream when the alarm clock rang.
+### المطلوب منك
 
-الماضي المستمر was/were + ing يصف الحدث الجاري، والماضي البسيط يصف ما قطعه.
-الحلم كان جاريًا: she was having.
-رنين المنبه وقع أثناءه؛ ماضي ring هو rang.
+أكمل: … (ترى) حلمًا جميلًا عندما … (يرنّ) المنبّه.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+التعبير \`have a dream\` يعني «يرى حلمًا». كان الحلم جاريًا عندما رنّ المنبّه، فنستخدم \`was having\` مع \`she\`. وأما رنين المنبّه فنرويه بالماضي البسيط \`rang\` من الفعل \`ring\`.
+
+### الإجابة
+
+She **was having** a beautiful dream when the alarm clock **rang**.
 
 :::
 
@@ -460,13 +533,17 @@ They decided to go for a walk while the sun ………… (shine).
 final-answer:
 They decided to go for a walk while the sun **was shining**.
 solution:
-**Answer:** They decided to go for a walk while the sun was shining.
+### المطلوب منك
 
-الماضي المستمر was/were + ing يصف حالة مستمرة وقت حدث ماضٍ.
-الشمس كانت ساطعة وقت اتخاذ قرار المشي؛ while تشير إلى التزامن.
-مع sun المفرد نكتب was shining.
+أكمل: قرّروا أن يخرجوا للمشي بينما كانت الشمس … (تسطع).
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+سطوع الشمس هو الحالة التي كانت مستمرة وقت قرارهم. مع \`the sun\` نستخدم \`was\` لأنها مفردة. عند إضافة \`-ing\` إلى \`shine\` نحذف حرف \`e\` الأخير، فتكون الصيغة \`was shining\`.
+
+### الإجابة
+
+They decided to go for a walk while the sun **was shining**.
 
 :::
 
@@ -483,13 +560,17 @@ They got wet during their walk because it ………… (rain) and they ………
 final-answer:
 They got wet during their walk because it **was raining** and they **had forgotten** to take their umbrellas.
 solution:
-**Answer:** They got wet during their walk because it was raining and they had forgotten to take their umbrellas.
+### المطلوب منك
 
-الماضي المستمر يصف ما كان جارياً، والماضي التام يصف ما حدث قبل ذلك: \`had + التصريف الثالث\`.
-المطر كان يهطل أثناء المشي: was raining.
-نسيان المظلات سبق الخروج: forget → forgotten، إذن had forgotten.
+أكمل: ابتلّوا أثناء المشي لأن المطر كان … (يهطل) ولأنهم … (ينسون) أخذ مظلّاتهم.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+هطول المطر كان جاريًا أثناء المشي، فنكتب \`it was raining\`. نسيان المظلات حصل قبل خروجهم، فنستخدم \`had forgotten\` لتحديد الأسبقية. الفعل \`forget\` له تصريف ثالث غير منتظم هو \`forgotten\`.
+
+### الإجابة
+
+They got wet during their walk because it **was raining** and they **had forgotten** to take their umbrellas.
 
 :::
 
@@ -507,13 +588,17 @@ Hadeel passed the exam easily because she ………… a long time studying. (sp
 final-answer:
 Hadeel passed the exam easily because she **had spent** a long time studying.
 solution:
-**Answer:** Hadeel passed the exam easily because she had spent a long time studying.
+### المطلوب منك
 
-الماضي التام يُصاغ \`had + التصريف الثالث\` ليبين حدثًا أسبق من حدث ماضٍ آخر.
-المذاكرة سبقت النجاح وكانت سببه.
-التصريف الثالث من spend هو spent؛ لذلك had spent.
+أكمل بالماضي التام: نجحت هديل في الامتحان بسهولة لأنها … (تقضي) وقتًا طويلًا في الدراسة.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`spend time studying\` «يقضي وقتًا في الدراسة». المذاكرة سبقت النجاح وكانت سببه، والمطلوب إبراز ذلك بالماضي التام. نضع \`had\` قبل \`spent\`، وهو التصريف الثالث من \`spend\`.
+
+### الإجابة
+
+Hadeel passed the exam easily because she **had spent** a long time studying.
 
 :::
 
@@ -530,13 +615,17 @@ While Sami ………… (paint) the door, he ………… (notice) a snake which
 final-answer:
 While Sami **was painting** the door, he **noticed** a snake which had been in the store for a long time.
 solution:
-**Answer:** While Sami was painting the door, he noticed a snake which had been in the store for a long time.
+### المطلوب منك
 
-الفعل الجاري في الماضي يأخذ was/were + ing، والحدث الذي وقع خلاله يأخذ الماضي البسيط.
-كان سامي يدهن الباب: was painting.
-لاحظ الأفعى أثناء ذلك: notice → noticed.
+أكمل: بينما كان سامي … (يدهن) الباب، … (يلاحظ) أفعى كانت في المخزن منذ وقت طويل.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+الجملة فيها ثلاثة أزمنة للأحداث. وجود الأفعى من قبل مذكور في \`had been\`، والدهان كان جاريًا فنضع \`was painting\`، ثم وقع الانتباه إلى الأفعى في أثنائه فنكتب \`noticed\`. ماضي \`notice\` بسيط ونضيف إليه حرف \`d\` فقط لأنه ينتهي أصلًا بـ \`e\`.
+
+### الإجابة
+
+While Sami **was painting** the door, he **noticed** a snake which had been in the store for a long time.
 
 :::
 
@@ -553,13 +642,17 @@ The film wasn’t good; I ………… (not enjoy) it yesterday.
 final-answer:
 The film wasn’t good; I **didn’t enjoy** it yesterday.
 solution:
-**Answer:** The film wasn’t good; I didn’t enjoy it yesterday.
+### المطلوب منك
 
-نفي حدث منتهٍ في الماضي يكون \`didn’t + الفعل الأساسي\`.
-yesterday يحدد الماضي، و not مطلوب في السؤال.
-لذلك didn’t enjoy، وليس didn’t enjoyed.
+أكمل: لم يكن الفيلم جيدًا. … (لا أستمتع) به أمس.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+الضمير \`it\` يعود إلى الفيلم، و\`yesterday\` يحدد زمن المشاهدة. نفي الماضي البسيط يأتي بصيغة \`didn’t + الفعل الأساسي\`. لذلك نستخدم \`enjoy\` كما هو بعد \`didn’t\`.
+
+### الإجابة
+
+The film wasn’t good; I **didn’t enjoy** it yesterday.
 
 :::
 
@@ -576,13 +669,17 @@ I was waiting in the queue at passport control when suddenly I ………… (rea
 final-answer:
 I was waiting in the queue at passport control when suddenly I **realized** that I **had forgotten** my passport.
 solution:
-**Answer:** I was waiting in the queue at passport control when suddenly I realized that I had forgotten my passport.
+### المطلوب منك
 
-الماضي البسيط يروي الاكتشاف، والماضي التام يبين الحدث الذي سبقه: \`had + التصريف الثالث\`.
-أدركت الأمر فجأة أثناء الانتظار: realized.
-نسيان الجواز وقع قبل ذلك؛ forget → forgotten: had forgotten.
+أكمل: كنت أنتظر في طابور تدقيق الجوازات عندما … (أدرك) فجأة أنني … (أنسى) جواز سفري.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`was waiting\` تصف ما كان جاريًا. كلمة \`suddenly\` تشير إلى لحظة الإدراك، فنستخدم الماضي البسيط \`realized\`. نسيان الجواز سبق هذه اللحظة، فنضع \`had forgotten\`، أي \`had\` ثم التصريف الثالث.
+
+### الإجابة
+
+I was waiting in the queue at passport control when suddenly I **realized** that I **had forgotten** my passport.
 
 :::
 
@@ -599,13 +696,17 @@ An old woman knocked at the front door while I ………… (watch) TV in the si
 final-answer:
 An old woman knocked at the front door while I **was watching** TV in the sitting room.
 solution:
-**Answer:** An old woman knocked at the front door while I was watching TV in the sitting room.
+### المطلوب منك
 
-الماضي المستمر was/were + ing يصف النشاط الجاري أثناء وقوع حدث ماضٍ.
-المشاهدة كانت جارية عندما طرقت المرأة الباب؛ while هي الإشارة.
-مع I نكتب was watching.
+أكمل: طرقت امرأة مسنّة الباب الأمامي بينما كنت … (أشاهد) التلفاز في غرفة الجلوس.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+الطرق \`knocked\` هو الحدث القصير، والمشاهدة هي ما كان جاريًا في تلك اللحظة. نكوّن الماضي المستمر مع \`I\` من \`was\` والفعل المنتهي بـ \`-ing\`، فتكون الإجابة \`was watching\`.
+
+### الإجابة
+
+An old woman knocked at the front door while I **was watching** TV in the sitting room.
 
 :::
 
@@ -622,13 +723,17 @@ When I went in, everyone ………… (laugh), probably because someone ……�
 final-answer:
 When I went in, everyone **was laughing**, probably because someone **had just told** them a joke.
 solution:
-**Answer:** When I went in, everyone was laughing, probably because someone had just told them a joke.
+### المطلوب منك
 
-نستخدم الماضي المستمر لما كان جارياً عند الدخول، والماضي التام لما حدث قبل ذلك.
-everyone يعامل مفردًا، لذلك was laughing.
-حكاية النكتة سبقت الضحك؛ tell → told، فنكتب had just told.
+أكمل: عندما دخلت، كان الجميع … (يضحك)، وربما كان السبب أن شخصًا … للتو … (يروي) لهم نكتة.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+عند دخولي كان الضحك جاريًا، فنقول \`everyone was laughing\`. تعامل الإنجليزية \`everyone\` معاملة المفرد. رواية النكتة سبقت الدخول والضحك، فنستخدم \`had just told\` ونضع \`just\` بين \`had\` والتصريف الثالث \`told\`.
+
+### الإجابة
+
+When I went in, everyone **was laughing**, probably because someone **had just told** them a joke.
 
 :::
 
@@ -647,13 +752,17 @@ We ………… (wait) for the train when the bomb ………… (explode).
 final-answer:
 We **were waiting** for the train when the bomb **exploded**.
 solution:
-**Answer:** We were waiting for the train when the bomb exploded.
+### المطلوب منك
 
-نستخدم was/were + ing للفعل الجاري في الماضي، والماضي البسيط للحدث الذي قطعه.
-we جمع، والانتظار كان جاريًا: were waiting.
-انفجار القنبلة حدث خلاله: explode → exploded.
+أكمل: كنا … (ننتظر) القطار عندما … (تنفجر) القنبلة.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+الانتظار كان جاريًا عند وقوع الانفجار، لذلك نستخدم الماضي المستمر \`we were waiting\`. نروي الانفجار بالماضي البسيط \`exploded\`. ينتهي \`explode\` بالحرف \`e\`، لذلك يكفي إضافة \`d\` لتكوين الماضي.
+
+### الإجابة
+
+We **were waiting** for the train when the bomb **exploded**.
 
 :::
 
@@ -670,13 +779,17 @@ When Sara came home, she realized that someone ………… her apartment. (brea
 final-answer:
 When Sara came home, she realized that someone **had broken into** her apartment.
 solution:
-**Answer:** When Sara came home, she realized that someone had broken into her apartment.
+### المطلوب منك
 
-الماضي التام \`had + التصريف الثالث\` يبين حدثًا وقع قبل حدث ماضٍ آخر.
-اقتحام الشقة سبق عودة سارة واكتشافها الأمر.
-break → broken؛ إذن had broken into.
+أكمل الجملة. عندما عادت سارة إلى البيت، أدركت أن شخصًا … (يقتحم) شقتها.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+رتّب الأحداث من الأسبق إلى الأحدث. اقتُحمت الشقة أولًا، ثم عادت سارة واكتشفت ذلك. نستخدم الماضي التام للحدث الأول، فنضع \`had\` قبل التصريف الثالث \`broken\`. ونبقي \`into\` لأن \`break into\` تعني «يقتحم».
+
+### الإجابة
+
+When Sara came home, she realized that someone **had broken into** her apartment.
 
 :::
 
@@ -694,15 +807,18 @@ final-answer:
 - He went to school after he **had had** his breakfast.
 - He went to school after he **had** his breakfast.
 solution:
-**Answer:** He went to school after he had had his breakfast.
+### المطلوب منك
 
-نستخدم الماضي التام \`had + التصريف الثالث\` لإبراز الحدث الأسبق.
-تناول الإفطار حدث قبل الذهاب إلى المدرسة؛ after توضح الترتيب.
-الفعل have تصريفه الثالث had؛ لذلك had had. الأولى فعل مساعد والثانية فعل التناول.
+أكمل الجملة. ذهب إلى المدرسة بعد أن … (يتناول) فطوره.
 
-بعد after الواضحة في الترتيب يمكن استعمال he had his breakfast أيضًا. الماضي التام يبرز اكتمال الإفطار قبل الذهاب.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 25 من الكتاب.
+تخبرنا \`after\` بأن الإفطار تم قبل الذهاب إلى المدرسة. في الماضي التام \`had had\`، الأولى فعل مساعد والثانية التصريف الثالث من \`have\` بمعنى «يتناول». يصح أيضًا الماضي البسيط \`had\` وحده، فكلمة \`after\` توضّح الترتيب.
+
+### الإجابة
+
+- He went to school after he **had had** his breakfast.
+- He went to school after he **had** his breakfast.
 
 :::
 
@@ -719,13 +835,17 @@ While she ………… (drive) to work, she suddenly remembered that she ……�
 final-answer:
 While she **was driving** to work, she suddenly remembered that she **had forgotten** to turn off the cooker.
 solution:
-**Answer:** While she was driving to work, she suddenly remembered that she had forgotten to turn off the cooker.
+### المطلوب منك
 
-الماضي المستمر يصف النشاط الجاري، والماضي التام يصف الحدث السابق للحظة التذكر.
-القيادة كانت جارية: she was driving.
-نسيان إطفاء الموقد وقع قبلها؛ forget → forgotten، لذلك had forgotten.
+أكمل الفراغين. بينما كانت … (تقود السيارة) إلى العمل، تذكّرت فجأة أنها … (تنسى) إطفاء الموقد.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+التذكّر وقع أثناء القيادة، فنصف القيادة الجارية بـ \`was driving\`. ونستخدم الماضي التام \`had forgotten\` لما حدث قبل التذكّر. عند إضافة \`-ing\` إلى \`drive\` نحذف \`e\`، فتصبح \`driving\`.
+
+### الإجابة
+
+While she **was driving** to work, she suddenly remembered that she **had forgotten** to turn off the cooker.
 
 :::
 
@@ -742,13 +862,17 @@ We got home to find that someone ………… (break) into the house.
 final-answer:
 We got home to find that someone **had broken** into the house.
 solution:
-**Answer:** We got home to find that someone had broken into the house.
+### المطلوب منك
 
-الماضي التام \`had + التصريف الثالث\` يبين فعلًا وقع قبل العودة إلى البيت.
-الاقتحام تم أولًا ثم وصلنا ووجدنا آثاره.
-break → broken؛ نملأ الفراغ had broken لأن into مكتوبة بعده.
+أكمل الجملة. عدنا إلى البيت فاكتشفنا أن شخصًا … (يقتحم) المنزل.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+كان الاقتحام قد حصل قبل العودة، فنستخدم الماضي التام \`had + التصريف الثالث\`. التصريف الثالث من \`break\` هو \`broken\`. اكتب \`had broken\` في الفراغ فقط، لأن \`into\` موجودة بعده.
+
+### الإجابة
+
+We got home to find that someone **had broken** into the house.
 
 :::
 
@@ -765,13 +889,17 @@ He became wet during his walk because it ………… (rain).
 final-answer:
 He became wet during his walk because it **was raining**.
 solution:
-**Answer:** He became wet during his walk because it was raining.
+### المطلوب منك
 
-الماضي المستمر was/were + ing يصف وضعًا جارياً أثناء حدث ماضٍ.
-ابتل أثناء المشي لأن المطر كان يهطل في ذلك الوقت.
-مع it نستخدم was؛ rain → raining: was raining.
+أكمل الجملة. ابتلّ أثناء مشيه لأن المطر كان … (يهطل).
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+تشير \`during his walk\` إلى الفترة التي كان يمشي فيها. كان المطر يهطل في أثناء هذه الفترة، فنختار الماضي المستمر. نستخدم \`it\` للحديث عن الطقس، ومعه نقول \`was raining\` في الماضي.
+
+### الإجابة
+
+He became wet during his walk because it **was raining**.
 
 :::
 
@@ -788,13 +916,17 @@ When the boss walked into the room, we ………… that someone was going to ge
 final-answer:
 When the boss walked into the room, we **knew** that someone was going to get fired.
 solution:
-**Answer:** When the boss walked into the room, we knew that someone was going to get fired.
+### المطلوب منك
 
-الماضي البسيط يصف حصول المعرفة في سياق ماضٍ.
-know فعل حالة، فلا نختار was knowing في هذا المعنى.
-ماضي know هو knew؛ إذن عرفنا الأمر حين دخل المدير.
+أكمل الجملة. عندما دخل المدير الغرفة، … (نعرف) أن شخصًا ما سيُفصل من العمل.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`get fired\` «يُفصل من العمل». دخول المدير يحدد اللحظة الماضية التي عرفنا فيها الأمر. يصف \`know\` حالة معرفة، ويُستعمل هنا بالماضي البسيط \`knew\`.
+
+### الإجابة
+
+When the boss walked into the room, we **knew** that someone was going to get fired.
 
 :::
 
@@ -812,15 +944,18 @@ final-answer:
 - While Laila **was coming** into the office, she realized that she **had forgotten** her mobile at home.
 - While Laila **came** into the office, she realized that she **had forgotten** her mobile at home.
 solution:
-**Answer:** While Laila was coming into the office, she realized that she had forgotten her mobile at home.
+### المطلوب منك
 
-الماضي المستمر يصف الحركة الجارية، والماضي التام \`had + التصريف الثالث\` يصف الحدث الأسبق.
-نستخدم was coming لأن ليلى كانت تدخل في لحظة الإدراك.
-نسيان الهاتف سبق الإدراك: had forgotten.
+أكمل الفراغين. بينما كانت ليلى … (تدخل) المكتب، أدركت أنها … (تنسى) هاتفها في البيت.
 
-came into the office ممكن إذا عومل الدخول حدثًا كاملًا عند لحظة الإدراك. while ترجح التصوير الجاري.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 25 من الكتاب.
+تصوّر \`while\` دخول ليلى وهو جارٍ عند لحظة الإدراك، لذلك تناسبه \`was coming\`. ويمكن استعمال \`came\` إذا روينا الدخول كحدث كامل عند تلك اللحظة. في الحالتين، نسيان الهاتف أسبق، فنستخدم له \`had forgotten\`.
+
+### الإجابة
+
+- While Laila **was coming** into the office, she realized that she **had forgotten** her mobile at home.
+- While Laila **came** into the office, she realized that she **had forgotten** her mobile at home.
 
 :::
 
@@ -837,13 +972,17 @@ When the boys ………… (arrive) at the cinema, the film ………… already
 final-answer:
 When the boys **arrived** at the cinema, the film **had already started**.
 solution:
-**Answer:** When the boys arrived at the cinema, the film had already started.
+### المطلوب منك
 
-الماضي البسيط يروي الوصول، والماضي التام \`had + التصريف الثالث\` يبين ما حدث قبله.
-arrive → arrived.
-الفيلم بدأ قبل وصول الأولاد؛ start → started، مع already بين had و started: had already started.
+أكمل الفراغات. عندما … (يصل) الأولاد إلى السينما، كان الفيلم … بالفعل … (يبدأ).
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+لحظة وصول الأولاد هي الحدث الذي نرويه بالماضي البسيط \`arrived\`. كان الفيلم قد بدأ قبل ذلك، فنضع \`had\` أولًا ثم \`already\` ثم التصريف الثالث \`started\`. كلمة \`already\` تعني «بالفعل» أو «من قبل» هنا.
+
+### الإجابة
+
+When the boys **arrived** at the cinema, the film **had already started**.
 
 :::
 
@@ -856,13 +995,17 @@ question: Choose the correct answer. They decided to go for a walk while the sun
 - [ ] option-1 | is shining
 - [x] option-2 | was shining
 explanation:
-**Answer:** They decided to go for a walk while the sun was shining.
+### المطلوب منك
 
-الماضي المستمر was/were + ing يصف ما كان جارياً وقت حدث ماضٍ.
-decided ماضٍ، والشمس كانت ساطعة وقت القرار؛ لذلك was shining.
-is shining مضارع فلا يطابق هذا السياق.
+اختر الصيغة المناسبة. قرّروا أن يخرجوا للمشي بينما كانت الشمس … .
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+الفعل \`decided\` يضع القرار في الماضي. وتوضح \`while\` أن سطوع الشمس كان مستمرًا وقت القرار، لذلك نختار \`was shining\`. نستخدم \`is shining\` إذا كان المقصود أن الشمس تسطع الآن.
+
+### الإجابة
+
+They decided to go for a walk while the sun **was shining**.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -876,17 +1019,17 @@ question: Choose the correct answer. Yesterday, I ………… much better after
 - [x] option-1 | felt
 - [ ] option-2 | feel
 explanation:
-الموقف وقع yesterday، ونروي شعورًا حدث بعد تناول الدواء.
+### المطلوب منك
 
-نستخدم الماضي البسيط للحدث المروي في ذلك الوقت؛ الماضي من feel هو felt.
+اختر الصيغة المناسبة. أمس … بتحسّن كبير بعد أن تناولت الدواء.
 
-had taken يوضح أن تناول الدواء كان أسبق من الشعور بالتحسن.
+### كيف نحلّ؟
 
-**الجملة:** Yesterday, I felt much better after I’d taken the medicine.
+وقت الشعور بالتحسّن هو \`yesterday\`، فنستخدم الماضي البسيط من \`feel\` وهو \`felt\`. عبارة \`I’d taken\` اختصار لـ \`I had taken\` هنا، وتبيّن أن تناول الدواء سبق التحسّن.
 
-البديل feel مضارع، فلا يطابق هذا السرد الماضي.
+### الإجابة
 
-**المصدر:** صفحة 23 من الكتاب.
+Yesterday, I **felt** much better after I’d taken the medicine.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -900,17 +1043,17 @@ question: Choose the correct answer. Yesterday, as soon as he ………… sight
 - [x] option-1 | caught
 - [ ] option-2 | catch
 explanation:
-كلٌّ من رؤية الشرطي والهرب حدث مكتمل في الماضي.
+### المطلوب منك
 
-نستعمل الماضي البسيط في هذا السرد، والماضي من catch هو caught.
+اختر الصيغة المناسبة. أمس هرب بمجرد أن … شرطيًا.
 
-العبارة الاصطلاحية الصحيحة هي catch sight of، من دون the؛ وتعني يلمح أو يرى.
+### كيف نحلّ؟
 
-**الجملة:** Yesterday, as soon as he caught sight of a policeman, he ran away.
+احفظ \`catch sight of\` بمعنى «يلمح» و\`as soon as\` بمعنى «بمجرد أن». رأى الشرطي ثم هرب في تتابع سريع أمس، فنروي الحدثين بالماضي البسيط. ماضي \`catch\` هو \`caught\`، مثلما أن \`ran\` ماضي \`run\`.
 
-catch مصدر مجرد، ولا يطابق الفاعل he أو السرد الماضي هنا.
+### الإجابة
 
-**المصدر:** صفحة 23 من الكتاب.
+Yesterday, as soon as he **caught** sight of a policeman, he ran away.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -928,13 +1071,17 @@ I ………… (had known - have known) him for a long time before I ………�
 final-answer:
 I **had known** him for a long time before I **met** his family.
 solution:
-**Answer:** I had known him for a long time before I met his family.
+### المطلوب منك
 
-الماضي التام \`had + التصريف الثالث\` يصف ما سبق حدثًا ماضيًا.
-معرفته بالشخص امتدت قبل لقاء عائلته: know → known، إذن had known.
-لقاء العائلة هو الحدث الماضي اللاحق: meet → met.
+اختر الصيغة المناسبة لكل فراغ. … (أعرفه) منذ مدة طويلة قبل أن … (ألتقي) بعائلته.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+عبارة \`for a long time\` تصف مدة المعرفة، و\`before\` تربطها بلحظة لقاء العائلة في الماضي. نستخدم \`had known\` للمعرفة التي سبقت اللقاء. أما اللقاء نفسه فنستعمل له \`met\`، وهو الماضي البسيط من \`meet\`.
+
+### الإجابة
+
+I **had known** him for a long time before I **met** his family.
 
 :::
 
@@ -951,13 +1098,17 @@ The picture ………… (went off - had gone) while the children ………… (
 final-answer:
 The picture **went off** while the children **were watching** the match.
 solution:
-**Answer:** The picture went off while the children were watching the match.
+### المطلوب منك
 
-الماضي المستمر was/were + ing يصف ما كان جاريًا، والماضي البسيط يصف الحدث الذي وقع خلاله.
-انقطاع الصورة حدث: went off.
-الأطفال كانوا يشاهدون المباراة؛ children جمع، لذلك were watching.
+اختر الصيغة المناسبة لكل فراغ. … (تنقطع) الصورة بينما كان الأطفال … (يشاهدون) المباراة.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`went off\` هنا أن الصورة انقطعت. هذا حدث قصير وقع خلال مشاهدة المباراة، فالمشاهدة هي الفعل المستمر. كلمة \`children\` جمع، لذلك نستخدم معها \`were watching\`.
+
+### الإجابة
+
+The picture **went off** while the children **were watching** the match.
 
 :::
 
@@ -970,13 +1121,17 @@ question: Choose the correct answer. They came as soon as I ………… them.
 - [ ] option-1 | was calling
 - [x] option-2 | called
 explanation:
-**Answer:** They came as soon as I called them.
+### المطلوب منك
 
-as soon as تعني «بمجرد أن»، وتربط حدثين متتابعين.
-الاتصال حدث مكتمل تبعته مجيئهم، لا نشاطاً نصفه أثناء استمراره.
-ماضي call هو called.
+اختر الصيغة المناسبة. جاؤوا بمجرد أن … بهم.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`as soon as\` «بمجرد أن». جاءوا مباشرة بعد الاتصال، فلدينا حدثان متتابعان في الماضي. نستخدم \`called\` لواقعة الاتصال، ونستخدم \`was calling\` حين نقصد وصف الاتصال وهو جارٍ.
+
+### الإجابة
+
+They came as soon as I **called** them.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -990,13 +1145,17 @@ question: Choose the correct answer. I felt tired when I got home so I ………
 - [x] option-1 | went
 - [ ] option-2 | had gone
 explanation:
-**Answer:** I felt tired when I got home so I went straight to bed.
+### المطلوب منك
 
-الماضي البسيط يروي الأحداث المتتابعة.
-الشعور بالتعب عند الوصول تبعه الذهاب إلى السرير؛ لذلك نستخدم ماضي go وهو went.
-had gone كان سيجعل الذهاب أسبق من وقت الوصول، وهذا لا يناسب المعنى.
+اختر الصيغة المناسبة. شعرت بالتعب حين وصلت إلى البيت، لذلك … مباشرة إلى السرير.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+تضع \`so\` النتيجة بعد السبب. وصل المتكلم وشعر بالتعب ثم ذهب إلى السرير، فنستعمل الماضي البسيط \`went\` من \`go\`. أما \`had gone\` فتلائم سياقًا نعود فيه إلى ذهاب سبق نقطة ماضية أخرى.
+
+### الإجابة
+
+I felt tired when I got home so I **went** straight to bed.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -1010,17 +1169,17 @@ question: The student passed the exam easily because he ………… well before
 - [x] option-1 | had studied
 - [ ] option-2 | studied
 explanation:
-الدراسة حدث أسبق، والنجاح في الامتحان حدث ماضٍ لاحق.
+### المطلوب منك
 
-الماضي التام \`had + التصريف الثالث\` يبيّن صراحةً أن فعلًا اكتمل قبل فعل ماضٍ آخر. وهذا هو المطلوب المحدد في السؤال.
+اختر الصيغة التي تبيّن صراحة أن الدراسة اكتملت قبل الامتحان. نجح الطالب في الامتحان بسهولة لأنه … جيدًا مسبقًا.
 
-التصريف الثالث من study هو studied.
+### كيف نحلّ؟
 
-**الجملة:** The student passed the exam easily because he had studied well beforehand.
+كلمة \`beforehand\` تعني «مسبقًا» وتوضح وقت الدراسة. يطلب السؤال صيغة تحمل أيضًا علامة الأسبقية، وهي الماضي التام \`had + التصريف الثالث\`. يتحول \`study\` إلى \`studied\`، فنكتب \`had studied\`.
 
-studied يمكن أن يأتي في سرد صحيح، لكنه لا يحمل علامة الماضي التام التي طلبها السؤال.
+### الإجابة
 
-**المصدر:** صفحة 25 من الكتاب.
+The student passed the exam easily because he **had studied** well beforehand.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1040,17 +1199,17 @@ My sister ………… (not see) the note that I ………… (lay) on the kitch
 final-answer:
 My sister **didn’t see** the note that I **had laid** on the kitchen table for her yesterday.
 solution:
-عدم رؤية الملاحظة هو الحدث الماضي الذي نرويه.
+### المطلوب منك
 
-نفي الماضي البسيط يكون \`didn’t + المصدر\`؛ لذلك نكتب didn’t see، ولا نحول see إلى صيغة الماضي بعد didn’t.
+أكمل الفراغ الأول بنفي الماضي البسيط والثاني بالماضي التام. … (لا ترى) أختي الملاحظة التي … (أضع) لها على طاولة المطبخ أمس.
 
-وضع الملاحظة وقع قبل ذلك، والسؤال يطلب التعبير عن الحدث الأسبق بالماضي التام: \`had + التصريف الثالث\`.
+### كيف نحلّ؟
 
-التصريف الثالث من lay هو laid، فنكتب had laid.
+نضع \`didn’t\` قبل الأصل \`see\` لنفي حدث في الماضي. وضعتُ الملاحظة أولًا ثم مرّ الوقت دون أن تراها أختي، فنستخدم في الفراغ الثاني \`had\` مع التصريف الثالث \`laid\`. تعني \`lay\` هنا «يضع شيئًا».
 
-**الإجابة:** My sister didn’t see the note that I had laid on the kitchen table for her yesterday.
+### الإجابة
 
-**المصدر:** صفحة 25 من الكتاب.
+My sister **didn’t see** the note that I **had laid** on the kitchen table for her yesterday.
 
 :::
 
@@ -1067,13 +1226,17 @@ When I got to the airport, I found that the plane has already left.
 final-answer:
 When I got to the airport, I found that the plane **had already left**.
 solution:
-**Answer:** When I got to the airport, I found that the plane had already left.
+### المطلوب منك
 
-الماضي التام \`had + التصريف الثالث\` يصف ما حدث قبل لحظة ماضية.
-المغادرة سبقت الوصول والاكتشاف؛ found و got يحددان المرجع الماضي.
-نبدل has بـ had؛ و left هو التصريف الثالث من leave.
+صحّح الخطأ في الجملة الإنجليزية. عندما وصلت إلى المطار، وجدت أن الطائرة قد غادرت بالفعل.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+ننظر إلى مغادرة الطائرة من لحظة الوصول في الماضي، التي تحدّدها \`got\` و\`found\`. المغادرة حصلت قبل الوصول، فنحوّل \`has\` إلى \`had\` لتكوين الماضي التام. نُبقي \`already\` قبل التصريف الثالث \`left\`.
+
+### الإجابة
+
+When I got to the airport, I found that the plane **had already left**.
 
 :::
 
@@ -1090,13 +1253,17 @@ We have lived in that house for eight years before we moved to another city.
 final-answer:
 We **had lived** in that house for eight years before we moved to another city.
 solution:
-**Answer:** We had lived in that house for eight years before we moved to another city.
+### المطلوب منك
 
-الماضي التام \`had + التصريف الثالث\` يربط مدة سابقة بنقطة ماضية.
-الإقامة ثماني سنوات انتهت قبل الانتقال إلى مدينة أخرى؛ before we moved هي الإشارة.
-نستبدل have بـ had؛ والتصريف الثالث lived.
+صحّح الخطأ في الجملة الإنجليزية. أقمنا في ذلك البيت ثماني سنوات قبل أن ننتقل إلى مدينة أخرى.
 
-**المصدر:** صفحة 25 من الكتاب.
+### كيف نحلّ؟
+
+تركّز الجملة على مدة إقامة سابقة لحدث الانتقال. تحدد \`before we moved\` نقطة المقارنة في الماضي، فتناسبها صيغة \`had lived\`. وحدة الزمن \`for eight years\` تجيب عن سؤال «كم استمرّت الإقامة؟».
+
+### الإجابة
+
+We **had lived** in that house for eight years before we moved to another city.
 
 :::
 
@@ -1113,13 +1280,17 @@ The Titanic was crossing the Atlantic when it hits an iceberg.
 final-answer:
 The Titanic was crossing the Atlantic when it **hit** an iceberg.
 solution:
-**Answer:** The Titanic was crossing the Atlantic when it hit an iceberg.
+### المطلوب منك
 
-عندما يقع حدث أثناء فعل جارٍ في الماضي، يأتي الحدث بالماضي البسيط.
-عبور الأطلسي was crossing كان جاريًا، والاصطدام وقع خلاله.
-ماضي hit هو hit؛ فنصحح hits إلى hit.
+صحّح الخطأ في الجملة الإنجليزية. كانت سفينة تايتانيك تعبر المحيط الأطلسي عندما اصطدمت بجبل جليدي.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+يصف \`was crossing\` العبور الذي كان جاريًا. الاصطدام وقع أثناءه، فنكتب الفعل بالماضي البسيط. الفعل \`hit\` يبقى بهذا الشكل في الماضي، لذلك نزيل \`s\` من \`hits\`.
+
+### الإجابة
+
+The Titanic was crossing the Atlantic when it **hit** an iceberg.
 
 :::
 
@@ -1136,13 +1307,17 @@ What did the teacher gave Ahmed?
 final-answer:
 What did the teacher **give** Ahmed?
 solution:
-**Answer:** What did the teacher give Ahmed?
+### المطلوب منك
 
-في سؤال الماضي نستخدم \`did + الفاعل + الفعل الأساسي\`.
-did تحمل علامة الماضي؛ لذلك يعود gave إلى give.
-الترتيب: What + did + the teacher + give + Ahmed?
+صحّح الخطأ في السؤال الإنجليزي. ماذا أعطى المعلّم أحمد؟
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+نبدأ السؤال بكلمة \`What\`، ثم نستخدم \`did\` للدلالة على الماضي، ثم نضع الفاعل \`the teacher\`. يأتي بعد الفاعل الفعل بصورته الأساسية \`give\`. تنطبق القاعدة نفسها مثلًا في \`What did you eat?\`.
+
+### الإجابة
+
+What did the teacher **give** Ahmed?
 
 :::
 
@@ -1159,13 +1334,17 @@ I was making dinner when she was arriving.
 final-answer:
 I was making dinner when she **arrived**.
 solution:
-**Answer:** I was making dinner when she arrived.
+### المطلوب منك
 
-الفعل الجاري في الماضي يأخذ was/were + ing، والحدث الذي يقع أثناءه يأخذ الماضي البسيط.
-إعداد العشاء كان جاريًا بالفعل، والوصول حدث وقع خلاله.
-نصحح was arriving إلى arrived.
+صحّح الخطأ في الجملة الإنجليزية. كنت أعدّ العشاء عندما وصلت هي.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+يصف \`was making dinner\` إعداد العشاء وهو جارٍ. وصولها حدث وقع أثناء ذلك، فنرويه بالماضي البسيط \`arrived\`. بذلك نفهم ما كان جاريًا وما الذي وقع خلاله.
+
+### الإجابة
+
+I was making dinner when she **arrived**.
 
 :::
 
@@ -1182,13 +1361,17 @@ Which film have you watched last night?
 final-answer:
 Which film **did you watch** last night?
 solution:
-**Answer:** Which film did you watch last night?
+### المطلوب منك
 
-last night وقت ماضٍ منتهٍ؛ نسأل عنه بالماضي البسيط.
-صيغة السؤال: Which film + did + subject + V1؟ و V1 تعني الفعل الأساسي.
-نبدل have you watched بـ did you watch.
+صحّح الخطأ في السؤال الإنجليزي. أيّ فيلم شاهدت الليلة الماضية؟
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+تعطي \`last night\` وقتًا ماضيًا انتهى، فنختار سؤالًا في الماضي البسيط. نبدأ بـ \`Which film\` ثم نضع \`did\` والفاعل \`you\`. بعد الفاعل نستخدم أصل الفعل \`watch\` لأن \`did\` تحمل علامة الماضي.
+
+### الإجابة
+
+Which film **did you watch** last night?
 
 :::
 
@@ -1205,13 +1388,17 @@ Did you wrote the invitation?
 final-answer:
 Did you **write** the invitation?
 solution:
-**Answer:** Did you write the invitation?
+### المطلوب منك
 
-بعد did في سؤال الماضي نستخدم الفعل الأساسي؛ did تحمل الزمن.
-write هو الفعل الأساسي، و wrote ماضيه.
-نصحح wrote إلى write.
+صحّح الخطأ في السؤال الإنجليزي. هل كتبت الدعوة؟
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+تبدأ أسئلة نعم أو لا عن الماضي بـ \`Did\` متبوعة بالفاعل ثم الفعل الأساسي. الفعل \`wrote\` هو ماضي \`write\`، وفي هذا السؤال تحمل \`Did\` علامة الماضي، فنكتب \`Did you write …?\`.
+
+### الإجابة
+
+Did you **write** the invitation?
 
 :::
 
@@ -1228,13 +1415,17 @@ The students were making noise. The teacher punished them. (because)
 final-answer:
 The teacher punished the students **because** they were making noise.
 solution:
-**Answer:** The teacher punished the students because they were making noise.
+### المطلوب منك
 
-because تدخل على السبب.
-العقاب نتيجة، وصنع الضوضاء هو السبب الذي كان مستمرًا وقتها.
-نبدأ بالنتيجة ثم because، ونستبدل تكرار students بالضمير they.
+اربط الجملتين باستخدام \`because\`. كان الطلاب يحدثون ضجّة. عاقبهم المعلّم.
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`because\` «لأن»، والجملة التي بعدها تجيب عن «لماذا؟». ابدأ بالنتيجة وهي أن المعلّم عاقب الطلاب، ثم اذكر السبب \`because they were making noise\`. يعود \`they\` إلى \`the students\`.
+
+### الإجابة
+
+The teacher punished the students **because** they were making noise.
 
 :::
 
@@ -1251,14 +1442,17 @@ I saw Sami. He was shouting loudly at his son. (when)
 final-answer:
 **When** I saw Sami, he was shouting loudly at his son.
 solution:
-**Answer:** When I saw Sami, he was shouting loudly at his son.
+### المطلوب منك
 
-when تربط حدثًا ماضيًا بما كان جاريًا عند وقوعه.
-الرؤية حدث منتهٍ: saw.
-الصراخ كان جارياً حين رأيته: was shouting.
-نضع when قبل جملة الرؤية ثم نكمل الفعل الجاري.
+اربط الجملتين باستخدام \`when\`. رأيت سامي. كان يصرخ بصوت عالٍ في وجه ابنه.
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+### كيف نحلّ؟
+
+نعني بـ \`when\` هنا «عندما»، ونضع بعدها الحدث الذي يحدّد الوقت \`I saw Sami\`. نحافظ على \`was shouting\` لأن الصراخ كان جاريًا عندما رأيتُ سامي. إذا بدأتَ بجملة \`When\`، ضع فاصلة قبل جملة الصراخ.
+
+### الإجابة
+
+**When** I saw Sami, he was shouting loudly at his son.
 
 :::
 
@@ -1276,15 +1470,18 @@ final-answer:
 - I passed the exam easily because I **had spent** a long time studying this subject.
 - I passed the exam easily because I **spent** a long time studying this subject.
 solution:
-**Answer:** I passed the exam easily because I had spent a long time studying this subject.
+### المطلوب منك
 
-because تقدم السبب، والماضي التام \`had + التصريف الثالث\` يبين أنه وقع قبل النتيجة الماضية.
-المذاكرة الطويلة سبقت النجاح؛ spend → spent، فنكتب had spent.
-نبدأ بالنتيجة I passed ثم نذكر السبب.
+اربط الجملتين باستخدام \`because\`. قضيتُ وقتًا طويلًا في دراسة هذه المادة. نجحتُ في الامتحان بسهولة.
 
-إذا اقتصر المطلوب على الربط بـ because، تصح أيضًا I passed the exam easily because I spent a long time studying this subject. نستخدم **had spent** لإبراز أن الدراسة تمت قبل النجاح.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 24، 25 من الكتاب.
+حدّد النتيجة أولًا وهي النجاح، ثم ضع \`because\` قبل السبب وهو طول الدراسة. تُظهر \`had spent\` أن الدراسة اكتملت قبل النجاح، و\`spent\` تصريف \`spend\` الثالث. ويمكن استعمال \`spent\` وحدها إذا كان المطلوب ربط الجملتين بالسبب.
+
+### الإجابة
+
+- I passed the exam easily because I **had spent** a long time studying this subject.
+- I passed the exam easily because I **spent** a long time studying this subject.
 
 :::
 
@@ -1301,13 +1498,17 @@ He missed the train. He was talking with some friends. (because)
 final-answer:
 He missed the train **because** he was talking with some friends.
 solution:
-**Answer:** He missed the train because he was talking with some friends.
+### المطلوب منك
 
-because تقدم السبب.
-فوات القطار هو النتيجة، والحديث مع الأصدقاء كان مستمرًا في وقتها، لذا نحافظ على was talking.
-نصل النتيجة بالسبب دون تغيير ترتيب الحدثين في المعنى.
+اربط الجملتين باستخدام \`because\`. فاته القطار. كان يتحدّث مع بعض الأصدقاء.
 
-**المصدر:** الصفحات 23، 24 من الكتاب.
+### كيف نحلّ؟
+
+اسأل «لماذا فاته القطار؟» لتجد السبب الذي يأتي بعد \`because\`. الجواب أنه كان يتحدّث مع أصدقائه، فنُبقي \`was talking\` لأنها تصف الحديث الجاري. تبدأ الجملة بالنتيجة \`He missed the train\`.
+
+### الإجابة
+
+He missed the train **because** he was talking with some friends.
 
 :::
 
@@ -1324,13 +1525,17 @@ It started raining. We got into the car. (as soon as)
 final-answer:
 **As soon as** it started raining, we got into the car.
 solution:
-**Answer:** As soon as it started raining, we got into the car.
+### المطلوب منك
 
-as soon as تعني «بمجرد أن»، وتدل على وقوع الحدث الثاني مباشرة بعد الأول.
-بدء المطر حدث أول، ثم دخلنا السيارة.
-يمكن استخدام الماضي البسيط في الجملتين: started ثم got.
+اربط الجملتين باستخدام \`as soon as\`. بدأ المطر يهطل. ركبنا السيارة.
 
-**المصدر:** صفحة 24 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`as soon as\` «بمجرد أن»، ويأتي بعدها أول الحدثين. نضع بدء المطر بعد \`As soon as\` ثم فاصلة، ونذكر دخول السيارة الذي تبعه مباشرة. الحدثان في الماضي البسيط \`started\` و\`got\`.
+
+### الإجابة
+
+**As soon as** it started raining, we got into the car.
 
 :::
 
@@ -1348,13 +1553,17 @@ How much …………? (Complete the question)
 final-answer:
 **How much did** his new apartment **cost**?
 solution:
-**Answer:** How much did his new apartment cost?
+### المطلوب منك
 
-للسؤال عن مبلغ في الماضي نستخدم \`How much + did + الفاعل + الفعل الأساسي\`؟
-cost هنا ماضٍ، و did تحمل علامة الزمن في السؤال.
-الفعل الأساسي أيضًا cost؛ نضع his new apartment بعد did.
+أكمل السؤال عن السعر. كلّفت شقته الجديدة 60,000 دولار. كم …؟
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+نستعمل \`How much\` للسؤال عن سعر أو مبلغ. الجملة تتحدث عن تكلفة في الماضي، لذلك يأتي \`did\` بعد \`How much\`، ثم الفاعل \`his new apartment\` ثم الفعل الأساسي \`cost\`. الفعل \`cost\` له الشكل نفسه في الماضي وفي صورته الأساسية هنا.
+
+### الإجابة
+
+**How much did** his new apartment **cost**?
 
 :::
 
@@ -1371,13 +1580,17 @@ How many / books / you / buy / yesterday? (Write a full question)
 final-answer:
 **How many books did** you **buy** yesterday?
 solution:
-**Answer:** How many books did you buy yesterday?
+### المطلوب منك
 
-yesterday تحدد الماضي البسيط.
-للسؤال عن عدد نستخدم \`How many + الاسم الجمع + did + الفاعل + V1\`؟
-نضع books بعد How many، ثم did you buy؛ فلا نستخدم bought بعد did.
+رتّب الكلمات واكتب سؤالًا كاملًا بمعنى «كم كتابًا اشتريت أمس؟» مستخدمًا \`How many\` و\`books\` و\`you\` و\`buy\` و\`yesterday\`.
 
-**المصدر:** صفحة 23 من الكتاب.
+### كيف نحلّ؟
+
+للسؤال عن عدد أشياء معدودة، ضع الاسم الجمع بعد \`How many\`، فنبدأ بـ \`How many books\`. تشير \`yesterday\` إلى الماضي، فنضيف \`did\` قبل \`you\` ثم نستخدم \`buy\` بصورته الأساسية. ضع علامة الاستفهام في النهاية.
+
+### الإجابة
+
+**How many books did** you **buy** yesterday?
 
 :::`;
 

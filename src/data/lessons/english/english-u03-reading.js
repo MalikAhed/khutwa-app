@@ -30,13 +30,21 @@ Coincidences …………
 final-answer:
 Story **B** is a coincidence.
 solution:
-المصادفة في القصة B هي لقاء صديقة قديمة في القطار بعد أيام قليلة من الحديث عنها، دون ترتيب مسبق.
+### المطلوب منك
 
-**الإجابة:**
-Story B is a coincidence.
+اختر الحكاية التي تدور حول مصادفة، أي \`coincidence\`.
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
 
+المصادفة لقاء أو حدث يبدو مرتبطًا بشيء آخر من غير ترتيب. في الحكاية B ذُكرت جان في حديث، وبعد ثلاثة أيام التقت بها سوزان في القطار دون موعد. هذا الربط بين الحدثين يميّز المصادفة.
+
+### الإجابة
+
+\`Story B is a coincidence.\` الحكاية B تصف مصادفة.
+
+evidence:
+I didn’t give the conversation another thought until three days later
+It was, of course, Jan.
 :::
 
 :::exam-question
@@ -69,13 +77,20 @@ Misunderstanding …………
 final-answer:
 Story **C** is a misunderstanding.
 solution:
-ظن الرجل أن الشخص الذي أمامه زميله دان، فربت على رأس غريب. هذا الخطأ في تحديد الشخص هو سوء الفهم.
+### المطلوب منك
 
-**الإجابة:**
-Story C is a misunderstanding.
+اختر الحكاية التي تدور حول سوء فهم، أي \`misunderstanding\`.
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
 
+تعني \`misunderstanding\` أن يفهم شخص موقفًا على نحو خاطئ. في الحكاية C رأى الراوي شخصًا من الخلف وظن أنه زميله Dan. ثم تبيّن له أن الشخص غريب، ولذلك كان الخطأ متعلقًا بفهم الموقف وهوية الشخص.
+
+### الإجابة
+
+\`Story C is a misunderstanding.\` الحكاية C تصف سوء فهم.
+
+evidence:
+the man who turned to face me wasn’t Dan at all, but a complete stranger.
 :::
 
 :::exam-question
@@ -108,13 +123,20 @@ Unintended meaning …………
 final-answer:
 Story **A** illustrates an unintended meaning.
 solution:
-أرادت الأم تقديم هدية لطيفة، لكن كلام فاطمة عن الموز القديم أوصل معنى محرجاً غير مقصود؛ لذلك يناسب القصة عنوان المعنى غير المقصود.
+### المطلوب منك
 
-**الإجابة:**
-Story A illustrates an unintended meaning.
+اختر الحكاية التي تدور حول معنى لم يقصده المتحدث، أي \`unintended meaning\`.
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
 
+تعني \`intended\` «مقصود»، وتضيف \`un-\` معنى النفي. في الحكاية A أرادت فاطمة تقديم كعكة، لكن قولها إن الموز كان يوشك أن يفسد قد يوحي للجار بأنها أعطته شيئًا لا يصلح. نفرّق هنا بين قصد المتحدث وما قد يفهمه السامع.
+
+### الإجابة
+
+\`Story A illustrates an unintended meaning.\` الحكاية A تبيّن معنى غير مقصود.
+
+evidence:
+We had some old bananas that were going bad, so instead of throwing them away we made them into a cake for you.
 :::
 
 :::exam-question
@@ -147,16 +169,20 @@ Why did Fatima’s mother suggest taking banana cakes to her neighbor Mr. Aziz?
 final-answer:
 Fatima’s mother suggested taking a banana cake to Mr Aziz because **they had tried one and found it delicious**.
 solution:
-**الإجابة:** Fatima’s mother suggested taking a banana cake to Mr Aziz because they had tried one and found it delicious.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+لماذا اقترحت أم فاطمة أن تأخذا كعكة موز إلى جارها السيد عزيز؟
 
-> When they were done, we tried one and it was actually delicious, so I suggested taking one to Mr Aziz, the old man who lives next door.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 19 من الكتاب.
+كلمة \`Why\` تطلب سببًا، فنبدأ الجواب بـ \`because\`. ابحث عن الجملة التي سبقت فيها تجربة الكعكة اقتراح تقديمها. تعني \`delicious\` «لذيذة»، وتربط \`so\` النتيجة بسببها، أي أنها اقترحت تقديم الكعكة بعد أن تذوقتا واحدة وأعجبتهما.
 
+### الإجابة
 
+\`Because they had tried one and found it delicious.\` لأنهما تذوقتا واحدة ووجدتاها لذيذة.
 
+evidence:
+we tried one and it was actually delicious, so I suggested taking one to Mr Aziz
 :::
 
 :::exam-question
@@ -189,19 +215,21 @@ What happened while Suzan was travelling to the office?
 final-answer:
 While Suzan was travelling to the office, she saw **her old school friend Jan on the train**.
 solution:
-**الإجابة:** While Suzan was travelling to the office, she saw her old school friend Jan on the train.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ماذا حدث لسوزان وهي في طريقها إلى المكتب؟
 
-> As I was travelling to the office, I saw a woman on the train. Our eyes met and we seemed to recognise each other. ‘Excuse me,’ she said, ‘but are you Susan?’ It was, of course, Jan.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 19 من الكتاب.
+تعني \`while\` «أثناء». ضع إصبعك على عبارة \`travelling to the office\` في الحكاية B واقرأ الحدث الذي وقع في الوقت نفسه. رأت امرأة في القطار، ثم أوضح النص أنها جان، زميلتها القديمة.
 
+### الإجابة
 
+\`She saw her old school friend Jan on the train.\` رأت زميلتها القديمة جان في القطار.
 
-**توضيح:**
-نسخة السؤال تستعمل Suzan/Jan؛ الكتاب يستعمل Susan/Jan. اقتباس الكتاب محفوظ دون تبديل الاسمين.
-
+evidence:
+As I was travelling to the office, I saw a woman on the train.
+It was, of course, Jan.
 :::
 
 :::exam-question
@@ -234,16 +262,20 @@ What does the company often do each year?
 final-answer:
 The company organises **a day of meetings for people who work from home**, **three or four times a year**.
 solution:
-**الإجابة:** The company organises a day of meetings for people who work from home three or four times a year.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ماذا تنظّم الشركة عدة مرات كل سنة؟
 
-> About three or four times a year, a company that I do some work for organises a day of meetings for those of us that work from home. They put us up in a hotel and it’s a good chance for colleagues who don’t meet that often to catch up with each other.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 19 من الكتاب.
+تعني \`each year\` «كل سنة»، ونبحث هنا عما يتكرر. في بداية القصة C نجد وقت الحدث، \`three or four times a year\`، ثم نوعه \`a day of meetings\`، أي يوم اجتماعات. نكمل الفكرة بذكر أن المشاركين يعملون من البيت.
 
+### الإجابة
 
+\`The company organises a day of meetings for people who work from home three or four times a year.\` تنظّم يوم اجتماعات للعاملين من المنزل ثلاث أو أربع مرات في السنة.
 
+evidence:
+About three or four times a year, a company that I do some work for organizes a day of meetings for those of us that work from home.
 :::
 
 :::exam-question
@@ -276,16 +308,20 @@ How did the short bald man react to the situation?
 final-answer:
 The short bald man was **rather formal** and **did not see the funny side** of the situation.
 solution:
-**الإجابة:** The short bald man was rather formal and did not see the funny side of the situation.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+كيف كان رد فعل الرجل القصير الأصلع؟
 
-> To make things worse, he was a rather formal man who didn’t see the funny side of the situation.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 19 من الكتاب.
+في سؤال \`How did … react?\` نبحث عن استجابة الشخص بعد الحدث. يصف الراوي الرجل بأنه \`formal\`، أي رسمي في تعامله، وأنه \`didn’t see the funny side\`، أي لم يرَ في الموقف ما يضحك. يوضّح كلامه المهذّب عن الخطأ أنه أخذ التصرف بجدية.
 
+### الإجابة
 
+\`He was rather formal and did not see the funny side of the situation.\` كان رسميًا إلى حدّ ما ولم يضحك على الموقف.
 
+evidence:
+he was a rather formal man who didn’t see the funny side of the situation.
 :::
 
 :::mcq
@@ -298,15 +334,17 @@ question: Decide whether the following statement is True (T) or False (F). Fatim
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**الإجابة:** False
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ بحسب القصة؟ لم تستمتع فاطمة بصنع كعكة الموز.
 
-> It took quite a long time, but it kept Fatima busy and we had fun making them.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 19 من الكتاب.
+تعني \`didn’t enjoy\` أنها لم تستمتع. في النص، تعني \`had fun\` قضينا وقتًا ممتعًا. وردت \`we\` أي الأم وفاطمة معًا، وهذا عكس النفي في السؤال.
 
+### الإجابة
 
+\`False\` — خاطئة؛ استمتعت فاطمة وأمها بصنع الكعك.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -338,15 +376,17 @@ question: Decide whether the following statement is True (T) or False (F). Jan h
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**الإجابة:** False
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ بحسب القصة؟ أقامت جان في لندن أكثر من خمس سنوات.
 
-> As it turned out, she was only visiting London for a few days and was about to return to Italy, where she had lived for over five years.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 19 من الكتاب.
+قارن المكان كما تقارن العدد. تنطبق \`for over five years\` على إيطاليا في الجملة الأخيرة، بينما كانت جان في لندن \`for a few days\`، أي بضعة أيام فقط. إذن مدة الخمس سنوات صحيحة لبلد مختلف.
 
+### الإجابة
 
+\`False\` — خاطئة؛ أقامت في إيطاليا أكثر من خمس سنوات.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -378,15 +418,17 @@ question: Decide whether the following statement is True (T) or False (F). The c
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-**الإجابة:** True
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ بحسب القصة؟ أتاحت اجتماعات الشركة للزملاء فرصة التحدث معًا.
 
-> About three or four times a year, a company that I do some work for organises a day of meetings for those of us that work from home. They put us up in a hotel and it’s a good chance for colleagues who don’t meet that often to catch up with each other.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 19 من الكتاب.
+تتحدث الحكاية C عن زملاء يعملون من البيت ولا يلتقون كثيرًا. تعني \`catch up with each other\` أن يتبادلوا أخبارهم بعد فترة من عدم اللقاء. لذلك وفّر يوم الاجتماعات فرصة للتواصل.
 
+### الإجابة
 
+\`True\` — صحيحة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -418,12 +460,17 @@ question: Decide whether the following statement is True (T) or False (F). The m
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-كان الرجل واقفاً وظهره للراوي؛ فظنه زميله دان وربت على رأسه، ثم اكتشف أنه غريب.
+### المطلوب منك
 
-**الإجابة:**
-True. He patted the stranger because he thought the man was his colleague Dan.
+صح أم خطأ بحسب القصة؟ ربّت الراوي على رأس الغريب لأنه ظن أنه زميله دان.
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`patted\` «ربّت». نعرف مَن قصد الراوي من التحية \`Good morning, Dan\` قبل أن يلتفت الرجل. بعد الالتفات تبيّن أنه غريب، فيفسّر تسلسل الأحداث سبب التصرّف.
+
+### الإجابة
+
+\`True\` — صحيحة؛ كان الراوي يظن أن الرجل دان.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -475,16 +522,20 @@ Fatima told Mr. Aziz that they made cakes from the old bananas instead of ……
 final-answer:
 Fatima told Mr Aziz that they made cakes from the old bananas instead of **throwing them away**.
 solution:
-**الإجابة:** Fatima told Mr Aziz that they made cakes from the old bananas instead of throwing them away.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل الجملة بما كانت فاطمة وأمها ستفعلانه بالموز القديم بدلًا من صنع الكعك.
 
-> We had some old bananas that were going bad, so instead of throwing them away we made them into a cake for you.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 19 من الكتاب.
+تعني \`instead of\` «بدلًا من»، وبعدها نستخدم الفعل بـ \`-ing\`، مثل \`instead of buying\`. قالت فاطمة إنهما حوّلتا الموز القديم إلى كعكة بدل التخلّص منه. انتبه إلى أن \`them\` هنا تعود على حبات الموز.
 
+### الإجابة
 
+\`throwing them away\` — رميها أو التخلص منها.
 
+evidence:
+instead of throwing them away we made them into a cake for you.
 :::
 
 :::exam-question
@@ -517,19 +568,20 @@ While Suzan was talking to her old school friend, she …………
 final-answer:
 While Suzan was talking to her old school friend, she **heard her friend mention another person called Jan**.
 solution:
-**الإجابة:** While Suzan was talking to her old school friend, she heard her friend mention another person called Jan.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل بما حدث بينما كانت سوزان تتحدث مع زميلتها القديمة.
 
-> A couple of years ago, I was talking to an old school friend that I’d kept in touch with when she mentioned another person called Jan, who had been in the same class as us.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 19 من الكتاب.
+تعني \`while\` أن الحدث وقع أثناء شيء آخر. السؤال هنا عن وقت الحديث، وليس عن لقاء القطار الذي حدث بعد ثلاثة أيام. أثناء الحديث ذكرت الصديقة شخصًا آخر اسمه جان.
 
+### الإجابة
 
+\`She heard her friend mention another person called Jan.\` سمعت صديقتها تذكر شخصًا آخر اسمه جان.
 
-**توضيح:**
-نسخة السؤال تسمي الصديقة Jan؛ أصل الكتاب يسميها Jan. يُحفظ جواب نسخة السؤال ويُذكر اختلاف التسمية.
-
+evidence:
+when she mentioned another person called Jan
 :::
 
 :::exam-question
@@ -562,16 +614,20 @@ In the last company meeting, the man went straight to bed because he ………�
 final-answer:
 In the last company meeting, the man went straight to bed because **he had arrived late at the hotel**.
 solution:
-**الإجابة:** In the last company meeting, the man went straight to bed because he had arrived late at the hotel.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+لماذا ذهب الراوي مباشرةً إلى النوم في المرة الأخيرة التي عُقد فيها الاجتماع؟
 
-> The last time this happened, I arrived at the hotel quite late and went straight to bed.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 19 من الكتاب.
+تعني \`straight to bed\` «إلى السرير مباشرةً». قبل هذه العبارة، يقول الراوي \`I arrived at the hotel quite late\`. في الإجابة عنه نستخدم \`he\` بدل \`I\`، و\`had arrived\` لتوضيح أن وصوله المتأخر سبق ذهابه للنوم.
 
+### الإجابة
 
+\`Because he had arrived late at the hotel.\` لأنه وصل إلى الفندق متأخرًا.
 
+evidence:
+I arrived at the hotel quite late and went straight to bed.
 :::
 
 :::exam-question
@@ -604,13 +660,21 @@ Them (story A)
 final-answer:
 “Them” refers to **the banana cakes**.
 solution:
-الضمير مفعول للفعل making؛ والأم وابنتها كانتا تصنعان الكعك، لذلك يعود إلى banana cakes.
+### المطلوب منك
 
-**الإجابة:**
-“Them” in story A refers to the banana cakes.
+إلى ماذا يعود الضمير \`them\` المشار إليه في القصة A؟
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
 
+الضمير \`them\` يختصر اسم جمع. المطلوب هنا الضمير في \`we had fun making them\`، أي «استمتعنا بصنعها». الشيء الذي صنعته فاطمة وأمها هو كعك الموز. يوجد \`them\` آخر لاحقًا يشير إلى الموز القديم، ولهذا ننتبه إلى مكان الضمير.
+
+### الإجابة
+
+\`“Them” refers to the banana cakes.\` يعود الضمير المحدد على كعكات الموز.
+
+evidence:
+‘Let’s make some banana cakes’
+we had fun making them.
 :::
 
 :::exam-question
@@ -643,13 +707,21 @@ Her (story B)
 final-answer:
 “Her” refers to **Jan**.
 solution:
-يأتي الضمير بعد ذكر Jan، الصديقة التي لم يسمعا أخبارها منذ أكثر من عشر سنوات. في الكتاب المرفق يُكتب الاسم Jan.
+### المطلوب منك
 
-**الإجابة:**
-“Her” in story B refers to Jan.
+إلى مَن يعود الضمير \`her\` المشار إليه في القصة B؟
 
-**المصدر:** صفحة 19 من الكتاب.
+### كيف نحلّ؟
 
+كلمة \`her\` تعني «ها» عندما تأتي بعد فعل أو حرف جر. ابحث في الجملة السابقة عن الاسم المؤنث المقصود. ذكرت الصديقة جان، ثم قالت سوزان إن أياً منهما لم يسمع عنها منذ أكثر من عشر سنوات، فيعود الضمير على جان.
+
+### الإجابة
+
+\`“Her” refers to Jan.\` يعود على جان.
+
+evidence:
+another person called Jan
+Neither of us had heard from her
 :::
 
 :::exam-question
@@ -679,16 +751,20 @@ What do people think of coincidences?
 final-answer:
 People often think coincidences are **evidence of something mysterious happening** or of **a hidden plan outside our knowledge**.
 solution:
-**الإجابة:** People often think coincidences are evidence of something mysterious happening or of a hidden plan outside our knowledge.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ماذا يظن الناس بشأن المصادفات؟
 
-> People often think experiences like this are evidence of something mysterious happening, some kind of hidden plan outside our knowledge.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+يطلب \`What do people think?\` رأي الناس، لا تفسير الكاتب العلمي. بعد \`People often think\` تأتي فكرتان: \`mysterious\` أي غامض، و\`hidden plan\` أي خطة خفيّة. اجمع الفكرتين باعتبارهما اعتقادًا لدى الناس.
 
+### الإجابة
 
+\`People often think coincidences are evidence of something mysterious or of a hidden plan.\` يظن الناس أنها دليل على شيء غامض أو خطة خفيّة.
 
+evidence:
+People often think experiences like this are evidence of something mysterious happening, some kind of hidden plan outside our knowledge.
 :::
 
 :::exam-question
@@ -719,17 +795,21 @@ final-answer:
 1. **Events that unexpectedly happen at the same time for no clear reason.**
 2. **Unexpected connections between seemingly random things or people.**
 solution:
-**الإجابة:** a. Coincidences are events that unexpectedly happen at the same time for no clear reason.
-b. They can also be unexpected connections between seemingly random things or people.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ما التعريفان اللذان يقدمهما الكاتب لكلمة \`coincidences\`، أي المصادفات؟
 
-> Coincidences are events that unexpectedly happen at the same time for no clear reason, or finding an unexpected connection between seemingly random things or people.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+بعد \`Coincidences are\` يشرح الكاتب الكلمة بطريقتين ويفصل بينهما بـ \`or\`. التعريف الأول يتعلّق بحدثين وقعا معًا بلا سبب واضح، والثاني يتعلق بعلاقة لم نكن نتوقعها بين أشخاص أو أشياء. انتبه إلى أن \`unexpected\` أي غير متوقع فكرة مشتركة بينهما.
 
+### الإجابة
 
+1. \`Events that unexpectedly happen at the same time for no clear reason.\` أحداث تقع معًا بشكل مفاجئ بلا سبب واضح.
+2. \`Unexpected connections between seemingly random things or people.\` علاقات غير متوقعة بين أشياء أو أشخاص يبدون غير مرتبطين.
 
+evidence:
+Coincidences are events that unexpectedly happen at the same time for no clear reason, or finding an unexpected connection between seemingly random things or people.
 :::
 
 :::exam-question
@@ -759,16 +839,21 @@ How does the writer prove coincidences scientifically?
 final-answer:
 The writer uses **a mathematical calculation of shared-birthday probabilities**.
 solution:
-**الإجابة:** The writer uses a mathematical calculation of shared-birthday probabilities to explain coincidences scientifically.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+بأي طريقة يوضّح الكاتب تفسير المصادفات علميًا؟
 
-> Actually, the chances are better than you might think, and there’s a mathematical way to prove it. It has been calculated that the number of people you need to have a 50% chance of two of them sharing a birthday is 23. And when there are 48 people in a room, the probability goes up to 95%.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+سؤال \`How does … prove?\` يطلب طريقة الإثبات. بعد مثال شخصين لهما عيد ميلاد في اليوم نفسه، يبحث الكاتب في \`probability\` أي الاحتمال. يحسب فرصة وجود عيد ميلاد مشترك في مجموعة؛ فعند 23 شخصًا تبلغ نحو 50%، مما يوضح أن المصادفة أرجح مما نتوقع.
 
+### الإجابة
 
+\`The writer uses a mathematical calculation of shared-birthday probabilities.\` يستخدم الكاتب حساب احتمال اشتراك أشخاص في عيد ميلاد.
 
+evidence:
+there’s a mathematical way to prove it.
+a 50% chance of two of them sharing a birthday is 23.
 :::
 
 :::exam-question
@@ -798,16 +883,20 @@ When do you definitely come across coincidences?
 final-answer:
 You will definitely come across coincidences **if you are the kind of person who talks to strangers**.
 solution:
-**الإجابة:** According to the text, you will definitely come across coincidences if you are the kind of person who talks to strangers.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+متى تصادف مثل هذه الأحداث بالتأكيد بحسب الكاتب؟
 
-> If you are the kind of person who talks to strangers, you will definitely come across coincidences.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+تعني \`come across\` «يصادف» بغير ترتيب، و\`definitely\` «بالتأكيد». في الفقرة الأخيرة تبدأ الجملة بـ \`If\`، أي «إذا»، وهو الشرط الذي يحدّد متى يمكن حدوث المصادفات. الشرط يتعلق بالتحدث إلى أشخاص لا تعرفهم.
 
+### الإجابة
 
+\`If you are the kind of person who talks to strangers.\` إذا كنت من الأشخاص الذين يتحدثون مع الغرباء.
 
+evidence:
+If you are the kind of person who talks to strangers, you will definitely come across coincidences.
 :::
 
 :::mcq
@@ -821,15 +910,17 @@ question: Decide whether the following statement is True (T) or False (F). Stran
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-**الإجابة:** True
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ؟ تدفع المصادفات الغريبة الناس إلى قول \`It’s a small world, isn’t it?\`
 
-> We often hear people say, ‘It’s a small world, isn’t it?’ It’s usually when they’ve just experienced one of those strange coincidences that seem to happen in nearly everyone’s lives.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+العبارة \`It’s a small world\` تعني حرفيًا «العالم صغير، أليس كذلك؟». يستخدمها الناس مجازًا عندما يكتشفون رابطًا مفاجئًا، مثل مقابلة شخص يعرفونه في بلد آخر. السطران الأولان يربطان العبارة مباشرةً بتجربة مصادفة غريبة.
 
+### الإجابة
 
+\`True\` — صحيحة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -858,12 +949,17 @@ question: Decide whether the following statement is True (T) or False (F). Peopl
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-يقول الكاتب إن التفسير العلمي أقل إثارة، وربما لهذا يتردد بعض الناس في قبوله. المقصود بعض الناس، ولا يقرر النص أن كل الناس يرفضون العلم.
+### المطلوب منك
 
-**الإجابة:**
-True, for some people: they prefer a more exciting explanation to the scientific one.
+صح أم خطأ؟ يفضّل بعض الناس تفسيرًا أكثر إثارة للمصادفات الغريبة على التفسير العلمي.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`prefer\` تعني يفضّل، ونجد معناها هنا من المقارنة \`less exciting\` أي أقل إثارة. يربط الكاتب بين هذا الوصف و\`reluctant to accept\`، أي يترددون في قبول التفسير العلمي. ففي رأيه يجعلهم انجذابهم للغموض أقل استعدادًا لقبول تفسير علمي.
+
+### الإجابة
+
+\`True\` — صحيحة وفق تفسير الكاتب لردّ فعل بعض الناس.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -892,13 +988,17 @@ question: Decide whether the following statement is True (T) or False (F). The s
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-**الإجابة: True.**
+### المطلوب منك
 
-كثرة الأحداث والعلاقات تجعل المصادفات أرجح مما نتوقع. ويورد تمرين الكتاب المعنى «Strange events happen more often than you might expect».
+صح أم خطأ؟ يوضح التفسير العلمي أن احتمال وقوع المصادفات أكبر مما يظنه كثير من الناس.
 
-يشرح النص هذا الاحتمال بكثرة الأحداث والعلاقات في حياة الناس، وبمثال اشتراك يوم الميلاد. فالمقارنة بين الاحتمال الفعلي وتوقع الناس، لا بين مصادفة مقصودة وأخرى عشوائية.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 22 من الكتاب.
+تعني \`more likely\` «أكثر احتمالًا». يستخدم الكاتب تعبيرًا قريبًا هو \`the chances are better than you might think\`، أي إن الفرص أعلى مما قد تظن. ويدعمه بمثال احتمالات اشتراك شخصين في عيد ميلاد.
+
+### الإجابة
+
+\`True\` — صحيحة.
 
 ![تمرين معنى العبارة](assets/lessons/curriculum-evidence/19d0c17b6038967843a6.webp)
 
@@ -945,13 +1045,20 @@ this
 final-answer:
 “This” refers to **running into someone you know from home while on holiday in another country**.
 solution:
-الضمير في experiences like this يشير إلى مثال الفقرة السابقة: لقاء شخص تعرفه من وطنك في بلد آخر من غير أن يخطط أحدكما لذلك.
+### المطلوب منك
 
-**الإجابة:**
-“This” refers to running into someone you know from home while on holiday in another country.
+إلى أي موقف تشير كلمة \`this\` في عبارة \`experiences like this\`؟
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
 
+قد تشير \`this\` أي «هذا» إلى موقف كامل في الفقرة السابقة. اقرأ المثال الذي يسبقها: يكون الشخص في إجازة ببلد آخر ثم يصادف شخصًا يعرفه من بلده، مع أن اللقاء لم يكن مرتّبًا. هذا هو الموقف الذي يعدّه الناس غريبًا.
+
+### الإجابة
+
+\`“This” refers to running into someone you know from home while on holiday in another country.\` يقصد مصادفة شخص تعرفه من بلدك أثناء إجازة في بلد آخر.
+
+evidence:
+you’re on holiday in another country and you run into a person you know from home
 :::
 
 :::exam-question
@@ -981,13 +1088,20 @@ them
 final-answer:
 “Them” refers to **the fifty people reading these words**.
 solution:
-العبارة one of them تأتي بعد افتراض وجود fifty people reading these words، فتعود إلى هؤلاء القراء الخمسين.
+### المطلوب منك
 
-**الإجابة:**
-“Them” refers to the fifty people reading these words.
+إلى أي مجموعة يعود الضمير \`them\` المحدّد في النص؟
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
 
+ركّز على عبارة \`two of them\`، أي «اثنان منهم»، وابحث عن المجموعة التي تأتي قبلها مباشرة. يتخيّل الكاتب أن خمسين شخصًا يقرأون كلماته. يتحدث إذن عن اشتراك شخصين من أولئك القرّاء في عيد ميلاد.
+
+### الإجابة
+
+\`“Them” refers to the fifty people reading these words.\` يعود الضمير على الأشخاص الخمسين الذين يقرؤون النص.
+
+evidence:
+if there are only 50 people reading these words (and I hope there are more!), at least two of them will almost certainly share a birthday
 :::
 
 :::exam-question
@@ -1017,13 +1131,20 @@ it
 final-answer:
 “It” refers to **the scientific explanation**.
 solution:
-في reluctant to accept it، الشيء الذي يتردد بعض الناس في قبوله هو التفسير العلمي المذكور في بداية الجملة.
+### المطلوب منك
 
-**الإجابة:**
-“It” refers to the scientific explanation.
+إلى ماذا يعود الضمير \`it\` في عبارة \`reluctant to accept it\`؟
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
 
+تعني \`reluctant to accept\` «يتردد في قبول». لنحدد مفعول الفعل \`accept\`، نقرأ بداية الجملة، فنجد أن الكاتب وصف \`the scientific explanation\` بأنه أقل إثارة. ذلك هو التفسير الذي يتردد بعض الناس في قبوله.
+
+### الإجابة
+
+\`“It” refers to the scientific explanation.\` يعود الضمير على التفسير العلمي.
+
+evidence:
+The scientific explanation is less exciting, and perhaps that’s why some people are reluctant to accept it.
 :::
 
 :::exam-question
@@ -1053,16 +1174,20 @@ The other part of the scientific explanation for coincidences is simply that the
 final-answer:
 **Over 10,000:** the estimated number of people you have had some kind of connection with during your life.
 solution:
-**الإجابة:** Over 10,000 is the estimated number of people you have had some kind of connection with during your life.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ماذا يمثّل العدد \`10,000\` في النص؟
 
-> Just think of the number of people that you have had any kind of connection with during your life. There are probably over 10,000, and the older you get, the more there will be.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+يطلب السؤال معنى العدد في سياقه، لا قراءته بالأرقام. في الجملة السابقة له يظهر تعبير \`the number of people\` ثم \`any kind of connection\`، أي أي نوع من الصلة. لاحظ كذلك أن الكاتب يقول \`probably over\`، أي على الأرجح أكثر من، فهو تقدير لا حصر دقيق.
 
+### الإجابة
 
+\`Over 10,000 is an estimate of the number of people you have had any kind of connection with during your life.\` أكثر من عشرة آلاف هو تقدير لعدد من كانت لك أي صلة بهم في حياتك.
 
+evidence:
+Just think of the number of people that you have had any kind of connection with during your life. There are probably over 10,000
 :::
 
 :::exam-question
@@ -1092,16 +1217,20 @@ What do people often think of strange coincidences?
 final-answer:
 People often think strange coincidences are **evidence of something mysterious** or of **a hidden plan outside our knowledge**.
 solution:
-**الإجابة:** People often think strange coincidences are evidence of something mysterious or of a hidden plan outside our knowledge.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ماذا يظن الناس غالبًا حين تقع مصادفة غريبة؟
 
-> People often think experiences like this are evidence of something mysterious happening, some kind of hidden plan outside our knowledge.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+توجّهنا \`often\` إلى الاعتقاد المتكرر، و\`strange coincidences\` تعني مصادفات غريبة. اقرأ \`People often think\`، ثم لاحظ أن \`evidence\` تعني دليلًا. هؤلاء يربطون الحدث بشيء غامض أو ترتيب لا يعلمون به.
 
+### الإجابة
 
+\`They often think strange coincidences are evidence of something mysterious or of a hidden plan outside our knowledge.\` يعتقدون أنها دليل على أمر غامض أو على خطة خفيّة لا يعلمونها.
 
+evidence:
+evidence of something mysterious happening, some kind of hidden plan outside our knowledge.
 :::
 
 :::exam-question
@@ -1131,22 +1260,21 @@ How are strange coincidences explained by science?
 final-answer:
 Science explains coincidences through **mathematical probability** and **the large number of events and connections in our lives**.
 solution:
-**الإجابة:** Science explains coincidences through mathematical probability and the large number of events and connections in our lives.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+كيف يفسّر العلم المصادفات الغريبة بحسب الكاتب؟
 
-> Actually, the chances are better than you might think, and there’s a mathematical way to prove it. It has been calculated that the number of people you need to have a 50% chance of two of them sharing a birthday is 23. And when there are 48 people in a room, the probability goes up to 95%.
+### كيف نحلّ؟
 
+يطلب \`How\` آلية التفسير. يذكر النص جزءين: حساب فرص الحدوث مثل احتمال أن يشترك اثنان في عيد ميلاد، وكثرة الأحداث والأشخاص في حياة كل منا. أي إن \`probability\` تعني الاحتمال، وكلما كثرت فرص اللقاء صار العثور على توافق مفاجئ أمرًا مفهومًا.
 
+### الإجابة
 
-**الشاهد من الكتاب 2:**
+\`Science explains coincidences through mathematical probability and the large number of events and connections in our lives.\` يفسرها العلم بالاحتمال الرياضي وكثرة الأحداث والعلاقات في حياتنا.
 
-> The other part of the scientific explanation for coincidences is simply that there are so many events in people’s lives. Just think of the number of people that you have had any kind of connection with during your life. There are probably over 10,000, and the older you get, the more there will be. If you are the kind of person who talks to strangers, you will definitely come across coincidences. Basically, when you think about how complex our lives are, especially nowadays with the Internet, the only surprising thing is that coincidences don’t happen more often.
-
-**المصدر:** صفحة 21 من الكتاب.
-
-
-
+evidence:
+there’s a mathematical way to prove it.
+The other part of the scientific explanation for coincidences is simply that there are so many events in people’s lives.
 :::
 
 :::exam-question
@@ -1176,16 +1304,20 @@ Why does the writer think some people don’t want to believe in scientific expl
 final-answer:
 Some people are reluctant to accept the scientific explanation because **it is less exciting than a mysterious explanation**.
 solution:
-**الإجابة:** Some people are reluctant to accept the scientific explanation because it is less exciting than a mysterious explanation.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+لماذا يظن الكاتب أن بعض الناس لا يريدون تصديق التفسير العلمي للمصادفات؟
 
-> The scientific explanation is less exciting, and perhaps that’s why some people are reluctant to accept it.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+تعني \`reluctant\` مترددًا أو غير راغب. في هذا السؤال نبحث عن سبب التردّد، وليس عن حساب الاحتمال. يقارن الكاتب التفسير العلمي بالتفسير الغامض ويقول إن العلمي \`less exciting\`؛ أي أقل إثارة.
 
+### الإجابة
 
+\`Because it is less exciting than a mysterious explanation.\` لأنه أقل إثارة من تفسير غامض.
 
+evidence:
+The scientific explanation is less exciting, and perhaps that’s why some people are reluctant to accept it.
 :::
 
 
@@ -1217,16 +1349,20 @@ You will absolutely come across coincidences if …………
 final-answer:
 You will absolutely come across coincidences **if you are the kind of person who talks to strangers**.
 solution:
-**الإجابة:** You will absolutely come across coincidences if you are the kind of person who talks to strangers.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل الجملة بالشرط الذي يذكره الكاتب لوقوع المصادفات.
 
-> If you are the kind of person who talks to strangers, you will definitely come across coincidences.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+بعد \`if\` نكتب شرطًا كاملًا فيه فاعل وفعل. يقول النص إنك ستصادف هذه الأشياء إذا كنت تتحدث مع أشخاص لا تعرفهم. \`Strangers\` تعني غرباء أو أشخاصًا لا تعرفهم، بينما \`come across\` تعني تصادفهم أو تصادف الحدث.
 
+### الإجابة
 
+\`if you are the kind of person who talks to strangers\` — إذا كنت ممن يتحدثون مع الغرباء.
 
+evidence:
+If you are the kind of person who talks to strangers, you will definitely come across coincidences.
 :::
 
 :::mcq
@@ -1240,13 +1376,17 @@ question: Decide whether the following statement is True (T) or False (F). The e
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**الإجابة: False.**
+### المطلوب منك
 
-يستخدم الناس عبارة “It’s a small world” بعد مصادفة غريبة، مثل لقاء شخص يعرفونه في بلد آخر.
+صح أم خطأ بحسب النص؟ نستخدم عبارة \`It’s a small world\` عندما تصبح حياة الناس أكثر ترابطًا مما كانت عليه سابقًا.
 
-السؤال يربطها بأن الحياة صارت أكثر ترابطاً من الماضي؛ وهذا معنى مختلف، ويظهر في تمرين الكتاب بوصفه بديلاً غير مناسب.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 22 من الكتاب.
+تعني \`than they used to be\` «مقارنة بما كانت عليه من قبل». لكن بداية النص تشرح متى يقول الناس هذه العبارة في موقف بعينه: بعد مصادفة غريبة. حديثه اللاحق عن العلاقات والإنترنت يساعد على تفسير كثرة الفرص للمصادفات، وليس شرطًا لاستخدام التعبير.
+
+### الإجابة
+
+\`False\` — خاطئة؛ الاستخدام المباشر يكون عند وقوع مصادفة غريبة.
 
 ![معنى العبارة وبدائل تمرين الكتاب](assets/lessons/curriculum-evidence/19d0c17b6038967843a6.webp)
 
@@ -1277,12 +1417,17 @@ question: Decide whether the following statement is True (T) or False (F). If yo
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-المثال مصادفة لم يعلم فيها أي الشخصين أن الآخر سيسافر إلى المكان نفسه؛ فلا يثبت وجود شخص رتب اللقاء.
+### المطلوب منك
 
-**الإجابة:**
-False. Running into someone you know abroad does not prove that the meeting was arranged.
+صح أم خطأ؟ إذا التقيت صدفة شخصًا تعرفه من بلدك في بلد آخر، فمن المؤكّد أن أحدًا رتّب لقاءكما.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`run into\` «يصادف» أو «يلتقي دون ترتيب». ويذكر المثال أن أيًا من الشخصين لم يكن يعرف أن الآخر سيذهب إلى هناك. كلمة \`surely\` في السؤال تعني «بالتأكيد»، لكن النص لا يقدّم دليلًا على وجود ترتيب.
+
+### الإجابة
+
+\`False\` — خاطئة؛ يعرض الكاتب اللقاء مثالًا على المصادفة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1311,15 +1456,17 @@ question: Decide whether the following statement is True (T) or False (F). If th
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**الإجابة:** False
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ؟ لو وجد 23 شخصًا في غرفة، فإن احتمال اشتراك شخصين منهم في عيد ميلاد أقل من 40%.
 
-> It has been calculated that the number of people you need to have a 50% chance of two of them sharing a birthday is 23.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+تعني \`less than\` «أقل من»، ولهذا نحتاج إلى مقارنة النسبة الواردة في السؤال بنسبة النص، لا مجرد ملاحظة تطابق العدد 23. يذكر النص أن النسبة تبلغ تقريبًا 50% عند وجود 23 شخصًا. وخمسون أكبر من أربعين.
 
+### الإجابة
 
+\`False\` — خاطئة؛ النسبة في النص نحو 50%.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1348,15 +1495,17 @@ question: Decide whether the following statement is True (T) or False (F). The o
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-**الإجابة:** True
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ؟ كلما تقدّمت في العمر ازداد عدد من ترتبط بهم في حياتك.
 
-> Just think of the number of people that you have had any kind of connection with during your life. There are probably over 10,000, and the older you get, the more there will be.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+التركيب \`the older …, the more …\` يعبّر عن تغير شيئين معًا: «كلما كبر العمر، ازداد العدد». اقرأ الجملة السابقة لتعرف ما الذي يزداد؛ كان الكاتب يتحدث عن عدد الأشخاص الذين كانت لك صلة بهم خلال حياتك.
 
+### الإجابة
 
+\`True\` — صحيحة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1401,13 +1550,21 @@ There (line 4)
 final-answer:
 “There” refers to **the other country where you are on holiday**.
 solution:
-في going there too، المقصود المكان المذكور قبلها: البلد الآخر الذي تقضي فيه عطلتك.
+### المطلوب منك
 
-**الإجابة:**
-“There” refers to the other country where you are on holiday.
+إلى أي مكان تشير كلمة \`there\` في مثال الإجازة؟
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
 
+تعني \`there\` «هناك»، لذا نبحث عن المكان المذكور. في المثال يقضي الشخص إجازته \`in another country\`، ثم يكتشف أن من يعرفه ذهب أيضًا إلى ذلك البلد. لا تشير الكلمة إلى وطن الشخص الذي يعرفه.
+
+### الإجابة
+
+\`“There” refers to the other country where you are on holiday.\` تشير إلى البلد الآخر حيث يقضي الشخص إجازته.
+
+evidence:
+you’re on holiday in another country
+neither of you knew that the other was going there too.
 :::
 
 :::exam-question
@@ -1437,13 +1594,20 @@ it (line 7)
 final-answer:
 “It” refers to **the scientific explanation**.
 solution:
-الضمير مفعول accept، ويعود إلى التفسير العلمي الذي يصفه الكاتب بأنه أقل إثارة.
+### المطلوب منك
 
-**الإجابة:**
-“It” refers to the scientific explanation.
+إلى ماذا يشير الضمير \`it\` في السطر السابع؟
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
 
+يعود الضمير عادةً إلى اسم أو فكرة سبق ذكرها. في جملة \`some people are reluctant to accept it\` نعيد الاسم بدل الضمير: قبول \`the scientific explanation\`. وعندها نرى أن الناس يترددون في قبول التفسير العلمي، لا في قبول حدوث المصادفة نفسها.
+
+### الإجابة
+
+\`“It” refers to the scientific explanation.\` يشير إلى التفسير العلمي.
+
+evidence:
+The scientific explanation is less exciting, and perhaps that’s why some people are reluctant to accept it.
 :::
 
 :::mcq
@@ -1459,13 +1623,17 @@ question: Choose the correct answer. The writer concludes that coincidences …�
 - [ ] option-3 | don’t happen more often
 - [ ] option-4 | happen intentionally
 explanation:
-الإجابة: are not really surprising after all.
+### المطلوب منك
 
-يبين الكاتب أن كثرة الأحداث والعلاقات في حياتنا تجعل المصادفات متوقعة إحصائيًا. ويختم بأن الأمر المدهش هو أنها لا تحدث أكثر من ذلك؛ فالخلاصة أن حدوثها ليس مستغربًا بعد النظر إلى عدد الفرص المتاحة.
+اختر الخلاصة التي يصل إليها الكاتب بشأن المصادفات.
 
-البدائل التي تنسبها إلى قصد أو معنى خفي تخالف التفسير العلمي الذي يعرضه النص. أما don’t happen more often فمجرد جزء مقتطع من الجملة الختامية، وليس تلخيصًا كاملًا للحجة.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 22 من الكتاب.
+كلمة \`concludes\` تعني «يستنتج في النهاية». في آخر جملة يقول الكاتب إن المدهش أن المصادفات لا تقع أكثر مما تقع بالفعل، لأن في حياتنا الكثير من الأحداث والعلاقات. نفهم من هذا أن وقوعها ليس أمرًا غريبًا كما يبدو لأول وهلة.
+
+### الإجابة
+
+\`are not really surprising after all\` — ليست مفاجئة فعليًا عند التفكير في أسبابها.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1494,12 +1662,17 @@ question: Decide whether the following statement is True (T) or False (F). The p
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-the latter تعني الثاني من أمرين ذُكرا. الأول تزامن أحداث، والثاني إيجاد صلات غير متوقعة؛ فالعبارة لا تعود إلى الأول.
+### المطلوب منك
 
-**الإجابة:**
-False. “The latter” refers to finding unexpected connections between seemingly random things or people.
+صح أم خطأ؟ تشير عبارة \`the latter\` إلى أحداث تقع بصورة غير متوقعة.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+عندما نذكر شيئين، تعني \`the former\` الأول و\`the latter\` الثاني. في تعريف المصادفات، الأحداث المتزامنة المفاجئة هي المعنى الأول. أما المعنى الثاني فهو العثور على رابط لم نتوقعه بين أشياء أو أشخاص، وهذا ما تشير إليه العبارة.
+
+### الإجابة
+
+\`False\` — خاطئة؛ \`the latter\` هنا تعني النوع الثاني، أي العلاقة غير المتوقعة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1528,12 +1701,17 @@ question: Decide whether the following statement is True (T) or False (F). The m
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-يربط النص المصادفات بكثرة الأشخاص والأحداث والاتصالات في الحياة؛ فزيادة المعارف تزيد فرص ملاحظة روابط مشتركة.
+### المطلوب منك
 
-**الإجابة:**
-True. Knowing more people creates more opportunities for coincidences.
+صح أم خطأ؟ كلما ازداد عدد الأشخاص الذين تعرفهم، زادت المصادفات التي قد تواجهها.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`the more …, the more …\` «كلما ازداد شيء، ازداد شيء آخر». يشرح النص أن لكل واحد منا صلات كثيرة، وأن التحدث مع الغرباء يتيح فرصًا إضافية لاكتشاف توافق مفاجئ. كلمة \`may\` تفيد الاحتمال؛ فلا يلزم أن تؤدي كل معرفة جديدة إلى مصادفة.
+
+### الإجابة
+
+\`True\` — صحيحة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1562,12 +1740,17 @@ question: Decide whether the following statement is True (T) or False (F). The w
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-تقول العبارة إن المصادفات تحدث أقل مما نتوقع. لكن الكاتب يوضح أن كثرة فرص حدوثها تجعل الغريب هو ألّا تقع مرات أكثر. العبارة تعكس رأيه، لذلك الإجابة **False**.
+### المطلوب منك
 
-**الإجابة:**
-False. The writer argues that coincidences are not really surprising when we consider how complex our lives are.
+صح أم خطأ؟ يرى الكاتب أن المصادفات تقع أقلّ مما تظنّ.
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
+
+انتبه إلى اتجاه المقارنة. يقول الكاتب \`the chances are better than you might think\`، أي إن الاحتمال أعلى مما تظن. ويختم بأن العجيب أن المصادفات لا تقع أكثر مما تقع بالفعل. فالقول إنها أقل احتمالًا يقلب الفكرة.
+
+### الإجابة
+
+\`False\` — خاطئة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1596,15 +1779,17 @@ question: Decide whether the following statement is True (T) or False (F). Peopl
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**الإجابة:** False
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ بحسب النص؟ يتقبّل الناس بسهولة تفسير العلم للمصادفات.
 
-> The scientific explanation is less exciting, and perhaps that’s why some people are reluctant to accept it.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+كلمة \`easily\` تعني «بسهولة». نجد في النص عبارة \`reluctant to accept\`، أي «يترددون في القبول». يتردد بعض الناس لأن التفسير العلمي أقل إثارة لهم من التفسير الغامض، ولذلك فالتقبّل السهل ليس ما يصفه النص.
 
+### الإجابة
 
+\`False\` — خاطئة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1650,22 +1835,22 @@ final-answer:
 1. **The mathematical way.**
 2. **The large number of events and connections in our lives.**
 solution:
-**الإجابة:** The mathematical way and the large number of events and connections in our lives show why coincidences are not really surprising.
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+أكمل بالطريقتين اللتين تبيّنان أن المصادفات أقل غرابة مما يظنّ الناس.
 
-> Actually, the chances are better than you might think, and there’s a mathematical way to prove it. It has been calculated that the number of people you need to have a 50% chance of two of them sharing a birthday is 23. And when there are 48 people in a room, the probability goes up to 95%.
+### كيف نحلّ؟
 
+فرّق بين جزأي التفسير العلمي. عبارة \`a mathematical way\` تشير إلى حساب احتمال تكرار عيد الميلاد، بينما \`the other part\` تقدّم السبب الثاني، أي كثرة الأحداث والصلات بين الناس. اكتب عنوان كل فكرة في فراغ مختلف.
 
+### الإجابة
 
-**الشاهد من الكتاب 2:**
+1. \`The mathematical way.\` الطريقة الرياضية.
+2. \`The large number of events and connections in our lives.\` كثرة الأحداث والصلات في حياتنا.
 
-> The other part of the scientific explanation for coincidences is simply that there are so many events in people’s lives. Just think of the number of people that you have had any kind of connection with during your life. There are probably over 10,000, and the older you get, the more there will be. If you are the kind of person who talks to strangers, you will definitely come across coincidences. Basically, when you think about how complex our lives are, especially nowadays with the Internet, the only surprising thing is that coincidences don’t happen more often.
-
-**المصدر:** صفحة 21 من الكتاب.
-
-
-
+evidence:
+there’s a mathematical way to prove it.
+The other part of the scientific explanation for coincidences is simply that there are so many events in people’s lives.
 :::
 
 
@@ -1699,19 +1884,20 @@ The other part of the scientific explanation for coincidences is simply that the
 final-answer:
 **50%:** the approximate chance that at least two people in a group of **23** share a birthday.
 solution:
-**الإجابة:** 50% is the approximate chance that at least two people in a group of 23 share a birthday.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ماذا تمثّل نسبة \`50%\` في النص؟
 
-> Actually, the chances are better than you might think, and there’s a mathematical way to prove it. It has been calculated that the number of people you need to have a 50% chance of two of them sharing a birthday is 23. And when there are 48 people in a room, the probability goes up to 95%.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+تعني \`chance\` «احتمال». حدّد ما الذي نحسب احتماله ولأي مجموعة: الرقم 23 هو عدد الأشخاص، والنصف تقريبًا هو احتمال أن يشترك اثنان على الأقل منهم في عيد الميلاد. السؤال ليس عن احتمال أن يوافق عيد ميلادهم عيد ميلاد شخص محدد.
 
+### الإجابة
 
+\`It is the approximate chance that at least two people in a group of 23 share a birthday.\` هي النسبة التقريبية لاشتراك اثنين على الأقل من 23 شخصًا في عيد ميلاد.
 
-**توضيح:**
-النسبة هنا نقل تقريبي عن قطعة القراءة، وليست حساباً جديداً.
-
+evidence:
+a 50% chance of two of them sharing a birthday is 23.
 :::
 
 :::exam-question
@@ -1741,19 +1927,20 @@ The other part of the scientific explanation for coincidences is simply that the
 final-answer:
 **48:** the number of people in a room for which the text gives an approximately **95%** chance of a shared birthday.
 solution:
-**الإجابة:** 48 is the number of people in a room for which the text gives an approximately 95% chance of a shared birthday.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+إلى ماذا يشير العدد \`48\` في السطر الثاني عشر؟
 
-> Actually, the chances are better than you might think, and there’s a mathematical way to prove it. It has been calculated that the number of people you need to have a 50% chance of two of them sharing a birthday is 23. And when there are 48 people in a room, the probability goes up to 95%.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 21 من الكتاب.
+اقرَأ ما يلي العدد مباشرة: \`people in a room\`، أي أشخاص في غرفة. العدد 48 يصف حجم المجموعة، بينما 95% هو الاحتمال الذي يقدمه الكاتب لهذه المجموعة. نفرّق بين عدد الأشخاص والنسبة المئوية.
 
+### الإجابة
 
+\`48 is the number of people in a room for which the text gives approximately a 95% chance of a shared birthday.\` عدد الأشخاص في المجموعة التي يذكر النص أن احتمال اشتراك اثنين منهم في عيد ميلاد فيها يقارب 95%.
 
-**توضيح:**
-هذه الأرقام من نموذج قطعة القراءة؛ لا تُعرض على أنها قياس دقيق محسوب هنا.
-
+evidence:
+when there are 48 people in a room, the probability goes up to 95%.
 :::
 
 :::exam-question
@@ -1783,13 +1970,20 @@ me
 final-answer:
 “Me” refers to **the writer**.
 solution:
-في same birthday as me يتحدث الكاتب عن نفسه، فيعود ضمير المتكلم me إلى كاتب النص.
+### المطلوب منك
 
-**الإجابة:**
-“Me” refers to the writer.
+إلى مَن يشير الضمير \`me\` في النص؟
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
 
+تعني \`me\` «إيّاي» أو «أنا» في موقع المفعول. في الجملة يقول الكاتب إن شخصين من القرّاء قد يشتركان في عيد الميلاد، ولو لم يوافق عيد ميلادهما يوم ميلاده هو. إذن \`me\` تشير إلى صاحب الكلام.
+
+### الإجابة
+
+\`“Me” refers to the writer.\` يشير الضمير إلى الكاتب.
+
+evidence:
+at least two of them will almost certainly share a birthday with each other, though not necessarily with me.
 :::
 
 :::exam-question
@@ -1819,13 +2013,21 @@ The more there will be
 final-answer:
 “The more there will be” means **there will be more people with whom you have had some kind of connection**.
 solution:
-المقارنة تربط زيادة العمر بزيادة عدد الأشخاص الذين اتصلت بهم في حياتك؛ فالمحذوف بعد more هو people.
+### المطلوب منك
 
-**الإجابة:**
-“The more there will be” means that there will be more people with whom you have had some kind of connection.
+ما الذي يزداد في عبارة \`the more there will be\` عندما يتقدم الإنسان في العمر؟
 
-**المصدر:** صفحة 21 من الكتاب.
+### كيف نحلّ؟
 
+تعني \`the older you get, the more there will be\` «كلما تقدّمت في العمر، ازداد عددهم». كلمة \`more\` حذفت الاسم لتجنّب التكرار. اقرأ الجملة السابقة لتجد أن المتحدث يقصد الأشخاص الذين كانت لك أي صلة بهم خلال حياتك.
+
+### الإجابة
+
+\`There will be more people with whom you have had some kind of connection.\` سيزداد عدد الأشخاص الذين سبق أن كانت لك صلة بهم.
+
+evidence:
+the number of people that you have had any kind of connection with during your life
+the older you get, the more there will be
 :::`;
 
 export default createEnglishLesson("english-u03-reading", source);

@@ -27,16 +27,20 @@ Why did people encourage Mustafa to study English at university?
 final-answer:
 **Because he was good at languages.**
 solution:
-**الإجابة:** Because he was good at languages.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+لماذا شجّع الناس مصطفى على دراسة الإنجليزية في الجامعة؟
 
-> Mustafa was always good at art and languages, and when he finished school everyone advised him to study English at university.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+\`Why\` تعني «لماذا؟» والإجابة تبدأ بـ \`Because\` أي «لأنّ». تذكر الجملة الأولى أن مصطفى كان جيدًا في الفن واللغات. اختر السبب المرتبط بالإنجليزية من الوصف، وهو تمكّنه من اللغات.
 
+### الإجابة
 
+\`Because he was good at languages.\` لأنه كان جيدًا في اللغات.
 
+evidence:
+was always good at art and languages, and when he finished school, everyone advised him to study English at university.
 :::
 
 :::exam-question
@@ -68,16 +72,23 @@ final-answer:
 - He **met other business people**.
 - He learnt **how to run a business and get his products noticed**.
 solution:
-**الإجابة:** He received financial support to develop more ideas, met other business people, and learnt how to run a business and get his products noticed.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+كيف ساعدت فعالية تأسيس المشاريع مصطفى في عمله؟
 
-> His big breakthrough came when he attended a ‘start-up weekend’ in Ramallah. He managed to get a small amount of financial support, which gave him the time to develop more ideas. Perhaps more importantly, he met other business people, both Palestinian and from other countries. He learnt a lot about the practical side of running a business and about how to get his products noticed.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+تعني \`start-up\` مشروعًا جديدًا، و\`How did … help?\` تسأل عمّا استفاد منه. بعد ذكر الفعالية، يذكر النص المال اللازم لتطوير الأفكار، ثم التعرف إلى أصحاب أعمال آخرين. يوضح أيضًا ما تعلمه منهم عمليًا: إدارة مشروع وجذب الانتباه إلى منتجاته.
 
+### الإجابة
 
+- \`He received financial support to develop more ideas.\` حصل على دعم مالي لتطوير أفكاره.
+- \`He met other business people.\` التقى أصحاب أعمال آخرين.
+- \`He learnt how to run a business and get his products noticed.\` تعلّم إدارة المشروع والتعريف بمنتجاته.
 
+evidence:
+He managed to get a small amount of financial support which gave him the time to develop more ideas.
+he met other business people, both Palestinian and from other countries and learnt a lot about the practical side of running a business and how to get his products noticed.
 :::
 
 :::exam-question
@@ -107,16 +118,20 @@ What does Mustafa hope to do at the next start up weekend?
 final-answer:
 **He hopes to learn more and advise others.**
 solution:
-**الإجابة:** He hopes to learn more and advise others.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ماذا يأمل مصطفى أن يفعل في الفعالية القادمة لتأسيس المشاريع؟
 
-> When I go to the next one, I hope I’ll learn more, but I’ll also be able to advise others.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+السؤال عن المستقبل، فكلمة \`next\` تعني «القادمة». ابحث عن كلام مصطفى بعد \`When I go to the next one\`. يذكر شيئين: أنه يأمل أن يتعلم أكثر، ثم أن يتمكن من تقديم النصيحة لغيره.
 
+### الإجابة
 
+\`He hopes to learn more and advise others.\` يأمل أن يتعلّم أكثر وأن ينصح الآخرين.
 
+evidence:
+When I go to the next one, I hope I'll learn more, but I'll also be able to advise others.
 :::
 
 :::mcq
@@ -128,17 +143,17 @@ question: Decide whether the statements are True or False according to the text.
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-العبارة False؛ فالنص يصف مصطفى بأنه رئيس شركة تصميم جرافيكي عبر الإنترنت، ويذكر أنه بدأ شركته الخاصة. لذلك لا يصح وصفه بأنه مجرد موظف لا يدير شركته.
+### المطلوب منك
 
-**الإجابة:** False
+صح أم خطأ؟ مصطفى موظف عادي ولا يدير شركته الخاصة للتصميم الجرافيكي عبر الإنترنت.
 
-**الشاهد من الكتاب:**
+### كيف نحلّ؟
 
-> For Mustafa Jawad, the 23-year-old head of an online graphic design company, the answer is simple: ‘For an ICT start-up, all you need is a computer and a connection.
+تعني \`ordinary employee\` «موظف عادي»، بينما \`head of\` تعني رئيس أو مدير. اقرأ أول جملة في النص لتعرف منصبه. كما يذكر أنه بدأ يفكر في إنشاء شركته الخاصة، وهو ما يناقض وصفه بأنه مجرد موظف عادي.
 
-**المصدر:** صفحة 41 من الكتاب.
+### الإجابة
 
-
+\`False\` — خاطئة. مصطفى يدير شركة تصميم جرافيكي عبر الإنترنت.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -167,13 +182,17 @@ question: Jawad taught himself how to programme.
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-**الإجابة: True.**
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ؟ علّم جواد نفسه البرمجة.
 
-> Instead, he taught himself how to programme and started making his own software programmes.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+تأتي \`himself\` بعد \`taught\` لتبيّن أن مصطفى كان المعلّم والمتعلّم معًا. \`Teach oneself\` تعني «يتعلّم بنفسه». وفي النص يقول \`he taught himself how to program\`، و\`programme\` في السؤال لها معنى البرمجة نفسه.
+
+### الإجابة
+
+\`True\` — صحيحة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -202,15 +221,17 @@ question: Decide whether the statements are True or False according to the text.
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**الإجابة:** False
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ؟ شركة مصطفى مؤسسة إنسانية.
 
-> Like a lot of other young Palestinian business people, he wants to do something positive to help his country, but he stresses that his company isn’t a humanitarian operation. ‘It’s a business,’ he says, ‘and the aim is to get good returns on the investment.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+يصف \`humanitarian\` عملًا إنسانيًا هدفه مساعدة الناس. فرّق بين هدف مصطفى الشخصي في خدمة بلده وطبيعة الشركة. هو نفسه يستخدم \`isn't\` لينفي أنها مؤسسة إنسانية، ثم يؤكّد أنها مشروع تجاري.
 
+### الإجابة
 
+\`False\` — خاطئة؛ الشركة مشروع تجاري.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -257,19 +278,24 @@ Don’t forget that **managing** a day to day business is not an easy task.
 final-answer:
 Don’t forget that **running** a day-to-day business is not an easy task.
 solution:
-**الإجابة:** Don’t forget that running a day-to-day business is not an easy task.
+### المطلوب منك
 
-**استعمال الكلمة في الكتاب:**
-> the practical side of running a business
+استبدل \`managing\` بكلمة من النص تؤدي معنى إدارة مشروع يومًا بيوم.
 
-ويطلب تمرين الصفحة التالية استخراج الكلمة التي تعني managing؛ والكلمة هي running.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 41–42 من الكتاب.
+من معاني \`run\` «يدير» عند الحديث عن مشروع، مثل \`run a shop\` أي يدير متجرًا. في النص توجد \`running a business\` بمعنى إدارة عمل. نحافظ على نهاية \`-ing\` لأن العبارة تصف النشاط كما كانت كلمة \`managing\`.
+
+### الإجابة
+
+\`Don’t forget that running a day-to-day business is not an easy task.\` إدارة العمل اليومي ليست سهلة.
 
 ![سياق الكلمة](assets/lessons/curriculum-evidence/f4b0edcab2e157ded89f.webp)
 
 ![تمرين المعنى](assets/lessons/curriculum-evidence/83f3e27b248880899d2d.webp)
 
+evidence:
+the practical side of running a business
 :::
 
 :::exam-question
@@ -300,19 +326,24 @@ Farmers are seeking to improve their **profits** from their crops.
 final-answer:
 Farmers are seeking to improve their **returns** from their crops.
 solution:
-**الإجابة:** Farmers are seeking to improve their returns from their crops.
+### المطلوب منك
 
-**استعمال الكلمة في الكتاب:**
-> the aim is to get good returns on the investment
+استبدل كلمة \`profits\` بكلمة لها المعنى نفسه في سياق الحصول على أرباح المحاصيل.
 
-ويطلب تمرين الصفحة التالية استخراج الكلمة التي تعني profits؛ والكلمة هي returns.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 41–42 من الكتاب.
+تعني \`profits\` أرباحًا. في سياق الاستثمار، \`returns\` هي العوائد المالية التي نحصل عليها مقابل ما استثمرناه. لاحظ العبارة \`get good returns on the investment\` في النص، ثم ضع \`returns\` في مكان الكلمة المطلوبة.
+
+### الإجابة
+
+\`Farmers are seeking to improve their returns from their crops.\` يسعى المزارعون إلى زيادة العائد من محاصيلهم.
 
 ![سياق الكلمة](assets/lessons/curriculum-evidence/084ff3147900f2874286.webp)
 
 ![تمرين المعنى](assets/lessons/curriculum-evidence/83f3e27b248880899d2d.webp)
 
+evidence:
+the aim is to get good returns on the investment.
 :::
 
 :::exam-question
@@ -342,13 +373,21 @@ his (line 6) ..............
 final-answer:
 **Mustafa Jawad**
 solution:
-His تدل على صاحب breakthrough؛ وصاحب الإنجاز الذي تتحدث عنه الفقرة هو مصطفى جواد.
+### المطلوب منك
 
-**المصدر:** صفحة 41 من الكتاب.
+إلى مَن يعود ضمير الملكية \`his\` في السطر السادس؟
 
-**Answer:**
+### كيف نحلّ؟
+
+تعني \`his\` «الخاص به»، فنبحث عن صاحب الشيء الآتي بعدها. في \`His big breakthrough\` الشيء هو نجاح مفصلي. قبل هذه العبارة يتحدث النص عن مصطفى جواد ومحاولته الأولى، ولذلك فالنجاح المفصلي يخص مصطفى.
+
+### الإجابة
+
+\`“His” refers to Mustafa Jawad.\` يعود ضمير الملكية على مصطفى جواد.
+
+evidence:
 Mustafa Jawad
-
+His big breakthrough came when he attended a 'start-up weekend' in Ramallah.
 :::
 
 :::exam-question
@@ -378,13 +417,20 @@ his country (line 14) ..............
 final-answer:
 **Palestine**
 solution:
-his country تعني بلد مصطفى. يصفه السياق ضمن رجال الأعمال الفلسطينيين، فالبلد المقصود فلسطين.
+### المطلوب منك
 
-**المصدر:** صفحة 41 من الكتاب.
+ما البلد المقصود بعبارة \`his country\` في السطر الرابع عشر؟
 
-**Answer:**
-Palestine
+### كيف نحلّ؟
 
+تعني \`his country\` «بلده». لتعرف البلد، ارجع إلى الوصف القريب من العبارة. وصف الكاتب مصطفى بأنه مثل رجال أعمال فلسطينيين آخرين يريدون خدمة بلدهم، فيشير ذلك إلى فلسطين.
+
+### الإجابة
+
+\`Palestine.\` فلسطين.
+
+evidence:
+Like a lot of other Palestinian business people, he wants to do something positive to help his country
 :::
 
 :::exam-question
@@ -414,16 +460,20 @@ Nationality ..............
 final-answer:
 **Palestinian**
 solution:
-**الإجابة:** Palestinian
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل خانة جنسية مصطفى.
 
-> Like a lot of other young Palestinian business people, he wants to do something positive to help his country, but he stresses that his company isn’t a humanitarian operation. ‘It’s a business,’ he says, ‘and the aim is to get good returns on the investment.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+تعني \`nationality\` «الجنسية»، فنكتب صفة تدل على الانتماء إلى بلد. اسم البلد هو \`Palestine\`، وصفة الجنسية هي \`Palestinian\`. يضع النص مصطفى في سياق الحديث عن رجال الأعمال الفلسطينيين.
 
+### الإجابة
 
+\`Palestinian.\` فلسطيني.
 
+evidence:
+Like a lot of other Palestinian business people
 :::
 
 :::exam-question
@@ -453,16 +503,20 @@ Current position (job) ..............
 final-answer:
 **Head of an online graphic design company**
 solution:
-**الإجابة:** Head of an online graphic design company
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل خانة منصب مصطفى الحالي أو عمله.
 
-> For Mustafa Jawad, the 23-year-old head of an online graphic design company, the answer is simple: ‘For an ICT start-up, all you need is a computer and a connection.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+كلمة \`current\` تعني «حالي»، و\`position\` هنا تعني المنصب الوظيفي. بعد اسم مصطفى مباشرةً نقرأ \`head of\`، أي مدير أو رئيس. ثم يحدّد النص نوع الشركة، وهي شركة تصميم جرافيكي تعمل عبر الإنترنت.
 
+### الإجابة
 
+\`Head of an online graphic design company.\` مدير شركة تصميم جرافيكي عبر الإنترنت.
 
+evidence:
+the 23-year-old head of an online graphic design company
 :::
 
 :::exam-question
@@ -492,16 +546,20 @@ First attempt ..............
 final-answer:
 **A game**
 solution:
-**الإجابة:** A game
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل خانة أول محاولة لمصطفى بعد تعلّم البرمجة.
 
-> His first attempt was a game, which was so popular with his fellow students that he decided starting his own company might be a real possibility.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+تعني \`first attempt\` «المحاولة الأولى». ابحث عن العبارة نفسها في الفقرة الأولى. يخبرنا الكاتب أن مصطفى برمج شيئًا نال إعجاب زملائه، ويأتي اسمه مباشرةً بعد \`was\`.
 
+### الإجابة
 
+\`A game.\` لعبة.
 
+evidence:
+His first attempt was a game
 :::
 
 :::exam-question
@@ -531,16 +589,20 @@ Breakthrough ..............
 final-answer:
 **Attending a business start-up weekend in Ramallah**
 solution:
-**الإجابة:** Attending a business start-up weekend in Ramallah
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ما الحدث الذي كان نقطة التحوّل في عمل مصطفى؟
 
-> His big breakthrough came when he attended a ‘start-up weekend’ in Ramallah.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+كلمة \`breakthrough\` تعني نجاحًا أو نقطة تحوّل تفتح طريقًا جديدًا. لا تخلط بين نجاح أول لعبة وتطور مشروعه لاحقًا. في بداية الفقرة التالية يربط الكاتب الانطلاقة بحضوره فعالية للمشاريع الناشئة في رام الله.
 
+### الإجابة
 
+\`Attending a business start-up weekend in Ramallah.\` حضور فعالية للمشاريع الناشئة في رام الله.
 
+evidence:
+His big breakthrough came when he attended a 'start-up weekend' in Ramallah.
 :::
 
 :::exam-question
@@ -573,17 +635,22 @@ final-answer:
 1. **To get good returns on the investment.**
 2. **To help his country.**
 solution:
-**الإجابة:** a. To get good returns on the investment.
-b. To help his country.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+اذكر هدفين يسعى إليهما مصطفى من خلال عمله التجاري.
 
-> Like a lot of other young Palestinian business people, he wants to do something positive to help his country, but he stresses that his company isn’t a humanitarian operation. ‘It’s a business,’ he says, ‘and the aim is to get good returns on the investment.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+تعني \`aims\` «أهدافًا»، فنذكر أمرين يريد تحقيقهما. يتحدث مصطفى عن خدمة بلده، لكنه يؤكد أن العمل مشروع تجاري. لذلك يريد أيضًا \`returns on the investment\`، أي عائدًا على المال المستثمَر.
 
+### الإجابة
 
+1. \`To get good returns on the investment.\` الحصول على عائد جيد على الاستثمار.
+2. \`To help his country.\` مساعدة بلده.
 
+evidence:
+he wants to do something positive to help his country
+the aim is to get good returns on the investment.
 :::
 
 :::exam-question
@@ -613,16 +680,20 @@ Who said that ICT could be the best hope for the economic future of Palestine?
 final-answer:
 **Experts inside and outside the country.**
 solution:
-**الإجابة:** Experts inside and outside the country.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+مَن قال إن تكنولوجيا المعلومات والاتصالات قد تكون أفضل أمل لمستقبل فلسطين الاقتصادي؟
 
-> Information and Communications Technology businesses could be the best hope for the economic future of Palestine, according to experts inside and outside the country.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+كلمة \`Who\` تطلب شخصًا أو مجموعة. اختصار \`ICT\` يعني \`Information and Communication Technology\`، أي تكنولوجيا المعلومات والاتصالات. في الجملة الأولى تأتي عبارة \`according to\` بمعنى «بحسب»، وما يليها يحدد مَن قال هذا الرأي.
 
+### الإجابة
 
+\`Experts inside and outside the country.\` خبراء داخل البلاد وخارجها.
 
+evidence:
+according to experts inside and outside the country.
 :::
 
 
@@ -654,16 +725,20 @@ When did Jawad’s great achievement become a reality?
 final-answer:
 **When he attended a start-up weekend in Ramallah.**
 solution:
-**الإجابة:** When he attended a start-up weekend in Ramallah.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+متى تحوّل الإنجاز الكبير لجواد إلى حقيقة؟
 
-> His big breakthrough came when he attended a ‘start-up weekend’ in Ramallah.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+كلمة \`When\` تعني «متى؟». لا يذكر النص تاريخًا، لكنه يبيّن الحدث الذي وقع عنده الإنجاز: \`when he attended\`. نذكر الفعالية ومكانها كما وردا، حتى تكون الإجابة كاملة.
 
+### الإجابة
 
+\`When he attended a start-up weekend in Ramallah.\` عندما حضر فعالية للمشاريع الناشئة في رام الله.
 
+evidence:
+His big breakthrough came when he attended a 'start-up weekend' in Ramallah.
 :::
 
 :::exam-question
@@ -693,16 +768,20 @@ The internet cloud is the place where you can ..............
 final-answer:
 **distribute your final product**
 solution:
-**الإجابة:** distribute your final product
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ماذا يمكنك أن تفعل من خلال سحابة الإنترنت؟ أكمل الجملة من النص.
 
-> You can distribute your final product by exporting it to the Internet cloud.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+\`Internet cloud\` هي خدمة عبر الإنترنت، والتعبير هنا مرتبط بطرح المنتج على الإنترنت. بعد \`can\` نستخدم الفعل في صورته الأساسية، مثل \`can send\`. في النص الفعل المطلوب هو \`distribute\` أي «يوزّع».
 
+### الإجابة
 
+\`distribute your final product\` — توزّع منتجك النهائي.
 
+evidence:
+You can distribute your final product by exporting it to the internet cloud.
 :::
 
 :::exam-question
@@ -733,16 +812,21 @@ final-answer:
 1. **computer**
 2. **connection**
 solution:
-**الإجابة:** computer; connection
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+اذكر الشيئين اللذين يحتاج إليهما مشروع ناشئ في تكنولوجيا المعلومات والاتصالات.
 
-> For Mustafa Jawad, the 23-year-old head of an online graphic design company, the answer is simple: ‘For an ICT start-up, all you need is a computer and a connection.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+في فقرة \`Why ICT?\` ابحث عن \`all you need is\`، أي «كل ما تحتاج إليه هو». يأتي بعده شيئان مفردان تفصل بينهما \`and\`. الأول جهاز، والثاني اتصال يتيح العمل عبر الإنترنت.
 
+### الإجابة
 
+1. \`A computer.\` جهاز حاسوب.
+2. \`A connection.\` اتصال بالإنترنت.
 
+evidence:
+For an ICT start-up, all you need is a computer and a connection.
 :::
 
 :::exam-question
@@ -772,16 +856,20 @@ Mustafa makes sure that his firm is a ..............
 final-answer:
 **business**
 solution:
-**الإجابة:** business
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل الجملة التي توضّح نوع مؤسسة مصطفى: يتأكد مصطفى من أن شركته هي …
 
-> Like a lot of other young Palestinian business people, he wants to do something positive to help his country, but he stresses that his company isn’t a humanitarian operation. ‘It’s a business,’ he says, ‘and the aim is to get good returns on the investment.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+كلمة \`firm\` هنا تعني «شركة». يميّز مصطفى بين مؤسسة إنسانية وعمل تجاري، ثم يسمّي نوع شركته بكلمات مباشرة. بعد \`a\` نكتب الاسم المفرد كما في قوله \`It's a…\`.
 
+### الإجابة
 
+\`business\` — عمل تجاري.
 
+evidence:
+'It's a business,' he says
 :::
 
 
@@ -794,12 +882,17 @@ question: Decide whether the following statements are True (T) or False (F). The
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-التعلم الذاتي للبرمجة مثال على الاعتماد على النفس؛ فالجملة تستنتج صفة تدعمها عبارة taught himself.
+### المطلوب منك
 
-**المصدر:** صفحة 41 من الكتاب.
+صح أم خطأ؟ يُظهر النص أن مصطفى يعتمد على نفسه، فقد علّم نفسه البرمجة.
 
-**Answer:**
-True
+### كيف نحلّ؟
+
+تعني \`self-reliant\` «معتمدًا على نفسه». ابحث عن سلوك يوضح هذه الصفة. يخبرنا النص أن مصطفى علّم نفسه كيف يبرمج وبدأ يصنع برامجه، وهو مثال مباشر على الاعتماد على النفس.
+
+### الإجابة
+
+\`True\` — صحيحة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -828,15 +921,17 @@ question: Decide whether the following statements are True (T) or False (F). Jaw
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**الإجابة:** False
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ؟ حصر جواد هدف عمله في مساعدة بلده.
 
-> Like a lot of other young Palestinian business people, he wants to do something positive to help his country, but he stresses that his company isn’t a humanitarian operation. ‘It’s a business,’ he says, ‘and the aim is to get good returns on the investment.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 41 من الكتاب.
+الكلمة المهمة هي \`restricted\` التي تعني «حصر أو قيّد». صحيح أنه يريد مساعدة بلده، لكن النص يضيف أن مشروعه تجاري ويسعى إلى العائد المالي. وجود هدف ثانٍ يجعل حصره في هدف واحد خطأ.
 
+### الإجابة
 
+\`False\` — خاطئة؛ يريد مساعدة بلده وتحقيق عائد على الاستثمار.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -886,13 +981,20 @@ Instead ..............
 final-answer:
 **Instead of studying English at university.**
 solution:
-Instead تشير إلى البديل الذي اختاره: علّم نفسه البرمجة بدل تنفيذ نصيحة دراسة الإنجليزية في الجامعة.
+### المطلوب منك
 
-**المصدر:** صفحة 41 من الكتاب.
+ما الشيء الذي لم يفعله مصطفى عندما اختار شيئًا آخر، كما في كلمة \`Instead\`؟
 
-**Answer:**
-Instead of studying English at university.
+### كيف نحلّ؟
 
+تعني \`instead\` «بدلًا من ذلك». نقرأ ما قبلها لنجد التصرف الأول الذي اختار مصطفى شيئًا آخر بدلًا منه. نصحه الناس بدراسة الإنجليزية، لكن مخطّطه المختلف كان تعلّم البرمجة ذاتيًا.
+
+### الإجابة
+
+\`Instead of studying English at university.\` بدلًا من دراسة الإنجليزية في الجامعة.
+
+evidence:
+everyone advised him to study English at university. Instead, he taught himself how to program
 :::
 
 :::exam-question
@@ -922,13 +1024,20 @@ more importantly ..............
 final-answer:
 **Meeting other business people and learning from them.**
 solution:
-more importantly تقارن التمويل بالفائدة التالية؛ وهي مقابلة رجال أعمال والتعلم منهم عن الإدارة وإظهار المنتجات.
+### المطلوب منك
 
-**المصدر:** صفحة 41 من الكتاب.
+إلى أي فائدة يشير الكاتب بعبارة \`more importantly\`؟
 
-**Answer:**
-Meeting other business people and learning from them.
+### كيف نحلّ؟
 
+تعني \`more importantly\` «والأهم من ذلك»، وتقدم أمرًا يرى الكاتب أنه أهم مما سبقه. قبلها يذكر المال، وبعدها يذكر لقاء أصحاب الأعمال والتعلّم منهم. المطلوب هو ما يلي العبارة، وليس الدعم المالي الذي سبقها.
+
+### الإجابة
+
+\`Meeting other business people and learning from them.\` لقاء أصحاب أعمال آخرين والتعلّم منهم.
+
+evidence:
+Perhaps more importantly, he met other business people, both Palestinian and from other countries and learnt a lot about the practical side of running a business
 :::
 
 :::exam-question
@@ -958,13 +1067,20 @@ It ..............
 final-answer:
 **Mustafa’s company.**
 solution:
-في It's a business يعود It إلى الشركة التي ينفي عنها الوصف الإنساني، لا إلى البرنامج التعليمي.
+### المطلوب منك
 
-**المصدر:** صفحة 41 من الكتاب.
+إلى ماذا يعود \`It\` في كلام مصطفى عندما يقول إنها عمل تجاري؟
 
-**Answer:**
-Mustafa’s company.
+### كيف نحلّ؟
 
+\`It\` ضمير مفرد يشير إلى شيء سبق ذكره. اقرأ العبارة قبل قوله \`It's a business\`، فتجده ينفي أن شركته مؤسسة إنسانية. ثم يصف الشيء نفسه بأنه عمل تجاري، أي إن الضمير يشير إلى شركته.
+
+### الإجابة
+
+\`“It” refers to Mustafa’s company.\` يعود على شركة مصطفى.
+
+evidence:
+his company isn't a humanitarian operation. 'It's a business
 :::
 
 :::exam-question
@@ -996,20 +1112,18 @@ final-answer:
 | **Anita** | **Jewellery** | Work out the financial figures and have them checked by someone who understands them. |
 | **Hashem** | **Online music videos** | Understand the market and identify potential customers, competitors and what they offer. |
 solution:
-**الإجابة:**
+### المطلوب منك
 
-| الاسم | المنتج | نصيحة مذكورة في النص |
-|---|---|---|
-| Anita | Jewellery | Work out the financial figures and have them checked by someone who understands them. |
-| Hashem | Online music videos | Understand the market and identify potential customers, competitors and what they offer. |
+أكمل الجدول بما تبيعه أنيتا وهاشم وبنصيحة تجارية واحدة يذكرها كلٌّ منهما.
 
-**الشاهدان:**
+### كيف نحلّ؟
 
-> You need to work out the financial figures and have them checked by someone who understands them.
+تعني \`Product\` المنتج، و\`advice\` النصيحة. قسّم الصفحة إلى مقطع أنيتا ومقطع هاشم، واقرأ أول سطر من كل مقطع لتحديد ما تبيعه الشركة. ثم استخرج توجيهًا عمليًا من كلام صاحبها؛ فأنيتا تركز على التعامل مع الأرقام، وهاشم يركز على معرفة السوق.
 
-> I think initially the key thing is to understand the market.
+### الإجابة
 
-**المصدر:** صفحة 43 من الكتاب.
+- \`Anita: Jewellery.\` مجوهرات. \`Work out the financial figures and have them checked by someone who understands them.\` احسب الأرقام المالية واعرضها على شخص يفهمها.
+- \`Hashem: Online music videos.\` فيديوهات موسيقية عبر الإنترنت. \`Understand the market and identify potential customers, competitors and what they offer.\` افهم السوق وحدد العملاء المحتملين والمنافسين وما يعرضونه.
 
 :::
 
@@ -1040,22 +1154,20 @@ warns that success doesn't come easily.
 final-answer:
 **Hashem Ali**
 solution:
-**الإجابة:** Hashem Ali
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+مَن يحذّر من أن النجاح لا يأتي بسهولة؟
 
-> Hashem Ali is the nineteen-year-old owner of a company that makes online music videos. His top tips:
+### كيف نحلّ؟
 
+تعني \`warns\` «يحذّر». ابحث في كلام أنيتا وهاشم عن عبارة تعني أن العمل يحتاج إلى جهد. يذكر هاشم أن إنشاء مشروع وإدارته \`hard work\`، أي عمل شاق، ثم يحذّر من تصوّر أنه مجرد دوام سهل.
 
+### الإجابة
 
-**الشاهد من الكتاب 2:**
+\`Hashem Ali.\` هاشم علي.
 
-> After that, just be determined and don’t give up if things get difficult (which they almost certainly will at some point). Starting and running a business is hard work. If you think it’s only going to be a nine-to-five job, you should go and do something else.’
-
-**المصدر:** صفحة 43 من الكتاب.
-
-
-
+evidence:
+Starting and running a business is hard work.
 :::
 
 :::exam-question
@@ -1083,22 +1195,21 @@ talks about spending priorities.
 final-answer:
 **Anita Simons**
 solution:
-**الإجابة:** Anita Simons
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+مَن يتحدث عن أولويات الإنفاق، أي الأشياء التي ينبغي أن ننفق عليها أولًا أو أكثر؟
 
-> Seventeen-year-old Anita Simons started out making jewellery for friends and now sells it to top fashion shops and direct to the public via her online company.
+### كيف نحلّ؟
 
+تعني \`spending priorities\` أولويات صرف المال. في كلام أنيتا نجد عبارة \`the most effective way of spending money\`، أي أكثر الطرق فاعلية لإنفاق المال. ثم تعطي مثالًا: المفاضلة بين التسويق وتطوير المنتج.
 
+### الإجابة
 
-**الشاهد من الكتاب 2:**
+\`Anita Simons.\` أنيتا سيمونز.
 
-> One of the most important things I’ve had to learn to do is decide the most effective way of spending money.
-
-**المصدر:** صفحة 43 من الكتاب.
-
-
-
+evidence:
+decide the most effective way of spending money
+they advised me to spend more on marketing, less on product development
 :::
 
 :::exam-question
@@ -1126,22 +1237,20 @@ advises others not to give up.
 final-answer:
 **Hashem Ali**
 solution:
-**الإجابة:** Hashem Ali
+### المطلوب منك
 
-**الشاهد من الكتاب 1:**
+مَن ينصح الآخرين بألّا يستسلموا؟
 
-> Hashem Ali is the nineteen-year-old owner of a company that makes online music videos. His top tips:
+### كيف نحلّ؟
 
+تعني \`give up\` الاستسلام أو التوقف عن المحاولة. ما نبحث عنه هو النهي \`don't give up\`. يظهر في كلام هاشم قرب حديثه عن التصميم على الاستمرار عندما تصبح الأمور صعبة.
 
+### الإجابة
 
-**الشاهد من الكتاب 2:**
+\`Hashem Ali.\` هاشم علي.
 
-> After that, just be determined and don’t give up if things get difficult (which they almost certainly will at some point). Starting and running a business is hard work. If you think it’s only going to be a nine-to-five job, you should go and do something else.’
-
-**المصدر:** صفحة 43 من الكتاب.
-
-
-
+evidence:
+just be determined and don't give up if things get difficult
 :::
 
 :::exam-question
@@ -1169,16 +1278,20 @@ According to Anita's parents ..............
 final-answer:
 **she should spend more on marketing and less on product development.**
 solution:
-**الإجابة:** she should spend more on marketing and less on product development.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل بما نصح والدا أنيتا بخصوص الأموال التي تنفقها على عملها.
 
-> Luckily my parents are both in business themselves, so they advised me to spend more on marketing, less on product development, or whatever.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 43 من الكتاب.
+تعني \`according to Anita’s parents\` «بحسب والدي أنيتا». في كلامها تأتي نصيحتهما بعد \`they advised me\`. لاحظ المقارنة: \`more\` أي أكثر للتسويق، و\`less\` أي أقل لتطوير المنتج.
 
+### الإجابة
 
+\`She should spend more on marketing and less on product development.\` ينبغي أن تزيد الإنفاق على التسويق وتقلله على تطوير المنتج.
 
+evidence:
+they advised me to spend more on marketing, less on product development
 :::
 
 :::exam-question
@@ -1206,16 +1319,20 @@ According to Hashem the key thing to succeed in business is ..............
 final-answer:
 **understanding the market**
 solution:
-**الإجابة:** understanding the market
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل بما يعدّه هاشم أهم شيء لكي ينجح المرء في العمل التجاري.
 
-> I think initially the key thing is to understand the market. Work out who your potential customers are, who your competitors are, what they offer and how you could do it better. It’s easy these days to get professional help with this kind of market research.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 43 من الكتاب.
+تعني \`the key thing\` «الأمر الأهم». يستخدم هاشم هذا التعبير نفسه عند بدء حديثه. ويوضح معنى فهم السوق بأمثلة: معرفة \`customers\` أي العملاء، و\`competitors\` أي المنافسين، وما الذي يقدّمونه.
 
+### الإجابة
 
+\`understanding the market\` — فهم السوق.
 
+evidence:
+I think initially the key thing is to understand the market.
 :::
 
 :::exam-question
@@ -1243,13 +1360,21 @@ Both Anita and Hashem consider .............. as an important point.
 final-answer:
 **getting advice**
 solution:
-أنيتا تصرح بأهمية النصيحة، وهاشم يدعو للاستعانة بخبرة مهنية في أبحاث السوق؛ فالفكرة المشتركة الاستفادة من نصيحة المختصين.
+### المطلوب منك
 
-**المصدر:** صفحة 43 من الكتاب.
+أكمل بالأمر الذي تعدّه أنيتا وهاشم مهمًّا معًا.
 
-**Answer:**
-getting advice
+### كيف نحلّ؟
 
+تعني \`both\` «كلاهما»، فنقارن كلام الشخصين حتى نجد فكرة مشتركة. تقول أنيتا إن الحصول على نصيحة جيدة مهم، ويقول هاشم إن المساعدة المهنية مفيدة عند دراسة السوق. كلاهما يرى قيمة الاستعانة بمن لديه خبرة.
+
+### الإجابة
+
+\`getting advice\` — الحصول على المشورة.
+
+evidence:
+getting good advice is very important.
+It's easy these days to get professional help with this kind of market research.
 :::
 
 :::exam-question
@@ -1279,15 +1404,20 @@ Tip a: ..............
 final-answer:
 **2. Be passionate about what you do**
 solution:
-**الإجابة:** 2. Be passionate about what you do
+### المطلوب منك
 
-الاستمتاع العميق بالعمل هو معنى الشغف بما تفعل.
+اختر العنوان المناسب للنصيحة (أ) عن بدء مشروع.
 
-**الشاهد من النص المرفق بالسؤال:**
+### كيف نحلّ؟
 
-> It’s really important that you deeply enjoy what you do.
+في مطابقة العناوين، ابحث عن الفكرة العامة للفقرة. الصفة \`passionate\` تعني شديد الاهتمام أو الشغف، وتؤيدها عبارة \`deeply enjoy what you do\`. أسئلة الفقرة تساعدك على التحقق من استعدادك لأنك تحب ما ستعمل فيه.
 
-**المرجع:** قطعة Starting up a business المرفقة بالسؤال، مرجع الملزمة PDF83 /ص82، وليست صفحة من الكتاب.
+### الإجابة
+
+\`2. Be passionate about what you do.\` اعمل فيما تحبّه وتهتم به.
+
+evidence:
+It’s really important that you deeply enjoy what you do.
 :::
 
 :::exam-question
@@ -1317,15 +1447,20 @@ Tip b: ..............
 final-answer:
 **4. Write a business plan**
 solution:
-**الإجابة:** 4. Write a business plan
+### المطلوب منك
 
-الفقرة تشرح فائدة خطة العمل قبل البدء؛ لذلك يناسبها عنوان كتابة الخطة.
+اختر العنوان المناسب للنصيحة (ب) عن بدء مشروع.
 
-**الشاهد من النص المرفق بالسؤال:**
+### كيف نحلّ؟
 
-> The main reason for doing a business plan first when you are thinking of starting a business is that it can help you avoid wasting your time and money for starting a business that will not succeed.
+ابحث عن العبارة التي تشرحها الفقرة، لا عن كلمة فرعية فقط. تكرّر فيها تعبير \`business plan\`، أي خطة العمل، وتشرح لماذا تُعدّها قبل بدء المشروع. لهذا يناسبها عنوان يدعو إلى كتابة الخطة.
 
-**المرجع:** قطعة Starting up a business المرفقة بالسؤال، مرجع الملزمة PDF83 /ص82، وليست صفحة من الكتاب.
+### الإجابة
+
+\`4. Write a business plan.\` اكتب خطة عمل.
+
+evidence:
+The main reason for doing a business plan first
 :::
 
 :::exam-question
@@ -1355,15 +1490,20 @@ Tip c: ..............
 final-answer:
 **1. Don’t do it alone**
 solution:
-**الإجابة:** 1. Don’t do it alone
+### المطلوب منك
 
-وجود شبكة دعم يعني الاستعانة بالآخرين، لا العمل منفرداً.
+اختر العنوان المناسب للنصيحة (ج) عن بدء مشروع.
 
-**الشاهد من النص المرفق بالسؤال:**
+### كيف نحلّ؟
 
-> You need a support system while you are starting a business and afterwards.
+تعني \`support system\` أشخاصًا تستعين بهم عند الحاجة. تسمي الفقرة أفراد الأسرة أو الأصدقاء ومن لديهم خبرة. يطابق هذا عنوانًا ينصح بأن تطلب المساعدة وألّا تدير البداية وحدك.
 
-**المرجع:** قطعة Starting up a business المرفقة بالسؤال، مرجع الملزمة PDF83 /ص82، وليست صفحة من الكتاب.
+### الإجابة
+
+\`1. Don’t do it alone.\` لا تفعل ذلك وحدك.
+
+evidence:
+You need a support system while you are starting a business and afterwards.
 :::
 
 :::exam-question
@@ -1393,15 +1533,20 @@ Tip d: ..............
 final-answer:
 **3. Get the money**
 solution:
-**الإجابة:** 3. Get the money
+### المطلوب منك
 
-الادخار والمستثمرون والمقرضون طرق للحصول على التمويل.
+اختر العنوان المناسب للنصيحة (د) عن بدء مشروع.
 
-**الشاهد من النص المرفق بالسؤال:**
+### كيف نحلّ؟
 
-> Save up if you have to. approach potential investors and lenders.
+اقرأ أفعال النصيحة: \`save up\` ادّخر، و\`approach investors and lenders\` تواصل مع المستثمِرين والمُقرِضين. يجمع هذه الأفعال هدف واحد، وهو الحصول على المال الذي يحتاج إليه المشروع.
 
-**المرجع:** قطعة Starting up a business المرفقة بالسؤال، مرجع الملزمة PDF83 /ص82، وليست صفحة من الكتاب.
+### الإجابة
+
+\`3. Get the money.\` احصل على التمويل.
+
+evidence:
+Save up if you have to. approach potential investors and lenders.
 :::
 
 :::exam-question
@@ -1436,17 +1581,22 @@ final-answer:
 2. **Do you really want to operate independently?**
 3. **Do you have the self-confidence and self-discipline?**
 solution:
-**الإجابة:** a. Are you willing to work hard?
-b. Do you really want to operate independently?
-c. Do you have the self-confidence and self-discipline?
+### المطلوب منك
 
-الفقرة a تعدد هذه الأسئلة الثلاثة للتحقق من الاستعداد لبدء المشروع.
+اذكر الأسئلة الثلاثة التي يطرحها الشخص على نفسه ليتأكد أنه يسير في الطريق الصحيح.
 
-**الشاهد من النص المرفق بالسؤال:**
+### كيف نحلّ؟
 
-> Are you willing to work hard? Do you really want to operate independently? Do you have the self-confidence and self-discipline?
+تعني \`on the right track\` «يسير في الطريق الصحيح». استخدم هذه العبارة لتجد موضع الإجابة، ثم انسخ الأسئلة الثلاثة التي تأتي بعدها. تتعلق بالعمل الجاد، والعمل باستقلال، وبالثقة بالنفس والانضباط.
 
-**المرجع:** قطعة Starting up a business المرفقة بالسؤال، مرجع الملزمة PDF83 /ص82، وليست صفحة من الكتاب.
+### الإجابة
+
+1. \`Are you willing to work hard?\` هل أنت مستعد للعمل بجدّ؟
+2. \`Do you really want to operate independently?\` هل تريد فعلًا أن تعمل باستقلال؟
+3. \`Do you have the self-confidence and self-discipline?\` هل لديك ثقة بالنفس وانضباط ذاتي؟
+
+evidence:
+Are you willing to work hard? Do you really want to operate independently? Do you have the self-confidence and self-discipline?
 :::
 
 :::exam-question
@@ -1476,15 +1626,20 @@ Why is it necessary to make a business plan first?
 final-answer:
 **It can help you avoid wasting time and money starting a business that will not succeed.**
 solution:
-**الإجابة:** It can help you avoid wasting time and money starting a business that will not succeed.
+### المطلوب منك
 
-الشاهد يذكر منع إضاعة الوقت والمال سبباً لإعداد الخطة أولاً.
+لماذا يلزم إعداد خطة عمل أولًا؟
 
-**الشاهد من النص المرفق بالسؤال:**
+### كيف نحلّ؟
 
-> it can help you avoid wasting your time and money for starting a business that will not succeed.
+\`Why\` تطلب سببًا. في الفقرة (ب) اتبع عبارة \`The main reason\` حتى الجملة التي تشرح الفائدة. كلمة \`avoid\` تعني «تجنّب»، فتساعد الخطة على تجنب هدر المال والوقت في مشروع لن ينجح.
 
-**المرجع:** قطعة Starting up a business المرفقة بالسؤال، مرجع الملزمة PDF83 /ص82، وليست صفحة من الكتاب.
+### الإجابة
+
+\`It can help you avoid wasting time and money starting a business that will not succeed.\` تساعد على تجنّب تضييع الوقت والمال في بدء عمل لن ينجح.
+
+evidence:
+it can help you avoid wasting your time and money for starting a business that will not succeed.
 :::
 
 :::exam-question
@@ -1514,15 +1669,20 @@ How can you get the money for your business?
 final-answer:
 **Save up and approach potential investors and lenders.**
 solution:
-**الإجابة:** Save up and approach potential investors and lenders.
+### المطلوب منك
 
-الفقرة d تسمي الادخار والاتصال بالمستثمرين والمقرضين.
+كيف تحصل على المال اللازم لمشروعك؟
 
-**الشاهد من النص المرفق بالسؤال:**
+### كيف نحلّ؟
 
-> Save up if you have to. approach potential investors and lenders.
+تعني \`How\` «كيف؟» والمطلوب هنا خطوات. في الفقرة (د) تعني \`save up\` ادّخر المال تدريجيًا، و\`approach\` تواصل مع. \`Investors\` مستثمرون قد يمولون المشروع، و\`lenders\` مُقرِضون يمكن أن يقدموا قرضًا.
 
-**المرجع:** قطعة Starting up a business المرفقة بالسؤال، مرجع الملزمة PDF83 /ص82، وليست صفحة من الكتاب.
+### الإجابة
+
+\`Save up and approach potential investors and lenders.\` ادّخر وتواصل مع مستثمرين ومقرضين محتملين.
+
+evidence:
+Save up if you have to. approach potential investors and lenders.
 :::
 
 :::mcq
@@ -1534,15 +1694,18 @@ question: Decide if the statements are True or False according to the text. It i
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**الإجابة:** False
+### المطلوب منك
 
-really important تعني مهم جداً، بينما a bit تعني قليلاً؛ لذلك لا تطابق العبارة درجة الأهمية في النص.
+صح أم خطأ؟ الاستمتاع بالعمل مهم قليلًا فحسب.
 
-**الشاهد من النص المرفق بالسؤال:**
+### كيف نحلّ؟
 
-> It’s really important that you deeply enjoy what you do.
+تحدد \`a bit\` الدرجة وتعني «قليلًا». قارنها بـ \`really important\` و\`deeply enjoy\` في النص، وهما يفيدان تأكيد شدة الأهمية والاستمتاع. السؤال يضعّف درجة الأهمية التي يؤكدها الكاتب، فلا يتفق معه.
 
-**المرجع:** قطعة Starting up a business المرفقة بالسؤال، مرجع الملزمة PDF83 /ص82، وليست صفحة من الكتاب.
+### الإجابة
+
+\`False\` — خاطئة؛ الكاتب يرى أن الاستمتاع بالعمل مهم جدًا.
+
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
 ### External Text (6-2017): Starting up a business
@@ -1573,15 +1736,18 @@ question: Decide if the statements are True or False according to the text. Star
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-**الإجابة:** True
+### المطلوب منك
 
-foolish مرادف قريب من stupid؛ لذلك توافق العبارة معنى النص.
+صح أم خطأ؟ البدء بمشروع جديد من دون خطة تصرف غير حكيم.
 
-**الشاهد من النص المرفق بالسؤال:**
+### كيف نحلّ؟
 
-> Starting a business without it is just foolish.
+في العبارة كلمة \`stupid\` وتعني أحمق أو غير حكيم. في النص نجد كلمة \`foolish\` وهي مرادفة لها في هذا السياق. أما الضمير \`it\` في \`without it\` فيشير إلى خطة العمل التي ذكرها الكاتب قبل ذلك.
 
-**المرجع:** قطعة Starting up a business المرفقة بالسؤال، مرجع الملزمة PDF83 /ص82، وليست صفحة من الكتاب.
+### الإجابة
+
+\`True\` — صحيحة.
+
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
 ### External Text (6-2017): Starting up a business

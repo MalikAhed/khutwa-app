@@ -28,7 +28,7 @@ export function renderWrittenQuestionCopy(source, notation, titleId) {
 }
 
 /** Written answers are self-checked; worked solutions stay in the explanation dialog. */
-export function renderExamQuestion(container, step, { locale = "ar", onBack, onContinue, onReveal, onFlip, onAssess, onAnswer, beforeAnswer, registerSessionSave, selfCheck = true } = {}) {
+export function renderExamQuestion(container, step, { locale = "ar", inlineAnswer = false, onBack, onContinue, onReveal, onFlip, onAssess, onAnswer, beforeAnswer, registerSessionSave, selfCheck = true } = {}) {
   const controller = new AbortController();
   const { signal } = controller;
   const { content } = step;
@@ -37,16 +37,29 @@ export function renderExamQuestion(container, step, { locale = "ar", onBack, onC
   const ar = locale === "ar";
   const notation = { locale, westernNotation:usesWesternLessonNotation(container) };
   const questionHeader = renderQuestionHeader(content);
-  container.dataset.lessonPresentation = "flashcard";
+  const continueLabel = ar ? "متابعة" : "CONTINUE";
+  const questionCopy = renderWrittenQuestionCopy(content.body, notation, titleId);
+  const answerCopy = `<div class="markdown-rendered lesson-final-answer" data-exam-final-answer>${renderMarkdownDocument(content.finalAnswer || (ar ? "الإجابة النهائية غير متاحة حاليًا." : "The final answer is currently unavailable."), notation)}</div>
+    ${selfCheck ? `<fieldset class="lesson-self-check" data-exam-self-check><legend>${ar ? "كيف كانت إجابتك؟" : "How did you do?"}</legend><div>
+    <button class="system-action system-action--primary" type="button" data-exam-correct="true" aria-pressed="false">${ar ? "صحيحة" : "Correct"}<svg class="lesson-self-check-mark" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="#fff"/><path d="m8 14 4 4 8-8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="system-action system-action--primary" type="button" data-exam-correct="false" aria-pressed="false">${ar ? "خاطئة" : "Wrong"}<svg class="lesson-self-check-mark" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="#fff"/><path d="m10 10 8 8m0-8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
+    </div><p class="lesson-self-check-error" data-exam-choice-error role="alert" hidden></p></fieldset>` : ""}`;
+  container.dataset.lessonPresentation = inlineAnswer ? "reading-question" : "flashcard";
   replaceQuestionShell(container,renderTemplateShell({
-    titleId, locale, showScrollIndicator:false,
-    content:`<article class="level-lesson-copy lesson-exam-question" data-exam-card aria-label="${ar ? "بطاقة مراجعة" : "Review flashcard"}">
+    titleId, locale, showScrollIndicator:inlineAnswer, horizontal:inlineAnswer,
+    contentHeader:inlineAnswer ? questionHeader : "",
+    content:inlineAnswer ? `<article class="level-lesson-copy english-reading-written" data-exam-card>
+      <section data-exam-front>${questionCopy}</section>
+      <section id="${escapeHtml(solutionId)}" class="english-reading-answer" data-exam-solution tabindex="-1" aria-labelledby="${escapeHtml(solutionId)}-title" hidden>
+        <h2 id="${escapeHtml(solutionId)}-title">Model answer</h2>${answerCopy}
+      </section>
+    </article>` : `<article class="level-lesson-copy lesson-exam-question" data-exam-card aria-label="${ar ? "بطاقة مراجعة" : "Review flashcard"}">
       <div class="lesson-flashcard-rotor">
         <section class="lesson-flashcard-face" data-exam-front aria-hidden="false">
           ${questionHeader}
           <div id="${escapeHtml(titleId)}-scroll" class="lesson-flashcard-scroll" tabindex="0" role="region" aria-label="${ar ? "السؤال" : "Question"}" aria-keyshortcuts="Enter Space" aria-description="${ar ? "اضغط Enter أو مسافة لقلب البطاقة" : "Press Enter or Space to flip the card"}">
             <div class="lesson-flashcard-copy">
-              ${renderWrittenQuestionCopy(content.body, notation, titleId)}
+              ${questionCopy}
             </div>
           </div>
           ${renderTemplateScrollIndicators({ scrollId:`${titleId}-scroll`, locale, horizontal:true })}
@@ -55,21 +68,18 @@ export function renderExamQuestion(container, step, { locale = "ar", onBack, onC
           ${questionHeader}
           <div id="${escapeHtml(solutionId)}-scroll" class="lesson-flashcard-scroll" tabindex="0" role="region" aria-label="${ar ? "الإجابة" : "Answer"}" aria-keyshortcuts="Enter Space" aria-description="${ar ? "اضغط Enter أو مسافة لقلب البطاقة" : "Press Enter or Space to flip the card"}">
             <div class="lesson-flashcard-copy">
-              <div class="markdown-rendered lesson-final-answer" data-exam-final-answer>${renderMarkdownDocument(content.finalAnswer || (ar ? "الإجابة النهائية غير متاحة حاليًا." : "The final answer is currently unavailable."), notation)}</div>
-              ${selfCheck ? `<fieldset class="lesson-self-check" data-exam-self-check><legend>${ar ? "كيف كانت إجابتك؟" : "How did you do?"}</legend><div>
-                <button class="system-action system-action--primary" type="button" data-exam-correct="true" aria-pressed="false">${ar ? "صحيحة" : "Correct"}<svg class="lesson-self-check-mark" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="#fff"/><path d="m8 14 4 4 8-8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-                <button class="system-action system-action--primary" type="button" data-exam-correct="false" aria-pressed="false">${ar ? "خاطئة" : "Wrong"}<svg class="lesson-self-check-mark" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="14" fill="#fff"/><path d="m10 10 8 8m0-8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
-              </div><p class="lesson-self-check-error" data-exam-choice-error role="alert" hidden></p></fieldset>` : ""}
+              ${answerCopy}
             </div>
           </div>
           ${renderTemplateScrollIndicators({ scrollId:`${solutionId}-scroll`, locale, horizontal:true })}
         </section>
       </div>
     </article>`,
-    footer:renderTemplateFooter({ locale, primaryLabel:ar ? "متابعة" : "CONTINUE", primaryAttributes:{ disabled:!selfCheck } }),
+    footer:renderTemplateFooter({ locale, primaryLabel:inlineAnswer ? "أظهر الإجابة" : continueLabel,
+      primaryAttributes:inlineAnswer ? { lang:"ar", dir:"rtl", "aria-controls":solutionId, "aria-expanded":"false" } : { disabled:!selfCheck } }),
   }));
   const card = container.querySelector("[data-exam-card]");
-  if (ar) {
+  if (ar && !inlineAnswer) {
     highlightEnglishText(card.querySelector("[data-exam-front] .lesson-flashcard-copy"));
     highlightEnglishText(card.querySelector("[data-exam-solution] .lesson-flashcard-copy"));
   }
@@ -97,6 +107,10 @@ export function renderExamQuestion(container, step, { locale = "ar", onBack, onC
 
   const refreshScrollIndicators = [];
   const isFlipping = () => rotor.classList.contains("is-flipping");
+  if (inlineAnswer) {
+    mountMarkdownFeatures(card, { locale, signal, scrollSurface:container.querySelector(".level-layout-task") });
+    refreshScrollIndicators.push(mountTemplateScrollIndicator(container, { signal }));
+  }
   card.querySelectorAll(".lesson-flashcard-scroll").forEach((scroll, index) => {
     mountSummaryScans(scroll, { titleId:`${titleId}-face-${index}`, locale, signal, exam:true });
     mountMarkdownFeatures(scroll, { locale, signal, scrollSurface:scroll });
@@ -188,7 +202,7 @@ export function renderExamQuestion(container, step, { locale = "ar", onBack, onC
   card.addEventListener("pointercancel", () => { dragged = true; pointerStart = null; }, { signal });
   card.addEventListener("click", event => {
     pointerStart = null;
-    if (dragged || window.getSelection()?.toString() || event.target.closest("button,a,summary,input,textarea,select,pre,.lesson-summary-scan.is-expanded")) return;
+    if (inlineAnswer || dragged || window.getSelection()?.toString() || event.target.closest("button,a,summary,input,textarea,select,pre,.lesson-summary-scan.is-expanded")) return;
     const scroll = event.target.closest(".lesson-flashcard-scroll");
     if (scroll) {
       const bounds = scroll.getBoundingClientRect();
@@ -245,6 +259,24 @@ export function renderExamQuestion(container, step, { locale = "ar", onBack, onC
   registerSessionSave?.(saveAssessment);
   next.addEventListener("click", async () => {
     if (next.disabled || submitted) return;
+    if (inlineAnswer && !flipped) {
+      flipped = true;
+      solution.hidden = false;
+      next.removeAttribute("aria-controls");
+      next.removeAttribute("aria-expanded");
+      next.removeAttribute("lang");
+      next.removeAttribute("dir");
+      next.querySelector("[data-template-action-label]").textContent = continueLabel;
+      if (!selfCheck) {
+        rating.hidden = false;
+        rating.inert = false;
+      }
+      onFlip?.({ revealed:true });
+      onReveal?.();
+      solution.focus();
+      refreshScrollIndicators.forEach(refresh => refresh?.());
+      return;
+    }
     if (selfCheck && assessment === null) {
       if (!flipped) flip(true);
       const message = container.querySelector("[data-exam-choice-error]");
@@ -267,7 +299,7 @@ export function renderExamQuestion(container, step, { locale = "ar", onBack, onC
   return () => {
     controller.abort();
     animation?.cancel();
-    rotor.classList.remove("is-flipping");
+    rotor?.classList.remove("is-flipping");
     delete container.dataset.lessonPresentation;
   };
 }

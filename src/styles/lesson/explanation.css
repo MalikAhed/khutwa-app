@@ -28,6 +28,9 @@
 .question-explanation-dialog .markdown-rendered :is(.markdown-table-scroll,.markdown-code-block,.lesson-math-sample) { width:100%; }
 .question-explanation-dialog .lesson-math-scroll { max-width:100%; }
 .question-explanation-recap { margin-block-end:24px; padding-block-end:16px; border-block-end:1px solid #e5e7eb; overflow-wrap:anywhere; }
+.question-explanation-recap--english { padding:0 14px; border:1px solid var(--system-border); border-radius:12px; }
+.question-explanation-recap--english > summary { min-height:44px; padding-block:8px; font-size:1rem; font-weight:700; cursor:pointer; }
+.question-explanation-original { padding-block:12px 16px; text-align:start; }
 .question-explanation-recap h3 { margin-block:0 8px; font-size:1rem; }
 .question-explanation-prompt { margin-block:0 12px; font-weight:700; }
 .question-explanation-choices { margin:0; padding:0; list-style:none; }

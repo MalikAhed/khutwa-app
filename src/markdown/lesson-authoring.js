@@ -5,7 +5,7 @@ const SHARED_QUESTION_FIELDS = ["id", "title", "question", "prompt", "kicker", "
 const DIRECTIVE_FIELDS = new Map([
   ["mcq", new Set([...SHARED_QUESTION_FIELDS, "example", "reference"])],
   ["true-false", new Set([...SHARED_QUESTION_FIELDS, "answer", "example"])],
-  ["exam-question", new Set(["id", "title", "question", "reference", "body", "final-answer", "solution", "guidance", "answer-label"])],
+  ["exam-question", new Set(["id", "title", "question", "reference", "body", "final-answer", "solution", "guidance", "evidence", "answer-label"])],
 ]);
 
 function slug(value, fallback) {
@@ -192,11 +192,13 @@ function parseDirective(type, source, index, issues) {
     const content = {
       title:field(source, "title"), prompt:field(source, "question"),
       reference:field(source, "reference"), answerLabel:field(source, "answer-label"),
-      body:section(source, "body", ["final-answer", "solution", "guidance"]).join("\n").trim(),
-      finalAnswer:section(source, "final-answer", ["solution", "guidance"]).join("\n").trim(),
-      solution:section(source, "solution", ["guidance"]).join("\n").trim(),
-      guidance:section(source, "guidance", []).join("\n").trim(),
+      body:section(source, "body", ["final-answer", "solution", "guidance", "evidence"]).join("\n").trim(),
+      finalAnswer:section(source, "final-answer", ["solution", "guidance", "evidence"]).join("\n").trim(),
+      solution:section(source, "solution", ["guidance", "evidence"]).join("\n").trim(),
+      guidance:section(source, "guidance", ["evidence"]).join("\n").trim(),
     };
+    const evidence = section(source, "evidence", ["body", "final-answer", "solution", "guidance"]).join("\n").trim();
+    if (evidence) content.evidence = evidence;
     for (const key of ["reference", "answerLabel", "body", "solution"]) {
       if (!content[key]) issues.push(`Step ${index + 1} (exam-question) needs ${key}.`);
     }

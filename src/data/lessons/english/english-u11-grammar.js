@@ -10,14 +10,17 @@ question: Choose the form that expresses a strong deduction about the past, rath
 - [x] option-1 | must have left
 - [ ] option-2 | could have left
 explanation:
-\`must have + التصريف الثالث\` تفيد استنتاجًا قويًا عن الماضي؛ الفاتورة الضخمة هي الدليل الذي يستند إليه المتكلم. leave → left → left. could have left تصح بمعنى مجرد احتمال؛ المفتاح يختار درجة اليقين الأقوى، ولا تثبت الفاتورة وحدها السبب قطعًا.
+### المطلوب منك
 
-إذن هذا هو الاختيار المتوقع للاستنتاج الأقوى من القرينة، وليس لأن could have تركيب غير صحيح.
+اختر صيغة الاستنتاج القوي عن الماضي. فاتورة الكهرباء كانت كبيرة جدًا، فماذا تستنتج بشأن الأضواء؟
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+### كيف نحلّ؟
 
-**Answer:**
-He must have left the lights on in the house since the electricity bill was huge.
+في \`must have + التصريف الثالث\` لا تعني \`must\` «يجب»؛ بل «لا بدّ أنه» بناءً على دليل. هنا الفاتورة المرتفعة هي الدليل، و\`left\` تصريف \`leave\` الثالث. أما \`could have left\` فتطرح احتمالًا فقط، والمطلوب أقوى من ذلك.
+
+### الإجابة
+
+\`must have left\` — لا بدّ أنه ترك الأضواء مضاءة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -31,13 +34,17 @@ question: Choose the correct answer. Samia __________ hard because she got the h
 - [ ] option-1 | must study
 - [x] option-2 | must have studied
 explanation:
-للاستنتاج القوي عن الماضي نستعمل \`must + have + التصريف الثالث\`.
-got يحدد نتيجة ماضية؛ نستنتج منها دراسة سابقة جادة. studied هو التصريف الثالث المنتظم من study؛ فنستخدم must have studied؛ أما must study فتشير للحاضر أو الوجوب، فلا تنقل الاستنتاج عن الماضي.
+### المطلوب منك
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+اختر صيغة تصف استنتاجك عن دراسة سامية بعدما حصلت على أعلى علامة في الأحياء.
 
-**Answer:**
-Samia must have studied hard because she got the highest mark in biology.
+### كيف نحلّ؟
+
+حصلت سامية على العلامة في الماضي، ونتيجة الامتحان دليل على دراسة سبقتها. نكتب \`must have + التصريف الثالث\` لنقول «لا بد أنها درست». \`Must study\` هنا قد تُفهم على أنها «يجب أن تدرس» الآن، وليس استنتاجًا عن عمل انتهى.
+
+### الإجابة
+
+\`must have studied\` — لا بدّ أنها درست بجد.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -54,12 +61,17 @@ question: Choose the form that describes an opportunity in the past that she did
 - [x] option-1 | could have eaten
 - [ ] option-2 | should have eaten
 explanation:
-اختيار السلطة يدل على بديل كان متاحًا ولم يقع. could have + V3 تعبر عن الإمكانية الماضية غير المستعملة؛ eat → ate → eaten. should have تعني كان ينبغي، وهو حكم لا يقدمه السياق.
+### المطلوب منك
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+اختر صيغة فرصة كانت ممكنة في الماضي لكن الفتاة اختارت أن تأكل السلطة بدل الكعكة.
 
-**Answer:**
-She could have eaten the cake but she chose to eat salad instead.
+### كيف نحلّ؟
+
+نستخدم \`could have + التصريف الثالث\` لشيء كان ممكنًا لكنه لم يحدث. نعرف أنه لم يحدث من \`but she chose … instead\` أي «لكنها اختارت شيئًا آخر بدلًا منه». \`Should have eaten\` تحمل نصيحة أو لومًا بأنها كان ينبغي أن تأكل الكعك.
+
+### الإجابة
+
+\`could have eaten\` — كان بإمكانها أن تأكل الكعكة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -74,12 +86,17 @@ question: Choose the form that expresses a strong deduction about the past, rath
 - [x] option-1 | must have been
 - [ ] option-2 | could have been
 explanation:
-درجات جميع الطلبة العالية تقدم دليلًا لاستنتاج قوي عن سهولة أسئلة ماضية. الصيغة must + have + been، و been تصريف be الثالث. could have been ممكنة إذا قصد المتكلم احتمالًا أضعف، أما must have been فتعبّر عن الاستنتاج الأقوى.
+### المطلوب منك
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+اختر صيغة الاستنتاج القوي عن مدى سهولة الأسئلة، علمًا بأن جميع الطلاب أخذوا علامات عالية.
 
-**Answer:**
-The questions must have been easy. All the students got high marks.
+### كيف نحلّ؟
+
+كلمة \`all\` تعني الجميع، وهي دليل قوي في السياق. لأن النتائج صدرت بالفعل، نحتاج إلى استنتاج عن الماضي: \`must have + التصريف الثالث\`. التصريف الثالث للفعل \`be\` هو \`been\`، و\`could have been\` أضعف لأنه مجرد احتمال.
+
+### الإجابة
+
+\`must have been\` — لا بد أن الأسئلة كانت سهلة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -93,12 +110,17 @@ question: Choose the correct answer. I think we’re lost. We __________ a map w
 - [x] option-1 | should have brought
 - [ ] option-2 | might have brought
 explanation:
-الضياع الآن نتيجة عدم اصطحاب خريطة. should have + V3 تعني كان ينبغي إحضارها سابقًا؛ bring → brought → brought. might have تفيد احتمال وقوع الإحضار ولا تعبر عن الندم المقصود.
+### المطلوب منك
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+اختر ما يقوله الضائعون عن أخذ خريطة معهم بعدما اكتشفوا أنهم تائهون.
 
-**Answer:**
-I think we’re lost. We should have brought a map with us.
+### كيف نحلّ؟
+
+\`Lost\` هنا تعني تائهًا. أخذ الخريطة كان قرارًا مناسبًا قبل الرحلة، لكنه لم يحدث، لذا نستخدم \`should have + التصريف الثالث\` للتعبير عن الندم أو النصيحة بعد فواتها. \`Might have brought\` تعني ربما أحضرناها، وهو معنى مختلف.
+
+### الإجابة
+
+\`should have brought\` — كان ينبغي أن نحضر خريطة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -113,13 +135,17 @@ question: Choose the form that expresses a strong deduction about the past, rath
 - [x] option-1 | must have
 - [ ] option-2 | could have
 explanation:
-للاستنتاج القوي عن الماضي نستعمل \`must + have + التصريف الثالث\`؛ و walked هو التصريف الثالث المنتظم من walk.
-الوصول السريع دليل يستنتج منه المتكلم المشي السريع في الماضي. نستخدم must have + walked للتوقع القوي. could have walked ممكنة بمعنى احتمال أو إمكانية؛ لذا الاختيار يعبر عن قوة الاستنتاج المقصودة، لا قاعدة تمنع could نحويًا.
+### المطلوب منك
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+اختر صيغة استنتاج قوي عن سرعة مشيك بعد أن وصلت بسرعة كبيرة.
 
-**Answer:**
-You got here very quickly. You must have walked very fast.
+### كيف نحلّ؟
+
+وصولك الآن بسرعة دليل على ما فعلته قبل الوصول. لنتيجة محتملة بقوة في الماضي نقول \`must have + التصريف الثالث\`. كلمة \`walked\` موجودة بعد الفراغ، فنختار الأداة فقط. \`Could have\` تشير إلى احتمال فحسب.
+
+### الإجابة
+
+\`must have\` — \`You must have walked very fast.\` لا بدّ أنك مشيت بسرعة كبيرة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -133,12 +159,17 @@ question: Choose the correct answer. The patient’s condition was getting worse
 - [ ] option-1 | must have
 - [x] option-2 | should have
 explanation:
-تدهور الحالة يجعل زيارة الطبيب أمرًا كان ينبغي فعله في الماضي؛ should have + seen. see → saw → seen. must have seen تعني استنتاجًا بأنه زار فعلًا، وهو غير مستفاد من الجملة.
+### المطلوب منك
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+اختر العبارة التي تقول ما كان يُستحسن أن يفعله المريض عندما كانت حالته تزداد سوءًا.
 
-**Answer:**
-The patient’s condition was getting worse. He should have seen a doctor.
+### كيف نحلّ؟
+
+\`Getting worse\` تعني تزداد سوءًا. تقديم نصيحة عن شيء كان يُفضّل فعله في الماضي يحتاج إلى \`should have + التصريف الثالث\`. أما \`must have seen\` فتعني «لا بد أنه رأى» وتفيد استنتاجًا أنه فعله، لا نصيحة له.
+
+### الإجابة
+
+\`should have\` — \`He should have seen a doctor.\` كان عليه أن يراجع طبيبًا.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -152,14 +183,17 @@ question: Choose the correct answer. She __________ solved the problem if she ha
 - [x] option-1 | could have
 - [ ] option-2 | must have
 explanation:
-الشرط if she had tried again يتحدث عن محاولة ماضية لم تحدث. نتيجته الممكنة تُصاغ \`could have + التصريف الثالث\`: أي «لكان بإمكانها أن تحل».
+### المطلوب منك
 
-solve فعل منتظم، فيكون التصريف الثالث solved؛ فنكتب could have solved.
+أكمل جملة تبيّن ما كان من الممكن أن تفعله لو حاولت حلّ المشكلة مرة أخرى.
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+### كيف نحلّ؟
 
-**Answer:**
-She could have solved the problem if she had tried again.
+الشرط \`if she had tried again\` يتخيل محاولةً لم تحصل في الماضي. نتيجتها الممكنة تحتاج إلى \`could have + التصريف الثالث\`. بذلك نقول إنها كانت تستطيع حل المشكلة، لا إنها حلّتها فعلًا أو أننا نستنتج حصول ذلك.
+
+### الإجابة
+
+\`could have\` — \`She could have solved the problem.\` كان بإمكانها أن تحلّ المشكلة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -174,14 +208,17 @@ question: Choose the form that expresses criticism of a past action. You were ab
 - [x] option-1 | shouldn’t have
 - [ ] option-2 | could have
 explanation:
-كاد يفوته الموعد بسبب التأخر؛ ننقد الفعل الماضي بصيغة shouldn't have + got، أي ما كان ينبغي أن يتأخر في الاستيقاظ. got هو V3 البريطاني من get.
+### المطلوب منك
 
-الاختيار المعتمد يقرأ الكلام نقداً للتأخر؛ could have تعطي معنى احتمال مختلفاً ولا تؤدي هذا النقد.
+اختر العبارة التي تلوم شخصًا على استيقاظه متأخرًا بعدما أوشك أن يفوّت المقابلة.
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+### كيف نحلّ؟
 
-**Answer:**
-You were about to miss the interview. You shouldn’t have got up late.
+\`Were about to\` تعني كدت أن. الفعل الذي يُنتقد هنا هو فعلٌ وقع: الاستيقاظ متأخرًا. نستخدم \`shouldn’t have + التصريف الثالث\` لنقول «ما كان ينبغي أن تفعل ذلك»، لا \`could have\` التي تفيد الإمكان.
+
+### الإجابة
+
+\`shouldn’t have\` — \`You shouldn’t have got up late.\` ما كان ينبغي أن تستيقظ متأخرًا.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -195,12 +232,17 @@ question: Choose the correct answer. No one succeeded as the exam __________ hav
 - [ ] option-1 | should
 - [x] option-2 | must
 explanation:
-عدم نجاح أي طالب دليل لاستنتاج قوي عن صعوبة الامتحان. نستنتج الماضي بـ \`must have + التصريف الثالث\`؛ و been هو التصريف الثالث من be؛ should have been كانت ستعني توقعًا أو ما ينبغي، لا هذا الاستنتاج من النتيجة.
+### المطلوب منك
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+اختر الكلمة التي تبيّن استنتاجًا من عدم نجاح أيّ شخص في الامتحان.
 
-**Answer:**
-No one succeeded as the exam must have been too hard.
+### كيف نحلّ؟
+
+النتيجة \`No one succeeded\` دليل يُستعمل لاستنتاج أن الامتحان كان صعبًا. أصل الصيغة \`must have been\`، أي «لا بد أنه كان». \`Should have been\` هنا ستعطي معنى التوقع المسبق أو ما ينبغي حصوله، لا الاستنتاج من النتيجة.
+
+### الإجابة
+
+\`must\` — \`The exam must have been too hard.\` لا بد أن الامتحان كان صعبًا جدًا.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -214,13 +256,17 @@ question: Choose the correct answer. She __________ have attended the meeting, b
 - [x] option-1 | could
 - [ ] option-2 | must
 explanation:
-للإمكانية التي كانت متاحة في الماضي نستخدم \`could + have + التصريف الثالث\`؛ attended هو التصريف الثالث المنتظم من attend.
-كان حضورها ممكنًا لكنه لم يحصل لغياب الاتصال؛ could have + attended تعبر عن فرصة ماضية لم تستعمل. must have attended تعني أنه يستنتج وقوع الحضور، فتعارض المعنى المقصود.
+### المطلوب منك
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+اختر ما يوضح أنها كانت تستطيع حضور الاجتماع، لكن لم يتصل بها أحد.
 
-**Answer:**
-She could have attended the meeting, but no one called her.
+### كيف نحلّ؟
+
+تربط \`but\` بين ما كان ممكنًا وبين العائق الذي وقع. نستخدم \`could have attended\` لفرصة حضور ماضية لم تتحقق. \`Must have attended\` تعني نستنتج أنها حضرت فعلًا، وهو لا يتفق مع السياق.
+
+### الإجابة
+
+\`could\` — \`She could have attended the meeting.\` كان بإمكانها حضور الاجتماع.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -234,12 +280,17 @@ question: Choose the correct answer. You must __________ disappointed when your 
 - [ ] option-1 | be
 - [x] option-2 | have been
 explanation:
-last week و lost يشيران إلى ماضٍ؛ لذلك بعد must نستخدم have been لاستنتاج الشعور آنذاك. must be تلائم الاستنتاج عن حالة حاضرة؛ أما been فهو التصريف الثالث من be لتكوين must have been عن الماضي.
+### المطلوب منك
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+أكمل الاستنتاج عن شعور صديقك عندما خسر فريقه الأسبوع الماضي.
 
-**Answer:**
-You must have been disappointed when your team lost the game last week.
+### كيف نحلّ؟
+
+عبارة \`last week\` تحدد وقتًا ماضيًا. \`Must be disappointed\` تصف شيئًا نستنتجه عن الحاضر؛ أما الاستنتاج عن شعور كان قائمًا وقت الخسارة فيحتاج إلى \`must have been disappointed\`. \`Been\` هو التصريف الثالث لـ \`be\`.
+
+### الإجابة
+
+\`have been\` — لا بدّ أنك شعرت بخيبة أمل عندما خسر فريقك الأسبوع الماضي.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -254,12 +305,17 @@ question: Choose the form that gives advice about what Noor should do now. Noor 
 - [x] option-1 | should see
 - [ ] option-2 | should have seen
 explanation:
-feels و can't يصفان حالة حاضرة؛ النصيحة المناسبة الآن \`should + الفعل المجرد\` see. should have seen تعود إلى فرصة فائتة في الماضي، ولا توجد قرينة عليها هنا.
+### المطلوب منك
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+اختر النصيحة حول ما ينبغي على نور فعله الآن وهي تشعر بالمرض.
 
-**Answer:**
-Noor feels sick and can’t get up. She should see a doctor.
+### كيف نحلّ؟
+
+يأتي \`should + الفعل الأساسي\` للنصيحة الحالية، مثل \`You should rest.\` نختار \`should see\` لأن الأعراض الآن والنصيحة للعمل بعد ذلك. صيغة \`should have seen\` تشير إلى نصيحة كان ينبغي العمل بها في الماضي.
+
+### الإجابة
+
+\`should see\` — ينبغي لها أن تراجع طبيبًا.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -273,14 +329,17 @@ question: Choose the correct answer. They __________ on time, but there were no 
 - [ ] option-1 | should arrive
 - [x] option-2 | should have arrived
 explanation:
-للتوقع الذي كان مفترضًا تحققه في الماضي نستعمل \`should + have + التصريف الثالث\`.
-there were يحدد عائقًا ماضيًا يفسر عدم الوصول في الموعد: غياب الحافلات وسيارات الأجرة.
-arrive فعل منتظم، فتصريفه الثالث arrived؛ ولا يلزم من الجملة لومهم لأن العائق خارج سيطرتهم.
+### المطلوب منك
 
-**المصدر:** الصفحات 87–88 من الكتاب.
+اختر ما يصف الوصول في الموعد الذي كان متوقعًا لكنه لم يحدث بسبب انعدام المواصلات.
 
-**Answer:**
-They should have arrived on time, but there were no buses or taxis.
+### كيف نحلّ؟
+
+عبارة \`there were no buses or taxis\` تضع المشكلة في الماضي، وكلمة \`but\` تبين أن المتوقع لم يتحقق. \`Should have arrived\` تعني كان من المفترض أن يصلوا. أما \`should arrive\` فتصلح لما يُتوقّع الآن أو لاحقًا.
+
+### الإجابة
+
+\`should have arrived\` — كان من المفترض أن يصلوا في الموعد.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -294,13 +353,17 @@ question: Choose the correct answer. He __________ us. We made a lot of noise.
 - [ ] option-1 | must hear
 - [x] option-2 | must have heard
 explanation:
-الضوضاء وقعت في الماضي made؛ يستنتج منها المتكلم أنه سمع. للاستنتاج عن الماضي نستخدم \`must + have + التصريف الثالث\`؛ hear → heard → heard، لا must hear التي لا تحدد الاستنتاج الماضي.
+### المطلوب منك
 
+اختر الاستنتاج عمّا حدث عندما أحدثنا ضجيجًا كثيرًا.
 
-**Answer:**
-He must have heard us. We made a lot of noise.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+\`We made\` ماضٍ؛ فالضجيج وقع وانتهى. من قوته يستنتج المتحدث أن الشخص لا بد أنه سمعهم وقتها. نستخدم \`must have\` ثم التصريف الثالث \`heard\` من \`hear\`.
+
+### الإجابة
+
+\`must have heard\` — لا بدّ أنه سمعنا.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -314,15 +377,17 @@ question: Choose the correct answer. The flood __________ have damaged all of th
 - [x] option-1 | could
 - [ ] option-2 | must
 explanation:
-للإمكانية التي كانت قائمة في الماضي ولم تتحقق نستعمل \`could + have + التصريف الثالث\`.
-هنا الضرر الكامل كان ممكنًا لكنه لم يقع؛ damage فعل منتظم، فتصريفه الثالث damaged.
-must have damaged كانت ستعني استنتاج وقوع الضرر، فتناقض it didn’t.
+### المطلوب منك
 
+اختر الصيغة التي تبيّن أن الفيضان كان قادرًا على إتلاف كل المزارع، لكن ذلك لم يحدث.
 
-**Answer:**
-The flood could have damaged all of the farms, but luckily it didn’t.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+يثبت \`luckily it didn’t\` أن النتيجة لم تقع. يتكلم المتحدث عن احتمال في الماضي، فتناسبه \`could have + التصريف الثالث\`. \`Must have\` تستنتج أن الضرر حدث، وهذا يناقض آخر الجملة.
+
+### الإجابة
+
+\`could\` — \`The flood could have damaged all of the farms.\` كان من الممكن أن يتلف الفيضان كل المزارع.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -340,13 +405,17 @@ You __________ your answers carefully before you handed in your exam. (check)
 final-answer:
 You **should have checked** your answers carefully before you handed in your exam.
 solution:
-قبل تسليم الامتحان فرصة ماضية للفحص؛ should have + checked تعني كان ينبغي أن تراجع. checked تصريف ثالث منتظم من check. نضع check في التصريف الثالث بعد have، فتصبح should have checked.
+### المطلوب منك
 
+أكمل بالفعل \`check\` لبيان ما كان ينبغي فعله قبل تسليم ورقة الامتحان.
 
-**Answer:**
-You should have checked your answers carefully before you handed in your exam.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+تعني \`handed in\` سلّمت، وهو فعل وقع في الماضي. مراجعة الإجابات كانت نصيحة فات وقتها بعد تسليم الورقة، فنكتب \`should have\` ثم \`checked\`، وهو التصريف الثالث المنتظم بإضافة \`-ed\`.
+
+### الإجابة
+
+\`You should have checked your answers carefully before you handed in your exam.\` كان ينبغي أن تراجع إجاباتك قبل التسليم.
 
 :::
 
@@ -363,13 +432,17 @@ He ate a whole chicken, he __________ very hungry. (be)
 final-answer:
 He ate a whole chicken; he **must have been** very hungry.
 solution:
-أكل دجاجة كاملة دليل يستنتج منه المتكلم جوعًا شديدًا في الماضي؛ must have + been، و been التصريف الثالث من be.
+### المطلوب منك
 
+أكمل بالفعل \`be\` لتستنتج حاله بعدما أكل دجاجة كاملة.
 
-**Answer:**
-He ate a whole chicken; he must have been very hungry.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+أكل الدجاجة كاملة دليل قوي في الجملة على حالته وقت الأكل. استخدم \`must have\` للاستنتاج عن الماضي، مع \`been\` وهو التصريف الثالث للفعل \`be\`. المعنى هنا «لا بد أنه»، وليس فرضًا عليه أن يكون جائعًا.
+
+### الإجابة
+
+\`He must have been very hungry.\` لا بدّ أنه كان جائعًا جدًا.
 
 :::
 
@@ -386,13 +459,17 @@ I’m sorry. I __________ you before, but I forgot. (contact)
 final-answer:
 I’m sorry. I **should have contacted** you before, but I forgot.
 solution:
-الاعتذار والنسيان يدلان على واجب ماضٍ لم يؤدَّ. نستخدم \`should + have + التصريف الثالث\`؛ contact فعل منتظم نضيف له ed.
+### المطلوب منك
 
+أكمل بالفعل \`contact\` لتوضح ما كان ينبغي أن تفعله قبل الآن لكنك نسيته.
 
-**Answer:**
-I’m sorry. I should have contacted you before, but I forgot.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+تجد \`I’m sorry\` و\`I forgot\`، أي اعتذارًا واعترافًا بأن العمل لم يُنجز. للتعبير عن الندم على فعل لم يحصل نستخدم \`should have + التصريف الثالث\`. الفعل \`contact\` منتظم فنكتب \`contacted\`.
+
+### الإجابة
+
+\`I should have contacted you before.\` كان ينبغي أن أتواصل معك قبل الآن.
 
 :::
 
@@ -411,13 +488,17 @@ I lost my keys. I __________ them in the car. (leave)
 final-answer:
 I lost my keys. I **must have left** them in the car.
 solution:
-بين should و must المطلوبتين، must تنقل استنتاج المتكلم عن مكان ترك المفاتيح. الصيغة must have + left، و left تصريف leave الثالث. ضياعها وحده لا يثبت مكانها؛ الجملة تعبر عن اعتقاد قوي لدى المتكلم، لا برهان قطعي.
+### المطلوب منك
 
+أكمل بالفعل \`leave\` لتعبّر عن استنتاجك بشأن مكان مفاتيحك التي أضعتها.
 
-**Answer:**
-I lost my keys. I must have left them in the car.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+المتحدث لا يقول إنه يعلم يقينًا أين المفاتيح؛ هو يستنتج بقوة أنه تركها في السيارة. يأتي الاستنتاج عن الماضي بصيغة \`must have + التصريف الثالث\`. الفعل \`leave\` غير منتظم، وتصريفه هنا \`left\` لا \`leaved\`.
+
+### الإجابة
+
+\`I must have left them in the car.\` لا بدّ أنني تركتها في السيارة.
 
 :::
 
@@ -429,13 +510,17 @@ question: Circle the correct form to complete the sentences. She __________ the 
 - [ ] option-1 | could get
 - [x] option-2 | could have got
 explanation:
-لم تقدم طلبًا؛ فالوظيفة فرصة سابقة لم تتحقق. نستخدم could have + got، التصريف الثالث البريطاني من get؛ could get تتعلق بإمكانية حاضرة أو مستقبلية في هذا السياق.
+### المطلوب منك
 
+اختر الصيغة المناسبة لفرصة الحصول على الوظيفة التي لم تستغلّها لأنها لم تتقدّم أصلًا.
 
-**Answer:**
-She could have got the job, but she didn’t even apply for it.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+يبيّن \`she didn’t even apply\` أن التقدّم لم يحدث في الماضي. نستخدم \`could have + التصريف الثالث\` لفرصة كانت ممكنة وقتها. \`Could get\` قد تصف إمكانًا قائمًا الآن أو لاحقًا، لكن الفرصة المذكورة فاتت.
+
+### الإجابة
+
+\`could have got\` — كان بإمكانها الحصول على الوظيفة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -448,13 +533,17 @@ question: Circle the correct form to complete the sentences. He seems happy, so 
 - [ ] option-1 | must pass
 - [x] option-2 | must have passed
 explanation:
-سعادته الآن دليل يستنتج منه نجاحًا سابقًا في الاختبار؛ must have + passed. passed تصريف ثالث من pass؛ must pass قد تعني ضرورة النجاح ولا تعبر عن وقوعه السابق.
+### المطلوب منك
 
+اختر الاستنتاج الذي يفسّر لماذا يبدو سعيدًا بعد امتحان القيادة.
 
-**Answer:**
-He seems happy, so he must have passed the driving test.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+تعطي \`He seems happy\` قرينة في الحاضر لحدث سبقها. النجاح المفترض وقع قبل شعوره الظاهر الآن، فنكتب \`must have passed\`. أما \`must pass\` فقد تفيد أن عليه النجاح، وليست استنتاجًا أنه نجح في الامتحان.
+
+### الإجابة
+
+\`must have passed\` — لا بدّ أنه نجح في امتحان القيادة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -467,14 +556,17 @@ question: Circle the correct form to complete the sentences. He is eating it all
 - [x] option-1 | must be
 - [ ] option-2 | must have been
 explanation:
-للاستنتاج القوي عن حالة حاضرة نستعمل \`must + الفعل الأساسي\`؛ be هو الفعل الأساسي هنا.
-is eating يصف فعلًا جاريًا الآن؛ نستنتج أن الطعام لذيذ الآن باستعمال must + be. must have been ستجعل وصف اللذة متعلقًا بالماضي.
+### المطلوب منك
 
+اختر الاستنتاج بشأن طعم الطعام وهو يأكله كله الآن.
 
-**Answer:**
-He is eating it all, so it must be tasty.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+تعني \`He is eating\` أن الفعل جارٍ الآن. نستنتج صفة حاضرة من دليل حاضر، فنكتب \`must be\` أي «لا بدّ أنه لذيذ». \`Must have been\` تنقل الاستنتاج إلى الماضي بلا سبب في هذا السياق.
+
+### الإجابة
+
+\`must be\` — \`It must be tasty.\` لا بد أن طعمه لذيذ.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -487,13 +579,17 @@ question: Circle the correct form to complete the sentences. He is quite popular
 - [x] option-1 | could win
 - [ ] option-2 | could have won
 explanation:
-next election حدث قادم؛ لإمكانية مستقبلية نستخدم \`could + الفعل الأساسي\` win. could have won تتعلق بفرصة ماضية، فلا تناسب next هنا.
+### المطلوب منك
 
+اختر صيغة احتمال فوزه في الانتخابات القادمة نظرًا لشعبيته.
 
-**Answer:**
-He is quite popular, so he could win the next election.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+تشير \`the next election\` إلى المستقبل. تأتي \`could + الفعل الأساسي\` لتعبّر عن احتمال في الحاضر أو المستقبل، مثل \`could win\` أي قد يفوز. أما \`could have won\` فترجع إلى إمكانية في سباق انتهى.
+
+### الإجابة
+
+\`could win\` — قد يفوز في الانتخابات القادمة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -506,13 +602,17 @@ question: Circle the correct form to complete the sentences. You made a big mist
 - [ ] option-1 | should accept
 - [x] option-2 | should have accepted
 explanation:
-الرفض حدث في الماضي ووصف بالخطأ؛ نذكر البديل الذي كان ينبغي فعله: should have + accepted، وهو التصريف الثالث من accept.
+### المطلوب منك
 
+اختر الصيغة التي تنتقد رفضه الاقتراح في الماضي وتوضح ما كان ينبغي فعله بدلًا منه.
 
-**Answer:**
-You made a big mistake when you refused his proposal. You should have accepted it.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+يحدّد \`You made a big mistake when you refused\` أن الرفض وقع في الماضي. تأتي \`should have\` مع التصريف الثالث للتحدث عن خيار أفضل لم نتخذه. بعد رفض الاقتراح، كان الخيار الأفضل في رأي المتحدث قبوله.
+
+### الإجابة
+
+\`should have accepted\` — كان ينبغي أن تقبله.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -525,13 +625,17 @@ question: Circle the correct form to complete the sentences. They forgot the sit
 - [x] option-1 | should have brought
 - [ ] option-2 | should bring
 explanation:
-نسيان المكان حدث وانتهى، فالنصيحة تتعلق باستعداد سابق فات. نستخدم should have + brought؛ bring → brought → brought.
+### المطلوب منك
 
+اختر ما كان من الأفضل أن يفعلوه قبل أن ينسوا أين يقع المطعم في المدينة المزدحمة.
 
-**Answer:**
-They forgot the site of the restaurant in that crowded city; they should have brought a map.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+\`Forgot\` فعل ماضٍ، وفرصة تجهيز الخريطة كانت قبل ضياعهم. \`Should have brought\` تعني أن إحضارها كان مستحسنًا ولم يحدث. الفعل \`bring\` غير منتظم وتصريفه الثالث \`brought\`.
+
+### الإجابة
+
+\`should have brought\` — كان ينبغي أن يحضروا خريطة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -544,13 +648,17 @@ question: Circle the correct form to complete the sentences. I think we’re los
 - [x] option-1 | should have brought
 - [ ] option-2 | must have brought
 explanation:
-الضياع يبين أن إحضار الخريطة كان مطلوبًا ولم يحصل؛ \`should + have + التصريف الثالث\` brought من bring تعبر عن ذلك الندم. must have brought ستعني استنتاج أنهم أحضروها، ولا تناسب المقصود.
+### المطلوب منك
 
+اختر الصيغة التي تعبّر عن الندم على عدم إحضار خريطة بعد أن ضللنا الطريق.
 
-**Answer:**
-I think we’re lost. We should have brought a map with us.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+ما حدث في الحاضر مشكلة، لكن الحل الذي نتحدث عنه كان ينبغي أن يقع قبل الرحلة. نكتب \`should have brought\` لنقول «كان ينبغي أن نحضر». أما \`must have brought\` فتعبّر عن استنتاج أنهم أحضروا الخريطة بالفعل.
+
+### الإجابة
+
+\`should have brought\` — كان ينبغي أن نحضر خريطة معنا.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -563,13 +671,17 @@ question: Circle the correct form to complete the sentences. Julie __________ th
 - [x] option-1 | could have bought
 - [ ] option-2 | could buy
 explanation:
-استعارت الكتاب بدل شرائه؛ فالشراء خيار ماضٍ لم يتحقق. الصيغة could have + bought؛ bought التصريف الثالث من buy.
+### المطلوب منك
 
+اختر صيغة الفرصة التي أتيحت لجولي لكنها استعارت الكتاب من المكتبة بدلًا منها.
 
-**Answer:**
-Julie could have bought the book, but she borrowed it from the library.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+تدل \`borrowed\` على ما فعلته جولي في الماضي. الشراء كان ممكنًا في الوقت نفسه لكنها لم تختره. \`Could have bought\` تصف ذلك، و\`bought\` هو التصريف الثالث من \`buy\`.
+
+### الإجابة
+
+\`could have bought\` — كان بإمكانها شراء الكتاب.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -582,13 +694,17 @@ question: Choose the correct answer to complete the sentences. He isn’t usuall
 - [x] option-1 | must have missed
 - [ ] option-2 | must miss
 explanation:
-تأخره غير المعتاد يجعل فوات الحافلة تفسيرًا يستنتجه المتكلم عن الماضي. للإشارة إلى استنتاج ماضٍ نستخدم \`must + have + التصريف الثالث\`؛ missed من miss؛ أما must miss فقد تفيد وجوب الفوات أو عادة ولا تناسب التفسير هنا.
+### المطلوب منك
 
+اختر استنتاجًا عن سبب تأخّره؛ فهو عادةً لا يتأخر.
 
-**Answer:**
-He isn’t usually late. I think he must have missed the bus.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+يرى المتحدث نتيجة حاضرة هي تأخّره غير المعتاد، ويستنتج منها سببًا حدث قبل الآن. نستخدم \`must have missed\` بمعنى «لا بد أنه فوّت الحافلة». \`Must miss\` لا تعبّر عن الاستنتاج بشأن حادثة سابقة.
+
+### الإجابة
+
+\`must have missed\` — لا بدّ أنه فوّت الحافلة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -601,13 +717,17 @@ question: Choose the correct answer to complete the sentences. The situation was
 - [ ] option-1 | could be
 - [x] option-2 | could have been
 explanation:
-was يحدد موقفًا ماضيًا. احتمال أن يكون أسوأ ولم يقع يصاغ could have + been؛ been التصريف الثالث من be.
+### المطلوب منك
 
+اختر الصيغة التي تقول إن الوضع كان سيئًا، لكن ربما كان يمكن أن يكون أسوأ منه.
 
-**Answer:**
-The situation was very bad, but it could have been worse.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+تصف \`the situation was\` وضعًا ماضيًا. نتخيل نتيجة أشد سوءًا لم تقع، فنستخدم \`could have been\`، أي «كان من الممكن أن يكون». \`Could be worse\` تترك الزمن حاضرًا، كما لو أننا نتحدث عن وضع قائم.
+
+### الإجابة
+
+\`could have been\` — كان من الممكن أن يكون أسوأ.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -620,13 +740,17 @@ question: Choose the correct answer to complete the sentences. I didn’t know y
 - [ ] option-1 | could get
 - [x] option-2 | could have got
 explanation:
-عدم معرفته سابقًا منعه من استغلال فرصة شراء تذكرة؛ could have + got تصف إمكانية ماضية لم تتحقق. got تصريف get الثالث في الاستعمال البريطاني.
+### المطلوب منك
 
+اختر ما كان يمكنني فعله لو كنت أعرف من قبل أنك تريد الذهاب إلى الحفل.
 
-**Answer:**
-I didn’t know you wanted to go to the concert. I could have got you a ticket.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+\`I didn’t know\` تعني أن المتحدث لم يعرف وقت شراء التذاكر. شراء التذكرة كان فرصة ماضية فاتت، ولذلك نقول \`could have got\`. \`Could get\` قد تكون عرضًا ما زالت فرصته قائمة، والموقف هنا يتحدث عما كان يمكن فعله قبل الآن.
+
+### الإجابة
+
+\`could have got\` — كان بإمكاني أن أشتري لك تذكرة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -640,15 +764,17 @@ question: Choose the correct answer. It is still early this evening, and you hav
 - [x] option-1 | shouldn’t stay
 - [ ] option-2 | shouldn’t have stayed
 explanation:
-السهر لم يحدث بعد؛ النص يحدد أن الكلام نصيحة بشأن هذه الليلة.
+### المطلوب منك
 
-نستخدم \`shouldn’t + المصدر\` للنصيحة بألا نفعل شيئًا الآن أو مستقبلًا: shouldn’t stay.
+اختر نصيحة حول السهر هذه الليلة، فالوقت ما زال مبكرًا، ولم تسهر بعد.
 
-أما \`shouldn’t have + التصريف الثالث\` فينتقد فعلًا وقع في الماضي؛ لذلك لا يطابق السهر الذي نفاه السؤال.
+### كيف نحلّ؟
 
-**الإجابة:** You shouldn’t stay up late, or you’ll be tired tomorrow.
+تعني \`still early\` أن وقت اتخاذ القرار ما زال متاحًا. للنصح بعدم فعل شيء الليلة نقول \`shouldn’t + الفعل الأساسي\`. \`Shouldn’t have stayed\` تُقال بعد وقوع السهر لنقده، لكن الجملة تؤكد أنه لم يحدث بعد.
 
-**المصدر:** صفحة 98 من الكتاب.
+### الإجابة
+
+\`shouldn’t stay\` — لا ينبغي أن تسهر الليلة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -661,13 +787,17 @@ question: Choose the correct answer to complete the sentences. We are too late. 
 - [ ] option-1 | should arrive
 - [x] option-2 | should have arrived
 explanation:
-التأخر الحالي نتيجة فوات موعد الوصول؛ two hours earlier تشير إلى الوقت السابق الذي كان ينبغي الوصول فيه. نستخدم \`should + have + التصريف الثالث\` arrived من arrive، لا should arrive للنصيحة الحالية.
+### المطلوب منك
 
+اختر صيغة الندم على الوصول متأخرين بعدما فات الوقت.
 
-**Answer:**
-We are too late. We should have arrived two hours earlier.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+ظهور المشكلة الآن في \`We are too late\` لا يغيّر أن الموعد المطلوب كان قبل ساعتين. نحتاج إلى \`should have arrived\`، أي كان ينبغي أن نصل. \`Should arrive\` تُعطي نصيحة أو توقعًا لموعد لم يمرّ بعد.
+
+### الإجابة
+
+\`should have arrived\` — كان ينبغي أن نصل قبل ساعتين.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -680,13 +810,17 @@ question: Choose the correct answer to complete the sentences. Tell me your flig
 - [x] option-1 | meet
 - [ ] option-2 | have met
 explanation:
-طلب رقم الرحلة يتعلق بترتيب لقاء قادم؛ \`could + الفعل الأساسي\` meet تعبر عن عرض أو إمكانية مستقبلية. could have met كانت ستعني فرصة لقاء ماضية فاتت.
+### المطلوب منك
 
+اختر الفعل الذي يكمّل عرض اللقاء في المطار بعد معرفة رقم الرحلة.
 
-**Answer:**
-Tell me your flight number. I could meet you at the airport.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+يطلب المتحدث رقم رحلة ليقدم عرضًا ما زال قابلًا للتنفيذ. بعد \`could\` نستخدم الفعل بصورته الأساسية \`meet\`. أما \`could have met\` فتعرض فرصة ماضية فاتت، ولا تناسب ترتيب لقاء قادم.
+
+### الإجابة
+
+\`meet\` — \`I could meet you at the airport.\` يمكنني أن أقابلك في المطار.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -699,13 +833,17 @@ question: Choose the correct answer to complete the sentences. He must _________
 - [ ] option-1 | lock
 - [x] option-2 | have locked
 explanation:
-عدم انفتاح الباب الآن دليل يستنتج منه المتكلم فعل قفل سابق؛ must have + locked، وهو التصريف الثالث من lock. must lock ستعني وجوب القفل الآن ولا تفسر الحالة القائمة.
+### المطلوب منك
 
+اختر الصيغة التي تستنتج من تعذّر فتح الباب ما فعله الرجل قبل الآن.
 
-**Answer:**
-He must have locked the door because it won’t open.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+الباب لا يفتح الآن، وهو دليل المتحدث على فعل سابق هو الإقفال. نكتب \`must have\` ثم \`locked\`، التصريف الثالث للفعل المنتظم \`lock\`. \`Must lock\` تعني أنه يجب عليه إقفال الباب، وليست استنتاجًا أنه أقفله.
+
+### الإجابة
+
+\`have locked\` — \`He must have locked the door.\` لا بد أنه أقفل الباب.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -718,13 +856,17 @@ question: Choose the correct answer to complete the sentences. With just a littl
 - [ ] option-1 | should
 - [x] option-2 | could
 explanation:
-could تعبر عن قدرة أو إمكانية متاحة عند توافر مبلغ بسيط؛ يليها afford مجردة، ثم to buy. should تعبر عن نصيحة أو توقع ولا تؤدي معنى القدرة المقصود.
+### المطلوب منك
 
+اختر الكلمة التي تعبر عن إمكان شراء واحد أفضل إذا توفّر قليل من المال.
 
-**Answer:**
-With just a little money, we could afford to buy a better one.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+تعني \`afford\` أن في مقدورنا تحمّل التكلفة. الجزء \`with just a little money\` يبين ظرفًا يجعل الشراء ممكنًا، لذا تناسبه \`could afford\`. \`Should\` تستخدم غالبًا للنصيحة أو التوقع، وهي ليست المقصودة هنا.
+
+### الإجابة
+
+\`could\` — \`We could afford to buy a better one.\` يمكننا شراء واحد أفضل إن توافر قليلاً من المال.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -738,13 +880,17 @@ question: Choose the form that presents this as a strong deduction from the iden
 - [x] option-1 | must
 - [ ] option-2 | should
 explanation:
-انفراد المنزل بالباب الأحمر قرينة لاستنتاج قوي عن الحاضر؛ نستخدم must + be. تدل **should be** على توقّع أقل يقينًا. أما **must be** فتعطي الاستنتاج القوي الذي تدعمه العلامة المميزة، وهي الباب الأحمر.
+### المطلوب منك
 
+اختر صيغة الاستنتاج القوي بأن هذا هو المنزل الصحيح من علامة الباب الأحمر.
 
-**Answer:**
-That must be the right house. It’s the only one with a red door.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+تقول \`the only one\` إن الباب الأحمر يميّز منزلًا واحدًا. نستخدم \`must be\` للاستنتاج القوي عن الحاضر: «لا بد أن هذا هو المنزل الصحيح». أما \`should be\` فتصلح لتوقع أقل جزمًا.
+
+### الإجابة
+
+\`must\` — \`That must be the right house.\` لا بد أن هذا هو المنزل الصحيح.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -757,14 +903,17 @@ question: Choose the correct answer to complete the sentences. Samia __________ 
 - [ ] option-1 | must study
 - [x] option-2 | must have studied
 explanation:
-للاستنتاج القوي عن الماضي نستعمل \`must + have + التصريف الثالث\`.
-الدرجة حصلت في الماضي got؛ نستنتج دراسة جادة سبقتها بصيغة must have + studied. study فعل منتظم ينتهي بـ y بعد حرف ساكن؛ نحول y إلى i ونضيف ed، فيصبح التصريف الثالث studied، بينما must study لا تعبر هنا عن استنتاج ماضٍ.
+### المطلوب منك
 
+اختر استنتاجًا عمّا فعلته سامية قبل أن تحصل على أعلى علامة في امتحان الأحياء.
 
-**Answer:**
-Samia must have studied hard because she got the highest mark in the biology exam.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+\`Got the highest mark\` نتيجة ماضية نتخذها دليلًا على الدراسة. صيغة \`must have studied\` تعني «لا بدّ أنها درست». \`Must study\` تبدو كتعليمات للدراسة الآن، وليست شرحًا لعلامة سابقة.
+
+### الإجابة
+
+\`must have studied\` — لا بدّ أنها درست بجدّ.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -778,13 +927,17 @@ question: Choose the form that describes an opportunity in the past that she did
 - [x] option-1 | could have eaten
 - [ ] option-2 | should have eaten
 explanation:
-الكعكة كانت خيارًا متاحًا لم تستعمله؛ could have + eaten تعبر عن هذه الإمكانية الماضية. eat → ate → eaten؛ should have كانت ستضيف حكمًا بأن الأكل كان الأفضل، وهو غير مذكور.
+### المطلوب منك
 
+اختر ما يوضح أنها استطاعت الاختيار بين الكعكة والسلطة لكنها تناولت السلطة.
 
-**Answer:**
-She could have eaten the cake, but she chose to eat a salad instead.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+يوضّح \`she chose … instead\` الخيار الذي حدث فعلًا. الخيار الآخر كان ممكنًا في الماضي، فنستخدم \`could have eaten\`. \`Should have eaten\` كانت ستلومها أو تنصحها بالكعكة، بينما المطلوب مجرد إمكانية.
+
+### الإجابة
+
+\`could have eaten\` — كان بإمكانها أن تأكل الكعكة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 :::
@@ -802,13 +955,17 @@ She isn’t happy with the salary she’s getting. She __________ the job. (acce
 final-answer:
 She **shouldn’t have accepted** the job.
 solution:
-عدم رضاها عن الراتب الآن يؤدي في تمرين الندم إلى نقد قبولها السابق للوظيفة. نستخدم shouldn't have + accepted؛ accepted تصريف accept الثالث، لا shouldn't accept التي تتعلق بقرار لم يتخذ بعد.
+### المطلوب منك
 
+أكمل بالفعل \`accept\` لتعبّر عن أن قبولها الوظيفة لم يكن القرار الأفضل بسبب عدم رضاها عن الراتب.
 
-**Answer:**
-She shouldn’t have accepted the job.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+القبول حدث بالفعل، والراتب الحالي جعلها غير راضية. نستخدم \`shouldn’t have + التصريف الثالث\` لانتقاد قرار سابق وقع. مع الفعل المنتظم \`accept\` نكتب \`accepted\`.
+
+### الإجابة
+
+\`She shouldn’t have accepted the job.\` لم يكن ينبغي لها قبول الوظيفة.
 
 :::
 
@@ -825,13 +982,17 @@ The train accident was terrible, the passengers __________ extremely frightened.
 final-answer:
 The train accident was terrible; the passengers **must have been** extremely frightened.
 solution:
-شدة الحادث الماضي دليل على خوف الركاب آنذاك؛ نستخدم must have + been. been تصريف be الثالث، و frightened صفة تصف شعورهم.
+### المطلوب منك
 
+أكمل بالفعل \`be\` لتستنتج شعور الركاب في أثناء حادث القطار المروّع.
 
-**Answer:**
-The train accident was terrible; the passengers must have been extremely frightened.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+يصف \`terrible\` شدة حادث وقع في الماضي، وهي قرينة لاستنتاج شعور الركاب وقتها. استخدم \`must have been\` بمعنى «لا بد أنهم كانوا»، ثم الصفة \`frightened\` أي خائفين.
+
+### الإجابة
+
+\`The passengers must have been extremely frightened.\` لا بدّ أن الركاب كانوا خائفين للغاية.
 
 :::
 
@@ -848,13 +1009,17 @@ I’m sorry, I didn’t bring back the book which I borrowed. (should)
 final-answer:
 I **should have brought back** the book which I borrowed.
 solution:
-الاعتذار لأن إعادة الكتاب لم تحدث في الماضي؛ should have + brought back تعني كان ينبغي إعادته. bring → brought → brought، ونبقي which I borrowed لتحديد الكتاب.
+### المطلوب منك
 
+أعد صياغة الاعتذار باستخدام \`should\` لتبيّن أنك لم تُعِد الكتاب المستعار وكان يجب إعادته.
 
-**Answer:**
-I should have brought back the book which I borrowed.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+تعني \`bring back\` يعيد شيئًا إلى مكانه أو صاحبه، و\`borrowed\` استعار. ما كان ينبغي فعله ولم يحدث نعبّر عنه بـ \`should have + التصريف الثالث\`. نستخدم \`brought back\`، لأن \`bring\` فعل غير منتظم.
+
+### الإجابة
+
+\`I should have brought back the book which I borrowed.\` كان ينبغي أن أعيد الكتاب الذي استعرته.
 
 :::
 
@@ -871,13 +1036,17 @@ I wonder how I didn’t hear the phone. (must / asleep)
 final-answer:
 I **must have been** asleep.
 solution:
-عدم سماع الهاتف دليل يستنتج منه المتكلم أنه كان نائمًا؛ نستعمل \`must + have + التصريف الثالث\` للحالة الماضية؛ been هو التصريف الثالث من be. asleep صفة تعني نائمًا، وتأتي بعد been.
+### المطلوب منك
 
+استعمل \`must\` و\`asleep\` لتستنتج سبب عدم سماع رنين الهاتف.
 
-**Answer:**
-I must have been asleep.
+### كيف نحلّ؟
 
-**المصدر:** الصفحات 87–88، 98 من الكتاب.
+عدم سماع الهاتف وقع في الماضي، فنستخدم \`must have\` للاستنتاج بشأن ذلك الوقت. \`Asleep\` صفة تُستعمل بعد فعل الكينونة، فنضع تصريفه الثالث \`been\` قبلها. يصبح المعنى «لا بد أنني كنت نائمًا».
+
+### الإجابة
+
+\`I must have been asleep.\` لا بد أنني كنت نائمًا.
 
 :::`;
 

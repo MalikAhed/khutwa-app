@@ -27,16 +27,20 @@ Paragraph 1: ..............
 final-answer:
 **b. airline pilot**
 solution:
-**الإجابة:** b. airline pilot
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+طابق الفقرة الأولى مع اسم الوظيفة التي يصفها صاحبها.
 
-> Airline pilot, James Hutchings:
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+في مطابقة الفقرات نبحث أولًا عن وظيفة المتحدث قرب اسمه. يبدأ المقطع الأول بـ \`Airline pilot\` قبل اسم James Hutchings، ويؤكد السياق ذلك بذكر المطارات. كلمة \`airline\` شركة طيران، و\`pilot\` طيّار.
 
+### الإجابة
 
+\`b. airline pilot\` — طيّار في شركة طيران.
 
+evidence:
+Airline pilot, James Hutchings
 :::
 
 :::exam-question
@@ -66,16 +70,20 @@ Paragraph 2: ..............
 final-answer:
 **c. TV and theatre actor**
 solution:
-**الإجابة:** c. TV and theatre actor
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+طابق الفقرة الثانية مع اسم الوظيفة التي يصفها صاحبها.
 
-> TV and theatre actor, Jane Nicholson:
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+في بداية المقطع الثاني نجد وصف جين نيكولسون. تعني \`actor\` ممثلًا أو ممثلة، ويحدد \`TV and theatre\` التلفزيون والمسرح. إذا احتجت إلى قرينة ثانية، فعبارة \`stage fright\` تعني رهبة الوقوف على المسرح.
 
+### الإجابة
 
+\`c. TV and theatre actor\` — ممثلة في التلفزيون والمسرح.
 
+evidence:
+TV and theatre actor Jane Nicholson
 :::
 
 :::exam-question
@@ -105,16 +113,20 @@ Paragraph 3: ..............
 final-answer:
 **a. Musician and singer**
 solution:
-**الإجابة:** a. Musician and singer
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+طابق الفقرة الثالثة مع اسم الوظيفة التي يصفها صاحبها.
 
-> Pianist and singer, Amina Kureishi:
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+تعرّف الفقرة أمينة بأنها \`pianist and singer\`، أي عازفة بيانو ومغنية. العزف يجعلها \`musician\`، أي موسيقية؛ فإذا جاء الخيار أعمّ من كلمة \`pianist\` فلا يزال يصف المهنة المقصودة.
 
+### الإجابة
 
+\`a. Musician and singer\` — موسيقية ومغنية.
 
+evidence:
+Pianist and singer Amina Kureishi
 :::
 
 :::exam-question
@@ -144,16 +156,20 @@ Paragraph 4: ..............
 final-answer:
 **d. charity worker**
 solution:
-**الإجابة:** d. charity worker
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+طابق الفقرة الرابعة مع اسم الوظيفة التي يصفها صاحبها.
 
-> Charity worker, Ben Harper:
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+في افتتاح الفقرة الرابعة يأتي لقب المتحدث قبل اسمه. تعني \`charity\` جهة أو عملًا خيريًا، و\`worker\` عاملًا. كلامه عن مساعدة الآخرين والمنظمات غير الربحية يدعم هذا الوصف.
 
+### الإجابة
 
+\`d. charity worker\` — عامل في مؤسسة خيرية.
 
+evidence:
+Charity worker, Ben Harper
 :::
 
 :::exam-question
@@ -187,19 +203,21 @@ final-answer:
 1. You do not see the world, just **the insides of airports**.
 2. **Little job security**.
 solution:
-**الإجابة:** 1. You do not see the world, just the insides of airports.
-2. Job security.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل عيبين في وظيفة جيمس. لماذا لا يراها مثيرة؟ وما نوع الأمان الذي يفتقده؟
 
-> You don’t see the world, just the insides of airports. There isn’t much job security either. There are lots of ways you could lose your job.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+تعني \`negatives\` السلبيات. بعد قوله إن العمل ليس مثيرًا، يوضح جيمس أنه يرى داخل المطارات لا البلدان التي يصل إليها. ثم يستخدم \`job security\`، أي الأمان الوظيفي، ويبيّن أن احتمال فقدان العمل قائم. اكتب فكرة مختلفة في كل خانة.
 
+### الإجابة
 
+1. \`You do not see the world, just the insides of airports.\` لا ترى العالم، بل داخل المطارات فقط.
+2. \`There is little job security.\` الأمان الوظيفي ضعيف.
 
-صياغة الكتاب الدقيقة isn’t much job security: الأمان الوظيفي قليل، لا أنه منعدم تماماً كما قد توحي no في عبارة الجدول.
-
+evidence:
+You don't see the world, just the insides of airports. There isn't much job security either.
 :::
 
 :::exam-question
@@ -235,18 +253,22 @@ final-answer:
 2. **Stage fright.**
 3. **Long periods without work.**
 solution:
-**الإجابة:** 1. Pressure.
-2. Stage fright.
-3. Long periods without work.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+اذكر ثلاثة عيوب لوظيفة جين نيكولسون كما تراها هي.
 
-> TV and theatre actor, Jane Nicholson: ‘There’s nothing I’d rather do. The feeling you get is like nothing else, and it outweighs the many negatives, like the pressure, the stage fright and the long periods without work. Unless you’re a big star, you never know where the next job is going to come from.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+ابحث عن \`negatives like\` في كلام جين، فهي عبارة تسبق أمثلة للسلبيات. افصل القائمة إلى ثلاثة: \`pressure\` الضغط، و\`stage fright\` رهبة المسرح، و\`long periods without work\` فترات طويلة دون عمل.
 
+### الإجابة
 
+1. \`Pressure.\` الضغط.
+2. \`Stage fright.\` رهبة المسرح.
+3. \`Long periods without work.\` فترات طويلة دون عمل.
 
+evidence:
+the pressure, the stage fright and the long periods without work
 :::
 
 :::exam-question
@@ -282,20 +304,23 @@ final-answer:
 2. **Long hours practicing.**
 3. **Not being paid enough.**
 solution:
-الأجر الذي يكفي الطعام بالكاد والحاجة إلى دخل آخر يفسران عبارة Not being paid enough في الإجابة؛ إنها خلاصة للمعنى، وليست اقتباساً حرفياً.
+### المطلوب منك
 
-**الإجابة:** 1. Late nights.
-2. Long hours practicing.
-3. Not being paid enough.
+اذكر ثلاثة عيوب توردها أمينة قريشي عن عملها في الموسيقى والغناء.
 
-**الشاهد من الكتاب:**
+### كيف نحلّ؟
 
-> Pianist and singer, Amina Kureishi: ‘Almost anyone can become a musician, but the trick is to make a living from it. I mean, there are singers, there are good singers and there are successful singers, but they’re three different things. For most of us it’s a life of late nights, long hours practising and travelling from place to place, being paid just enough to put food on the table. The majority of professional musicians need other incomes, usually from teaching.’
+تقول أمينة \`For most of us\`، أي «بالنسبة إلى معظمنا»، ثم تسرد ظروف العمل. من بينها السهر وساعات طويلة من التدريب وأجر يكاد يكفي للطعام فقط. العبارة \`put food on the table\` تعني تأمين أساسيات المعيشة.
 
-**المصدر:** صفحة 30 من الكتاب.
+### الإجابة
 
+1. \`Late nights.\` السهر.
+2. \`Long hours practising.\` ساعات طويلة من التدريب.
+3. \`Not being paid enough.\` الأجر غير الكافي.
 
-
+evidence:
+late nights, long hours practicing
+being paid just enough to put food on the table
 :::
 
 :::exam-question
@@ -325,13 +350,17 @@ A survey of 3,000 workers in the UK has revealed the top ten dream jobs. Being d
 final-answer:
 **those lower down are often volunteers.**
 solution:
-**الإجابة:** those lower down are often volunteers.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل المقارنة التي يجريها بن هاربر بين كبار العاملين في المؤسسات غير الربحية ومَن هم أدنى منهم مرتبة.
 
-> The people at the top are paid well, but those lower down are often volunteers.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+تعني \`non-profit\` غير ربحي، و\`but\` «لكن» وتربط فكرتين متعارضتين. يبدأ بن بالموظفين في المناصب العليا الذين يتقاضون أجورًا جيدة. بعد \`but\` ينتقل إلى مَن هم أدنى منهم ويصفهم بأنهم غالبًا متطوعون.
+
+### الإجابة
+
+\`those lower down are often volunteers\` — من هم أدنى في السلم الوظيفي غالبًا متطوعون.
 
 :::
 
@@ -362,16 +391,20 @@ What is the purpose of the survey?
 final-answer:
 **To reveal the top ten dream jobs.**
 solution:
-**الإجابة:** To reveal the top ten dream jobs.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ما الغرض من الاستطلاع المذكور في أول النص؟
 
-> A survey of 3,000 workers in the UK has revealed the top ten dream jobs.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+تعني \`purpose\` الهدف و\`survey\` استطلاع آراء. اقرأ الجملة الأولى وابحث عن الفعل \`revealed\`، أي كشف أو أظهر. تأتي بعده مباشرةً النتيجة التي يسعى الاستطلاع إلى معرفتها. نعبّر عن الغرض عادةً بـ \`to + فعل\`.
 
+### الإجابة
 
+\`To reveal the top ten dream jobs.\` الكشف عن الوظائف العشر الأكثر رغبة.
 
+evidence:
+A survey of 3,000 workers in the UK has revealed the top ten dream jobs.
 :::
 
 :::exam-question
@@ -401,16 +434,20 @@ Why is James satisfied with his job at the moment?
 final-answer:
 **Because he is young and single.**
 solution:
-**الإجابة:** Because he is young and single.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+لماذا يقبل جيمس بوظيفته في الوقت الحالي؟
 
-> It suits me at the moment because I’m young and single, but I wouldn’t want to be still doing it in ten years’ time.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+تعني \`at the moment\` «في الوقت الحالي». ابحث عن العبارة في حديث جيمس؛ يقول إن الوظيفة تناسبه الآن ثم يذكر السبب بعد \`because\`. يصف وضعه الحالي بأنه شاب وغير متزوج، لكنه لا يقول إنه يريد العمل نفسه إلى الأبد.
 
+### الإجابة
 
+\`Because he is young and single.\` لأنه شاب وغير متزوج.
 
+evidence:
+It suits me at the moment because I'm young and single
 :::
 
 :::exam-question
@@ -440,16 +477,20 @@ Where does the trick lie in a musician's job?
 final-answer:
 **In making a living from the job.**
 solution:
-**الإجابة:** In making a living from the job.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أين تكمن الصعوبة أو المهارة الحقيقية في مهنة الموسيقي؟
 
-> Almost anyone can become a musician, but the trick is to make a living from it.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+لا يسأل \`Where does the trick lie?\` عن مكان هنا، بل عن موضع التحدي. تعني \`make a living\` أن تكسب ما يغطي معيشتك. تقول أمينة إن دخول مجال الموسيقى ممكن، أما الصعوبة فهي القدرة على العيش على دخله.
 
+### الإجابة
 
+\`In making a living from the job.\` في كسب دخل يكفي للعيش من المهنة.
 
+evidence:
+Almost everyone can become a musician, but the trick is to make a living from it.
 :::
 
 :::mcq
@@ -461,12 +502,17 @@ question: Decide whether the following statements are true or False. James is su
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-**Answer:** True
+### المطلوب منك
 
-True؛ يتعجب جيمس من اختيار وظيفة الطيار في المرتبة الأولى، ثم يظن أن الناس ربما قصدوا الطيران الحربي.
-هذا يدعم أنه فوجئ بكثرة الراغبين فيها.
+صح أم خطأ؟ استغرب جيمس أن كثيرًا من الناس يريدون أن يصبحوا طيارين.
 
-**المصدر:** صفحة 30 من الكتاب.
+### كيف نحلّ؟
+
+كلمة \`surprised\` تعني متفاجئًا، وقد يظهر الشعور من الكلام حتى إن لم يأتِ الاسم نفسه. يتساءل جيمس باستغراب: \`They didn't really make this the first choice, did they?\` ثم يوضح أن واقع وظيفته أقل إثارة مما يتوقعه الناس.
+
+### الإجابة
+
+\`True\` — صحيحة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -495,12 +541,17 @@ question: Decide whether the following statements are true or False. Jane feels 
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-**Answer:** True
+### المطلوب منك
 
-True؛ تصف جين شعور العمل بأنه لا يشبه أي شيء آخر، وأنه أهم لديها من السلبيات.
-إذن ترى وظيفتها مميزة.
+صح أم خطأ؟ ترى جين أن لوظيفتها شعورًا خاصًا.
 
-**المصدر:** صفحة 30 من الكتاب.
+### كيف نحلّ؟
+
+\`Special\` تعني مميزًا. تستخدم جين تعبير \`like nothing else\`، أي «لا يشبه أي شيء آخر»، وتضيف أن الشعور الجميل يفوق السلبيات. يدل التعبير على أن تجربتها مع العمل مميزة بالنسبة إليها.
+
+### الإجابة
+
+\`True\` — صحيحة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -529,11 +580,17 @@ question: Decide whether the following statements are true or False. According t
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-الإجابة: False.
+### المطلوب منك
 
-تقول أمينة إن غالبية الموسيقيين المحترفين يحتاجون إلى مصادر دخل أخرى، عادةً من التدريس. وهذا يناقض القول إنهم يستطيعون الاكتفاء بالأداء الموسيقي وحده دون أي مصدر آخر.
+صح أم خطأ بحسب أمينة؟ يستطيع معظم الموسيقيين المحترفين العيش من العروض وحدها بلا دخل آخر.
 
-**المصدر:** صفحة 30 من الكتاب.
+### كيف نحلّ؟
+
+انتبه إلى \`alone\`، أي «وحدها»، و\`majority\`، أي «الأغلبية». يقول النص إن الأغلبية تحتاج إلى مداخيل أخرى، مثل التعليم. لذلك يناقض النص ادّعاء أن الأغلبية تستطيع الاعتماد على دخل العروض وحده.
+
+### الإجابة
+
+\`False\` — خاطئة؛ معظمهم يحتاجون إلى مصادر دخل أخرى.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -586,16 +643,20 @@ Why does James’s job suit him at present?
 final-answer:
 **Because he is young and single.**
 solution:
-**الإجابة:** Because he is young and single.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+لماذا تلائم وظيفة جيمس ظروفه في الوقت الحاضر؟
 
-> It suits me at the moment because I’m young and single, but I wouldn’t want to be still doing it in ten years’ time.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+\`Suit\` فعل يعني «يناسب»، و\`at present\` تعني «حاليًا». في النص تقابلهما عبارة \`It suits me at the moment\`. بعد \`because\` يذكر جيمس حالته الاجتماعية وعمره، وهما سببا ملاءمة العمل له الآن.
 
+### الإجابة
 
+\`Because he is young and single.\` لأنه شاب وغير متزوج.
 
+evidence:
+It suits me at the moment because I'm young and single
 :::
 
 :::exam-question
@@ -627,16 +688,22 @@ final-answer:
 - **Pressure.**
 - **Long periods without work.**
 solution:
-**الإجابة:** Stage fright, pressure and long periods without work.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ما سلبيات العمل ممثلًا على المسرح؟
 
-> TV and theatre actor, Jane Nicholson: ‘There’s nothing I’d rather do. The feeling you get is like nothing else, and it outweighs the many negatives, like the pressure, the stage fright and the long periods without work. Unless you’re a big star, you never know where the next job is going to come from.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+تعني \`theatre actor\` ممثلًا مسرحيًا، فنقرأ شهادة جين بدل شهادات الوظائف الأخرى. بعد \`the many negatives\` تعدّد ثلاثة أشياء. كلمة \`fright\` تعني الخوف، لذلك تعني \`stage fright\` الخوف من الأداء أمام الجمهور.
 
+### الإجابة
 
+1. \`Stage fright.\` رهبة المسرح.
+2. \`Pressure.\` الضغط.
+3. \`Long periods without work.\` فترات طويلة دون عمل.
 
+evidence:
+the pressure, the stage fright and the long periods without work
 :::
 
 :::exam-question
@@ -670,19 +737,23 @@ final-answer:
 - c. **Travelling from place to place.**
 - d. **Being paid just enough to put food on the table.**
 solution:
-**الإجابة:** a. Late nights.
-b. Long hours practicing.
-c. Travelling from place to place.
-d. Being paid just enough to put food on the table.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+كيف تصف أمينة حياة الموسيقيين العملية؟ اذكر أربعة جوانب.
 
-> Pianist and singer, Amina Kureishi: ‘Almost anyone can become a musician, but the trick is to make a living from it. I mean, there are singers, there are good singers and there are successful singers, but they’re three different things. For most of us it’s a life of late nights, long hours practising and travelling from place to place, being paid just enough to put food on the table. The majority of professional musicians need other incomes, usually from teaching.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+السؤال يطلب وصف واقع عمل الموسيقيين، لا مجرد اسم مهنتهم. ابحث عن \`For most of us, it's a life of\`، ثم عدّ العناصر الأربعة المفصولة بفواصل. تعني \`just enough\` «يكفي بالكاد»، وهي مهمة لفهم بند الأجر.
 
+### الإجابة
 
+1. \`Late nights.\` سهر ليالٍ طويلة.
+2. \`Long hours practising.\` تدريب لساعات طويلة.
+3. \`Travelling from place to place.\` التنقّل من مكان لآخر.
+4. \`Being paid just enough to put food on the table.\` الحصول على أجر يكفي بالكاد لتأمين الطعام.
 
+evidence:
+late nights, long hours practicing, travelling from place to place, being paid just enough to put food on the table.
 :::
 
 :::mcq
@@ -695,15 +766,17 @@ question: Decide if the statements are True or False. James would like to stay i
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**الإجابة:** False
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ؟ يريد جيمس البقاء في وظيفته بقية حياته.
 
-> It suits me at the moment because I’m young and single, but I wouldn’t want to be still doing it in ten years’ time.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+تعني \`for the rest of his life\` «لبقية حياته». اقرأ كلام جيمس بعد \`but\` لتجد أنه لا يريد الاستمرار حتى بعد عشر سنوات. نفيُ الاستمرار إلى ذلك الوقت يخالف ادعاء البقاء طوال العمر.
 
+### الإجابة
 
+\`False\` — خاطئة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -733,15 +806,17 @@ question: Decide if the statements are True or False. If you are not a big star,
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-**الإجابة:** True
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ؟ إذا لم تكن نجمًا كبيرًا فلا تعرف مصدر فرصتك التالية في العمل.
 
-> TV and theatre actor, Jane Nicholson: ‘There’s nothing I’d rather do. The feeling you get is like nothing else, and it outweighs the many negatives, like the pressure, the stage fright and the long periods without work. Unless you’re a big star, you never know where the next job is going to come from.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+تعني \`unless\` «ما لم» أو «إلا إذا». إذن \`unless you are a big star\` تؤدي معنى \`if you are not a big star\`. ثم تقول جين \`you never know\`، أي إن فرصة العمل القادمة غير مؤكدة.
 
+### الإجابة
 
+\`True\` — صحيحة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -771,12 +846,17 @@ question: Decide if the statements are True or False. Good singers and successfu
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**Answer:** False
+### المطلوب منك
 
-False؛ تميز أمينة بين المغني الجيد والمغني الناجح، وتؤكد صعوبة كسب العيش.
-لذلك لا يعامل النص الجودة والنجاح المادي على أنهما الشيء نفسه.
+صح أم خطأ؟ يكسب المغنون الجيّدون والمغنون الناجحون القدر نفسه من الرزق.
 
-**المصدر:** صفحة 30 من الكتاب.
+### كيف نحلّ؟
+
+يصف \`good\` جودة الغناء، بينما \`successful\` يتعلق بالنجاح في المهنة. تميّز أمينة بين الاثنين وتقول إنهما فئتان مختلفتان. كما توضح أن جودة العزف أو الغناء لا تكفي لضمان دخل مناسب.
+
+### الإجابة
+
+\`False\` — خاطئة؛ أمينة لا تساوي بين جودة الأداء والنجاح في كسب الرزق.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -825,16 +905,20 @@ Anyone can become a musician, but the trick is ..............
 final-answer:
 **To make a living from it.**
 solution:
-**الإجابة:** To make a living from it.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل الجملة بما يمثّل التحدي الحقيقي بعد أن يصبح الشخص موسيقيًا.
 
-> Almost anyone can become a musician, but the trick is to make a living from it.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 30 من الكتاب.
+يقول النص إن معظم الناس يمكنهم أن يصبحوا موسيقيين، ثم تعطي \`but\` معنى المقابلة. بعد \`the trick is\` تأتي العبارة التي تبيّن الصعوبة الفعلية: \`make a living\`، أي الحصول على دخل يكفي للعيش.
 
+### الإجابة
 
+\`to make a living from it\` — كسب ما يكفي للعيش من هذه المهنة.
 
+evidence:
+Almost everyone can become a musician, but the trick is to make a living from it.
 :::
 
 :::exam-question
@@ -860,16 +944,20 @@ What claim does Milton Secondary School take seriously?
 final-answer:
 **Preparing students for the world of work.**
 solution:
-**الإجابة:** Preparing students for the world of work.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ما الادّعاء الذي تأخذه مدرسة ميلتون الثانوية بجدية؟
 
-> Most schools claim to prepare students for the world of work, but Milton Secondary School takes the claim very seriously.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+تعني \`claim\` قولًا يدّعي صاحبه أنه يحققه، و\`take something seriously\` تعني أن نأخذه بجدية. في أول جملة تقول معظم المدارس إنها تهيئ الطلاب للعمل، لكن ميلتون تنفّذ أنشطة عملية لتحقيق هذا الهدف. لذلك تعود عبارة \`the claim\` على الإعداد للعمل.
 
+### الإجابة
 
+\`Preparing students for the world of work.\` تهيئة الطلاب لدخول عالم العمل.
 
+evidence:
+Most schools claim to prepare students for the world of work, but Milton Secondary School takes the claim very seriously.
 :::
 
 :::exam-question
@@ -895,16 +983,20 @@ Why do future students get an informal interview at their primary school?
 final-answer:
 **To discuss their hopes and preferences for the future.**
 solution:
-**الإجابة:** To discuss their hopes and preferences for the future.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+لماذا يُجري التلاميذ الذين سينضمون إلى ميلتون مقابلة غير رسمية في مدرستهم الابتدائية؟
 
-> Before they even join the school, future pupils get an informal interview at their primary school to discuss their hopes and preferences for the future.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+في سؤال \`Why\` نبحث عن الغرض من المقابلة. بعد \`informal interview\` يأتي \`to discuss\` أي «لمناقشة»، وهي علامة الغرض. تعني \`hopes and preferences\` ما يأملون تحقيقه وما يفضّلونه لمستقبلهم.
 
+### الإجابة
 
+\`To discuss their hopes and preferences for the future.\` لمناقشة آمالهم وتفضيلاتهم للمستقبل.
 
+evidence:
+get an informal interview at their primary school to discuss their hopes and preferences for the future.
 :::
 
 :::exam-question
@@ -930,16 +1022,20 @@ Why aren't teachers at Milton school expected to give students professional care
 final-answer:
 **Because they are not trained as careers advisers.**
 solution:
-**الإجابة:** Because they are not trained as careers advisers.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+لماذا لا يُتوقّع من معلمي ميلتون أن يعطوا الطلاب إرشادًا مهنيًا متخصصًا؟
 
-> Teachers aren’t trained as careers advisers,’ she says, ‘so we bring in professional help.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+تعني \`careers advice\` المشورة بشأن المهن. تقول مديرة المدرسة إن دور المعلم مختلف عن عمل المرشد المهني. نعرف السبب من \`aren't trained as careers advisers\`؛ المعلمون غير مدرّبين على هذا التخصص، ولذلك تستعين المدرسة بخبراء.
 
+### الإجابة
 
+\`Because they are not trained as careers advisers.\` لأنهم غير مدرّبين ليعملوا مرشدين مهنيين.
 
+evidence:
+Teachers aren't trained as careers advisers,' she says, 'so we bring in professional help.
 :::
 
 :::exam-question
@@ -968,17 +1064,21 @@ final-answer:
 - a. **To make students aware of the employment options available.**
 - b. **To show them how to make the most of these options.**
 solution:
-**الإجابة:** a. To make students aware of the employment options available.
-b. To show them how to make the most of these options.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+ما الهدفان من البرنامج المنسّق في ميلتون؟
 
-> It’s part of a co-ordinated programme that aims to make students aware of the employment options available, and how to make the most of them. It’s too late to start talking about work in their final year.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+تعني \`purpose\` الغرض، وتدل \`aims to\` على ما يهدف إليه البرنامج. يوجد جزءان بعد هذه العبارة: أن يعرف الطلاب خيارات العمل المتاحة، ثم أن يتعلموا كيف يستفيدون منها. عبارة \`make the most of\` تعني تحقيق أقصى استفادة.
 
+### الإجابة
 
+1. \`To make students aware of the employment options available.\` تعريفهم بخيارات التوظيف المتاحة.
+2. \`To show them how to make the most of these options.\` توضيح أفضل الطرق للاستفادة من الخيارات.
 
+evidence:
+aims to make students aware of the employment options available, and how to make the most of them.
 :::
 
 :::exam-question
@@ -1020,23 +1120,26 @@ General aim: **Preparing students for the world of work.**
 | In the third year | **One day of work experience** with a local company. |
 | Two years later | **A whole week with a company**, usually arranged by the students themselves. |
 solution:
-**الإجابة:** General aim: Preparing students for the world of work.
+### المطلوب منك
 
-| Period of time | What should be done |
-|---|---|
-| Before joining Milton | Students get an informal interview at their primary school to discuss their hopes and preferences. |
-| During the first two years | The emphasis on employment continues. |
-| In the third year | Students spend a day doing work experience with a local company. |
-| Two years later | Students spend a whole week with a company, usually arranged by the students themselves. |
+اكتب هدف مدرسة ميلتون العام ثم أكمل البرنامج في المراحل الأربع: قبل الالتحاق، وأول سنتين، والسنة الثالثة، وبعد سنتين منها.
 
-**الشاهد من الكتاب:**
+### كيف نحلّ؟
 
-> Most schools claim to prepare students for the world of work, but Milton Secondary School takes the claim very seriously. Before they even join the school, future pupils get an informal interview at their primary school to discuss their hopes and preferences for the future. The emphasis on employment continues during the first two years at Milton, and then in the third year all pupils spend a day doing work experience at a local company. Two years later, this becomes a whole week spent with a company, usually arranged by the students themselves.
+\`General aim\` هو الهدف العام، وتذكره الجملة الأولى. لإكمال المراحل، ابحث عن علامات الزمن: \`before\` قبل، و\`the first two years\` أول سنتين، و\`in the third year\` في الثالثة، و\`two years later\` بعد سنتين. ضع مع كل علامة الإجراء الذي يأتي معها، مع الانتباه إلى الفرق بين يوم وأسبوع.
 
-**المصدر:** صفحة 32 من الكتاب.
+### الإجابة
 
+الهدف: \`Preparing students for the world of work.\` إعداد الطلاب للعمل.
+1. قبل الالتحاق: \`An informal interview at primary school to discuss hopes and preferences.\` مقابلة غير رسمية في الابتدائية.
+2. أول سنتين: \`The emphasis on employment continues.\` يستمر الاهتمام بالعمل.
+3. السنة الثالثة: \`One day of work experience with a local company.\` يوم خبرة عملية في شركة محلية.
+4. بعد سنتين: \`A whole week with a company, usually arranged by the students themselves.\` أسبوع كامل في شركة ينظّمه الطلاب عادة.
 
-
+evidence:
+Most schools claim to prepare students for the world of work
+future pupils get an informal interview at their primary school
+The emphasis on employment continues during the first two years at Milton and then in the third year all pupils spend a day doing work experience at a local company. Two years later, this becomes a whole week spent with a company, usually arranged by the students themselves.
 :::
 
 :::mcq
@@ -1048,15 +1151,17 @@ question: Decide whether each of the following statements is TRUE or FALSE. Stud
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**الإجابة:** False
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ؟ يخضع الطلاب لمقابلة غير رسمية في مدرسة ميلتون قبل الانضمام إليها.
 
-> Before they even join the school, future pupils get an informal interview at their primary school to discuss their hopes and preferences for the future.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+يطابق النص كلمة \`informal interview\` وزمن \`before\` المذكورين في العبارة، لكن المكان مختلف. تقول الجملة \`at their primary school\`، أي في مدرستهم الابتدائية. الانتباه إلى حرف الجر \`at\` يساعد على معرفة أين جرت المقابلة.
 
+### الإجابة
 
+\`False\` — خاطئة؛ المقابلة في المدرسة الابتدائية.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1081,12 +1186,17 @@ question: Decide whether each of the following statements is TRUE or FALSE. Milt
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**Answer:** False
+### المطلوب منك
 
-False؛ بعد يوم الخبرة في السنة الثالثة يأتي أسبوع كامل بعد سنتين، أي في السنة الخامسة.
-كما يذكر النص أن الطلاب أنفسهم يرتبونه عادةً، لا المدرسة.
+صح أم خطأ؟ ترتّب ميلتون للطلاب أسبوعًا في شركة خلال السنتين الرابعة والخامسة.
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
+
+اقرأ جدول الزمن في الفقرة الثانية: يبدأ التدريب بيوم في السنة الثالثة، ثم يطول إلى أسبوع \`two years later\` أي في السنة الخامسة. كما يقول النص إن \`students themselves\`، أي الطلاب أنفسهم، يرتّبونه عادة.
+
+### الإجابة
+
+\`False\` — خاطئة؛ يوجد أسبوع بعد سنتين من السنة الثالثة، وينظمه الطلاب عادة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1111,11 +1221,17 @@ question: Decide whether each of the following statements is TRUE or FALSE. Milt
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-الإجابة: False.
+### المطلوب منك
 
-توضح المديرة أن المعلمين غير مدرَّبين بوصفهم مستشاري مهن، ولذلك تستعين المدرسة بمختصين لتقديم هذه الخدمة. السؤال عن ترتيب المدرسة ومسؤولية تقديم المشورة المهنية، لا عن استحالة أن يمتلك أي معلم معرفة بالمهن.
+صح أم خطأ؟ تتوقّع ميلتون من معلميها تقديم نصيحة مهنية متخصصة بدل جلب مرشدين مؤهلين.
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
+
+تعني \`instead of\` «بدلًا من»، لذلك تحقّق ممّن يعطي النصيحة فعلًا. تقول المديرة إن المعلمين \`aren't trained\` أي غير مدرّبين لهذا العمل، وتضيف \`we bring in professional help\`، أي نجلب مختصين.
+
+### الإجابة
+
+\`False\` — خاطئة؛ المدرسة تجلب مرشدين مختصين.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1140,15 +1256,17 @@ question: Decide whether each of the following statements is TRUE or FALSE. Harr
 - [ ] option-1 | True
 - [x] option-2 | False
 explanation:
-**الإجابة:** False
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+صح أم خطأ؟ ترى هارييت داونز أن تعرّف الطلاب على العمل ينبغي أن يبدأ في سنتهم الأخيرة.
 
-> It’s part of a co-ordinated programme that aims to make students aware of the employment options available, and how to make the most of them. It’s too late to start talking about work in their final year.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+\`Final year\` تعني السنة الأخيرة. تقول هارييت إن هذا الوقت \`too late\`، أي متأخر جدًا للبدء في الحديث عن العمل. كما يشير البرنامج إلى خبرة عملية في السنة الثالثة، وهي قبل السنة الأخيرة.
 
+### الإجابة
 
+\`False\` — خاطئة؛ المديرة ترى أن السنة الأخيرة متأخرة جدًا للبداية.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1173,12 +1291,17 @@ question: Decide whether each of the following statements is TRUE or FALSE. The 
 - [x] option-1 | True
 - [ ] option-2 | False
 explanation:
-**Answer:** True
+### المطلوب منك
 
-True؛ دراسة حالة ميلتون توضح كيف ترتبط الدراسة بالإعداد لعالم العمل.
-وهذه العلاقة هي الموضوع المشترك بين نصي هذا الدرس.
+صح أم خطأ؟ يتحدث النص عن العلاقة بين التعليم والعمل.
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
+
+هذا سؤال عن الفكرة الرئيسة. ابدأ بالفقرة الأولى التي تذكر \`prepare students for the world of work\`، ثم لاحظ أمثلة المقابلات والتدريب والإرشاد المهني. جميعها تدور حول كيفية إعداد المدرسة طلابها للعمل.
+
+### الإجابة
+
+\`True\` — صحيحة.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1217,13 +1340,20 @@ the claim ..............
 final-answer:
 **Preparing students for the world of work.**
 solution:
-**Answer:** Preparing students for the world of work.
+### المطلوب منك
 
-the claim تحيل إلى العبارة السابقة مباشرة: إعداد الطلاب لعالم العمل.
-المقصود الادعاء الذي تتعامل معه المدرسة بجدية.
+ما المقصود بعبارة \`the claim\` في النص؟
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
 
+تشير \`the claim\` إلى الادعاء الذي ذُكر بالفعل. في بداية الجملة يقول الكاتب إن المدارس تزعم أنها \`prepare students for the world of work\`. ثم يقول إن ميلتون تأخذ هذا الادعاء بجدية، فنكرر فكرة إعداد الطلاب للعمل في الجواب.
+
+### الإجابة
+
+\`Preparing students for the world of work.\` إعداد الطلاب لعالم العمل.
+
+evidence:
+Most schools claim to prepare students for the world of work, but Milton Secondary School takes the claim very seriously.
 :::
 
 :::exam-question
@@ -1249,13 +1379,20 @@ this ..............
 final-answer:
 **Doing work experience.**
 solution:
-**Answer:** Doing work experience.
+### المطلوب منك
 
-this تحيل إلى تجربة العمل المذكورة قبلها: يوم في شركة محلية.
-بعد سنتين تصبح هذه الخبرة أسبوعًا كاملًا.
+إلى ماذا تشير كلمة \`this\` في جملة \`this becomes a whole week\`، أي «هذا يصبح أسبوعًا كاملًا»؟
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
 
+يمكن أن تعود \`this\` على نشاط سبق ذكره، لا على اسم فقط. في السنة الثالثة يقضي الطلاب يومًا في \`doing work experience\`، أي اكتساب خبرة عملية. وبعد سنتين يطول النشاط نفسه إلى أسبوع، ولذلك تعود الكلمة على التدريب العملي.
+
+### الإجابة
+
+\`Doing work experience.\` اكتساب خبرة عملية.
+
+evidence:
+all pupils spend a day doing work experience at a local company. Two years later, this becomes a whole week
 :::
 
 :::exam-question
@@ -1281,13 +1418,20 @@ it ..............
 final-answer:
 **The cost of professional careers advice: over £30,000 a year.**
 solution:
-**Answer:** The cost of professional careers advice: over £30,000 a year.
+### المطلوب منك
 
-في it’s worth it، يعود it إلى المبلغ الذي تدفعه المدرسة مقابل المشورة المهنية.
-السياق يذكر أكثر من 30,000 جنيه سنويًا ثم يقول إن الأمر يستحق تلك الكلفة.
+إلى ماذا يعود الضمير \`it\` في عبارة \`it’s worth it\`، أي «الأمر يستحق ذلك»؟
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
 
+\`Worth it\` تعني أن الفائدة تبرّر التكلفة أو الجهد. هنا ذُكرت قبلها مباشرةً تكلفة الإرشاد المهني، وهي أكثر من 30 ألف جنيه إسترليني في السنة. تقول هارييت إن الإرشاد يستحق دفع هذا المبلغ.
+
+### الإجابة
+
+\`The cost of professional careers advice: over £30,000 a year.\` تكلفة الإرشاد المهني، وهي أكثر من 30 ألف جنيه إسترليني سنويًا.
+
+evidence:
+professional careers advice which costs the school over £30,000 a year. Head teacher Harriet Downs believes it's worth it.
 :::
 
 :::exam-question
@@ -1313,13 +1457,20 @@ that ..............
 final-answer:
 **The coordinated program.**
 solution:
-**Answer:** The coordinated program.
+### المطلوب منك
 
-that أداة وصل تصف a co-ordinated programme.
-هذا البرنامج هو الذي يهدف إلى تعريف الطلاب بخيارات التوظيف.
+إلى ماذا تشير كلمة \`that\` في وصف هدف البرنامج؟
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
 
+\`That\` هنا كلمة وصل مثل «الذي». انظر إلى الاسم الذي قبلها مباشرةً: \`a coordinated program\` أي برنامج منسّق. ما يأتي بعد \`that\`، وهو هدف التوعية بخيارات العمل، وصف لذلك البرنامج.
+
+### الإجابة
+
+\`The coordinated program.\` البرنامج المنسّق.
+
+evidence:
+a coordinated program that aims to make students aware of the employment options available
 :::
 
 :::exam-question
@@ -1345,13 +1496,20 @@ them ..............
 final-answer:
 **Employment options.**
 solution:
-**Answer:** Employment options.
+### المطلوب منك
 
-them يعود على employment options.
-المقصود أن يتعلم الطلاب الاستفادة القصوى من خيارات التوظيف المتاحة.
+إلى ماذا يعود الضمير \`them\` في عبارة \`make the most of them\`؟
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
 
+نستخدم \`them\` بعد أفعال أو حروف جر للإشارة إلى جمع. تعني \`make the most of\` الاستفادة القصوى. في الجملة تأتي قبلها \`employment options\`، أي خيارات العمل، وهو الشيء الذي يُراد أن يستفيد الطلاب منه.
+
+### الإجابة
+
+\`Employment options.\` خيارات العمل المتاحة.
+
+evidence:
+the employment options available, and how to make the most of them.
 :::
 
 :::mcq
@@ -1365,15 +1523,17 @@ question: Choose the correct answer. A whole week spent with a company is usuall
 - [ ] option-3 | the primary school
 - [ ] option-4 | the professional advisor
 explanation:
-**الإجابة:** The students themselves
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+اختر مَن يرتّب عادةً الأسبوع الكامل الذي يقضيه الطلاب في شركة.
 
-> Two years later, this becomes a whole week spent with a company, usually arranged by the students themselves.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+تعني \`arranged by\` «يرتّبه» أو «تنظّمه جهة ما». في صيغة المبني للمجهول الإنجليزية، تأتي الجهة المسؤولة بعد \`by\`. تعني \`the students themselves\` أن الطلاب هم من يقومون بالترتيب، لا المدرسة بدلًا منهم.
 
+### الإجابة
 
+\`The students themselves.\` الطلاب أنفسهم.
 
 hint: Read the complete sentence or passage, then compare the original choices.
 example:
@@ -1410,16 +1570,20 @@ How can students improve their job prospects, according to the minister's speech
 final-answer:
 **By avoiding arts subjects and choosing science or maths.**
 solution:
-**الإجابة:** By avoiding arts subjects and choosing science or maths.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+كيف يستطيع الطلاب تحسين فرصهم في العمل بحسب خطاب الوزير؟
 
-> In a speech yesterday, the Education Minister advised students to avoid arts subjects and choose science or maths if they want to improve their job prospects.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+تعني \`job prospects\` فرص الحصول على عمل مستقبلًا. انتبه إلى أن السؤال يطلب رأي الوزير. يستخدم النص فعلين متقابلين: \`avoid\` أي يتجنب، و\`choose\` أي يختار. نضم التوجيهين إلى الإجابة ونبدأ بـ \`by + فعل ينتهي بـ -ing\` لبيان الطريقة.
 
+### الإجابة
 
+\`By avoiding arts subjects and choosing science or maths.\` بتجنب المواد الأدبية واختيار العلوم أو الرياضيات.
 
+evidence:
+advised students to avoid arts subjects and choose science or maths if they want to improve their job prospects.
 :::
 
 :::exam-question
@@ -1443,16 +1607,21 @@ What was the reason for choosing arts subjects by students in the past?
 final-answer:
 **They did not have a clear idea of what they wanted to do in the future and felt that arts subjects involved skills useful for many different jobs.**
 solution:
-**الإجابة:** They did not have a clear idea of what they wanted to do in the future and felt that arts subjects involved skills useful for many different jobs.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+لماذا اختار بعض الطلاب المواد الأدبية في الماضي بحسب النص؟
 
-> In the past, he said, arts subjects like languages and history were chosen by students who didn’t have a clear idea of what they wanted to do in the future. He explained that this was because of a feeling that they involved skills that were useful for many different jobs, but he questioned whether this was still true:
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+تعني \`in the past\` «في الماضي»؛ لا تخلط بين سبب قديم ونصيحة الوزير الحالية. يذكر النص أن الطلاب لم يكونوا متأكدين من مهنهم المستقبلية، وظنوا أن \`skills\` أي المهارات المكتسبة من الأدبيات تصلح لوظائف متنوعة. اجمع السببين في الإجابة.
 
+### الإجابة
 
+\`They did not have a clear idea of what they wanted to do in the future and felt that arts subjects involved skills useful for many different jobs.\` لم تكن لديهم خطة واضحة للمستقبل، ورأوا أن المواد الأدبية تكسبهم مهارات تفيد في وظائف متعددة.
 
+evidence:
+students who didn't have a clear idea of what they wanted to do in the future
+they involved skills that were useful for many different jobs
 :::
 
 :::exam-question
@@ -1477,16 +1646,21 @@ final-answer:
 - **Important skills and an understanding of the world and people.**
 - **Creativity**, on which the economy depends as much as technical knowledge.
 solution:
-**الإجابة:** They provide important skills and an understanding of the world and people. The economy also depends as much on creativity as on technical knowledge.
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+لماذا يرى رؤساء الجامعات أن المواد الأدبية مهمة؟
 
-> Of course science and technology are important,’ said one, ‘but it would be completely wrong to neglect the arts. They provide important skills and an understanding of the world and people in general. Also, the economy depends as much on creativity as on technical knowledge.’
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+ابدأ بعد عبارة \`university heads\` لتقرأ ردهم الخاص، وهو يختلف عن رأي الوزير. يقول أحدهم إن هذه المواد تعطي مهارات وتساعد في فهم الناس والعالم. ثم يضيف أن الاقتصاد يحتاج إلى \`creativity\`، أي الإبداع، بقدر حاجته إلى المعرفة التقنية.
 
+### الإجابة
 
+1. \`They provide important skills and an understanding of the world and people.\` توفّر مهارات مهمة وفهمًا للعالم والناس.
+2. \`The economy depends as much on creativity as on technical knowledge.\` يعتمد الاقتصاد على الإبداع بقدر اعتماده على المعرفة التقنية.
 
+evidence:
+They provide important skills and an understanding of the world and people in general. Also, the economy depends as much on creativity as on technical knowledge.
 :::
 
 :::exam-question
@@ -1510,16 +1684,20 @@ The education Minister advises students to stop choosing ..............
 final-answer:
 **arts subjects**
 solution:
-**الإجابة:** arts subjects
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل باسم المواد التي ينصح الوزير الطلاب بالتوقف عن اختيارها.
 
-> In a speech yesterday, the Education Minister advised students to avoid arts subjects and choose science or maths if they want to improve their job prospects.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+تعني \`stop choosing\` «توقّف عن اختيار». في النص تؤدي \`avoid\` معنى «يتجنّب»، وتأتي بعدها مباشرةً المواد المقصودة. أما العلوم والرياضيات فتأتيان بعد \`choose\`، أي إنهما البديل الذي يقترحه.
 
+### الإجابة
 
+\`arts subjects\` — المواد الأدبية.
 
+evidence:
+advised students to avoid arts subjects and choose science or maths
 :::
 
 :::exam-question
@@ -1543,16 +1721,20 @@ Science and maths subjects are more likely to help students improve their ......
 final-answer:
 **job prospects**
 solution:
-**الإجابة:** job prospects
+### المطلوب منك
 
-**الشاهد من الكتاب:**
+أكمل بما يرى الوزير أن العلوم والرياضيات قد تساعد الطلاب على تحسينه.
 
-> In a speech yesterday, the Education Minister advised students to avoid arts subjects and choose science or maths if they want to improve their job prospects.
+### كيف نحلّ؟
 
-**المصدر:** صفحة 32 من الكتاب.
+تعني \`improve\` «يحسّن». ابحث في الجملة الأولى عما يأتي بعد هذا الفعل، حين يتحدث الوزير عن اختيار العلوم أو الرياضيات. عبارة \`job prospects\` تشير إلى فرص العمل التي قد تتاح لاحقًا.
 
+### الإجابة
 
+\`job prospects\` — فرص العمل في المستقبل.
 
+evidence:
+choose science or maths if they want to improve their job prospects.
 :::
 
 
@@ -1578,13 +1760,20 @@ their (line 2) ..............
 final-answer:
 **students**
 solution:
-**Answer:** students
+### المطلوب منك
 
-their تعود على students المذكورين قبلها.
-المقصود آفاق الطلاب الوظيفية التي يريدون تحسينها.
+إلى مَن يعود ضمير الملكية \`their\` في السطر الثاني؟
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
 
+تعني \`their\` «لهم» أو «الخاص بهم». اقرأ من بدأ الوزير يوجّه له النصيحة: \`students\`. هؤلاء هم الذين يريدون تحسين فرص العمل، فتشير \`their job prospects\` إلى فرص الطلاب، وليس فرص الوزير أو رؤساء الجامعات.
+
+### الإجابة
+
+\`Students.\` الطلاب.
+
+evidence:
+the Education Minister advised students to avoid arts subjects and choose science or maths if they want to improve their job prospects.
 :::
 
 :::exam-question
@@ -1608,13 +1797,20 @@ this (line 4) ..............
 final-answer:
 **choosing arts subjects**
 solution:
-**Answer:** choosing arts subjects
+### المطلوب منك
 
-this تعود على اختيار الطلاب للمواد الأدبية في الماضي.
-الجملة التالية تفسر سبب هذا الاختيار بالاعتقاد أن مهاراتها نافعة لوظائف كثيرة.
+إلى أي تصرف تشير كلمة \`this\` في السطر الرابع؟
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
 
+تعني \`this\` هنا «هذا الأمر»، وتعود إلى فكرة قبلها. تذكر الجملة السابقة أن بعض الطلاب اختاروا \`arts subjects\`، أي المواد الأدبية، ثم يشرح الوزير لماذا فعلوا ذلك. إذن الإشارة إلى اختيار المواد الأدبية نفسه.
+
+### الإجابة
+
+\`Choosing arts subjects.\` اختيار المواد الأدبية.
+
+evidence:
+arts subjects like languages and history were chosen by students who didn't have a clear idea of what they wanted to do in the future. He explained that this
 :::
 
 :::exam-question
@@ -1638,13 +1834,20 @@ ones (line 7) ..............
 final-answer:
 **subjects**
 solution:
-**Answer:** subjects
+### المطلوب منك
 
-ones تحل محل subjects لتجنب تكرار الاسم.
-المعنى: أفضل المواد هي مواد مثل العلوم والتكنولوجيا والهندسة.
+إلى أي اسم تشير كلمة \`ones\` في السطر السابع؟
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
 
+نستخدم \`one\` بدل اسم مفرد، و\`ones\` بدل جمع لتفادي التكرار. توجد كلمة \`subjects\` قبل \`ones\` في الجملة نفسها. إذا وضعنا \`subjects\` مكانها يصبح المعنى: مواد مثل العلوم والتكنولوجيا والهندسة.
+
+### الإجابة
+
+\`Subjects.\` المواد الدراسية.
+
+evidence:
+The best subjects for keeping your options open are ones like science, technology and engineering.
 :::
 
 :::exam-question
@@ -1668,13 +1871,20 @@ They (line 12) ..............
 final-answer:
 **arts subjects**
 solution:
-**Answer:** arts subjects
+### المطلوب منك
 
-They تعود على arts subjects.
-الجملة تشرح أن هذه المواد توفر مهارات مهمة وفهمًا للعالم والناس.
+إلى ماذا يعود الضمير \`They\` في السطر الثاني عشر؟
 
-**المصدر:** صفحة 32 من الكتاب.
+### كيف نحلّ؟
 
+كلمة \`They\` قد تشير إلى أشخاص أو أشياء جمعًا. قبلها مباشرةً يقول رئيس الجامعة إنه من الخطأ إهمال \`the arts\`، وهي المواد الأدبية. ثم يبيّن ما تقدمه من مهارات، فتعود الإشارة على تلك المواد.
+
+### الإجابة
+
+\`Arts subjects.\` المواد الأدبية.
+
+evidence:
+it would be completely wrong to neglect the arts. They provide important skills
 :::`;
 
 export default createEnglishLesson("english-u07-reading", source);
